@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { OFFICIAL_KEY_COUNTS } from './pyq-answer-overrides.mjs';
 
 /**
  * Independent official-scope audit for the immutable bundled PYQ bank.
@@ -270,7 +271,8 @@ function answerProvenanceKind(question) {
 
 function hasValidScoringAnswer(question) {
   if (question.type === 'MCQ') {
-    return !Array.isArray(question.answer) && String(question.answer ?? '').trim().length > 0;
+    const answers = Array.isArray(question.answer) ? question.answer : [question.answer];
+    return answers.length > 0 && answers.every((answer) => typeof answer === 'string' && /^[A-Z]$/.test(answer));
   }
   if (question.type === 'MSQ') {
     if (!Array.isArray(question.answer) || question.answer.length === 0) return false;
@@ -317,10 +319,10 @@ const ruleEvaluableBonus = bonusQuestions.filter(
   (question) =>
     (question.marks === 1 || question.marks === 2) && hasAnswerProvenance(question)
 );
-check(bonusQuestions.length === 2, `Expected two marks-to-all rows, found ${bonusQuestions.length}`);
+check(bonusQuestions.length === 4, `Expected four marks-to-all rows, found ${bonusQuestions.length}`);
 check(
-  ruleEvaluableBonus.length === 2,
-  `Expected two rule-evaluable marks-to-all rows, found ${ruleEvaluableBonus.length}`
+  ruleEvaluableBonus.length === 4,
+  `Expected four rule-evaluable marks-to-all rows, found ${ruleEvaluableBonus.length}`
 );
 
 const pdfAnswerKeyRows = questions.filter(
@@ -343,22 +345,22 @@ for (const question of pdfAnswerKeyRows) {
     check(false, `${question.id} question marks disagree with its PDF answer key`);
   }
 }
-const verifiedPdfExact = marksPresentRuleEvaluable.filter(
+const verifiedPdfExact = [...marksPresentRuleEvaluable, ...ruleEvaluableBonus].filter(
   (question) => verifiedPdfAnswerKeyMark(question.answerSource) === question.marks
 );
 const verifiedPdfOneMark = verifiedPdfExact.filter((question) => question.marks === 1).length;
 const verifiedPdfTwoMark = verifiedPdfExact.filter((question) => question.marks === 2).length;
-check(pdfAnswerKeyRows.length === 131, 'Expected 131 PDF-answer-key-provenance questions');
-check(verifiedPdfExact.length === 131, 'All 131 PDF-key rows must be verified-exact');
+check(pdfAnswerKeyRows.length === OFFICIAL_KEY_COUNTS.total, 'Expected all reviewed PDF-answer-key-provenance questions');
+check(verifiedPdfExact.length === OFFICIAL_KEY_COUNTS.total, 'All reviewed PDF-key rows must be verified-exact');
 check(
-  verifiedPdfOneMark === 60 && verifiedPdfTwoMark === 71,
-  `Expected the verified PDF-key split 60x1M/71x2M, found ${verifiedPdfOneMark}x1M/${verifiedPdfTwoMark}x2M`
+  verifiedPdfOneMark === OFFICIAL_KEY_COUNTS.oneMark && verifiedPdfTwoMark === OFFICIAL_KEY_COUNTS.twoMark,
+  `Expected the verified PDF-key split ${OFFICIAL_KEY_COUNTS.oneMark}x1M/${OFFICIAL_KEY_COUNTS.twoMark}x2M, found ${verifiedPdfOneMark}x1M/${verifiedPdfTwoMark}x2M`
 );
 check(
   manifest.verifiedPdfMarkMetadata?.policyVersion === VERIFIED_PDF_MARK_POLICY_VERSION &&
-    manifest.verifiedPdfMarkMetadata?.questionCount === 131 &&
-    manifest.verifiedPdfMarkMetadata?.oneMarkCount === 60 &&
-    manifest.verifiedPdfMarkMetadata?.twoMarkCount === 71,
+    manifest.verifiedPdfMarkMetadata?.questionCount === OFFICIAL_KEY_COUNTS.total &&
+    manifest.verifiedPdfMarkMetadata?.oneMarkCount === OFFICIAL_KEY_COUNTS.oneMark &&
+    manifest.verifiedPdfMarkMetadata?.twoMarkCount === OFFICIAL_KEY_COUNTS.twoMark,
   'Manifest verified-PDF mark provenance is stale'
 );
 if (failures.length > 0) {
@@ -408,7 +410,7 @@ const report = {
       officialKeyVerifiedOneMarkCount: verifiedPdfOneMark,
       officialKeyVerifiedTwoMarkCount: verifiedPdfTwoMark,
       unverifiedMarkProvenanceRuleEvaluableCount:
-        marksPresentRuleEvaluable.length - verifiedPdfExact.length,
+        marksPresentRuleEvaluable.filter((q) => !verifiedPdfExact.includes(q)).length,
       pdfMarkConflicts,
       policy:
         'Stored MCQ/MSQ/NAT rows with a valid answer, answer provenance, and 1/2-mark metadata are standard GATE-rule-evaluable rows. MARKS_TO_ALL rows are counted separately and are rule-evaluable only when 1/2-mark metadata and provenance are present. Only matching structured PDF-answer-key marks are labelled official-key verified exact; tag-only marks are not promoted to verified provenance.'
@@ -433,7 +435,7 @@ const report = {
     'Historical and supporting questions remain available but are excluded from current-syllabus coverage evidence.',
     'Broad and review-required leaves are visible gaps, not claims of verified row-level coverage.',
     'Book sourceClass and difficultyFloor describe a source collection; row-level answer and mark authority remains explicit in answerSource.',
-    `${marksPresentRuleEvaluable.length.toLocaleString()} standard rows and ${ruleEvaluableBonus.length.toLocaleString()} marks-to-all rows are GATE-rule-evaluable from stored metadata; only ${verifiedPdfExact.length.toLocaleString()} standard rows have official PDF-key-verified marks.`,
+    `${marksPresentRuleEvaluable.length.toLocaleString()} standard rows and ${ruleEvaluableBonus.length.toLocaleString()} marks-to-all rows are GATE-rule-evaluable from stored metadata; only ${verifiedPdfExact.length.toLocaleString()} rows have official PDF-key-verified marks.`,
     'Structured PDF-answer-key marks are authoritative over contradictory archive tags; the 2026 split is locked at 60 one-mark and 70 two-mark questions.'
   ]
 };

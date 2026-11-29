@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v12-complete-gate-marks",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v14-official-2020-2026",
   "questionCount": 4334,
   "uniqueIdCount": 4334,
   "missingMarksByBook": {
@@ -10,13 +10,13 @@
     "ugc-net-cs-overlap": 21
   },
   "unavailableAutomaticKeysByType": {
-    "MARKS_TO_ALL/marks-to-all": 2,
+    "MARKS_TO_ALL/marks-to-all": 4,
     "UNSUPPORTED/unsupported": 90,
     "SUBJECTIVE/available": 20,
     "AMBIGUOUS/ambiguous": 3
   },
   "provenance": {
-    "pdfMappingsChecked": 130,
+    "pdfMappingsChecked": 715,
     "uidMappingsChecked": 143,
     "archiveUrlMappingsChecked": 963,
     "mismatches": []
@@ -269,7 +269,7 @@
   "archiveNumberCollisionGroups": 82,
   "limitations": [
     "Mapping consistency is not independent proof of mathematical answer correctness.",
-    "The 130 PDF mappings check stored provenance, not a fresh extraction of original PDF keys.",
+    "These PDF mappings check stored provenance; the separate official-key evidence fixture records the fresh source review.",
     "Older source archives include reconstructed numbering and allocations; the marks audit records evidence and limitations.",
     "Exact content deduplication does not detect reworded or option-reordered duplicates."
   ]

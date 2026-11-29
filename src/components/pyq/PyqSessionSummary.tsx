@@ -1,3 +1,4 @@
+import { formatPyqAttemptKey } from '@/lib/pyq-session';
 import { useId, useMemo, useState, type ReactNode } from 'react';
 import {
   Bookmark,
@@ -131,7 +132,7 @@ function correctAnswer(attempt: PyqAttemptRow | null): string {
   if (attempt.answer_status === 'marks-to-all') return 'Marks awarded to all';
   if (attempt.answer_status === 'ambiguous') return 'Official key is ambiguous';
   if (attempt.answer_status === 'unsupported') return 'Official key could not be normalized';
-  return formatAnswer(attempt.correct_answer);
+  return formatPyqAttemptKey(attempt);
 }
 
 function humanizeSlug(value: string): string {

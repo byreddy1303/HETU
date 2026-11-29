@@ -4,7 +4,7 @@ import { urlToDataUrl } from '@/lib/image';
 import type { PyqBenchmarkManifestFields, PyqBenchmarkPaperManifest } from '@/lib/pyq-benchmark';
 import { canonicalSubjectId } from '@/lib/subjects';
 import { gate2027BankSubjectSlugs } from '@/lib/gate-2027';
-import { evaluateGateAnswer } from '@/lib/gate-scoring';
+import { evaluateGateAnswer, type GateNumericTolerance } from '@/lib/gate-scoring';
 import { guardPyqQuestionIntegrity, PYQ_CONFLICTING_KEY_IDS } from '@/lib/pyq-integrity';
 import { apiRequest, API_REQUEST_TIMEOUT_MS } from '@/lib/fastapi-client';
 
@@ -95,7 +95,8 @@ export interface PyqQuestion {
   /** Option labels supplied by the source; legacy four-option questions omit this. */
   choices?: string[];
   answer: string | number | (string | number)[] | null;
-  tolerance: { abs?: number } | null;
+  tolerance: GateNumericTolerance | null;
+  answerAlternatives?: readonly (readonly string[])[] | null;
   answerStatus: PyqAnswerStatus;
   html: string;
   sourceUrl: string;
@@ -280,12 +281,10 @@ export function loadPyqManifest(): Promise<PyqManifest> {
   // manifest with the latest JavaScript while a new worker activates.
   if (!manifestPromise) {
     const manifestRequest = apiRequest<PyqManifestPayload>('/v1/pyq/manifest');
-    manifestPromise = manifestRequest
-      .then(normalizePyqManifest)
-      .catch((error: unknown) => {
-        manifestPromise = null;
-        throw error;
-      });
+    manifestPromise = manifestRequest.then(normalizePyqManifest).catch((error: unknown) => {
+      manifestPromise = null;
+      throw error;
+    });
   }
   return manifestPromise;
 }
@@ -432,47 +431,22 @@ export function matchesPyqBookScope(
   return bookSlug === 'all' || pyqBookSlugForQuestion(question) === bookSlug;
 }
 
-function normalizedChoices(value: PyqSelectedAnswer): string[] {
-  const raw = Array.isArray(value) ? value : value == null ? [] : [String(value)];
-  return raw
-    .map(String)
-    .map((choice) => choice.trim().toUpperCase())
-    .filter(Boolean)
-    .sort();
-}
-
 export function evaluatePyqAnswer(
   question: PyqQuestion,
   selected: PyqSelectedAnswer,
   decision: MarkDecision
 ): boolean | null {
-  if (question.answerStatus !== 'available' || decision === 'SKIP' || selected == null) return null;
-
-  if (question.type === 'MCQ') {
-    return normalizedChoices(selected)[0] === String(question.answer).trim().toUpperCase();
-  }
-
-  if (question.type === 'MSQ') {
-    return (
-      normalizedChoices(selected).join('|') ===
-      normalizedChoices(question.answer as string[]).join('|')
-    );
-  }
-
-  if (question.type === 'NAT') {
-    const numeric = typeof selected === 'number' ? selected : Number(selected);
-    if (!Number.isFinite(numeric)) return false;
-    const accepted = Array.isArray(question.answer) ? question.answer : [question.answer];
-    const tolerance = Math.max(0, question.tolerance?.abs ?? 0);
-    return accepted.some((answer) => {
-      const expected = Number(answer);
-      return (
-        Number.isFinite(expected) && Math.abs(numeric - expected) <= tolerance + Number.EPSILON
-      );
-    });
-  }
-
-  return null;
+  if (PYQ_CONFLICTING_KEY_IDS.has(question.id)) return null;
+  return evaluateGateAnswer({
+    questionType: question.type,
+    marks: question.marks,
+    answerStatus: question.answerStatus,
+    decision,
+    selectedAnswer: selected,
+    correctAnswer: question.answer,
+    tolerance: question.tolerance,
+    answerAlternatives: question.answerAlternatives
+  });
 }
 
 export function formatPyqAnswer(question: PyqQuestion): string {
@@ -485,8 +459,16 @@ export function formatPyqAnswer(question: PyqQuestion): string {
   if (question.answerStatus === 'marks-to-all') return 'Official status: marks awarded to all.';
   if (question.answerStatus === 'unsupported')
     return 'Paper defect: no valid listed option; no key invented.';
+  if (question.type === 'MSQ' && question.answerAlternatives) {
+    return question.answerAlternatives.map((set) => set.join(', ')).join(' or ');
+  }
+  if (question.type === 'NAT' && question.tolerance?.ranges) {
+    return question.tolerance.ranges
+      .map(([low, high]) => (low === high ? String(low) : `${low}–${high}`))
+      .join(' or ');
+  }
   if (Array.isArray(question.answer)) {
-    const separator = question.type === 'NAT' ? ' or ' : ', ';
+    const separator = question.type === 'MSQ' ? ', ' : ' or ';
     return question.answer.map(String).join(separator);
   }
   return String(question.answer ?? 'Key unavailable');
@@ -501,8 +483,12 @@ export function isPyqAutoGradable(question: PyqQuestion): boolean {
       marks: question.marks,
       answerStatus: question.answerStatus,
       decision: 'MARK',
-      selectedAnswer: question.answer,
+      selectedAnswer:
+        Array.isArray(question.answer) && question.type !== 'MSQ'
+          ? question.answer[0]
+          : question.answer,
       correctAnswer: question.answer,
+      answerAlternatives: question.answerAlternatives,
       tolerance: question.tolerance
     }) === true
   );

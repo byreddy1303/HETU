@@ -43,7 +43,9 @@
     "android:apk": "npm run native:sync && bash scripts/android-gradle.sh assembleDebug && cp android/app/build/outputs/apk/debug/app-debug.apk android/app/build/outputs/apk/debug/hetu.apk",
     "android:release": "npm run native:sync && bash scripts/build-android-release.sh",
     "android:test": "npm run native:sync && bash scripts/android-gradle.sh connectedDebugAndroidTest",
-    "android:bundle": "npm run native:sync && bash scripts/android-gradle.sh bundleRelease"
+    "android:bundle": "npm run native:sync && bash scripts/android-gradle.sh bundleRelease",
+    "pyq:readiness": "node scripts/audit-pyq-readiness.mjs",
+    "pyq:keys:audit": "node scripts/reconcile-official-pyq-keys.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^8.4.2",

@@ -1070,11 +1070,13 @@
       "answer": "D",
       "tolerance": null,
       "answerStatus": "available",
-      "html": "<div class=\"pyq-source-text\">Consider the language L = {ai $aj $bk $ | k ⩽ max(i, j), i, j, k ≥ 0} over the alphabet<br>    Σ = {a, b, $}. The complement of the language L, that is, Σ∗ \\ L is denoted by L.<br>    Which of the following is true?<br>    (a) Both L and L are regular languages.<br>   (b) L is a context-free language and L is a regular language.<br>    (c) Both L and L are context-free languages.<br>   (d) L is a context-free language and L is not a context-free language.<br>    (e) Neither is L a context-free language nor is L a context-free language.<br><br></div>",
+      "html": "<p>Consider the language $L = \\{a^i\\$a^j\\$b^k\\$ \\mid k \\leq \\max(i,j),\\ i,j,k \\geq 0\\}$ over the alphabet $\\Sigma = \\{a,b,\\$\\}$. The complement of $L$, that is, $\\Sigma^* \\setminus L$, is denoted by $\\overline{L}$. Which of the following is true?</p><ol style=\"list-style-type:upper-alpha\"><li>Both $L$ and $\\overline{L}$ are regular languages.</li><li>$L$ is a context-free language and $\\overline{L}$ is a regular language.</li><li>Both $L$ and $\\overline{L}$ are context-free languages.</li><li>$L$ is a context-free language and $\\overline{L}$ is not a context-free language.</li><li>Neither is $L$ a context-free language nor is $\\overline{L}$ a context-free language.</li></ol>",
       "sourceUrl": "https://main.tifr.res.in/academics/docs/past_QP/GS2023_QP_CSS.pdf",
       "answerSource": {
         "kind": "official-marked-solution",
-        "url": "https://main.tifr.res.in/academics/docs/past_QP/GS2023_QP_CSS.pdf"
+        "url": "https://main.tifr.res.in/academics/docs/past_QP/GS2023_QP_CSS.pdf",
+        "page": 11,
+        "transcriptionReviewedOn": "2026-11-28"
       }
     },
     {

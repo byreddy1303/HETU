@@ -68,6 +68,7 @@ import {
 import { pyqBenchmarkPaperExposure } from '@/lib/pyq-benchmark';
 import { similarUnseenQuestion } from '@/lib/similar-question';
 import {
+  formatPyqAttemptKey,
   createPyqReattemptAttemptRow,
   nextReattemptRoundAttemptNumber,
   pyqAttemptScorePresentation,
@@ -622,7 +623,7 @@ function PyqAnswerHistory({
             <div>
               <dt className="u-label">Actual answer</dt>
               <dd className="mt-0.5 font-mono font-semibold text-text">
-                <MathText>{formatAttemptAnswer(currentAttempt.correct_answer)}</MathText>
+                <MathText>{formatPyqAttemptKey(currentAttempt)}</MathText>
               </dd>
             </div>
           </dl>

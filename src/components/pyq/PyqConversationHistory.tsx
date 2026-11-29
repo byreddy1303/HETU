@@ -1,3 +1,4 @@
+import { formatPyqAttemptKey } from '@/lib/pyq-session';
 import { useMemo } from 'react';
 import { MessageCircle } from 'lucide-react';
 import type { PyqAttemptRow, PyqSelectedAnswer } from '@/types';
@@ -79,7 +80,7 @@ export default function PyqConversationHistory({ attempts }: { attempts: readonl
                 <dl className="mt-4 grid gap-2 sm:grid-cols-2">
                   <div><dt className="text-text-faint">Your answer</dt><dd className="font-medium text-text">{answerLabel(attempt.selected_answer)}</dd></div>
                   <div><dt className="text-text-faint">Recorded result</dt><dd className="font-medium text-text">{resultLabel(attempt)}</dd></div>
-                  <div><dt className="text-text-faint">Official key</dt><dd className="font-medium text-text">{attempt.answer_status === 'available' ? answerLabel(attempt.correct_answer) : 'Unavailable or disputed'}</dd></div>
+                  <div><dt className="text-text-faint">Official key</dt><dd className="font-medium text-text">{attempt.answer_status === 'available' ? formatPyqAttemptKey(attempt) : 'Unavailable or disputed'}</dd></div>
                   <div><dt className="text-text-faint">Time</dt><dd className="font-medium text-text">{attempt.duration_source === 'unknown' ? 'Not measured' : attempt.time_spent_ms == null ? 'Not recorded' : `${Math.ceil(attempt.time_spent_ms / 1000)} seconds (${attempt.duration_source ?? 'measured'})`}</dd></div>
                   {attempt.confidence && (
                     <div><dt className="text-text-faint">Confidence</dt><dd className="font-medium capitalize text-text">{attempt.confidence}</dd></div>

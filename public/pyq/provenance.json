@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v13-official-cs2-q47",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v14-official-2020-2026",
   "sources": [
     {
       "name": "GateQA",
@@ -70,9 +70,9 @@
   "verifiedPdfMarkMetadata": {
     "policyVersion": "pdf-answer-key-marks-v1",
     "authoritativeSourceKind": "pdf_answer_key",
-    "questionCount": 131,
-    "oneMarkCount": 60,
-    "twoMarkCount": 71,
+    "questionCount": 715,
+    "oneMarkCount": 330,
+    "twoMarkCount": 385,
     "correctedQuestionIds": [
       "go:523026",
       "go:523027",

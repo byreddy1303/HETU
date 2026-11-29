@@ -400,7 +400,8 @@ export interface PyqQuestionSnapshot {
   type: string;
   /** Missing on receipts created before variable option sets shipped. */
   choices?: string[];
-  tolerance: { abs?: number } | null;
+  tolerance: { abs?: number; ranges?: readonly (readonly [number, number])[] } | null;
+  answer_alternatives?: readonly (readonly string[])[] | null;
   answer_status: PyqAttemptAnswerStatus;
   answer_source: unknown;
   html: string;

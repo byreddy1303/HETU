@@ -6,7 +6,7 @@ import path from 'node:path';
 import process from 'node:process';
 import { fileURLToPath } from 'node:url';
 import { JSDOM } from 'jsdom';
-import { OFFICIAL_ANSWER_OVERRIDES } from './pyq-answer-overrides.mjs';
+import { OFFICIAL_ANSWER_OVERRIDES, OFFICIAL_KEY_COUNTS } from './pyq-answer-overrides.mjs';
 import {
   classifyPyqQuestion,
   PYQ_BANK_QUESTION_COUNT,
@@ -65,7 +65,7 @@ const PYQ_BOOKS = [
     slug: 'gate-cse',
     label: 'GATE CSE Core',
     shortLabel: 'GATE CSE',
-    description: 'The complete CSE archive, including audited restorations for older papers.',
+    description: 'CSE PYQs from 1990–2026. Older archives include partial coverage and written questions; 2020–2026 keys are reconciled with official PDFs.',
     difficultyFloor: 'gate',
     sourceClass: 'official-exam',
     source: 'GATE CSE',
@@ -1442,6 +1442,7 @@ async function main() {
       marks: marksFromQuestionContext(questionContext, markMetadataTags, answerMeta?.source),
       type,
       answer: answerMeta?.answer ?? null,
+      ...(answerMeta?.answerAlternatives ? { answerAlternatives: answerMeta.answerAlternatives } : {}),
       tolerance: answerMeta?.tolerance ?? null,
       answerStatus: answerStatus(type, Boolean(answerMeta), unsupported.has(source.question_uid)),
       html: sanitizeSourceHtml(detail.question),
@@ -1594,10 +1595,9 @@ async function main() {
     correctedQuestionIds: [...new Set(correctedPdfMarkIds)].sort()
   };
   if (
-    verifiedPdfMarkMetadata.questionCount !== 131 ||
-    verifiedPdfMarkMetadata.oneMarkCount !== 60 ||
-    verifiedPdfMarkMetadata.twoMarkCount !== 71 ||
-    verifiedPdfMarkMetadata.correctedQuestionIds.length !== 41 ||
+    verifiedPdfMarkMetadata.questionCount !== OFFICIAL_KEY_COUNTS.total ||
+    verifiedPdfMarkMetadata.oneMarkCount !== OFFICIAL_KEY_COUNTS.oneMark ||
+    verifiedPdfMarkMetadata.twoMarkCount !== OFFICIAL_KEY_COUNTS.twoMark ||
     verifiedPdfMarkMismatches.length > 0
   ) {
     throw new Error(

@@ -11,7 +11,7 @@ import type {
   SessionRow
 } from '@/types';
 import type { PyqQuestion } from '@/lib/pyq';
-import { inferPyqBookSlug, pyqAnswerValueForLog, pyqBookSlugForQuestion } from '@/lib/pyq';
+import { formatPyqAnswer, inferPyqBookSlug, pyqAnswerValueForLog, pyqBookSlugForQuestion } from '@/lib/pyq';
 import {
   aggregateGateScores,
   evaluateGateAnswer,
@@ -21,6 +21,14 @@ import {
 } from '@/lib/gate-scoring';
 import { normalizeSubjectIdentity } from '@/lib/subjects';
 import { calendarDateInTimeZone, nowISO, uuid, uuidFromString } from '@/lib/utils';
+
+/** Render the captured key, including alternative accepted sets and numerical intervals. */
+export function formatPyqAttemptKey(attempt: PyqAttemptRow): string {
+  const captured = pyqQuestionFromAttempt(attempt);
+  if (captured) return formatPyqAnswer(captured);
+  const value = attempt.correct_answer;
+  return value == null ? 'Unavailable' : Array.isArray(value) ? value.join(', ') : String(value);
+}
 
 export function createPyqSessionRow(
   userId: string,
@@ -292,6 +300,9 @@ export function pyqQuestionFromAttempt(attempt: PyqAttemptRow): PyqQuestion | nu
     type: snapshot.type as PyqQuestion['type'],
     ...(choices ? { choices } : {}),
     answer: attempt.correct_answer as PyqQuestion['answer'],
+    ...(snapshot.answer_alternatives
+      ? { answerAlternatives: snapshot.answer_alternatives.map((set) => [...set]) }
+      : {}),
     tolerance: snapshot.tolerance ? { ...snapshot.tolerance } : null,
     answerStatus: snapshot.answer_status,
     html: snapshot.html,
@@ -831,6 +842,9 @@ export function pyqQuestionSnapshot(question: PyqQuestion): PyqQuestionSnapshot 
     marks: question.marks,
     type: question.type,
     ...(choices ? { choices } : {}),
+    ...(question.answerAlternatives
+      ? { answer_alternatives: question.answerAlternatives.map((set) => [...set]) }
+      : {}),
     tolerance: question.tolerance ? { ...question.tolerance } : null,
     answer_status: question.answerStatus,
     answer_source: question.answerSource === undefined ? null : question.answerSource,
@@ -926,7 +940,8 @@ export function createPyqAttemptRow(args: {
     decision: args.decision,
     selectedAnswer,
     correctAnswer,
-    tolerance: args.question.tolerance
+    tolerance: args.question.tolerance,
+    answerAlternatives: args.question.answerAlternatives
   });
   const scored = scoreGateOutcome({
     questionType: args.question.type,

@@ -1,22 +1,86 @@
-// Audited corrections to archive answer metadata. Historical attempt snapshots
-// are immutable; these values apply only when building a new bank version.
-export const OFFICIAL_ANSWER_OVERRIDES = {
-  'go:460798': {
-    type: 'MSQ',
-    answer: ['D'],
-    tolerance: null,
-    source: {
-      kind: 'pdf_answer_key',
-      year: 2025,
-      session: 2,
-      section: 'CS-2',
-      question_no: 47,
-      marks: 2,
-      pdf: 'https://gate2025.iitr.ac.in/doc/2025/2025_Key/CS2_Keys.pdf',
-      question_paper_url: 'https://gate2025.iitr.ac.in/doc/2025/2025_QP/CS2.pdf',
-      question_paper_page: 36,
-      correction:
-        'Official master Q47 is multiple-select; archive display Q37 excludes General Aptitude.'
-    }
-  }
+// Official master-key evidence is checked in separately from the bank. Keep
+// corrections in the builder as well as the reconciliation command so rebuilding
+// from the third-party archive cannot restore a wrong type or numeric range.
+import { readFileSync } from 'node:fs';
+
+export const OFFICIAL_KEY_REVIEW = JSON.parse(
+  readFileSync(new URL('../references/pyq-official-keys/2020-2026.json', import.meta.url), 'utf8')
+);
+export const OFFICIAL_ANSWER_OVERRIDES = Object.fromEntries(
+  OFFICIAL_KEY_REVIEW.papers.flatMap((paper) =>
+    paper.rows.map((row) => {
+      const numeric = row.type === 'NAT';
+      const bonus = row.key === 'MTA';
+      const ranges = row.rangeAlternatives;
+      const sets = numeric
+        ? []
+        : row.key.split(/\s+or\s+/i).map((part) => part.split(/[;,]/).map((value) => value.trim()));
+      const options = row.type === 'MCQ' ? sets.flat() : (sets[0] ?? []);
+      const answerAlternatives = row.type === 'MSQ' && sets.length > 1 ? sets : undefined;
+      if (!['MCQ', 'MSQ', 'NAT'].includes(row.type) || ![1, 2].includes(row.marks))
+        throw new Error(`Invalid official type/marks: ${row.id}`);
+      if (
+        !numeric &&
+        !bonus &&
+        (!sets.length ||
+          sets.some((set) => !set.length || set.some((option) => !/^[A-D]$/.test(option))))
+      )
+        throw new Error(`Invalid official options: ${row.id}`);
+      if (
+        numeric &&
+        !(ranges ?? [[row.minimum, row.maximum]]).every(
+          ([lo, hi]) => Number.isFinite(lo) && Number.isFinite(hi) && lo <= hi
+        )
+      )
+        throw new Error(`Invalid official numerical range: ${row.id}`);
+      return [
+        row.id,
+        {
+          type: bonus ? 'MARKS_TO_ALL' : row.type,
+          answerStatus: bonus ? 'marks-to-all' : 'available',
+          answer: bonus
+            ? null
+            : ranges
+              ? ranges.map(([lo, hi]) => Number(((lo + hi) / 2).toFixed(12)))
+              : numeric
+                ? Number(((row.minimum + row.maximum) / 2).toFixed(12))
+                : row.type === 'MCQ' && options.length === 1
+                  ? options[0]
+                  : options,
+          ...(answerAlternatives ? { answerAlternatives } : {}),
+          tolerance: ranges
+            ? { ranges }
+            : numeric
+              ? { abs: Number(((row.maximum - row.minimum) / 2).toFixed(12)) }
+              : null,
+          source: {
+            kind: 'pdf_answer_key',
+            year: paper.year,
+            set: paper.set,
+            session: row.examSession,
+            section: row.section,
+            question_no: row.printedNumber ?? row.number,
+            numbering: paper.numbering ?? 'master',
+            marks: row.marks,
+            pdf: paper.answerKeyUrl,
+            pdf_sha256: paper.answerKeySha256,
+            key_page: row.keyPage,
+            official_key: row.key,
+            question_paper_url: paper.questionPaperUrl,
+            ...(row.id === 'go:460798' ? { question_paper_page: 36 } : {}),
+            reviewed_on: OFFICIAL_KEY_REVIEW.retrievedOn,
+            mapping:
+              paper.numbering === 'section-relative'
+                ? 'GA 1-10 and CS 1-55 use their printed section numbers.'
+                : 'GA uses master 1-10; technical archive number + 10 uses master 11-65.'
+          }
+        }
+      ];
+    })
+  )
+);
+export const OFFICIAL_KEY_COUNTS = {
+  total: Object.keys(OFFICIAL_ANSWER_OVERRIDES).length,
+  oneMark: Object.values(OFFICIAL_ANSWER_OVERRIDES).filter((row) => row.source.marks === 1).length,
+  twoMark: Object.values(OFFICIAL_ANSWER_OVERRIDES).filter((row) => row.source.marks === 2).length
 };

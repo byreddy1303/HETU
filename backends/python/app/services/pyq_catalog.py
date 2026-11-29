@@ -92,6 +92,7 @@ def prepare_catalog_rows(
                 "question_type": question_type,
                 "choices": question.get("choices"),
                 "answer": question.get("answer"),
+                "answer_alternatives": question.get("answerAlternatives"),
                 "tolerance": question.get("tolerance"),
                 "answer_status": str(answer_status),
                 "html": html,
@@ -140,6 +141,7 @@ class CatalogQuestion:
     source_hash: str
     integrity_status: str
     duplicate_of_uid: str | None
+    answer_alternatives: list[list[str]] | None = None
     ordinal: int = 0
 
 
@@ -260,6 +262,7 @@ def question_payload(question: CatalogQuestion) -> dict[str, Any]:
         "choices": question.choices,
         "answer": None if quarantined else question.answer,
         "tolerance": question.tolerance,
+        **({"answerAlternatives": question.answer_alternatives} if question.answer_alternatives and not quarantined else {}),
         "answerStatus": "ambiguous" if quarantined else question.answer_status,
         "html": question.html,
         "sourceUrl": question.source_url,

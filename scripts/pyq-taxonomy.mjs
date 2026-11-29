@@ -1,4 +1,4 @@
-export const PYQ_BANK_VERSION = 'gate-and-cs-exams-1990-2026-v13-official-cs2-q47';
+export const PYQ_BANK_VERSION = 'gate-and-cs-exams-1990-2026-v14-official-2020-2026';
 export const PYQ_BANK_QUESTION_COUNT = 4334;
 
 export const PYQ_TAXONOMY = [

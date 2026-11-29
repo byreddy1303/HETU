@@ -17,6 +17,10 @@ export type GateScorableQuestionType = Extract<GateQuestionType, 'MCQ' | 'MSQ' |
 export type GateAnswerStatus = 'available' | 'ambiguous' | 'marks-to-all' | 'unsupported';
 export type GateMarkDecision = 'MARK' | 'SKIP' | 'FIFTY_FIFTY';
 export type GateConfidence = 'committed' | 'fifty-fifty' | 'skipped';
+export type GateNumericTolerance = {
+  abs?: number;
+  ranges?: readonly (readonly [number, number])[];
+};
 export type GateAnswer = string | number | readonly (string | number)[] | null;
 
 export interface GateOutcomeScoreInput {
@@ -34,7 +38,8 @@ export interface GateOutcomeScoreInput {
 export interface GateAnswerScoreInput extends Omit<GateOutcomeScoreInput, 'correctness'> {
   selectedAnswer: GateAnswer;
   correctAnswer: GateAnswer;
-  tolerance?: { abs?: number } | null;
+  answerAlternatives?: readonly (readonly string[])[] | null;
+  tolerance?: GateNumericTolerance | null;
 }
 
 interface GateScoreBase {
@@ -233,6 +238,17 @@ function normalizedChoices(answer: GateAnswer): string[] {
   ].sort();
 }
 
+/** Allow only floating-point roundoff at an inclusive official range boundary. */
+export function withinGateNumericTolerance(
+  selected: number,
+  expected: number,
+  tolerance: number
+): boolean {
+  const roundoff =
+    2 * Number.EPSILON * Math.max(1, Math.abs(selected), Math.abs(expected), tolerance);
+  return Math.abs(selected - expected) <= tolerance + roundoff;
+}
+
 /** Exact-set MSQ, single-choice MCQ, and tolerance-aware NAT evaluation. */
 export function evaluateGateAnswer(input: GateAnswerScoreInput): boolean | null {
   if (input.answerStatus !== 'available' || input.decision === 'SKIP') return null;
@@ -248,17 +264,20 @@ export function evaluateGateAnswer(input: GateAnswerScoreInput): boolean | null 
   if (type === 'MCQ') {
     const selected = normalizedChoices(input.selectedAnswer);
     const expected = normalizedChoices(input.correctAnswer);
-    if (expected.length !== 1) return null;
-    return selected.length === 1 && selected[0] === expected[0];
+    if (expected.length === 0) return null;
+    // A final key may accept either of two options while remaining single-choice.
+    return selected.length === 1 && expected.includes(selected[0]);
   }
 
   if (type === 'MSQ') {
     const selected = normalizedChoices(input.selectedAnswer);
-    const expected = normalizedChoices(input.correctAnswer);
-    if (expected.length === 0) return null;
-    return (
-      selected.length === expected.length &&
-      selected.every((value, index) => value === expected[index])
+    const accepted = input.answerAlternatives ?? [input.correctAnswer];
+    const sets = accepted.map(normalizedChoices);
+    if (sets.length === 0 || sets.some((set) => set.length === 0)) return null;
+    return sets.some(
+      (expected) =>
+        selected.length === expected.length &&
+        selected.every((value, index) => value === expected[index])
     );
   }
 
@@ -266,6 +285,25 @@ export function evaluateGateAnswer(input: GateAnswerScoreInput): boolean | null 
     if (Array.isArray(input.selectedAnswer)) return null;
     const selected = Number(input.selectedAnswer);
     if (!Number.isFinite(selected)) return false;
+    const ranges = input.tolerance?.ranges;
+    if (ranges != null) {
+      if (
+        !Array.isArray(ranges) ||
+        ranges.length === 0 ||
+        ranges.some(
+          (range) =>
+            !Array.isArray(range) ||
+            range.length !== 2 ||
+            !range.every(Number.isFinite) ||
+            range[0] > range[1]
+        )
+      )
+        return null;
+      // Preserve disjoint accepted intervals; never accept the gap between them.
+      return ranges.some(([low, high]) =>
+        withinGateNumericTolerance(selected, (low + high) / 2, (high - low) / 2)
+      );
+    }
     const expectedValues = Array.isArray(input.correctAnswer)
       ? input.correctAnswer
       : input.correctAnswer == null
@@ -281,7 +319,7 @@ export function evaluateGateAnswer(input: GateAnswerScoreInput): boolean | null 
     if (expected.some((value) => !Number.isFinite(value))) return null;
     const tolerance = input.tolerance?.abs ?? 0;
     if (!Number.isFinite(tolerance) || tolerance < 0) return null;
-    return expected.some((value) => Math.abs(selected - value) <= tolerance + Number.EPSILON);
+    return expected.some((value) => withinGateNumericTolerance(selected, value, tolerance));
   }
 
   return null;

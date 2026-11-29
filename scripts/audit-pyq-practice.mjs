@@ -57,13 +57,13 @@ for (const question of questions) {
   if (source?.kind === 'pdf_answer_key') {
     pdfMappingsChecked++;
     const ga = question.subjectSlug === 'general-aptitude';
-    const paperNumber = Number(question.number) + (ga ? 0 : 10);
+    const paperNumber = Number(question.number.replace(/^GA[-_\s]*/i, '')) + (ga || source.numbering === 'section-relative' ? 0 : 10);
     if (
       source.year !== question.year ||
-      source.set !== question.set ||
+      (Object.hasOwn(source, 'set') ? source.set : source.session) !== question.set ||
       source.question_no !== paperNumber ||
       source.marks !== question.marks ||
-      source.section !== (ga ? 'GA' : `CS-${question.set}`)
+      source.section !== (ga ? 'GA' : question.year < 2024 ? 'CS' : `CS-${question.set}`)
     ) {
       mismatches.push({ id: question.id, reason: 'pdf-paper-slot-or-marks' });
     }
@@ -101,7 +101,7 @@ const report = {
   ).length,
   limitations: [
     'Mapping consistency is not independent proof of mathematical answer correctness.',
-    'The 130 PDF mappings check stored provenance, not a fresh extraction of original PDF keys.',
+    'These PDF mappings check stored provenance; the separate official-key evidence fixture records the fresh source review.',
     'Older source archives include reconstructed numbering and allocations; the marks audit records evidence and limitations.',
     'Exact content deduplication does not detect reworded or option-reordered duplicates.'
   ]

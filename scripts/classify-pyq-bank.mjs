@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { OFFICIAL_KEY_COUNTS } from './pyq-answer-overrides.mjs';
 
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -112,10 +113,9 @@ const verifiedPdfMarkMetadata = {
   ].sort()
 };
 if (
-  verifiedPdfMarkMetadata.questionCount !== 130 ||
-  verifiedPdfMarkMetadata.oneMarkCount !== 60 ||
-  verifiedPdfMarkMetadata.twoMarkCount !== 70 ||
-  verifiedPdfMarkMetadata.correctedQuestionIds.length !== 41 ||
+  verifiedPdfMarkMetadata.questionCount !== OFFICIAL_KEY_COUNTS.total ||
+  verifiedPdfMarkMetadata.oneMarkCount !== OFFICIAL_KEY_COUNTS.oneMark ||
+  verifiedPdfMarkMetadata.twoMarkCount !== OFFICIAL_KEY_COUNTS.twoMark ||
   verifiedPdfMismatches.length > 0
 ) {
   throw new Error(

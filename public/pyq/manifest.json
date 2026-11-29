@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v13-official-cs2-q47",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v14-official-2020-2026",
   "generatedAt": "2026-08-29T02:06:35.098Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
@@ -9,9 +9,9 @@
   "questionCount": 4334,
   "imageCount": 706,
   "answerStatuses": {
-    "available": 4239,
+    "available": 4237,
     "ambiguous": 3,
-    "marks-to-all": 2,
+    "marks-to-all": 4,
     "unsupported": 90
   },
   "years": [
@@ -758,7 +758,7 @@
       "slug": "gate-cse",
       "label": "GATE CSE Core",
       "shortLabel": "GATE CSE",
-      "description": "The complete CSE archive, including audited restorations for older papers.",
+      "description": "CSE PYQs from 1990–2026. Older archives include partial coverage and written questions; 2020–2026 keys are reconciled with official PDFs.",
       "difficultyFloor": "gate",
       "sourceClass": "official-exam",
       "source": "GATE CSE",
@@ -767,9 +767,9 @@
       "firstYear": 1990,
       "lastYear": 2026,
       "answerStatuses": {
-        "available": 2847,
+        "available": 2845,
         "ambiguous": 3,
-        "marks-to-all": 1,
+        "marks-to-all": 3,
         "unsupported": 60
       },
       "years": [
@@ -3644,9 +3644,9 @@
   "verifiedPdfMarkMetadata": {
     "policyVersion": "pdf-answer-key-marks-v1",
     "authoritativeSourceKind": "pdf_answer_key",
-    "questionCount": 131,
-    "oneMarkCount": 60,
-    "twoMarkCount": 71,
+    "questionCount": 715,
+    "oneMarkCount": 330,
+    "twoMarkCount": 385,
     "correctedQuestionIds": [
       "go:523026",
       "go:523027",

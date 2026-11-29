@@ -113,6 +113,7 @@ import {
   type PyqQuestion
 } from '@/lib/pyq';
 import {
+  formatPyqAttemptKey,
   abandonPyqSession,
   advancePyqSessionProgress,
   completePyqSession,
@@ -1471,7 +1472,7 @@ function ResultPanel({ question, attempt }: { question: PyqQuestion; attempt: Py
       : 'Legacy attempt — learner response not verified';
   const capturedKey =
     attempt.answer_status === 'available'
-      ? formatAttemptAnswer(attempt.correct_answer)
+      ? formatPyqAttemptKey(attempt)
       : answerText(question).replace(/^Answer key:\s*/i, '');
   const score = pyqAttemptScorePresentation(attempt);
   const effectiveConfidence =

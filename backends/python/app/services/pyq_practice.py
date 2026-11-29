@@ -96,12 +96,13 @@ def evaluate_answer(question: CatalogQuestion, selected: Any) -> bool | None:
     if question.question_type == "MCQ":
         correct = _choice_set(expected)
         chosen = _choice_set(selected)
-        if len(correct) != 1:
+        if not correct:
             return None
-        return len(chosen) == 1 and chosen == correct
+        return len(chosen) == 1 and chosen[0] in correct
     if question.question_type == "MSQ":
-        correct = _choice_set(expected)
-        return _choice_set(selected) == correct if correct else None
+        accepted = question.answer_alternatives or [expected]
+        sets = [_choice_set(answer) for answer in accepted]
+        return any(_choice_set(selected) == answer for answer in sets) if all(sets) else None
     if question.question_type == "NAT":
         if isinstance(selected, list):
             return None
@@ -121,7 +122,33 @@ def evaluate_answer(question: CatalogQuestion, selected: Any) -> bool | None:
             or tolerance < 0
         ):
             return None
-        return any(abs(chosen - answer) <= tolerance + math.ulp(1.0) for answer in answers)
+        ranges = (question.tolerance or {}).get("ranges")
+        if ranges is not None:
+            if not isinstance(ranges, list) or not ranges:
+                return None
+            intervals = []
+            for interval in ranges:
+                if not isinstance(interval, list) or len(interval) != 2:
+                    return None
+                try:
+                    low, high = map(float, interval)
+                except (TypeError, ValueError, OverflowError):
+                    return None
+                if not math.isfinite(low) or not math.isfinite(high) or low > high:
+                    return None
+                intervals.append((low, high))
+            return any(
+                abs(chosen - (low + high) / 2) <= (high - low) / 2
+                + 2 * math.ulp(1.0) * max(1, abs(chosen), abs((low + high) / 2), (high - low) / 2)
+                for low, high in intervals
+            )
+        # Match the browser: inclusive decimal endpoints must survive binary
+        # subtraction (for example 2.3 in the official 2.3–2.5 range).
+        return any(
+            abs(chosen - answer)
+            <= tolerance + 2 * math.ulp(1.0) * max(1, abs(chosen), abs(answer), tolerance)
+            for answer in answers
+        )
     return None
 
 
@@ -224,6 +251,7 @@ def question_snapshot(question: CatalogQuestion) -> dict[str, Any]:
         "type": visible["type"],
         "choices": visible["choices"],
         "tolerance": visible["tolerance"],
+        **({"answer_alternatives": visible["answerAlternatives"]} if visible.get("answerAlternatives") else {}),
         "answer_status": visible["answerStatus"],
         "answer_source": visible["answerSource"],
         "html": visible["html"],

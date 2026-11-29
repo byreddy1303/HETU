@@ -1,0 +1,129 @@
+#!/usr/bin/env node
+// Read-only by default. --write applies only independently recorded key fields.
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+import {
+  OFFICIAL_ANSWER_OVERRIDES,
+  OFFICIAL_KEY_REVIEW,
+  OFFICIAL_KEY_COUNTS
+} from './pyq-answer-overrides.mjs';
+import { PYQ_BANK_VERSION } from './pyq-taxonomy.mjs';
+
+const root = fileURLToPath(new URL('../', import.meta.url));
+const read = (file) => JSON.parse(readFileSync(path.join(root, file), 'utf8'));
+const write = (file, data, pretty = false) =>
+  writeFileSync(path.join(root, file), JSON.stringify(data, null, pretty ? 2 : undefined) + '\n');
+const manifest = read('public/pyq/manifest.json');
+const payloads = manifest.subjects.map((s) => ({
+  file: `public${s.file}`,
+  data: read(`public${s.file}`)
+}));
+const byId = new Map(payloads.flatMap(({ data }) => data.questions.map((q) => [q.id, q])));
+const changes = [];
+const fields = ['type', 'answer', 'tolerance', 'marks', 'answerStatus', 'answerAlternatives'];
+for (const paper of OFFICIAL_KEY_REVIEW.papers) {
+  if (
+    paper.rows.length !== 65 ||
+    new Set(paper.rows.map((r) => r.number)).size !== 65 ||
+    paper.rows.reduce((sum, r) => sum + r.marks, 0) !== 100
+  )
+    throw new Error(`Invalid evidence coverage: ${paper.year}/${paper.set}`);
+  for (const row of paper.rows) {
+    const q = byId.get(row.id);
+    if (
+      !q ||
+      q.year !== paper.year ||
+      q.set !== paper.set ||
+      q.number !== row.archiveNumber ||
+      createHash('sha256').update(q.html).digest('hex') !== row.contentSha256
+    )
+      throw new Error(
+        `Source identity/content changed: ${row.id}; review the master-paper mapping`
+      );
+    const override = OFFICIAL_ANSWER_OVERRIDES[row.id];
+    const expected = {
+      type: override.type,
+      answer: override.answer,
+      tolerance: override.tolerance,
+      marks: row.marks,
+      answerStatus: override.answerStatus,
+      answerAlternatives: override.answerAlternatives
+    };
+    const changed = fields.filter(
+      (field) => JSON.stringify(q[field]) !== JSON.stringify(expected[field])
+    );
+    if (changed.length)
+      changes.push({
+        id: q.id,
+        paper: q.paperLabel,
+        masterNumber: row.number,
+        fields: changed,
+        before: Object.fromEntries(changed.map((f) => [f, q[f]])),
+        after: Object.fromEntries(changed.map((f) => [f, expected[f]]))
+      });
+    if (process.argv.includes('--write'))
+      Object.assign(q, expected, { answerSource: override.source });
+  }
+}
+if (process.argv.includes('--write')) {
+  for (const { file, data } of payloads) {
+    data.bankVersion = PYQ_BANK_VERSION;
+    write(file, data);
+  }
+  manifest.bankVersion = PYQ_BANK_VERSION;
+  manifest.verifiedPdfMarkMetadata = {
+    ...manifest.verifiedPdfMarkMetadata,
+    questionCount: OFFICIAL_KEY_COUNTS.total,
+    oneMarkCount: OFFICIAL_KEY_COUNTS.oneMark,
+    twoMarkCount: OFFICIAL_KEY_COUNTS.twoMark
+  };
+  // The archive is useful, but older partial/descriptive papers are not certified complete.
+  manifest.books.find((b) => b.slug === 'gate-cse').description =
+    'CSE PYQs from 1990–2026. Older archives include partial coverage and written questions; 2020–2026 keys are reconciled with official PDFs.';
+  const countStatuses = (rows) =>
+    Object.fromEntries(
+      ['available', 'ambiguous', 'marks-to-all', 'unsupported'].map((status) => [
+        status,
+        rows.filter((q) => q.answerStatus === status).length
+      ])
+    );
+  manifest.answerStatuses = countStatuses([...byId.values()]);
+  for (const book of manifest.books)
+    book.answerStatuses = countStatuses([...byId.values()].filter((q) => q.bookSlug === book.slug));
+  write('public/pyq/manifest.json', manifest, true);
+  const provenance = read('public/pyq/provenance.json');
+  provenance.bankVersion = PYQ_BANK_VERSION;
+  provenance.verifiedPdfMarkMetadata = manifest.verifiedPdfMarkMetadata;
+  write('public/pyq/provenance.json', provenance, true);
+  // Preserve the actual correction ledger on an idempotent second run.
+  const ledgerFile = 'references/pyq-official-key-corrections.json';
+  const prior = existsSync(path.join(root, ledgerFile)) ? read(ledgerFile).changes : [];
+  const combined = [...prior.filter((c) => !changes.some((n) => n.id === c.id)), ...changes];
+  if (changes.length)
+    write(
+      'references/pyq-official-key-corrections.json',
+      {
+        reviewedOn: OFFICIAL_KEY_REVIEW.retrievedOn,
+        bankVersion: PYQ_BANK_VERSION,
+        checked: OFFICIAL_KEY_COUNTS.total,
+        changes: combined
+      },
+      true
+    );
+}
+console.log(
+  JSON.stringify(
+    {
+      checked: OFFICIAL_KEY_COUNTS.total,
+      changedQuestions: changes.length,
+      typeChanges: changes.filter((r) => r.fields.includes('type')).length,
+      numericRangeChanges: changes.filter((r) => r.fields.includes('tolerance')).length,
+      markChanges: changes.filter((r) => r.fields.includes('marks')).length
+    },
+    null,
+    2
+  )
+);
+if (changes.length && !process.argv.includes('--write')) process.exitCode = 1;

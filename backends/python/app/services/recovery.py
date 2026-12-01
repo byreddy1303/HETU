@@ -1075,6 +1075,10 @@ async def recovery_candidates(
     )
     for row in items[:SCAN_LIMIT]:
         data = row.data
+        if data.get("source_kind") == "pyq":
+            source = active_bank().by_uid.get(data.get("question_uid"))
+            if source is None or not source.practice_ready:
+                continue
         try:
             if data.get("scheduled_date"):
                 date.fromisoformat(data["scheduled_date"])
@@ -1319,6 +1323,8 @@ async def prompt_for(db: AsyncSession, owner_id: str, item: Record) -> dict:
             },
             "answer_hidden": True,
         }
+    if not question.practice_ready:
+        raise HTTPException(422, "This question is awaiting source verification. Choose a checked practice question.")
     payload = question_payload(question)
     payload["answer"] = None
     return {"kind": "pyq", "question": payload, "answer_hidden": True}

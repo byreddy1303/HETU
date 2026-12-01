@@ -191,7 +191,9 @@ def test_reviewed_curriculum_maps_thirty_questions_and_protects_exposure(monkeyp
     for skill in curriculum()["skills"]:
         assert len(mapped_uids(skill["id"])) == len(skill["questions"])
         first = select_skill_questions(skill["id"], set())
-        assert len(first) == 3
+        eligible = [uid for uid in mapped_uids(skill["id"]) if bank.by_uid[uid].practice_ready]
+        assert len(first) == min(3, len(eligible))
+        assert all(bank.by_uid[uid].practice_ready for uid in first)
         assert not set(first) & set(select_skill_questions(skill["id"], set(first)))
     uid = curriculum()["skills"][0]["questions"][0]["uid"]
     monkeypatch.setitem(bank.by_uid, uid, replace(bank.by_uid[uid], source_hash="changed"))

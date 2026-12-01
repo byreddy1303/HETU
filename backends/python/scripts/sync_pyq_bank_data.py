@@ -45,7 +45,7 @@ def main() -> int:
         return 1
 
     manifest = json.loads((SOURCE_BANK / "manifest.json").read_text())
-    expected = [SOURCE_BANK / "manifest.json"]
+    expected = [SOURCE_BANK / "manifest.json", SOURCE_BANK / "practice-verification.json"]
     for subject in manifest["subjects"]:
         expected.append(REPOSITORY_ROOT / "public" / subject["file"].lstrip("/"))
 

@@ -64,6 +64,8 @@ def _choice_set(value: Any) -> list[str]:
 
 def validate_question_response(question: CatalogQuestion, draft: PyqAttemptDraft) -> None:
     """Use the same response shapes accepted by React's PYQ attempt builder."""
+    if not question.practice_ready:
+        raise HTTPException(422, "This question is awaiting source verification. Choose a checked practice question.")
     if draft.decision == "SKIP":
         return
     selected = draft.selected_answer
@@ -100,7 +102,7 @@ def evaluate_answer(question: CatalogQuestion, selected: Any) -> bool | None:
             return None
         return len(chosen) == 1 and chosen[0] in correct
     if question.question_type == "MSQ":
-        accepted = question.answer_alternatives or [expected]
+        accepted = getattr(question, "answer_alternatives", None) or [expected]
         sets = [_choice_set(answer) for answer in accepted]
         return any(_choice_set(selected) == answer for answer in sets) if all(sets) else None
     if question.question_type == "NAT":
@@ -340,6 +342,8 @@ async def validate_app_attempt(
         )
     except (KeyError, ValueError) as exc:
         raise HTTPException(422, "Invalid PYQ attempt response or timing") from exc
+    if not question.practice_ready:
+        raise HTTPException(422, "This question is awaiting source verification. Choose a checked practice question.")
     validate_question_response(question, draft)
     snapshot = question_snapshot(question)
     received_snapshot = row.get("question_snapshot")
@@ -434,6 +438,8 @@ async def submit_pyq_attempt(
         question_uid=question.question_uid,
     )
 
+    if not question.practice_ready:
+        raise HTTPException(422, "This question is awaiting source verification. Choose a checked practice question.")
     validate_question_response(question, draft)
     correctness = (
         None if draft.decision == "SKIP" else evaluate_answer(question, draft.selected_answer)

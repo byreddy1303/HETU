@@ -2466,6 +2466,12 @@ export default function Pyq() {
     setLoading(true);
     setStartError(null);
     try {
+      const rows = await questionsForSession(session);
+      if (rows.length !== session.question_uids.length) {
+        throw new Error(
+          'This older set contains questions still awaiting source checks. Your work is saved; start a checked set from Practice.'
+        );
+      }
       // If resuming a paused set, auto-pause the currently active set first
       if (session.status === 'paused' && userId) {
         const activeRows = await db.pyq_sessions
@@ -2483,12 +2489,6 @@ export default function Pyq() {
         }
       }
 
-      const rows = await questionsForSession(session);
-      if (rows.length !== session.question_uids.length) {
-        throw new Error(
-          'This saved set no longer matches the current question bank. Discard it before continuing.'
-        );
-      }
       const isExam = session.config.mode === 'exam';
       const savedPracticeQuestionUid = isExam
         ? null
@@ -3201,8 +3201,10 @@ export default function Pyq() {
               question.paperLabel === paper.paperLabel &&
               question.year === paper.year &&
               question.set === paper.set &&
-              ['MCQ', 'MSQ', 'NAT'].includes(question.type) &&
-              question.answerStatus === 'available'
+              question.practiceReady !== false &&
+              ((['MCQ', 'MSQ', 'NAT'].includes(question.type) &&
+                question.answerStatus === 'available') ||
+                (question.type === 'MARKS_TO_ALL' && question.answerStatus === 'marks-to-all'))
           );
         if (!exactPaper) {
           throw new Error(
@@ -4318,7 +4320,11 @@ export default function Pyq() {
         manifest={manifest}
         attempts={attempts}
         activeSession={activePyqSession ?? null}
-        savedSessions={pausedPyqSessions ?? []}
+        savedSessions={(pausedPyqSessions ?? []).filter(
+          (session) =>
+            !manifest?.practiceQuestionUids ||
+            session.question_uids.every((uid) => manifest.practiceQuestionUids!.includes(uid))
+        )}
         completedSessions={completedPyqSessions ?? []}
         evidenceInsights={pyqEvidenceInsights}
         config={config}

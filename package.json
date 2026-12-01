@@ -45,6 +45,7 @@
     "android:test": "npm run native:sync && bash scripts/android-gradle.sh connectedDebugAndroidTest",
     "android:bundle": "npm run native:sync && bash scripts/android-gradle.sh bundleRelease",
     "pyq:readiness": "node scripts/audit-pyq-readiness.mjs",
+    "pyq:practice:audit": "python3 scripts/audit-pyq-practice.py",
     "pyq:keys:audit": "node scripts/reconcile-official-pyq-keys.mjs"
   },
   "dependencies": {

@@ -503,3 +503,11 @@ async def test_completed_exam_keeps_keys_out_of_coaching_until_review_reveal(db,
     await db.commit()
     state = await engine.run_engine_cycle(factory, owner_id="owner")
     assert len(calls) == 1 and state["pending_count"] == 1
+
+
+def test_frozen_msq_receipts_accept_legacy_and_alternative_keys():
+    standard = receipt("go:422828", ["D"])
+    standard["question_snapshot"].pop("answer_alternatives", None)
+    assert engine._frozen_score(standard)["mark_correct"] is True
+    alternative = receipt("go:399294", ["C", "D"])
+    assert engine._frozen_score(alternative)["mark_correct"] is True

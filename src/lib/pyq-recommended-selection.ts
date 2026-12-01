@@ -645,7 +645,12 @@ export function recommendPyqSelection(input: RecommendPyqSelectionInput): Recomm
   const missingExactUidCount = exactUidOrder.filter((uid) => !knownQuestionUids.has(uid)).length;
 
   const matched = questions.flatMap((question): Candidate[] => {
-    if (!isPyqAutoGradable(question)) return [];
+    const officialBonus =
+      input.preset === 'full-paper' &&
+      question.practiceReady !== false &&
+      question.type === 'MARKS_TO_ALL' &&
+      question.answerStatus === 'marks-to-all';
+    if (!isPyqAutoGradable(question) && !officialBonus) return [];
     if (exactQuestionUids && !exactQuestionUids.has(question.id)) return [];
     if (
       input.preset !== 'full-paper' &&

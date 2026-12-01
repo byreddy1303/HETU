@@ -10,6 +10,7 @@ from app.services.pyq_catalog import (
     question_payload,
     search_catalog,
 )
+from app.services.pyq_verification import practice_manifest
 from app.services.pyq_practice import PyqAttemptDraft, submit_pyq_attempt
 
 router = APIRouter()
@@ -52,7 +53,7 @@ async def search_questions(
 @router.get("/manifest")
 async def get_manifest(identity: CurrentUser) -> dict:
     del identity
-    return active_bank().manifest
+    return practice_manifest(active_bank())
 
 
 @router.get("/subjects/{subject_slug}")
@@ -69,7 +70,7 @@ async def get_subject(
     return {
         "bankVersion": bank.version,
         "subject": questions[0].subject,
-        "questions": [question_payload(question) for question in questions],
+        "questions": [question_payload(question) for question in questions if question.practice_ready],
     }
 
 

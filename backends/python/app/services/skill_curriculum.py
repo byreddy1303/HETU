@@ -54,7 +54,8 @@ def select_skill_questions(
     for uid in mapped_uids(skill_id):
         question = bank.by_uid[uid]
         if (
-            uid in reserved
+            not question.practice_ready
+            or uid in reserved
             or question.integrity_status != "verified"
             or question.answer_status != "available"
             or question.duplicate_of_uid

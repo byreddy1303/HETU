@@ -123,8 +123,11 @@ function isCompleteBenchmarkPaper(questions: readonly PyqBenchmarkQuestionInput[
     questions.every((question) => question.marks === 1 || question.marks === 2) &&
     questions.reduce((sum, question) => sum + (question.marks ?? 0), 0) ===
       PYQ_BENCHMARK_MAX_MARKS &&
-    questions.every((question) => ELIGIBLE_QUESTION_TYPES.has(question.type)) &&
-    questions.every((question) => question.answerStatus === 'available')
+    questions.every(
+      (question) =>
+        (ELIGIBLE_QUESTION_TYPES.has(question.type) && question.answerStatus === 'available') ||
+        (question.type === 'MARKS_TO_ALL' && question.answerStatus === 'marks-to-all')
+    )
   );
 }
 

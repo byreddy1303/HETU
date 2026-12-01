@@ -1,0 +1,75 @@
+import hashlib
+import pytest
+from fastapi import HTTPException
+from app.services.pyq_verification import REVIEW_FIELDS, reviewed_practice_content, practice_manifest, load_practice_reviews
+from app.services.pyq_catalog import _read_bundled_bank, build_catalog, question_payload
+from app.services.pyq_practice import validate_question_response, PyqAttemptDraft
+from tests.test_pyq_catalog import sample_question
+
+
+def evidence(tmp_path):
+    q = sample_question()
+    path = tmp_path / 'pyq/images/official/test.webp'
+    path.parent.mkdir(parents=True)
+    path.write_bytes(b'test-image')
+    review = {'id': q['id'], 'status': 'source-verified', 'question': {f: q.get(f) for f in REVIEW_FIELDS},
+              'archiveContentSha256': hashlib.sha256(q['html'].encode()).hexdigest(),
+              'image': '/pyq/images/official/test.webp', 'imageSha256': hashlib.sha256(path.read_bytes()).hexdigest(),
+              'masterNumber': 1, 'width': 200, 'height': 300}
+    return q, review, path
+
+
+def test_requires_exact_review_and_intact_image(tmp_path):
+    q, review, image = evidence(tmp_path)
+    assert reviewed_practice_content(q, review, tmp_path)
+    for field, value in [('answer', 'D'), ('marks', 2), ('html', '<p>Changed</p>'), ('choices', ['A', 'B']), ('type', 'MSQ'), ('number', '2')]:
+        changed = {**q, field: value}
+        assert reviewed_practice_content(changed, review, tmp_path) is None
+    for invalid in [None, {}, {'status': 'source-verified'}, {**review, 'question': []}, {**review, 'width': None}]:
+        assert reviewed_practice_content(q, invalid, tmp_path) is None
+    image.write_bytes(b'corrupt')
+    assert reviewed_practice_content(q, review, tmp_path) is None
+    image.unlink()
+    assert reviewed_practice_content(q, review, tmp_path) is None
+
+
+def test_missing_or_invalid_review_file_admits_nothing(tmp_path):
+    assert load_practice_reviews(tmp_path) == {}
+    path = tmp_path / 'practice-verification.json'
+    for content in ['broken', 'null', '{}', '{"questions":{}}']:
+        path.write_text(content)
+        assert load_practice_reviews(tmp_path) == {}
+
+
+def test_archive_is_preserved_but_cannot_be_submitted(tmp_path):
+    q, review, _ = evidence(tmp_path)
+    bank = build_catalog(manifest={'bankVersion': 'test'}, questions=[q], conflicting_ids=set())
+    archived = bank.questions[0]
+    assert question_payload(archived)['html'] == q['html']
+    assert question_payload(archived)['practiceReady'] is False
+    for decision, selected in [('MARK', 'B'), ('SKIP', None)]:
+        with pytest.raises(HTTPException) as exc:
+            validate_question_response(archived, PyqAttemptDraft(idempotency_key='review-test', question_uid=q['id'], decision=decision, selected_answer=selected))
+        assert exc.value.status_code == 422
+
+
+def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
+    monkeypatch.setattr('app.services.pyq_catalog.local_test_bank_path', lambda: None)
+    bank = _read_bundled_bank()
+    manifest = practice_manifest(bank)
+    assert manifest['questionCount'] == 715
+    assert len(manifest['practiceQuestionUids']) == 715
+    assert manifest['firstYear'] == 2020
+    assert manifest['lastYear'] == 2026
+    papers = {}
+    for q in bank.questions:
+        if q.practice_ready:
+            assert '/pyq/images/official/' in question_payload(q)['html']
+            if q.year >= 2022:
+                assert f'Official question {question_payload(q)["number"]}' in question_payload(q)['html']
+            papers.setdefault((q.year, q.set_number), []).append(q)
+    assert len(papers) == 11
+    for questions in papers.values():
+        assert len(questions) == 65
+        assert sum(q.marks for q in questions) == 100
+    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 713

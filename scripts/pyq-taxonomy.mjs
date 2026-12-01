@@ -1,4 +1,10 @@
-export const PYQ_BANK_VERSION = 'gate-and-cs-exams-1990-2026-v14-official-2020-2026';
+import { readFileSync } from 'node:fs';
+
+const practiceTopicCorrections = JSON.parse(
+  readFileSync(new URL('../references/pyq-practice-topic-corrections.json', import.meta.url), 'utf8')
+);
+
+export const PYQ_BANK_VERSION = 'gate-and-cs-exams-1990-2026-v16-checked-practice-topics';
 export const PYQ_BANK_QUESTION_COUNT = 4334;
 
 export const PYQ_TAXONOMY = [
@@ -11,7 +17,7 @@ export const PYQ_TAXONOMY = [
     slug: 'discrete-mathematics',
     label: 'Discrete Mathematics',
     topics: [
-      { slug: 'propositional-logic', label: 'Propositional Logic' },
+      { slug: 'propositional-logic', label: 'Propositional and Predicate Logic' },
       { slug: 'set-theory', label: 'Set Theory' },
       { slug: 'relation', label: 'Relation' },
       { slug: 'functions', label: 'Functions' },
@@ -93,6 +99,7 @@ export const PYQ_TAXONOMY = [
       { slug: 'asymptotic-notation', label: 'Asymptotic Notation' },
       { slug: 'recurrence-relation', label: 'Recurrence Relation' },
       { slug: 'divide-and-conquer', label: 'Divide and Conquer' },
+      { slug: 'searching', label: 'Searching' },
       { slug: 'sorting', label: 'Sorting' },
       { slug: 'greedy-technique', label: 'Greedy Technique' },
       { slug: 'minimum-spanning-tree', label: 'Minimum Spanning Tree' },
@@ -126,6 +133,8 @@ export const PYQ_TAXONOMY = [
       { slug: 'syntax-directed-translation', label: 'Syntax-directed Translation' },
       { slug: 'intermediate-code-generation', label: 'Intermediate Code Generation' },
       { slug: 'runtime-environment', label: 'Runtime Environment' },
+      { slug: 'compiler-phases', label: 'Compiler Phases and Symbol Tables' },
+      { slug: 'code-optimization', label: 'Code Optimization and Data Flow' },
       { slug: 'matching', label: 'Matching' }
     ]
   },
@@ -139,7 +148,7 @@ export const PYQ_TAXONOMY = [
       { slug: 'deadlock', label: 'Deadlock' },
       { slug: 'memory-management', label: 'Memory Management' },
       { slug: 'file-systems', label: 'File Systems' },
-      { slug: 'disk-scheduling', label: 'Disk Scheduling' },
+      { slug: 'disk-scheduling', label: 'Disk I/O and Scheduling' },
       { slug: 'system-call', label: 'System Call' },
       { slug: 'thread', label: 'Thread' }
     ]
@@ -156,7 +165,7 @@ export const PYQ_TAXONOMY = [
       { slug: 'integrity-constraints', label: 'Integrity Constraints' },
       { slug: 'sql', label: 'SQL' },
       { slug: 'tuple-calculus', label: 'Tuple Calculus' },
-      { slug: 'file-system', label: 'File System' }
+      { slug: 'file-system', label: 'File Organization and Indexing' }
     ]
   },
   {
@@ -1005,7 +1014,8 @@ export const PYQ_MANUAL_CLASSIFICATIONS = Object.freeze({
     subjectSlug: 'computer-networks',
     topicSlug: 'application-layer-protocols',
     reason: 'Orders DNS, TCP, HTTP request, and HTTP response actions.'
-  }
+  },
+  ...practiceTopicCorrections
 });
 
 function result(subjectSlug, topicSlug, basis) {

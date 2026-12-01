@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+from dataclasses import replace
 from pathlib import Path
 
 import pytest
@@ -56,6 +57,9 @@ def install_catalog(monkeypatch, questions, conflicting_ids=(), manifest=None):
         questions=list(questions),
         conflicting_ids=set(conflicting_ids),
     )
+    rows = tuple(replace(q, practice_ready=q.integrity_status == "verified") for q in bank.questions)
+    bank = replace(bank, questions=rows, by_uid={q.question_uid: q for q in rows},
+                   by_subject={slug: tuple(q for q in rows if q.subject_slug == slug) for slug in bank.by_subject})
     monkeypatch.setattr(pyq_catalog, "load_catalog", lambda: bank)
     return bank
 
@@ -186,7 +190,7 @@ async def test_catalog_http_contract_reads_bundled_json_without_catalog_database
             response = await client.get("/v1/pyq/manifest")
             assert response.status_code == 200
             manifest = response.json()
-            assert manifest["questionCount"] == 4334
+            assert manifest["questionCount"] == 715
             for subject in manifest["subjects"]:
                 response = await client.get(
                     f"/v1/pyq/subjects/{subject['slug']}",
@@ -202,7 +206,7 @@ async def test_catalog_http_contract_reads_bundled_json_without_catalog_database
             assert response.json() == question
             response = await client.get("/v1/pyq/search", params={"limit": 1})
             assert response.status_code == 200
-            assert response.json()["total_matches"] == 4334
+            assert response.json()["total_matches"] == 715
             assert "answer" not in response.json()["items"][0]
             assert (
                 await client.get("/v1/pyq/subjects/algorithms?bank_version=stale")

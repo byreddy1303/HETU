@@ -45,18 +45,8 @@ import {
   type ReattemptAnswerEvidence
 } from '@/lib/reattempt';
 import { writeLocal } from '@/lib/sync';
-import {
-  OUTCOME_BY_CODE,
-  targetTimeSecForMarks,
-  type QuestionFormat
-} from '@/lib/constants';
-import {
-  cn,
-  formatDate,
-  plural,
-  secondsToClock,
-  todayISOInTimeZone
-} from '@/lib/utils';
+import { OUTCOME_BY_CODE, targetTimeSecForMarks, type QuestionFormat } from '@/lib/constants';
+import { cn, formatDate, plural, secondsToClock, todayISOInTimeZone } from '@/lib/utils';
 import {
   answerFreePyqImageUrl,
   firstPyqImage,
@@ -137,21 +127,18 @@ const DEFAULT_PYQ_CHOICES = ['A', 'B', 'C', 'D'] as const;
 /**
  * The question and bank version a new re-attempt receipt must use. The server only
  * accepts receipts for the active bank, so a question first answered under an older
- * bank is graded against its current version. Offline, the original version stands.
+ * bank is graded against its current checked version. Loading must succeed before grading.
  */
 async function receiptBasis(
   question: PyqQuestion,
-  sourceBankVersion: string
+  _sourceBankVersion: string
 ): Promise<{ question: PyqQuestion; bankVersion: string }> {
-  try {
-    const manifest = await loadPyqManifest();
-    if (manifest.bankVersion === sourceBankVersion)
-      return { question, bankVersion: sourceBankVersion };
-    const current = await loadPyqQuestionByUid(question.id, question.subjectSlug);
-    return { question: current ?? question, bankVersion: manifest.bankVersion };
-  } catch {
-    return { question, bankVersion: sourceBankVersion };
+  const manifest = await loadPyqManifest();
+  const current = await loadPyqQuestionByUid(question.id, question.subjectSlug);
+  if (!current || current.practiceReady === false) {
+    throw new Error('This question is awaiting source checks. Your earlier work is saved.');
   }
+  return { question: current, bankVersion: manifest.bankVersion };
 }
 
 function plainTextQuestionHtml(value: string): string {
@@ -269,7 +256,10 @@ function navigationState(value: unknown): ReattemptNavigationState | null {
 function Ladder({ stage }: { stage: ReattemptStage }) {
   const idx = RUNGS.indexOf(stage);
   return (
-    <span className="retrieval-ladder flex items-center gap-1" title="Ladder: D3 → D10 → D30 → mastered">
+    <span
+      className="retrieval-ladder flex items-center gap-1"
+      title="Ladder: D3 → D10 → D30 → mastered"
+    >
       {RUNGS.map((rung, index) => (
         <span
           key={rung}
@@ -687,7 +677,9 @@ function LoggedQuestionAnswerHistory({
         ))}
         <div>
           <dt className="u-label">Attempt 1 answer</dt>
-          <dd className="mt-0.5 font-mono font-semibold text-text"><MathText>{firstAttemptAnswer}</MathText></dd>
+          <dd className="mt-0.5 font-mono font-semibold text-text">
+            <MathText>{firstAttemptAnswer}</MathText>
+          </dd>
         </div>
         <div>
           <dt className="u-label">Actual answer</dt>
@@ -897,9 +889,7 @@ function RecoveryRemediationPanel({
       });
       onCompleted(result.session);
     } catch (cause) {
-      setError(
-        cause instanceof Error ? cause.message : 'The remediation plan could not be saved.'
-      );
+      setError(cause instanceof Error ? cause.message : 'The remediation plan could not be saved.');
     } finally {
       setSaving(false);
     }
@@ -987,13 +977,9 @@ function CanonicalRecoverySession({
   const initialDraft = recoveryDraft(session.draft_answer, item.id);
   const [choices, setChoices] = useState<string[]>(initialDraft.choices);
   const [numeric, setNumeric] = useState(initialDraft.numeric);
-  const [confidence, setConfidence] = useState<PyqExamConfidence | null>(
-    initialDraft.confidence
-  );
+  const [confidence, setConfidence] = useState<PyqExamConfidence | null>(initialDraft.confidence);
   const [selfCheck, setSelfCheck] = useState<RecoverySelfCheck | null>(null);
-  const [cueRevealed, setCueRevealed] = useState(
-    session.hinted_item_ids.includes(item.id)
-  );
+  const [cueRevealed, setCueRevealed] = useState(session.hinted_item_ids.includes(item.id));
   const [working, setWorking] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [imageOpen, setImageOpen] = useState(false);
@@ -1056,7 +1042,14 @@ function CanonicalRecoverySession({
           </p>
           <p className="mt-1 text-[13px] font-semibold text-text">
             {item.subject}
-            {item.topic ? <> · <MathText>{item.topic}</MathText></> : ''}
+            {item.topic ? (
+              <>
+                {' '}
+                · <MathText>{item.topic}</MathText>
+              </>
+            ) : (
+              ''
+            )}
           </p>
         </div>
         <RecoveryRemediationPanel
@@ -1128,11 +1121,7 @@ function CanonicalRecoverySession({
       receiptOriginId,
       reattemptRound
     );
-    const receiptId = pyqReattemptAttemptId(
-      receiptOriginId,
-      reattemptRound,
-      roundAttemptNumber
-    );
+    const receiptId = pyqReattemptAttemptId(receiptOriginId, reattemptRound, roundAttemptNumber);
     const alreadySaved = await db.pyq_attempts.get(receiptId);
     if (alreadySaved) return alreadySaved;
     const basis = await receiptBasis(pyqQuestion, sourceAttempt.bank_version);
@@ -1231,17 +1220,11 @@ function CanonicalRecoverySession({
 
       const verdict =
         question && inputType
-          ? evaluateLoggedReattemptAnswer(
-              inputType,
-              selected,
-              question.answer_text,
-              'MARK',
-              {
-                toleranceAbs: question.nat_tolerance_abs,
-                acceptedMin: question.nat_accepted_min,
-                acceptedMax: question.nat_accepted_max
-              }
-            )
+          ? evaluateLoggedReattemptAnswer(inputType, selected, question.answer_text, 'MARK', {
+              toleranceAbs: question.nat_tolerance_abs,
+              acceptedMin: question.nat_accepted_min,
+              acceptedMax: question.nat_accepted_max
+            })
           : null;
       const correctAnswer = question?.answer_text ?? null;
       if (verdict == null) {
@@ -1439,7 +1422,12 @@ function CanonicalRecoverySession({
                       Revealing it is recorded and caps a correct retrieval at Hard.
                     </p>
                   </div>
-                  <Button variant="ghost" size="sm" onClick={() => void revealCue()} disabled={working}>
+                  <Button
+                    variant="ghost"
+                    size="sm"
+                    onClick={() => void revealCue()}
+                    disabled={working}
+                  >
                     <Lightbulb size={14} /> Reveal opening cue
                   </Button>
                 </div>
@@ -1471,7 +1459,11 @@ function CanonicalRecoverySession({
                 This item has no definitive machine-checkable key, so record an honest self-check.
               </p>
               <div className="mt-3 grid gap-2 sm:grid-cols-2">
-                <Button variant="danger" onClick={() => void recordSelfCheck(false)} disabled={working}>
+                <Button
+                  variant="danger"
+                  onClick={() => void recordSelfCheck(false)}
+                  disabled={working}
+                >
                   No — record Again
                 </Button>
                 <Button onClick={() => void recordSelfCheck(true)} disabled={working}>
@@ -2479,12 +2471,32 @@ export default function Reattempts() {
     () => routeNavigation?.attemptsById ?? {}
   );
   const [recoveryFeedback, setRecoveryFeedback] = useState<RecoveryFeedback | null>(null);
-  const [startingRecoveryMode, setStartingRecoveryMode] = useState<RecoverySessionMode | null>(null);
+  const [startingRecoveryMode, setStartingRecoveryMode] = useState<RecoverySessionMode | null>(
+    null
+  );
   const [assigningTransfer, setAssigningTransfer] = useState(false);
   const [openingSimilar, setOpeningSimilar] = useState(false);
   const recoveryAutoStartRef = useRef(false);
   const timeZone = profile?.timezone ?? 'Asia/Kolkata';
   const today = todayISOInTimeZone(timeZone);
+
+  const [practiceUids, setPracticeUids] = useState<Set<string> | null>(null);
+  useEffect(() => {
+    let active = true;
+    void loadPyqManifest()
+      .then((manifest) => {
+        if (active)
+          setPracticeUids(
+            manifest.practiceQuestionUids ? new Set(manifest.practiceQuestionUids) : null
+          );
+      })
+      .catch(() => {
+        if (active) setPracticeUids(new Set());
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
 
   const reattempts = useLiveQuery(
     () => (userId ? db.reattempts.where('user_id').equals(userId).toArray() : []),
@@ -2503,9 +2515,12 @@ export default function Reattempts() {
     [userId]
   );
   const resumableRecoverySession = useLiveQuery(
-    () => (userId ? apiConfigured && searchParams.get('recoverySession')
-      ? getSessionApi(userId, searchParams.get('recoverySession')!)
-      : latestResumableRecoverySession(userId) : null),
+    () =>
+      userId
+        ? apiConfigured && searchParams.get('recoverySession')
+          ? getSessionApi(userId, searchParams.get('recoverySession')!)
+          : latestResumableRecoverySession(userId)
+        : null,
     [userId, searchParams.get('recoverySession')],
     null
   );
@@ -2565,6 +2580,9 @@ export default function Reattempts() {
     () =>
       (learningItems ?? []).flatMap((item) => {
         if (
+          (item.source_kind === 'pyq' &&
+            practiceUids !== null &&
+            !practiceUids.has(item.question_uid ?? '')) ||
           !item.scheduled_date ||
           item.recovery_state === 'mastered' ||
           item.recovery_state === 'paused'
@@ -2581,7 +2599,8 @@ export default function Reattempts() {
           : reattemptByLearningItemId.get(item.id)
             ? qById.get(reattemptByLearningItemId.get(item.id)!.question_id)
             : null;
-        const marks = sourceAttempt?.question_marks ?? sourceAttempt?.question_snapshot?.marks ?? null;
+        const marks =
+          sourceAttempt?.question_marks ?? sourceAttempt?.question_snapshot?.marks ?? null;
         return [
           {
             item,
@@ -2591,13 +2610,11 @@ export default function Reattempts() {
           }
         ];
       }),
-    [attemptById, learningItems, qById, reattemptByLearningItemId]
+    [attemptById, learningItems, qById, reattemptByLearningItemId, practiceUids]
   );
   const recoveryCandidates = useMemo(
     () =>
-      allRecoveryCandidates.filter(
-        (candidate) => (candidate.item.scheduled_date ?? '') <= today
-      ),
+      allRecoveryCandidates.filter((candidate) => (candidate.item.scheduled_date ?? '') <= today),
     [allRecoveryCandidates, today]
   );
   const activeRecoverySession =
@@ -2613,18 +2630,18 @@ export default function Reattempts() {
     ? (reattemptByLearningItemId.get(activeRecoveryItem.id) ?? null)
     : null;
   const activeRecoveryQuestion = activeRecoveryItem
-    ? (activeRecoveryItem.source_question_id
+    ? ((activeRecoveryItem.source_question_id
         ? qById.get(activeRecoveryItem.source_question_id)
         : activeRecoveryRow
           ? qById.get(activeRecoveryRow.question_id)
-          : null) ?? null
+          : null) ?? null)
     : null;
   const activeRecoverySource = activeRecoveryItem
-    ? (activeRecoveryItem.latest_pyq_attempt_id
+    ? ((activeRecoveryItem.latest_pyq_attempt_id
         ? attemptById.get(activeRecoveryItem.latest_pyq_attempt_id)
         : activeRecoveryItem.origin_pyq_attempt_id
           ? attemptById.get(activeRecoveryItem.origin_pyq_attempt_id)
-          : null) ?? null
+          : null) ?? null)
     : null;
   const activeTransferAssignment = activeRecoveryItem
     ? transferAssignmentFromEvents(learningEvents ?? [], activeRecoveryItem.id)
@@ -2659,21 +2676,26 @@ export default function Reattempts() {
       ? recoveryPyqRestore
       : null;
   const recoveryPyqLoading =
-    !!recoveryRestoreKey &&
-    !recoverySnapshotQuestion &&
-    (!matchingRecoveryRestore || matchingRecoveryRestore.loading);
-  const activeRecoveryPyqQuestion =
-    recoverySnapshotQuestion ?? matchingRecoveryRestore?.question ?? null;
+    !!recoveryRestoreKey && (!matchingRecoveryRestore || matchingRecoveryRestore.loading);
+  const activeRecoveryPyqQuestion = matchingRecoveryRestore?.question ?? null;
 
   const { due, upcoming, mastered } = useMemo(
     () => buildReattemptQueue(reattempts ?? [], today),
     [reattempts, today]
   );
   const legacyDue = due.filter(
-    (row) => !row.learning_item_id || !learningItemById.has(row.learning_item_id)
+    (row) =>
+      (!row.learning_item_id || !learningItemById.has(row.learning_item_id)) &&
+      (!pyqSourceByQuestionId.has(row.question_id) ||
+        practiceUids === null ||
+        practiceUids.has(pyqSourceByQuestionId.get(row.question_id)!.question_uid))
   );
   const legacyUpcoming = upcoming.filter(
-    (row) => !row.learning_item_id || !learningItemById.has(row.learning_item_id)
+    (row) =>
+      (!row.learning_item_id || !learningItemById.has(row.learning_item_id)) &&
+      (!pyqSourceByQuestionId.has(row.question_id) ||
+        practiceUids === null ||
+        practiceUids.has(pyqSourceByQuestionId.get(row.question_id)!.question_uid))
   );
   const canonicalMastered = (learningItems ?? []).filter(
     (item) => item.recovery_state === 'mastered'
@@ -2695,8 +2717,7 @@ export default function Reattempts() {
         item.scheduled_date != null &&
         item.scheduled_date > today
     ).length + legacyUpcoming.length;
-  const masteredCount =
-    learningItems === undefined ? mastered : canonicalMastered + legacyMastered;
+  const masteredCount = learningItems === undefined ? mastered : canonicalMastered + legacyMastered;
   const recoveryPreviews = useMemo(
     () =>
       Object.fromEntries(
@@ -2779,10 +2800,8 @@ export default function Reattempts() {
       ? legacyPyqRestore
       : null;
   const legacyPyqLoading =
-    !!activePyqSource &&
-    !snapshotPyqQuestion &&
-    (!matchingLegacyRestore || matchingLegacyRestore.loading);
-  const activePyqQuestion = snapshotPyqQuestion ?? matchingLegacyRestore?.question ?? null;
+    !!activePyqSource && (!matchingLegacyRestore || matchingLegacyRestore.loading);
+  const activePyqQuestion = matchingLegacyRestore?.question ?? null;
   const activePyqAttempts = activePyqSource
     ? (pyqAttempts ?? [])
         .filter((candidate) => candidate.question_uid === activePyqSource.question_uid)
@@ -2840,7 +2859,7 @@ export default function Reattempts() {
   );
 
   useEffect(() => {
-    if (!activePyqSource || snapshotPyqQuestion) return;
+    if (!activePyqSource) return;
     let cancelled = false;
     setLegacyPyqRestore({
       sourceAttemptId: activePyqSource.id,
@@ -2872,12 +2891,7 @@ export default function Reattempts() {
   }, [activePyqSource, snapshotPyqQuestion]);
 
   useEffect(() => {
-    if (
-      !activeRecoverySource ||
-      !activeRecoveryQuestionUid ||
-      !recoveryRestoreKey ||
-      recoverySnapshotQuestion
-    ) {
+    if (!activeRecoverySource || !activeRecoveryQuestionUid || !recoveryRestoreKey) {
       return;
     }
     let cancelled = false;
@@ -3019,7 +3033,10 @@ export default function Reattempts() {
     try {
       if (apiConfigured) {
         const assigned = await transferApi(item);
-        pushToast(`Unseen same-topic transfer assigned for ${formatDate(assigned.scheduled_date!, 'dd MMM')}.`, 'success');
+        pushToast(
+          `Unseen same-topic transfer assigned for ${formatDate(assigned.scheduled_date!, 'dd MMM')}.`,
+          'success'
+        );
         return;
       }
       const manifest = await loadPyqManifest();
@@ -3209,14 +3226,30 @@ export default function Reattempts() {
       );
     }
     if (activeRecoveryItem.source_kind === 'concept' && activeRecoveryItem.source_review_id) {
-      return <div className="mx-auto flex w-full max-w-3xl flex-col gap-4">
-        <PageHeader title="Saved discussion recall" description={<MathText>{`${activeRecoveryItem.subject} · ${activeRecoveryItem.topic ?? 'Concept review'}`}</MathText>} />
-        <Card><CardBody className="space-y-4">
-          <p className="text-sm text-text-muted">Continue this question from memory. Your answer, assessment, and any guidance received will be saved with the discussion and this recovery sprint.</p>
-          <Link className="inline-block rounded-lg bg-accent px-4 py-2 font-semibold text-accent-contrast"
-            to={`/concept-review/${encodeURIComponent(activeRecoveryItem.source_review_id)}?recoverySession=${encodeURIComponent(activeRecoverySession.id)}`}>Open recall question</Link>
-        </CardBody></Card>
-      </div>;
+      return (
+        <div className="mx-auto flex w-full max-w-3xl flex-col gap-4">
+          <PageHeader
+            title="Saved discussion recall"
+            description={
+              <MathText>{`${activeRecoveryItem.subject} · ${activeRecoveryItem.topic ?? 'Concept review'}`}</MathText>
+            }
+          />
+          <Card>
+            <CardBody className="space-y-4">
+              <p className="text-sm text-text-muted">
+                Continue this question from memory. Your answer, assessment, and any guidance
+                received will be saved with the discussion and this recovery sprint.
+              </p>
+              <Link
+                className="inline-block rounded-lg bg-accent px-4 py-2 font-semibold text-accent-contrast"
+                to={`/concept-review/${encodeURIComponent(activeRecoveryItem.source_review_id)}?recoverySession=${encodeURIComponent(activeRecoverySession.id)}`}
+              >
+                Open recall question
+              </Link>
+            </CardBody>
+          </Card>
+        </div>
+      );
     }
     if (activeRecoverySource && recoveryPyqLoading) {
       return (
@@ -3225,6 +3258,18 @@ export default function Reattempts() {
             Restoring the original PYQ without revealing its answer…
           </CardBody>
         </Card>
+      );
+    }
+    if (
+      activeRecoverySource &&
+      (!activeRecoveryPyqQuestion || activeRecoveryPyqQuestion.practiceReady === false)
+    ) {
+      return (
+        <Empty
+          title="Earlier work is saved"
+          hint="This question is awaiting source checks. Checked questions are available in Practice."
+          action={<Button onClick={() => navigate('/pyq')}>Open checked practice</Button>}
+        />
       );
     }
     return (
@@ -3239,9 +3284,7 @@ export default function Reattempts() {
         attempts={activeRecoveryAttempts}
         today={today}
         timeZone={timeZone}
-        feedback={
-          recoveryFeedback?.itemId === activeRecoveryItem.id ? recoveryFeedback : null
-        }
+        feedback={recoveryFeedback?.itemId === activeRecoveryItem.id ? recoveryFeedback : null}
         onFeedback={setRecoveryFeedback}
         onContinue={continueRecoverySession}
         onDeferred={() => leaveRecoverySession('Not now recorded without a lapse.')}
@@ -3256,8 +3299,7 @@ export default function Reattempts() {
           !recoveryFeedback.wasTransfer &&
           activeRecoveryItem.source_kind === 'pyq' &&
           activeRecoveryItem.stage !== 'TRANSFER' &&
-          (recoveryFeedback.grade.grade === 'good' ||
-            recoveryFeedback.grade.grade === 'easy') ? (
+          (recoveryFeedback.grade.grade === 'good' || recoveryFeedback.grade.grade === 'easy') ? (
             <Button
               variant="ghost"
               onClick={() => void assignFreshTransfer(activeRecoveryItem)}
@@ -3312,6 +3354,20 @@ export default function Reattempts() {
           Restoring the original PYQ and answer choices…
         </CardBody>
       </Card>
+    );
+  }
+
+  if (
+    activeRow &&
+    activePyqSource &&
+    (!activePyqQuestion || activePyqQuestion.practiceReady === false)
+  ) {
+    return (
+      <Empty
+        title="Earlier work is saved"
+        hint="This question is awaiting source checks. Checked questions are available in Practice."
+        action={<Button onClick={() => navigate('/pyq')}>Open checked practice</Button>}
+      />
     );
   }
 
@@ -3411,10 +3467,23 @@ export default function Reattempts() {
         <dl className="retrieval-overview__stages">
           {[
             { label: 'Due now', value: dueCount, detail: 'Ready to revisit', tone: 'due' },
-            { label: 'Upcoming', value: upcomingCount, detail: 'Space between returns', tone: 'next' },
-            { label: 'Mastered', value: masteredCount, detail: 'Recall demonstrated', tone: 'mastered' }
+            {
+              label: 'Upcoming',
+              value: upcomingCount,
+              detail: 'Space between returns',
+              tone: 'next'
+            },
+            {
+              label: 'Mastered',
+              value: masteredCount,
+              detail: 'Recall demonstrated',
+              tone: 'mastered'
+            }
           ].map((item) => (
-            <div key={item.label} className={`retrieval-overview__stage retrieval-overview__stage--${item.tone}`}>
+            <div
+              key={item.label}
+              className={`retrieval-overview__stage retrieval-overview__stage--${item.tone}`}
+            >
               <dt>{item.label}</dt>
               <dd>
                 {reattempts === undefined || learningItems === undefined ? '—' : item.value}
@@ -3438,7 +3507,8 @@ export default function Reattempts() {
             <div>
               <p className="u-label text-ink-violet">Saved recovery sprint</p>
               <p className="mt-1 text-[14px] font-semibold text-text">
-                Question {Math.min(
+                Question{' '}
+                {Math.min(
                   resumableRecoverySession.item_ids.length,
                   resumableRecoverySession.current_index + 1
                 )}{' '}
@@ -3473,7 +3543,10 @@ export default function Reattempts() {
       ) : null}
 
       {recoveryCandidates.length > 0 ? (
-        <section className="retrieval-due-section flex flex-col gap-3" aria-label="Canonical recovery due now">
+        <section
+          className="retrieval-due-section flex flex-col gap-3"
+          aria-label="Canonical recovery due now"
+        >
           <Card className="retrieval-sprint-surface overflow-hidden border-accent/25">
             <CardHeader
               title={
@@ -3518,7 +3591,14 @@ export default function Reattempts() {
                       <div>
                         <p className="text-[12.5px] font-semibold text-text">
                           {candidate.item.subject}
-                          {candidate.item.topic ? <> · <MathText>{candidate.item.topic}</MathText></> : ''}
+                          {candidate.item.topic ? (
+                            <>
+                              {' '}
+                              · <MathText>{candidate.item.topic}</MathText>
+                            </>
+                          ) : (
+                            ''
+                          )}
                         </p>
                         <div className="mt-2 flex flex-wrap gap-1.5" aria-label="Priority reasons">
                           {candidate.reasons.map((reason) => (
@@ -3548,13 +3628,23 @@ export default function Reattempts() {
         <Card className="retrieval-forecast">
           <CardHeader
             title="Recovery load forecast"
-            aside={<span className="u-num text-[11px] text-text-faint">{thirtyDayRecoveryTotal} in 30d</span>}
+            aside={
+              <span className="u-num text-[11px] text-text-faint">
+                {thirtyDayRecoveryTotal} in 30d
+              </span>
+            }
           />
           <CardBody className="retrieval-forecast-days grid grid-cols-2 gap-2 p-4 sm:grid-cols-4 lg:grid-cols-7">
             {sevenDayRecoveryForecast.map((day, index) => (
-              <div key={day.date} data-today={index === 0 ? 'true' : undefined} className="retrieval-forecast-day rounded-xl border border-border bg-bg-raised px-3 py-3">
+              <div
+                key={day.date}
+                data-today={index === 0 ? 'true' : undefined}
+                className="retrieval-forecast-day rounded-xl border border-border bg-bg-raised px-3 py-3"
+              >
                 <p className="u-label">{index === 0 ? 'Today' : formatDate(day.date, 'EEE')}</p>
-                <p className="mt-1 font-display text-[20px] font-semibold text-text">{day.itemCount}</p>
+                <p className="mt-1 font-display text-[20px] font-semibold text-text">
+                  {day.itemCount}
+                </p>
                 <p className="mt-0.5 text-[11px] text-text-faint">
                   ~{day.estimatedMinutes}m{day.overdue > 0 ? ` · ${day.overdue} overdue` : ''}
                 </p>
@@ -3565,7 +3655,10 @@ export default function Reattempts() {
       ) : null}
 
       {legacyDue.length > 0 ? (
-        <section className="retrieval-legacy-queue flex flex-col gap-3" aria-label="Questions due now">
+        <section
+          className="retrieval-legacy-queue flex flex-col gap-3"
+          aria-label="Questions due now"
+        >
           <div className="flex flex-wrap items-end justify-between gap-4 px-1">
             <div>
               <p className="u-label text-accent">Due now</p>

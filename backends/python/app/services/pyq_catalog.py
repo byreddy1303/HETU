@@ -21,6 +21,7 @@ from pathlib import Path
 from typing import Any
 
 from fastapi import HTTPException
+from app.services.pyq_verification import load_practice_reviews, practice_static_dir, reviewed_practice_content
 from app.services.local_test_bank import local_test_bank_path, merge_local_test_bank
 
 DATA_DIR = Path(__file__).resolve().parents[1] / "data" / "pyq"
@@ -142,6 +143,10 @@ class CatalogQuestion:
     integrity_status: str
     duplicate_of_uid: str | None
     answer_alternatives: list[list[str]] | None = None
+    practice_ready: bool = False
+    practice_html: str | None = None
+    practice_number: str | None = None
+    practice_source_url: str | None = None
     ordinal: int = 0
 
 
@@ -167,11 +172,28 @@ def build_catalog(
     manifest: dict[str, Any],
     questions: list[dict[str, Any]],
     conflicting_ids: set[str],
+    practice_reviews: dict[str, dict] | None = None,
+    static_dir: Path | None = None,
 ) -> CatalogBank:
     """Build an immutable in-memory bank from raw question dicts."""
     version = manifest["bankVersion"]
     rows, _stats = prepare_catalog_rows(questions, conflicting_ids)
-    catalog = tuple(CatalogQuestion(**row, ordinal=index) for index, row in enumerate(rows))
+    catalog_rows = []
+    reviews = practice_reviews or {}
+    for index, (row, source) in enumerate(zip(rows, questions, strict=True)):
+        review = reviews.get(row["question_uid"], {})
+        content = None
+        if row["integrity_status"] != "quarantined":
+            content = reviewed_practice_content(source, review, static_dir)
+        catalog_rows.append(CatalogQuestion(
+            **row,
+            ordinal=index,
+            practice_ready=content is not None,
+            practice_html=content,
+            practice_number=str(review["masterNumber"]) if content and row["year"] >= 2022 else None,
+            practice_source_url=review.get("paperUrl") if content else None,
+        ))
+    catalog = tuple(catalog_rows)
     by_uid = {question.question_uid: question for question in catalog}
     if len(by_uid) != len(catalog):
         raise ValueError("Duplicate PYQ id in bundled bank")
@@ -214,7 +236,8 @@ def _read_bundled_bank() -> CatalogBank:
         extra = json.loads(local_path.read_text())
         manifest = merge_local_test_bank(manifest, questions, extra)
         manifest["bankVersion"] += "-local-" + canonical_hash(extra)[:12]
-    return build_catalog(manifest=manifest, questions=questions, conflicting_ids=conflicting_ids)
+    return build_catalog(manifest=manifest, questions=questions, conflicting_ids=conflicting_ids,
+                         practice_reviews=load_practice_reviews(DATA_DIR), static_dir=practice_static_dir())
 
 
 def load_catalog() -> CatalogBank:
@@ -249,14 +272,14 @@ def question_payload(question: CatalogQuestion) -> dict[str, Any]:
         "bookSlug": question.book_slug,
         "year": question.year,
         "set": question.set_number,
-        "number": question.number,
+        "number": question.practice_number or question.number,
         "paperLabel": question.paper_label,
         "subject": question.subject,
         "subjectSlug": question.subject_slug,
         "classificationHint": question.classification_hint,
         "topic": question.topic,
         "topicSlug": question.topic_slug,
-        "subtopics": question.subtopics,
+        "subtopics": [question.topic_slug] if question.practice_html else question.subtopics,
         "marks": question.marks,
         "type": "AMBIGUOUS" if quarantined else question.question_type,
         "choices": question.choices,
@@ -264,8 +287,9 @@ def question_payload(question: CatalogQuestion) -> dict[str, Any]:
         "tolerance": question.tolerance,
         **({"answerAlternatives": question.answer_alternatives} if question.answer_alternatives and not quarantined else {}),
         "answerStatus": "ambiguous" if quarantined else question.answer_status,
-        "html": question.html,
-        "sourceUrl": question.source_url,
+        "html": question.practice_html or question.html,
+        "practiceReady": question.practice_ready,
+        "sourceUrl": question.practice_source_url or question.source_url,
         "answerSource": question.answer_source,
     }
 
@@ -289,7 +313,7 @@ def search_catalog(
     matches = [
         question
         for question in bank.questions
-        if (subject_slug is None or question.subject_slug == subject_slug)
+        if question.practice_ready and (subject_slug is None or question.subject_slug == subject_slug)
         and (topic_slug is None or question.topic_slug == topic_slug)
         and (year_from is None or question.year >= year_from)
         and (year_to is None or question.year <= year_to)
@@ -313,8 +337,8 @@ def search_catalog(
                 "type": question.question_type,
                 "answer_status": question.answer_status,
                 "integrity_status": question.integrity_status,
-                "source_url": question.source_url,
-                "preview_html": question.html[:500],
+                "source_url": question.practice_source_url or question.source_url,
+                "preview_html": question.practice_html or question.html[:500],
             }
             for question in window
         ],
@@ -363,6 +387,7 @@ def transfer_candidate(
         and question.question_uid != source.question_uid
         and question.content_hash != source.content_hash
         and question.answer_status == "available"
+        and question.practice_ready
         and question.integrity_status != "quarantined"
         and question.question_type in OBJECTIVE_TYPES
         and question.question_uid not in excluded_uids

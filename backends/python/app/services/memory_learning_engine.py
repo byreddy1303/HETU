@@ -299,6 +299,7 @@ def _frozen_score(raw: dict) -> dict | None:
         answer_status="available",
         integrity_status="verified",
         answer=raw.get("correct_answer"),
+        answer_alternatives=snapshot.get("answer_alternatives"),
         tolerance=snapshot.get("tolerance"),
     )
     correctness = (
@@ -787,6 +788,7 @@ def _select_questions(
         for question in bank.questions
         if question.question_uid not in reserved
         and question.book_slug == "gate-cse"
+        and question.practice_ready
         and question.integrity_status == "verified"
         and question.answer_status == "available"
         and question.question_type in {"MCQ", "MSQ", "NAT"}

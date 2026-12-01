@@ -1,0 +1,237 @@
+{
+  "go:523127": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "context-free-grammar",
+    "reason": "Tests whether context-free grammars have multiple derivations."
+  },
+  "go:523111": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "code-optimization",
+    "reason": "Computes liveness at exits of control-flow blocks."
+  },
+  "go:523063": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Distinguishes lexical, syntactic and semantic errors."
+  },
+  "go:523048": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "code-optimization",
+    "reason": "Finds common subexpressions across basic blocks."
+  },
+  "go:460079": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Tests symbol-table responsibilities and lifetime."
+  },
+  "go:460077": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "code-optimization",
+    "reason": "Asks how liveness analysis supports register allocation."
+  },
+  "go:422886": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Matches compiler phases to their outputs or operations."
+  },
+  "go:422855": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "context-free-grammar",
+    "reason": "Derives terminal-count invariants from production rules."
+  },
+  "go:422793": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "context-free-grammar",
+    "reason": "Counts derivation steps in Chomsky normal form."
+  },
+  "go:399311": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Distinguishes front-end and back-end phases."
+  },
+  "go:399284": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "code-optimization",
+    "reason": "Computes live variables on a control-flow graph."
+  },
+  "go:357537": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Identifies the compiler phase that detects a C error."
+  },
+  "go:357510": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "code-optimization",
+    "reason": "Finds redundant computations in a loop."
+  },
+  "go:357502": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "code-optimization",
+    "reason": "Relates use and definition sets to liveness."
+  },
+  "go:357401": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "code-optimization",
+    "reason": "Uses a DAG to share common subexpressions."
+  },
+  "go:523073": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "recurrence-relation",
+    "reason": "Solves two coupled recurrence relations."
+  },
+  "go:460825": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "searching",
+    "reason": "Finds any element other than the maximum with minimal comparisons."
+  },
+  "go:460804": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "searching",
+    "reason": "Bounds the number of comparisons to search a bitonic array for a target."
+  },
+  "go:422865": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "dynamic-programming",
+    "reason": "Updates suffix lengths to find the longest subarray with at most two values."
+  },
+  "go:422872": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "dynamic-programming",
+    "reason": "Reduces the substitution count to a longest nondecreasing subsequence."
+  },
+  "go:422811": {
+    "subjectSlug": "data-structure",
+    "topicSlug": "heap-tree",
+    "reason": "Tests heap construction and the resulting array layout."
+  },
+  "go:371888": {
+    "subjectSlug": "discrete-mathematics",
+    "topicSlug": "graph-theory",
+    "reason": "Counts rooted directed spanning trees without edge weights."
+  },
+  "go:357488": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "function",
+    "reason": "Traces the return value of a recursive C function."
+  },
+  "go:460057": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "sorting",
+    "reason": "Counts swaps in bubble sort."
+  },
+  "go:357450": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "searching",
+    "reason": "Counts comparisons needed to find both extrema."
+  },
+  "go:523091": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "data-link-layer",
+    "reason": "Sizes a link-layer sequence field to avoid wraparound."
+  },
+  "go:460809": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "data-link-layer",
+    "reason": "Calculates stop-and-wait frame utilization."
+  },
+  "go:422836": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "application-layer-protocols",
+    "reason": "Orders DNS resolution, connection establishment and HTTP resource requests."
+  },
+  "go:371924": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "network-layer-protocol",
+    "reason": "Counts IP subnets separated by routers."
+  },
+  "go:357406": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "network-layer-protocol",
+    "reason": "Tests IPv4 fragmentation at the outgoing MTU."
+  },
+  "go:523031": {
+    "subjectSlug": "operating-systems",
+    "topicSlug": "disk-scheduling",
+    "reason": "Calculates disk seek, rotation and transfer time."
+  },
+  "go:422882": {
+    "subjectSlug": "operating-systems",
+    "topicSlug": "process",
+    "reason": "Identifies events that move a running process to a non-running state."
+  },
+  "go:422854": {
+    "subjectSlug": "operating-systems",
+    "topicSlug": "disk-scheduling",
+    "reason": "Combines random disk seek, rotational and transfer times."
+  },
+  "go:422798": {
+    "subjectSlug": "operating-systems",
+    "topicSlug": "disk-scheduling",
+    "reason": "Derives disk cylinder count from storage geometry."
+  },
+  "go:357428": {
+    "subjectSlug": "databases",
+    "topicSlug": "relational-algebra",
+    "reason": "Estimates the cardinality of a relational selection."
+  },
+  "go:460846": {
+    "subjectSlug": "databases",
+    "topicSlug": "file-system",
+    "reason": "Computes capacity of a B+ tree index."
+  },
+  "go:460069": {
+    "subjectSlug": "databases",
+    "topicSlug": "file-system",
+    "reason": "Traces operations on a B+ tree index."
+  },
+  "go:422831": {
+    "subjectSlug": "databases",
+    "topicSlug": "file-system",
+    "reason": "Tests occupancy rules for a B+ tree index."
+  },
+  "go:333177": {
+    "subjectSlug": "databases",
+    "topicSlug": "file-system",
+    "reason": "Calculates the fan-out of a B+ tree for file indexing."
+  },
+  "go:460812": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "loops",
+    "reason": "Traces a do-while loop with subtraction."
+  },
+  "go:460840": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "function",
+    "reason": "Traces nested C function calls."
+  },
+  "go:523056": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "function",
+    "reason": "Traces parameter and block-local variable shadowing."
+  },
+  "go:523137": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "function",
+    "reason": "Tests file and block scope within C programs."
+  },
+  "go:460817": {
+    "subjectSlug": "coa",
+    "topicSlug": "machine-instruction",
+    "reason": "Distinguishes instruction-set attributes from hardware implementation."
+  },
+  "go:399279": {
+    "subjectSlug": "coa",
+    "topicSlug": "memory-chip-design",
+    "reason": "Decodes chip-select address lines for a bank of memory blocks."
+  },
+  "go:357503": {
+    "subjectSlug": "engineering-mathematics",
+    "topicSlug": "linear-algebra",
+    "reason": "Uses orthogonality of nonzero vectors to bound their number."
+  },
+  "go:371900": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "undecidability",
+    "reason": "Distinguishes decidable and undecidable Turing machine properties."
+  }
+}

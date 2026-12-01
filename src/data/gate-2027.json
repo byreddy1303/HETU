@@ -264,7 +264,7 @@
           "id": "search-sort-hash",
           "label": "Searching, sorting and hashing",
           "bankCoverage": "broad",
-          "bankTopicKeys": ["algorithms/sorting", "data-structure/hashing"]
+          "bankTopicKeys": ["algorithms/searching", "algorithms/sorting", "data-structure/hashing"]
         },
         {
           "id": "complexity",
@@ -393,17 +393,24 @@
         {
           "id": "local-optimisation",
           "label": "Local optimisation",
-          "bankCoverage": "review-required",
-          "bankTopicKeys": ["compiler-design/matching"]
+          "bankCoverage": "broad",
+          "bankTopicKeys": ["compiler-design/code-optimization"]
         },
         {
           "id": "data-flow",
           "label": "Data-flow analyses: constant propagation, liveness analysis and common-subexpression elimination",
-          "bankCoverage": "review-required",
-          "bankTopicKeys": ["compiler-design/matching"]
+          "bankCoverage": "broad",
+          "bankTopicKeys": ["compiler-design/code-optimization"]
         }
       ],
-      "supporting": [],
+      "supporting": [
+        {
+          "id": "compiler-phases",
+          "label": "Compiler phases and symbol tables",
+          "bankTopicKeys": ["compiler-design/compiler-phases"],
+          "reason": "Questions span interactions between multiple named compiler phases."
+        }
+      ],
       "historical": [
         {
           "id": "matching-label",
@@ -760,6 +767,7 @@
       "current": [
         "asymptotic-notation",
         "divide-and-conquer",
+        "searching",
         "sorting",
         "greedy-technique",
         "minimum-spanning-tree",
@@ -798,9 +806,10 @@
         "parsing",
         "syntax-directed-translation",
         "intermediate-code-generation",
-        "runtime-environment"
+        "runtime-environment",
+        "code-optimization"
       ],
-      "supporting": [],
+      "supporting": ["compiler-phases"],
       "historical": [],
       "reviewRequired": ["matching"]
     },

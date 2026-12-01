@@ -341,10 +341,19 @@ async def mistake_groups(db, owner):
         ):
             continue
         snapshot = raw.get("question_snapshot") or {}
+        html = snapshot.get("html") or ""
+        if 'class="pyq-official-question"' in html:
+            question = active_bank().by_uid.get(raw.get("question_uid"))
+            if question and question.practice_html == html:
+                html = question.html
         add(
             attempt.external_id,
-            {**raw, "topic": snapshot.get("topic")},
-            _plain(snapshot.get("html", ""), 5000),
+            {
+                **raw,
+                "subject": raw.get("subject") or snapshot.get("subject"),
+                "topic": snapshot.get("topic"),
+            },
+            _plain(html, 5000),
             attempt_id=attempt.external_id,
             reflection=reflections.get(attempt.external_id),
         )
@@ -1079,6 +1088,7 @@ async def daily_plan(db, owner, budget: int):
         and q.content_hash not in hashes
         and not q.duplicate_of_uid
         and q.answer_status == "available"
+        and q.practice_ready
         and q.integrity_status == "verified"
         and q.question_type in {"MCQ", "MSQ", "NAT"}
     ]

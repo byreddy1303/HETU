@@ -144,7 +144,7 @@ function triggerBackup(runtime, backendDir) {
     if (fs.existsSync(backupScript) && runtime?.pythonPath) {
       const { spawn } = require('node:child_process');
       const proc = spawn(runtime.pythonPath, [backupScript, '--source', path.join(dataDir, 'hetu.db'), '--backup-dir', path.join(dataDir, 'backups'), '--no-icloud'], {
-        env: { ...process.env, PYTHONPATH: backendDir, HETU_DATA_DIR: dataDir },
+        env: { ...runtime.env },
         detached: true,
         stdio: 'ignore',
       });

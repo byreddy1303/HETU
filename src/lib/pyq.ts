@@ -44,6 +44,8 @@ export interface PyqBookManifest {
 }
 
 export interface PyqManifest extends PyqBenchmarkManifestFields {
+  practiceQuestionUids?: string[];
+  practicePolicy?: string;
   bankVersion: string;
   generatedAt: string;
   source: string;
@@ -98,6 +100,8 @@ export interface PyqQuestion {
   tolerance: GateNumericTolerance | null;
   answerAlternatives?: readonly (readonly string[])[] | null;
   answerStatus: PyqAnswerStatus;
+  /** Supplied by the API after source, key, mark and asset verification. */
+  practiceReady?: boolean;
   html: string;
   sourceUrl: string;
   answerSource: unknown;
@@ -298,32 +302,31 @@ export function normalizePyqManifest(payload: PyqManifestPayload): PyqManifest {
       topics: Array.isArray(subject.topics) ? subject.topics : []
     }));
   const subjects = normalizeSubjects(payload.subjects);
-  const books =
-    Array.isArray(payload.books) && payload.books.length > 0
-      ? payload.books.map((book) => ({ ...book, subjects: normalizeSubjects(book.subjects) }))
-      : [
-          {
-            slug: 'gate-cse',
-            label: 'GATE CSE Core',
-            shortLabel: 'GATE CSE',
-            description: 'Legacy complete question archive.',
-            difficultyFloor: 'gate' as const,
-            sourceClass: 'official-exam' as const,
-            source: payload.source,
-            sourceUrl: payload.sourceUrl,
-            count: payload.questionCount,
-            firstYear: payload.firstYear,
-            lastYear: payload.lastYear,
-            answerStatuses: payload.answerStatuses,
-            years: payload.years,
-            subjects
-          }
-        ];
+  const books = Array.isArray(payload.books)
+    ? payload.books.map((book) => ({ ...book, subjects: normalizeSubjects(book.subjects) }))
+    : [
+        {
+          slug: 'gate-cse',
+          label: 'GATE CSE Core',
+          shortLabel: 'GATE CSE',
+          description: 'Legacy complete question archive.',
+          difficultyFloor: 'gate' as const,
+          sourceClass: 'official-exam' as const,
+          source: payload.source,
+          sourceUrl: payload.sourceUrl,
+          count: payload.questionCount,
+          firstYear: payload.firstYear,
+          lastYear: payload.lastYear,
+          answerStatuses: payload.answerStatuses,
+          years: payload.years,
+          subjects
+        }
+      ];
   return {
     ...payload,
     defaultBookSlug: books.some((book) => book.slug === payload.defaultBookSlug)
       ? payload.defaultBookSlug!
-      : books[0].slug,
+      : (books[0]?.slug ?? 'gate-cse'),
     subjects,
     books,
     benchmarkPapers: Array.isArray(payload.benchmarkPapers) ? payload.benchmarkPapers : []
@@ -476,7 +479,7 @@ export function formatPyqAnswer(question: PyqQuestion): string {
 
 /** Only objective questions with usable keys belong in automatically graded sets. */
 export function isPyqAutoGradable(question: PyqQuestion): boolean {
-  if (PYQ_CONFLICTING_KEY_IDS.has(question.id)) return false;
+  if (question.practiceReady === false || PYQ_CONFLICTING_KEY_IDS.has(question.id)) return false;
   return (
     evaluateGateAnswer({
       questionType: question.type,

@@ -1,8 +1,20 @@
 # PYQ practice reliability audit
 
-Audited 29 November 2026. Bank: `gate-and-cs-exams-1990-2026-v14-official-2020-2026`.
+Audited 29 November–2 December 2026. Bank: `gate-and-cs-exams-1990-2026-v16-checked-practice-topics`.
 
 The bank has 4,334 distinct records across 11 books and 298 paper groups. All 47 expected GATE CSE year/set labels from 1990 through 2026 are present. Presence is separate from a complete original-paper transcription or a trustworthy answer key.
+
+## Checked practice collection
+
+Fresh practice now uses only 715 source-reviewed questions from all 11 GATE CSE papers in 2020–2026. There are 713 ordinary questions and two official marks-to-all questions. Every paper has 65 questions and 100 marks. All 11 can be used as full papers; ordinary practice excludes the two bonus questions. The existing 2026 mock reserve remains protected.
+
+Each checked prompt displays a lossless crop of the official paper, preserving formulae, diagrams, tables, options and page continuations. The review records the source PDF digest, page rectangles, image digest and exact question/key/mark fields. Crop boundaries were visually inspected and checked for cut text and omitted source lines. OCR was used only to locate labels on the scanned 2021 papers; displayed content is original paper pixels.
+
+The primary topic pass checked the 605 technical questions against their prompts and the 110 aptitude entries against their paper section. It corrected 47 subject or topic assignments. Examples include IPv4 fragmentation under Network Layer, B+ trees under database indexing, and liveness analysis under compiler optimization. The API uses the checked primary topic for similar-question selection instead of the imported free-form tags. Each current label is locked in the admission records.
+
+The local API filters subject lists, search, counts and recommendations to these approved records. Changed content, choices, keys, marks or missing/corrupt images fail admission. Direct submissions and recovery answers are also checked. Older paused sets with unchecked questions are withheld from the resume list; saved attempts and session membership are retained. Recovery loads the current checked prompt before accepting another response.
+
+The other 3,619 bundled records remain in the archive, pending source review. Unreviewed private imports are likewise excluded from new checked practice, without deleting their files or history. This is a bounded review, not a claim that the entire historical archive is error-free.
 
 ## What was checked
 
@@ -31,7 +43,7 @@ The builder consumes the official overrides, so rebuilding from the archive will
 | --- | --- |
 | CSE 1990–2002 | 13 paper groups; completeness and written portions need original-paper reconciliation |
 | CSE 2003–2019 | Structural checks pass; answers were not freshly reconciled against official keys in this audit |
-| All question text and diagrams | Rendering checked across the bank; a complete visual comparison with original papers is still outstanding |
+| Question text and diagrams | Official paper crops checked for 2020–2026; the remaining archive is withheld from new practice |
 | Supplemental marks | 261 missing: TIFR 65, CMI 122, ISRO 45, IIIT-H PGEE 8, UGC NET 21 |
 | Conflicting archive keys | Four rows across two duplicate pairs remain excluded from automatic grading |
 | Supplemental collections | Often filtered for CS/GATE overlap; do not treat them as complete original papers |
@@ -97,6 +109,9 @@ There are ten exact-content duplicate groups and 82 archive-number collision gro
 
 ## Reproducible checks
 
+- `npm run pyq:practice:audit`: checks all 715 admission records, source identities and image hashes. `scripts/audit-pyq-practice.py --pdf-dir <source-directory> --render-dir <scratch-directory>` reproduces the paper crops from recorded rectangles.
+- `backends/python/tests/test_pyq_verification.py`: rejects missing evidence, changed content/keys/marks and missing/corrupt images; checks all 11 paper totals and archive retention.
+
 - `npm run pyq:readiness`: complete per-paper inventory and local assets; `-- --write` refreshes `references/pyq-readiness-audit.json`.
 - `npm run pyq:keys:audit`: compares the bank to the independent official-key fixture, fails on identity drift or differing keys/types/marks.
 - `node scripts/audit-pyq-practice.mjs`: provenance mappings, duplicate keys and quarantine coverage.
@@ -109,6 +124,8 @@ There are ten exact-content duplicate groups and 82 archive-number collision gro
 
 - [Per-paper inventory](../references/pyq-readiness-audit.json)
 - [Official source-key fixture](../references/pyq-official-keys/2020-2026.json)
+- [Source crop coordinates and hashes](../references/pyq-source-layouts.json)
+- [Primary topic corrections and rationale](../references/pyq-practice-topic-corrections.json)
 - [Before/after correction ledger](../references/pyq-official-key-corrections.json)
 - [Provenance and duplicate audit](../references/pyq-practice-audit.json)
 - [Historical mark-evidence ledger](../public/pyq/marks-audit.json)
@@ -132,9 +149,8 @@ Source downloads stay in ignored local scratch storage; only their provenance an
 ## Validation and local installation
 
 - TypeScript checking and the macOS desktop build passed.
-- 254 frontend tests passed across 36 files, including the complete bank rendering audit. Twelve backend tests passed.
-- Four browser scenarios passed against a disposable local SQLite API: alternate MCQ answer, alternate MSQ set, disjoint NAT range and inclusive decimal boundary. The first browser harness needed its current fast-answer confirmation step and the final display expectation was corrected against the source key; these were test-harness adjustments.
-- Installed and relaunched `/Applications/rebuild.app`; readiness reports local storage. Frontend bank files and installed backend grading code match the tested build.
-- Verified all nine existing session records have identical hashes before and after installation. Historical attempts were not rewritten. A local application/database backup was retained outside version control.
+- The backend suite passed 298 tests and skipped ten environment-dependent tests. The desktop suite passed 26 tests.
+- Five browser scenarios passed against a disposable local SQLite API. They covered an alternate MCQ answer, an alternate MSQ set, a disjoint NAT range, an inclusive decimal boundary and a complete paper containing an official bonus question.
+- The original 715 images reproduced byte for byte from the recorded source rectangles.
 
 Start a new practice set to use the corrected bank. Old sessions and receipts retain their recorded bank version and historical evidence. This audit does not certify every older or supplemental key, mark, worked explanation, or original-paper transcription.

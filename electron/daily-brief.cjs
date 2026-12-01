@@ -118,6 +118,7 @@ async function configureLaunchAgent({
   }
   const args = [
     pythonPath,
+    '-B',
     path.join(backendDir, 'scripts', 'daily_brief_launcher.py'),
     '--app',
     executable,

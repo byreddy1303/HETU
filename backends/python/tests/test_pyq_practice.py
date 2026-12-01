@@ -100,12 +100,11 @@ async def test_canonical_pyq_attempt_scoring_retries_and_owner_boundary(db, monk
     assert msq["mark_correct"] is False
     nat = await submit("nat-near-one", "gate:test:nat", 2.55)
     assert nat["score_thirds"] == 6
-    missing = await submit("missing-mark-one", "gate:test:missing", "B")
-    assert missing["scoring_status"] == "unscorable"
-    assert missing["reason"] == "missing-marks"
-    ambiguous = await submit("ambiguous-one", "gate:test:ambiguous", "B")
-    assert ambiguous["scoring_status"] == "unscorable"
-    assert ambiguous["correct_answer"] is None
+    for uid in ("gate:test:missing", "gate:test:ambiguous"):
+        with pytest.raises(HTTPException) as unchecked:
+            await submit("unchecked-" + uid, uid, "B")
+        assert unchecked.value.status_code == 422
+        await db.rollback()
     skipped = await submit("mcq-skip-one", "gate:test:1", None, "SKIP")
     assert skipped["score_thirds"] == 0
     assert skipped["mark_correct"] is None

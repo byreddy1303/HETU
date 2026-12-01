@@ -33,6 +33,12 @@ function completePaper(set = 1): PyqBenchmarkQuestionInput[] {
 }
 
 describe('PYQ benchmark-paper catalog', () => {
+  it('keeps official bonus questions in an intact 100-mark paper', () => {
+    const rows = completePaper();
+    rows[0] = { ...rows[0], type: 'MARKS_TO_ALL', answerStatus: 'marks-to-all' };
+    expect(derivePyqBenchmarkPaperManifests(rows)).toHaveLength(1);
+  });
+
   it('admits complete 65-question, 100-mark GATE CSE papers in official order', () => {
     const papers = derivePyqBenchmarkPaperManifests([...completePaper(2), ...completePaper(1)]);
 

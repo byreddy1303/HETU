@@ -99,12 +99,10 @@ describe('PYQ answer evaluation', () => {
       'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==',
       'base64'
     );
-    const fetchSpy = vi
-      .spyOn(globalThis, 'fetch')
-      .mockResolvedValue({
-        ok: true,
-        blob: async () => new Blob([png], { type: 'image/png' })
-      } as Response);
+    const fetchSpy = vi.spyOn(globalThis, 'fetch').mockResolvedValue({
+      ok: true,
+      blob: async () => new Blob([png], { type: 'image/png' })
+    } as Response);
     const html = '<p>See figure</p><img src="/pyq/images/test.png" alt="fig" />';
     const dataUrl = await resolvePyqJournalImageUrl(html);
     expect(dataUrl).toMatch(/^data:image\/png;base64,/);
@@ -314,15 +312,15 @@ describe('bundled PYQ bank integrity', () => {
     }
 
     expect(questionCount).toBe(manifest.questionCount);
-    expect(topicCount).toBe(95);
-    expect(repairedQuestions).toHaveLength(792);
+    expect(topicCount).toBe(98);
+    expect(repairedQuestions).toHaveLength(791); // One TIFR transcription was repaired at source.
     expect(new Set(repairedQuestions.map((row) => row.subjectSlug)).size).toBe(13);
-    expect(new Set(repairedQuestions.map((row) => row.topicSlug)).size).toBe(85);
+    expect(new Set(repairedQuestions.map((row) => row.topicSlug)).size).toBe(87);
     expect(statuses).toEqual(manifest.answerStatuses);
     expect(statuses).toEqual({
-      available: 4239,
+      available: 4237,
       ambiguous: 3,
-      'marks-to-all': 2,
+      'marks-to-all': 4,
       unsupported: 90
     });
     const taxonomyAudit = JSON.parse(
@@ -336,10 +334,10 @@ describe('bundled PYQ bank integrity', () => {
       uniqueQuestionCount: 4334,
       unclassifiedCount: 0,
       subjectCount: 14,
-      topicCount: 95,
-      manualCorrectionCount: 160
+      topicCount: 98,
+      manualCorrectionCount: 204
     });
-    expect(taxonomyAudit.classificationBasis['manual-content-audit']).toBe(160);
+    expect(taxonomyAudit.classificationBasis['manual-content-audit']).toBe(204);
 
     for (const book of manifest.books) {
       const rows = [...questionsById.values()].filter((row) => row.bookSlug === book.slug);

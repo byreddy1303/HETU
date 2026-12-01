@@ -60,6 +60,7 @@ vi.mock('@/lib/pyq', async (importOriginal) => {
   const original = await importOriginal<typeof import('@/lib/pyq')>();
   return {
     ...original,
+    loadPyqManifest: vi.fn().mockResolvedValue({ bankVersion: 'test-bank-v2' }),
     loadPyqQuestionByUid: vi.fn().mockResolvedValue(null)
   };
 });
@@ -141,6 +142,7 @@ async function seedDuePyq(stage: ReattemptRow['stage'] = 'D3') {
     sourceUrl: 'https://gateoverflow.in/test',
     answerSource: null
   };
+  vi.mocked(loadPyqQuestionByUid).mockResolvedValue({ ...pyq, practiceReady: true });
   const session = createPyqSessionRow(
     USER,
     'test-bank-v2',
@@ -313,6 +315,23 @@ describe('re-attempt solve flow', () => {
     ]);
     vi.mocked(captureElementToDataUrl).mockClear();
     vi.mocked(loadPyqQuestionByUid).mockReset().mockResolvedValue(null);
+  });
+
+  it('preserves earlier work without serving an unchecked question for a new attempt', async () => {
+    const pyq = await seedLegacyDuePyq();
+    vi.mocked(loadPyqQuestionByUid).mockResolvedValue({ ...pyq, practiceReady: false });
+    render(
+      <MemoryRouter initialEntries={['/reattempts/legacy-pyq-reattempt']}>
+        <Routes>
+          <Route path="/reattempts/:reattemptId" element={<Reattempts />} />
+        </Routes>
+      </MemoryRouter>
+    );
+    expect(await screen.findByText('Earlier work is saved')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Open checked practice' })).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /^A$/ })).not.toBeInTheDocument();
+    expect(await db.pyq_attempts.count()).toBe(1);
+    expect((await db.reattempts.get('legacy-pyq-reattempt'))?.history).toEqual([]);
   });
 
   it('restores the original options and math for a legacy PYQ journal row', async () => {

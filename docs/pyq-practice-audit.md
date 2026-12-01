@@ -1,32 +1,34 @@
 # PYQ practice reliability audit
 
-Audited 29 November–2 December 2026. Bank: `gate-and-cs-exams-1990-2026-v17-checked-practice`.
+Audited 29 November–2 December 2026. Bank: `gate-and-cs-exams-1990-2026-v18-checked-practice`.
 
 The bank has 4,334 distinct records across 11 books and 298 paper groups. All 47 expected GATE CSE year/set labels from 1990 through 2026 are present. Presence is separate from a complete original-paper transcription or a trustworthy answer key.
 
 ## Checked practice collection
 
-Fresh practice now uses 780 source-reviewed questions from all 12 GATE CSE papers in 2019–2026. There are 778 ordinary questions and two official marks-to-all questions. Each of the 12 full papers has 65 questions and 100 marks. The two bonus questions are available in full papers. The existing 2026 mock reserve remains protected.
+Fresh practice now uses 845 source-reviewed questions from all 13 GATE CSE papers in 2018–2026. There are 843 ordinary questions and two official marks-to-all questions. Each of the 13 full papers has 65 questions and 100 marks. The two bonus questions are available in full papers. The existing 2026 mock reserve remains protected.
 
 Each checked prompt displays a lossless crop of the official paper, preserving formulae, diagrams, tables, options and page continuations. The review records the source PDF digest, page rectangles, image digest and exact question, key and mark fields. Crop boundaries were visually inspected and checked for cut text and omitted source lines. OCR helped locate labels on the scanned 2019 and 2021 papers. The prompts display original paper pixels.
 
-The primary topic pass checked the 660 technical questions against their prompts and the 120 aptitude entries against their paper section. It corrected 55 subject or topic assignments. Examples include IPv4 fragmentation under Network Layer, B+ trees under database indexing, and liveness analysis under compiler optimization. Similar-question selection uses the checked primary topic. Each current label is locked in the admission records.
+The primary topic pass checked the 715 technical questions against their prompts and the 130 aptitude entries against their paper section. It corrected 58 subject or topic assignments. Examples include IPv4 fragmentation under Network Layer, B+ trees under database indexing, and liveness analysis under compiler optimization. Similar-question selection uses the checked primary topic. Each current label is locked in the admission records.
 
 The local API filters subject lists, search, counts and recommendations to these approved records. Changed content, choices, keys, marks or missing/corrupt images fail admission. Direct submissions and recovery answers are also checked. Older paused sets with unchecked questions are withheld from the resume list; saved attempts and session membership are retained. Recovery loads the current checked prompt before accepting another response.
 
-The other 3,554 bundled records and unreviewed private imports remain outside checked practice pending source review. Their files and history remain available in the local workspace.
+The other 3,489 bundled records and unreviewed private imports remain outside checked practice pending source review. Their files and history remain available in the local workspace.
 
 ## What was checked
 
 - All records: unique IDs, manifest counts, nonempty question text, valid recorded marks, local image availability, mathematical rendering, and selectable keyed options.
 - All 706 referenced images are present locally. Every question passes the math-rendering and option-accessibility audit. These tests cannot prove that an equation or diagram was transcribed faithfully.
 - The 34 CSE papers from 2003–2026 match expected question counts, question slots and total marks. The 13 older papers remain unverified for completeness.
-- All 780 question types, keys and marks from the 12 CSE papers in 2019–2026 were reconciled with official keys. The evidence fixture records PDF URLs, SHA-256 hashes, key pages, printed numbers, normalized slots and bank content hashes. The scanned 2019 and 2021 key tables were checked visually.
+- All 845 question types, keys and marks from the 13 CSE papers in 2018–2026 were reconciled with official keys. The evidence fixture records PDF URLs, SHA-256 hashes, key pages, printed numbers, normalized slots and bank content hashes. The scanned 2019 and 2021 key tables were checked visually.
 - All 4,043 GATE-derived records have marks. Older allocations include archive/rule evidence; this does not mean every allocation was checked against an original paper.
 
 ## Corrections installed by this change
 
 The 2020–2026 pass changed 211 records, including exact numerical representation and tolerance normalization. The 2019 pass changed 25 more records. It restored one alternate MCQ to single choice, reconciled the 24 numerical fields, and retained the official marks for all 65 questions.
+
+The 2018 pass changed 24 records. It corrected one question to numerical answer, corrected two MCQ keys and reconciled 22 numerical fields. The paper uses 30 one-mark and 35 two-mark questions, consistent with all 65 stored marks.
 
 - Corrected 24 question types: 17 MCQ → MSQ, two MSQ → MCQ, two MCQ → NAT, one NAT → MCQ, and two questions → marks-to-all. This fixes input controls and negative-mark rules.
 - Corrected four additional MCQ option keys after checking the keyed question and option order.
@@ -42,8 +44,8 @@ The builder consumes the official overrides, so rebuilding from the archive will
 | Area | Status |
 | --- | --- |
 | CSE 1990–2002 | 13 paper groups; completeness and written portions need original-paper reconciliation |
-| CSE 2003–2018 | Structural checks pass. Final keys still need reconciliation. |
-| Question text and diagrams | Official paper crops checked for 2019–2026. The remaining archive is withheld from new practice. |
+| CSE 2003–2017 | Structural checks pass. Final keys still need reconciliation. |
+| Question text and diagrams | Official paper crops checked for 2018–2026. The remaining archive is withheld from new practice. |
 | Supplemental marks | 261 missing: TIFR 65, CMI 122, ISRO 45, IIIT-H PGEE 8, UGC NET 21 |
 | Conflicting archive keys | Four rows across two duplicate pairs remain excluded from automatic grading |
 | Supplemental collections | Often filtered for CS/GATE overlap; do not treat them as complete original papers |
@@ -93,8 +95,8 @@ There are ten exact-content duplicate groups and 82 archive-number collision gro
 | GATE CSE 2016 Set 2 | 65 | 100 | 65 | Pass | 0 |
 | GATE CSE 2017 Set 1 | 65 | 100 | 64 | Pass | 0 |
 | GATE CSE 2017 Set 2 | 65 | 100 | 65 | Pass | 0 |
-| GATE CSE 2018 | 65 | 100 | 65 | Pass | 0 |
-| GATE CSE 2019 | 65 | 100 | 65 | Pass | 0 |
+| GATE CSE 2018 | 65 | 100 | 65 | Pass | 65 |
+| GATE CSE 2019 | 65 | 100 | 65 | Pass | 65 |
 | GATE CSE 2020 | 65 | 100 | 64 | Pass | 65 |
 | GATE CSE 2021 Set 1 | 65 | 100 | 65 | Pass | 65 |
 | GATE CSE 2021 Set 2 | 65 | 100 | 65 | Pass | 65 |
@@ -109,21 +111,21 @@ There are ten exact-content duplicate groups and 82 archive-number collision gro
 
 ## Reproducible checks
 
-- `npm run pyq:practice:audit`: checks all 780 admission records, source identities and image hashes. `scripts/audit-pyq-practice.py --pdf-dir <source-directory> --render-dir <scratch-directory>` reproduces the paper crops from recorded rectangles.
+- `npm run pyq:practice:audit`: checks all 845 admission records, source identities and image hashes. `scripts/audit-pyq-practice.py --pdf-dir <source-directory> --render-dir <scratch-directory>` reproduces the paper crops from recorded rectangles.
 - `backends/python/tests/test_pyq_verification.py`: rejects missing evidence, changed content/keys/marks and missing/corrupt images; checks all 11 paper totals and archive retention.
 
 - `npm run pyq:readiness`: complete per-paper inventory and local assets; `-- --write` refreshes `references/pyq-readiness-audit.json`.
 - `npm run pyq:keys:audit`: compares the bank to the independent official-key fixture, fails on identity drift or differing keys/types/marks.
 - `node scripts/audit-pyq-practice.mjs`: provenance mappings, duplicate keys and quarantine coverage.
 - `npm run pyq:marks:audit` and `npm run pyq:audit`: mark-evidence and taxonomy checks.
-- `src/__tests__/pyq-official-keys.test.ts` and `backends/python/tests/test_pyq_official_keys.py`: all 780 key rows, every MSQ selection, numerical boundaries and gaps, bonus marks and snapshot preservation.
+- `src/__tests__/pyq-official-keys.test.ts` and `backends/python/tests/test_pyq_official_keys.py`: all 845 key rows, every MSQ selection, numerical boundaries and gaps, bonus marks and snapshot preservation.
 - `src/__tests__/pyq-bank-render-audit.test.ts`: rendering and keyed-option access for all 4,334 records.
 - `tests/local-skills/pyq-official-grading.spec.ts`: real browser → disposable SQLite API → saved receipt checks. Never submits an answer in the learner’s workspace.
 
 ## Evidence files
 
 - [Per-paper inventory](../references/pyq-readiness-audit.json)
-- [Official source-key fixture](../references/pyq-official-keys/2019-2026.json)
+- [Official source-key fixture](../references/pyq-official-keys/2018-2026.json)
 - [Source crop coordinates and hashes](../references/pyq-source-layouts.json)
 - [Primary topic corrections and rationale](../references/pyq-practice-topic-corrections.json)
 - [Before/after correction ledger](../references/pyq-official-key-corrections.json)
@@ -132,6 +134,7 @@ There are ten exact-content duplicate groups and 82 archive-number collision gro
 
 ## Official sources
 
+- GATE 2018 CS [question paper](https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf) and [answer key](https://web.archive.org/web/20190915103016id_/http://gate.iitk.ac.in/OldQP/2018Key_CS.pdf), captured from the IIT Kanpur GATE archive.
 - [GATE 2019 CS paper and answer table, pages 17–19](https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf)
 - [GATE 2020 CS key](https://gate2024.iisc.ac.in/wp-content/uploads/2020/cs_2020.pdf)
 - [GATE 2021 CS1 key](https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/cs_merged_2021.pdf)

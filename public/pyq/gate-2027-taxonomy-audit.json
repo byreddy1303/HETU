@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v17-checked-practice",
-  "bankGeneratedAt": "2026-12-01T21:51:35.041Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v18-checked-practice",
+  "bankGeneratedAt": "2026-12-01T21:54:47.181Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -55,17 +55,17 @@
       "general-aptitude": 267
     },
     "questionScopeCounts": {
-      "current": 4136,
-      "supporting": 94,
+      "current": 4135,
+      "supporting": 95,
       "historical": 44,
       "review-required": 60
     },
     "questionTypes": {
       "AMBIGUOUS": 3,
       "MARKS_TO_ALL": 4,
-      "MCQ": 3320,
+      "MCQ": 3319,
       "MSQ": 240,
-      "NAT": 657,
+      "NAT": 658,
       "SUBJECTIVE": 20,
       "UNSUPPORTED": 90
     },
@@ -90,14 +90,14 @@
       "gateoverflow_top_answer": 78,
       "independent-audit": 8,
       "learner-provided-screenshot": 30,
-      "legacy-structured": 2147,
+      "legacy-structured": 2082,
       "manual-audit": 3,
       "missing": 3,
       "official_key": 5,
       "official-answer-key": 66,
       "official-marked-solution": 65,
       "official-solution": 122,
-      "pdf_answer_key": 780,
+      "pdf_answer_key": 845,
       "question_uid": 64
     },
     "books": [
@@ -198,10 +198,10 @@
       "marksToAllQuestionCount": 4,
       "ruleEvaluableMarksToAllQuestionCount": 4,
       "totalRuleEvaluableQuestionCount": 3940,
-      "officialKeyVerifiedExactQuestionCount": 780,
-      "officialKeyVerifiedOneMarkCount": 360,
-      "officialKeyVerifiedTwoMarkCount": 420,
-      "unverifiedMarkProvenanceRuleEvaluableCount": 3158,
+      "officialKeyVerifiedExactQuestionCount": 845,
+      "officialKeyVerifiedOneMarkCount": 390,
+      "officialKeyVerifiedTwoMarkCount": 455,
+      "unverifiedMarkProvenanceRuleEvaluableCount": 3093,
       "pdfMarkConflicts": [],
       "policy": "Stored MCQ/MSQ/NAT rows with a valid answer, answer provenance, and 1/2-mark metadata are standard GATE-rule-evaluable rows. MARKS_TO_ALL rows are counted separately and are rule-evaluable only when 1/2-mark metadata and provenance are present. Only matching structured PDF-answer-key marks are labelled official-key verified exact; tag-only marks are not promoted to verified provenance."
     }
@@ -961,7 +961,7 @@
       "canonicalSubjectId": "coa",
       "topicSlug": "io-interface",
       "status": "current",
-      "questionCount": 15
+      "questionCount": 14
     },
     {
       "bankSubjectSlug": "coa",
@@ -996,7 +996,7 @@
       "canonicalSubjectId": "coa",
       "topicSlug": "memory-chip-design",
       "status": "current",
-      "questionCount": 11
+      "questionCount": 12
     },
     {
       "bankSubjectSlug": "c-programming",
@@ -1269,7 +1269,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "parsing",
       "status": "current",
-      "questionCount": 95
+      "questionCount": 94
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1297,7 +1297,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "compiler-phases",
       "status": "supporting",
-      "questionCount": 5
+      "questionCount": 6
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1458,7 +1458,7 @@
       "canonicalSubjectId": "computer-networks",
       "topicSlug": "data-link-layer",
       "status": "current",
-      "questionCount": 66
+      "questionCount": 67
     },
     {
       "bankSubjectSlug": "computer-networks",
@@ -1472,7 +1472,7 @@
       "canonicalSubjectId": "computer-networks",
       "topicSlug": "transport-layer-protocol",
       "status": "current",
-      "questionCount": 42
+      "questionCount": 41
     },
     {
       "bankSubjectSlug": "computer-networks",
@@ -1508,7 +1508,7 @@
     "Historical and supporting questions remain available but are excluded from current-syllabus coverage evidence.",
     "Broad and review-required leaves are visible gaps, not claims of verified row-level coverage.",
     "Book sourceClass and difficultyFloor describe a source collection; row-level answer and mark authority remains explicit in answerSource.",
-    "3,936 standard rows and 4 marks-to-all rows are GATE-rule-evaluable from stored metadata; only 780 rows have official PDF-key-verified marks.",
+    "3,936 standard rows and 4 marks-to-all rows are GATE-rule-evaluable from stored metadata; only 845 rows have official PDF-key-verified marks.",
     "Structured PDF-answer-key marks are authoritative over contradictory archive tags; the 2026 split is locked at 60 one-mark and 70 two-mark questions."
   ]
 }

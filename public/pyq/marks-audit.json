@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-08-29T02:06:35.098Z",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v17-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v18-checked-practice",
   "policyVersion": "gate-paper-allocation-marks-v2",
   "scope": "Every GATE-derived row shipped in the bank (CSE, IT, DA/AI overlap, ECE/EE Digital Logic, and cross-branch Engineering Mathematics). Non-GATE collections are reported but not modified.",
   "result": {

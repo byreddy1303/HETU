@@ -2,6 +2,7 @@ import { expect, test } from '@playwright/test';
 
 // This config starts a disposable SQLite backend on 18766, never the learner's 8765 workspace.
 for (const example of [
+  { id: 'go:204122', selected: '4', key: '4', thirds: 6 },
   { id: 'go:302836', selected: ['D'], key: 'C or D', thirds: 3 },
   { id: 'go:302806', selected: '4.1', key: '3.7–3.8 or 4–4.1', thirds: 6 },
   { id: 'go:399294', selected: ['C', 'D'], key: 'A, C, D or C, D', thirds: 3 },
@@ -37,7 +38,8 @@ for (const example of [
     await page.getByRole('button', { name: 'Worked it out on paper first', exact: true }).click();
     const receipt = page.getByRole('region', { name: 'PYQ attempt receipt' });
     await expect(receipt.getByText('Correct', { exact: true })).toBeVisible();
-    await expect(receipt.getByText(example.key, { exact: true })).toBeVisible();
+    const shownKey = receipt.locator('dt').filter({ hasText: /^Correct answer$/ }).locator('+ dd');
+    await expect(shownKey).toHaveText(example.key);
     const response = await request.post('http://127.0.0.1:18766/v1/records/pyq_attempts/query', {
       data: { limit: 100 }
     });
@@ -55,7 +57,7 @@ for (const example of [
 
 test('all checked full papers remain available, including the 2020 bonus question', async ({ page, request }) => {
   await page.goto('/pyq?mode=exam&examKind=full-paper');
-  await expect(page.getByRole('heading', { name: '12 complete GATE CSE papers' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: '13 complete GATE CSE papers' })).toBeVisible();
   await page.getByRole('button', { name: /^2020\b/ }).click();
   await page.getByRole('button', { name: 'Start 3-hour full paper', exact: true }).click();
   await expect(page.locator('.pyq-official-question img')).toBeVisible();

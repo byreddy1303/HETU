@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v17-checked-practice",
-  "generatedAt": "2026-12-01T21:51:35.041Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v18-checked-practice",
+  "generatedAt": "2026-12-01T21:54:47.181Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -316,7 +316,7 @@
         {
           "slug": "io-interface",
           "label": "IO Interface",
-          "count": 15
+          "count": 14
         },
         {
           "slug": "interrupt",
@@ -341,7 +341,7 @@
         {
           "slug": "memory-chip-design",
           "label": "Memory Chip Design",
-          "count": 11
+          "count": 12
         }
       ]
     },
@@ -576,7 +576,7 @@
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 95
+          "count": 94
         },
         {
           "slug": "syntax-directed-translation",
@@ -596,7 +596,7 @@
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 5
+          "count": 6
         },
         {
           "slug": "code-optimization",
@@ -735,7 +735,7 @@
         {
           "slug": "data-link-layer",
           "label": "Data Link Layer",
-          "count": 66
+          "count": 67
         },
         {
           "slug": "network-layer-protocol",
@@ -745,7 +745,7 @@
         {
           "slug": "transport-layer-protocol",
           "label": "Transport Layer Protocol",
-          "count": 42
+          "count": 41
         },
         {
           "slug": "application-layer-protocols",
@@ -778,7 +778,7 @@
       "slug": "gate-cse",
       "label": "GATE CSE Core",
       "shortLabel": "GATE CSE",
-      "description": "CSE PYQs from 1990–2026. Older archives include partial coverage and written questions; 2019–2026 keys are reconciled with official PDFs.",
+      "description": "CSE PYQs from 1990–2026. Older archives include partial coverage and written questions; 2018–2026 keys are reconciled with official PDFs.",
       "difficultyFloor": "gate",
       "sourceClass": "official-exam",
       "source": "GATE CSE",
@@ -1094,7 +1094,7 @@
             {
               "slug": "io-interface",
               "label": "IO Interface",
-              "count": 14
+              "count": 13
             },
             {
               "slug": "interrupt",
@@ -1119,7 +1119,7 @@
             {
               "slug": "memory-chip-design",
               "label": "Memory Chip Design",
-              "count": 5
+              "count": 6
             }
           ]
         },
@@ -1354,7 +1354,7 @@
             {
               "slug": "parsing",
               "label": "Parsing",
-              "count": 88
+              "count": 87
             },
             {
               "slug": "syntax-directed-translation",
@@ -1374,7 +1374,7 @@
             {
               "slug": "compiler-phases",
               "label": "Compiler Phases and Symbol Tables",
-              "count": 5
+              "count": 6
             },
             {
               "slug": "code-optimization",
@@ -1513,7 +1513,7 @@
             {
               "slug": "data-link-layer",
               "label": "Data Link Layer",
-              "count": 46
+              "count": 47
             },
             {
               "slug": "network-layer-protocol",
@@ -1523,7 +1523,7 @@
             {
               "slug": "transport-layer-protocol",
               "label": "Transport Layer Protocol",
-              "count": 32
+              "count": 31
             },
             {
               "slug": "application-layer-protocols",
@@ -3684,9 +3684,9 @@
   "verifiedPdfMarkMetadata": {
     "policyVersion": "pdf-answer-key-marks-v1",
     "authoritativeSourceKind": "pdf_answer_key",
-    "questionCount": 780,
-    "oneMarkCount": 360,
-    "twoMarkCount": 420,
+    "questionCount": 845,
+    "oneMarkCount": 390,
+    "twoMarkCount": 455,
     "correctedQuestionIds": [
       "go:523026",
       "go:523027",

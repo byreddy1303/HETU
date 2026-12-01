@@ -133,9 +133,9 @@ describe('PYQ source mark tags', () => {
           (question.answerSource as { kind?: unknown } | null)?.kind === 'pdf_answer_key'
       );
 
-    expect(verified).toHaveLength(780);
-    expect(verified.filter((question) => question.marks === 1)).toHaveLength(360);
-    expect(verified.filter((question) => question.marks === 2)).toHaveLength(420);
+    expect(verified).toHaveLength(845);
+    expect(verified.filter((question) => question.marks === 1)).toHaveLength(390);
+    expect(verified.filter((question) => question.marks === 2)).toHaveLength(455);
     const rows2026 = verified.filter((question) => question.year === 2026);
     expect(rows2026).toHaveLength(130);
     expect(rows2026.filter((question) => question.marks === 1)).toHaveLength(60);
@@ -148,9 +148,9 @@ describe('PYQ source mark tags', () => {
       )
     ).toBe(true);
     expect(manifest.verifiedPdfMarkMetadata).toMatchObject({
-      questionCount: 780,
-      oneMarkCount: 360,
-      twoMarkCount: 420
+      questionCount: 845,
+      oneMarkCount: 390,
+      twoMarkCount: 455
     });
   });
 

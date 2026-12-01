@@ -143,7 +143,7 @@ const report = {
   papers,
   limits: [
     'Structure-complete checks counts, slots and marks, not every word, option or diagram against the original paper.',
-    'Only the 780 keys from the twelve 2019–2026 CS master papers were freshly reconciled with official key PDFs in this audit.',
+    'Only the 845 keys from the thirteen 2018–2026 CS master papers were freshly reconciled with official key PDFs in this audit.',
     'Older CSE and filtered supplemental collections must not be called complete official papers without original-paper reconciliation.',
     'Available objective keys and stored integrity labels do not certify independent answer correctness.',
     'Missing supplemental marks and quarantined conflicts are retained explicitly; no values were guessed.'

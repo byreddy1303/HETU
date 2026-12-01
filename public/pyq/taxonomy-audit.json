@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v17-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v18-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -9,12 +9,12 @@
     "audited-source-scope": 1255,
     "broad-topic-tag": 11,
     "content-rule": 92,
-    "manual-content-audit": 212,
-    "ordered-topic-tag": 2174,
+    "manual-content-audit": 215,
+    "ordered-topic-tag": 2172,
     "subject-rule": 267,
-    "topic-rule": 323
+    "topic-rule": 322
   },
-  "manualCorrectionCount": 212,
+  "manualCorrectionCount": 215,
   "manualCorrections": [
     {
       "id": "go:1003",
@@ -521,6 +521,15 @@
       "reason": "Counts the possible positive factors from prime-factor exponent choices."
     },
     {
+      "id": "go:204082",
+      "year": 2018,
+      "set": null,
+      "number": "8",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "compiler-phases",
+      "reason": "Distinguishes lexical, syntactic, type-checking and code-generation phases."
+    },
+    {
       "id": "go:204083",
       "year": 2018,
       "set": null,
@@ -528,6 +537,15 @@
       "subjectSlug": "coa",
       "topicSlug": "interrupt",
       "reason": "Orders processor actions taken while servicing an interrupt."
+    },
+    {
+      "id": "go:204097",
+      "year": 2018,
+      "set": null,
+      "number": "23",
+      "subjectSlug": "coa",
+      "topicSlug": "memory-chip-design",
+      "reason": "Calculates the time consumed by refresh operations in DRAM chips."
     },
     {
       "id": "go:204117",
@@ -546,6 +564,15 @@
       "subjectSlug": "operating-systems",
       "topicSlug": "disk-scheduling",
       "reason": "Services a disk request queue using SSTF."
+    },
+    {
+      "id": "go:204130",
+      "year": 2018,
+      "set": null,
+      "number": "55",
+      "subjectSlug": "computer-networks",
+      "topicSlug": "data-link-layer",
+      "reason": "Tests carrier sensing, propagation and collision avoidance on a shared link."
     },
     {
       "id": "go:2042",
@@ -2067,7 +2094,7 @@
         {
           "slug": "io-interface",
           "label": "IO Interface",
-          "count": 15
+          "count": 14
         },
         {
           "slug": "interrupt",
@@ -2092,7 +2119,7 @@
         {
           "slug": "memory-chip-design",
           "label": "Memory Chip Design",
-          "count": 11
+          "count": 12
         }
       ]
     },
@@ -2317,7 +2344,7 @@
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 95
+          "count": 94
         },
         {
           "slug": "syntax-directed-translation",
@@ -2337,7 +2364,7 @@
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 5
+          "count": 6
         },
         {
           "slug": "code-optimization",
@@ -2470,7 +2497,7 @@
         {
           "slug": "data-link-layer",
           "label": "Data Link Layer",
-          "count": 66
+          "count": 67
         },
         {
           "slug": "network-layer-protocol",
@@ -2480,7 +2507,7 @@
         {
           "slug": "transport-layer-protocol",
           "label": "Transport Layer Protocol",
-          "count": 42
+          "count": 41
         },
         {
           "slug": "application-layer-protocols",

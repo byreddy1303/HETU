@@ -4,7 +4,7 @@
 import { readFileSync } from 'node:fs';
 
 export const OFFICIAL_KEY_REVIEW = JSON.parse(
-  readFileSync(new URL('../references/pyq-official-keys/2019-2026.json', import.meta.url), 'utf8')
+  readFileSync(new URL('../references/pyq-official-keys/2018-2026.json', import.meta.url), 'utf8')
 );
 export const OFFICIAL_ANSWER_OVERRIDES = Object.fromEntries(
   OFFICIAL_KEY_REVIEW.papers.flatMap((paper) =>

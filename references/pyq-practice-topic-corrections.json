@@ -273,5 +273,20 @@
     "subjectSlug": "operating-systems",
     "topicSlug": "deadlock",
     "reason": "Checks whether processes can finish with their outstanding resource requests."
+  },
+  "go:204082": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Distinguishes lexical, syntactic, type-checking and code-generation phases."
+  },
+  "go:204097": {
+    "subjectSlug": "coa",
+    "topicSlug": "memory-chip-design",
+    "reason": "Calculates the time consumed by refresh operations in DRAM chips."
+  },
+  "go:204130": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "data-link-layer",
+    "reason": "Tests carrier sensing, propagation and collision avoidance on a shared link."
   }
 }

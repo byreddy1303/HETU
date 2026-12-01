@@ -3,6 +3,1761 @@
   "renderScale": 2.3,
   "records": [
     {
+      "id": "go:204062",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 1,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            43.0,
+            81.03996276855469,
+            557.4400024414062,
+            243.0399627685547
+          ],
+          "imagePartSize": [
+            1115,
+            320
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-01.webp",
+      "imageSha256": "8e13c118b97384d5250afd21d67335e8474bcc55c152506c5f1663c0ad62fe30",
+      "width": 1115,
+      "height": 320
+    },
+    {
+      "id": "go:204063",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 2,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            43.0,
+            240.0399627685547,
+            557.4400024414062,
+            360.6700134277344
+          ],
+          "imagePartSize": [
+            1114,
+            224
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-02.webp",
+      "imageSha256": "a72bf9d5f99796e5199c71d23becfd01f1d3f8f1c5312d44c4318047f883adcd",
+      "width": 1114,
+      "height": 224
+    },
+    {
+      "id": "go:204064",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 3,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            43.0,
+            357.6700134277344,
+            557.4400024414062,
+            460.77001953125
+          ],
+          "imagePartSize": [
+            1115,
+            184
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-03.webp",
+      "imageSha256": "077d07c5b8684d7cf0e90ada8753bf0dd404869872ccbe94300aca32e2741cd6",
+      "width": 1115,
+      "height": 184
+    },
+    {
+      "id": "go:204065",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 4,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            43.0,
+            457.77001953125,
+            557.4400024414062,
+            550.77001953125
+          ],
+          "imagePartSize": [
+            1116,
+            160
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-04.webp",
+      "imageSha256": "e4cd3817c2a23a0a1fc9ae632a23dd89753c8040b1b07f106245ee121a5b3ec0",
+      "width": 1116,
+      "height": 160
+    },
+    {
+      "id": "go:204066",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 5,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            43.0,
+            547.77001953125,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            894,
+            191
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-05.webp",
+      "imageSha256": "ebfb8c5b6578757aae686254e4c992ef9805f111b40ea7c4895dfe42a236fd6b",
+      "width": 894,
+      "height": 191
+    },
+    {
+      "id": "go:204067",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 6,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            43.0,
+            74.55998229980469,
+            557.4400024414062,
+            223.11997985839844
+          ],
+          "imagePartSize": [
+            1116,
+            287
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-06.webp",
+      "imageSha256": "fecfdc637be4576485d2def72791ccb9c77d4c8ec35908840f04596b2e9db385",
+      "width": 1116,
+      "height": 287
+    },
+    {
+      "id": "go:204068",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 7,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            43.0,
+            220.11997985839844,
+            557.4400024414062,
+            308.95001220703125
+          ],
+          "imagePartSize": [
+            1106,
+            187
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-07.webp",
+      "imageSha256": "3151fc21d9bc10d88fb408ad028ef65c4685e894764fb20374403830605585e4",
+      "width": 1106,
+      "height": 187
+    },
+    {
+      "id": "go:204069",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 8,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            43.0,
+            305.95001220703125,
+            557.4400024414062,
+            412.75
+          ],
+          "imagePartSize": [
+            1115,
+            191
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-08.webp",
+      "imageSha256": "9c0039c921506f7de570df3501ccb1cfeebce4df0c3701da36d51c4a9f220cbb",
+      "width": 1115,
+      "height": 191
+    },
+    {
+      "id": "go:204070",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 9,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            43.0,
+            409.75,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            817,
+            605
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-09.webp",
+      "imageSha256": "20ccdc4395cdd987ff9dafcaa3a9339cb15b34e539fce402e6089dcf3a9f3e97",
+      "width": 817,
+      "height": 605
+    },
+    {
+      "id": "go:204071",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 10,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            43.0,
+            60.73997497558594,
+            557.4400024414062,
+            198.95037841796875
+          ],
+          "imagePartSize": [
+            1114,
+            256
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-10.webp",
+      "imageSha256": "fba9b9bb13c7967907cb6a64eb280a061855ee1a29e2d6ce88c4e4dd565a76e7",
+      "width": 1114,
+      "height": 256
+    },
+    {
+      "id": "go:204075",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 11,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            43.0,
+            93.87998962402344,
+            557.4400024414062,
+            208.35997009277344
+          ],
+          "imagePartSize": [
+            1115,
+            206
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-11.webp",
+      "imageSha256": "755b6b151c8e89d75e8dd9ce4859e8e98f9cd89737033b17e9811103b97284c5",
+      "width": 1115,
+      "height": 206
+    },
+    {
+      "id": "go:204076",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 12,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            43.0,
+            205.35997009277344,
+            557.4400024414062,
+            475.5299987792969
+          ],
+          "imagePartSize": [
+            985,
+            568
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-12.webp",
+      "imageSha256": "25a977325fca71442d45ceb82ca658d16f3fe3e01c78787db9fab6a062f9ec8e",
+      "width": 985,
+      "height": 568
+    },
+    {
+      "id": "go:204077",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 13,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            43.0,
+            472.5299987792969,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            1115,
+            483
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-13.webp",
+      "imageSha256": "a7f5c6c17bf58c228e33e93e9badb5c58421d4a57b64779b90fa0a2268c8fe28",
+      "width": 1115,
+      "height": 483
+    },
+    {
+      "id": "go:204078",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 14,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            43.0,
+            84.99998474121094,
+            557.4400024414062,
+            241.27000427246094
+          ],
+          "imagePartSize": [
+            1053,
+            278
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-14.webp",
+      "imageSha256": "0d4e5e8c95b2e08395d6f6fbaad8c2c1a596957ffef412e2399ff39c7d191e6b",
+      "width": 1053,
+      "height": 278
+    },
+    {
+      "id": "go:204079",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 15,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            43.0,
+            238.27000427246094,
+            557.4400024414062,
+            398.010009765625
+          ],
+          "imagePartSize": [
+            1056,
+            320
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-15.webp",
+      "imageSha256": "bf545573cccbcab7708a9b68ada47c02a320ad1241c185ee97087d5f21587380",
+      "width": 1056,
+      "height": 320
+    },
+    {
+      "id": "go:204080",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 16,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            43.0,
+            395.010009765625,
+            557.4400024414062,
+            486.0899963378906
+          ],
+          "imagePartSize": [
+            1114,
+            160
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-16.webp",
+      "imageSha256": "d1ce9f116554a2155194b202dc52c4198943aa27f09fc7d2f252493d69d0592d",
+      "width": 1114,
+      "height": 160
+    },
+    {
+      "id": "go:204081",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 17,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            43.0,
+            483.0899963378906,
+            557.4400024414062,
+            608.1600341796875
+          ],
+          "imagePartSize": [
+            653,
+            224
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-17.webp",
+      "imageSha256": "69cc329cad2d57f470ed28158e44ad18437b55c4a5ea977033e79f26cb0f8126",
+      "width": 653,
+      "height": 224
+    },
+    {
+      "id": "go:204082",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 18,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            43.0,
+            605.1600341796875,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            971,
+            256
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-18.webp",
+      "imageSha256": "9425ff2ce9098fed87cf6bd82d8d6fbbebcf9c550d4f5f8d30bc31b07390fb81",
+      "width": 971,
+      "height": 256
+    },
+    {
+      "id": "go:204083",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 19,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            43.0,
+            72.87998962402344,
+            557.4400024414062,
+            259.8699951171875
+          ],
+          "imagePartSize": [
+            1115,
+            381
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-19.webp",
+      "imageSha256": "c95aad69c43757ff72b8ac526c7205bdf7a1df77f9febf69edd253565b16ed85",
+      "width": 1115,
+      "height": 381
+    },
+    {
+      "id": "go:204084",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 20,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            43.0,
+            256.8699951171875,
+            557.4400024414062,
+            460.8900146484375
+          ],
+          "imagePartSize": [
+            1115,
+            387
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-20.webp",
+      "imageSha256": "375131a23e6ba3cc2d6d03a239c085b73d9f7b1db8692d029a23956c6a032b12",
+      "width": 1115,
+      "height": 387
+    },
+    {
+      "id": "go:204085",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 21,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            43.0,
+            457.8900146484375,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            1116,
+            353
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-21.webp",
+      "imageSha256": "e608ab3244af4c16a5db2ca6aabefbb82fd1ce415d05558cfc4d8c79d30aa7a3",
+      "width": 1116,
+      "height": 353
+    },
+    {
+      "id": "go:204086",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 22,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            43.0,
+            47.05998229980469,
+            557.4400024414062,
+            413.8500061035156
+          ],
+          "imagePartSize": [
+            1105,
+            796
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-22.webp",
+      "imageSha256": "5b1ce71a038a6bb3f17c02e91da4694e8e54e8fd169def4eedfc8ce0825d1da1",
+      "width": 1105,
+      "height": 796
+    },
+    {
+      "id": "go:204087",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 23,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            43.0,
+            410.8500061035156,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            932,
+            414
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-23.webp",
+      "imageSha256": "b422e256b41b0b3bb407fcd5a91004d5dd69b07d11aa3c66a2acaf86ac35fea3",
+      "width": 932,
+      "height": 414
+    },
+    {
+      "id": "go:204088",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 24,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            43.0,
+            47.05998229980469,
+            557.4400024414062,
+            266.1099853515625
+          ],
+          "imagePartSize": [
+            1114,
+            452
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-24.webp",
+      "imageSha256": "e882952cefc63a34c3268f78cc6f421571743e932e1f1fbab92c7f709cafc9bc",
+      "width": 1114,
+      "height": 452
+    },
+    {
+      "id": "go:204089",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 25,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            43.0,
+            263.1099853515625,
+            557.4400024414062,
+            381.45001220703125
+          ],
+          "imagePartSize": [
+            1115,
+            176
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-25.webp",
+      "imageSha256": "d9650810b3da10e38753772c5fce81ee078dfb4f0d3f4e809161340796a7518c",
+      "width": 1115,
+      "height": 176
+    },
+    {
+      "id": "go:204090",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 26,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            43.0,
+            378.45001220703125,
+            557.4400024414062,
+            465.0899963378906
+          ],
+          "imagePartSize": [
+            843,
+            105
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-26.webp",
+      "imageSha256": "53d853a0c4c9a42f7a3ff5b991ad3d293d9efbf630d342cad55d5c958803b155",
+      "width": 843,
+      "height": 105
+    },
+    {
+      "id": "go:204091",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 27,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            43.0,
+            462.0899963378906,
+            557.4400024414062,
+            552.0
+          ],
+          "imagePartSize": [
+            1006,
+            141
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-27.webp",
+      "imageSha256": "3610a7f46473cc2eea3d4d2a47aa4074662294669939e6977f3d54dc034a0f4a",
+      "width": 1006,
+      "height": 141
+    },
+    {
+      "id": "go:204092",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 28,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            43.0,
+            549.0,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            776,
+            324
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-28.webp",
+      "imageSha256": "a4e3a6fc42d2fb7d9545c09e177b76bd50cc261b6c1ed9a23afa2e0cff0fc1c2",
+      "width": 776,
+      "height": 324
+    },
+    {
+      "id": "go:204093",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 29,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            43.0,
+            84.99998474121094,
+            557.4400024414062,
+            161.9199676513672
+          ],
+          "imagePartSize": [
+            1116,
+            78
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-29.webp",
+      "imageSha256": "47fe99833f6090d6178c9d3b6d85a65a8fd6468bb16041b04418c25f7619c860",
+      "width": 1116,
+      "height": 78
+    },
+    {
+      "id": "go:204094",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 30,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            43.0,
+            158.9199676513672,
+            557.4400024414062,
+            235.86997985839844
+          ],
+          "imagePartSize": [
+            1115,
+            112
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-30.webp",
+      "imageSha256": "036831687d117b6af8db37320d64ae1e9d3eeb33bcc77fde020a5e6e27cfd5ea",
+      "width": 1115,
+      "height": 112
+    },
+    {
+      "id": "go:204095",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 31,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            43.0,
+            232.86997985839844,
+            557.4400024414062,
+            581.8800048828125
+          ],
+          "imagePartSize": [
+            576,
+            738
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-31.webp",
+      "imageSha256": "dbc9083a0bad5aeb7a180b2d6fdbc96254fff608a748cff58f1c9d9826cd1f17",
+      "width": 576,
+      "height": 738
+    },
+    {
+      "id": "go:204096",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 32,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            43.0,
+            578.8800048828125,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            1116,
+            334
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-32.webp",
+      "imageSha256": "364c0a1ae3e2b60f4cbcaaae44c700b7183ea685ec1656e173a0451c86d15fa5",
+      "width": 1116,
+      "height": 334
+    },
+    {
+      "id": "go:204097",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 33,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            43.0,
+            72.40000915527344,
+            557.4400024414062,
+            203.9199676513672
+          ],
+          "imagePartSize": [
+            1115,
+            177
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-33.webp",
+      "imageSha256": "38c471dcf97087067aeafcd03c8b93cb8b3bb3a906b3baecb66974af24cb43f3",
+      "width": 1115,
+      "height": 177
+    },
+    {
+      "id": "go:204098",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 34,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            43.0,
+            200.9199676513672,
+            557.4400024414062,
+            292.27001953125
+          ],
+          "imagePartSize": [
+            1115,
+            114
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-34.webp",
+      "imageSha256": "13cbfe81b6addcf61b22e8deafca5df19f67bb20be581ae5d5156f2925f176e1",
+      "width": 1115,
+      "height": 114
+    },
+    {
+      "id": "go:204099",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 35,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            43.0,
+            289.27001953125,
+            557.4400024414062,
+            426.77801513671875
+          ],
+          "imagePartSize": [
+            1115,
+            117
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-35.webp",
+      "imageSha256": "dabfc09a4fa5a24996df8814c77961f032afe0706e878a95dc43210b77ad9129",
+      "width": 1115,
+      "height": 117
+    },
+    {
+      "id": "go:204100",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 36,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            43.0,
+            461.9700012207031,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            1016,
+            406
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-36.webp",
+      "imageSha256": "48e570c13de3fa5d3569d22c7e0f1fe71361ef67b049e74b9f47fd3c4dbca3d3",
+      "width": 1016,
+      "height": 406
+    },
+    {
+      "id": "go:204101",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 37,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            43.0,
+            74.67997741699219,
+            557.4400024414062,
+            264.30999755859375
+          ],
+          "imagePartSize": [
+            1060,
+            351
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-37.webp",
+      "imageSha256": "5a43f459bd250401c44212bc2b03cca63274534f6babc8801756498e1640a36a",
+      "width": 1060,
+      "height": 351
+    },
+    {
+      "id": "go:204102",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 38,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            43.0,
+            261.30999755859375,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            1116,
+            482
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-38.webp",
+      "imageSha256": "dfbf3e74aade4187134d99b1374c7314395dc41a5ed922d4245415cd20cd94c0",
+      "width": 1116,
+      "height": 482
+    },
+    {
+      "id": "go:204103",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 39,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            43.0,
+            74.67997741699219,
+            557.4400024414062,
+            481.0500183105469
+          ],
+          "imagePartSize": [
+            990,
+            881
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-39.webp",
+      "imageSha256": "1250e004c0286090491da10b49202423f3d5cc5a8fa5695b09adfdbda3a611e3",
+      "width": 990,
+      "height": 881
+    },
+    {
+      "id": "go:204104",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 40,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            43.0,
+            478.0500183105469,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            1116,
+            379
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-40.webp",
+      "imageSha256": "35dd9f4cbb699131734bf452036dc431fc6246866b19e564af74ee1819732739",
+      "width": 1116,
+      "height": 379
+    },
+    {
+      "id": "go:204105",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 41,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            43.0,
+            74.67997741699219,
+            557.4400024414062,
+            310.3900146484375
+          ],
+          "imagePartSize": [
+            1117,
+            484
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-41.webp",
+      "imageSha256": "99e4b9711507cca5b8d058d213c8798890140d57bc83e884c37a88f7b62a2821",
+      "width": 1117,
+      "height": 484
+    },
+    {
+      "id": "go:204106",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 42,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            43.0,
+            307.3900146484375,
+            557.4400024414062,
+            531.2100219726562
+          ],
+          "imagePartSize": [
+            1070,
+            456
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-42.webp",
+      "imageSha256": "245273136e426a20a8ef7c04eec20582ff1d8abbe8d5639e475867c2be2eaf8b",
+      "width": 1070,
+      "height": 456
+    },
+    {
+      "id": "go:204107",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 43,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            43.0,
+            528.2100219726562,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            1116,
+            524
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-43.webp",
+      "imageSha256": "8736e4f3050f8a16171afdcd2b17885611fff238eab9253a13d0096c616ee130",
+      "width": 1116,
+      "height": 524
+    },
+    {
+      "id": "go:204108",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 44,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 14,
+          "box": [
+            43.0,
+            88.47996520996094,
+            557.4400024414062,
+            242.7100067138672
+          ],
+          "imagePartSize": [
+            1115,
+            268
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-44.webp",
+      "imageSha256": "ca567904ccde1b41300d917b0d14f82ea8308e7f053b597eef198f6e5ad01736",
+      "width": 1115,
+      "height": 268
+    },
+    {
+      "id": "go:204109",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 45,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 14,
+          "box": [
+            43.0,
+            239.7100067138672,
+            557.4400024414062,
+            457.77001953125
+          ],
+          "imagePartSize": [
+            966,
+            412
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-45.webp",
+      "imageSha256": "26072fcfe7728e9307ce6689309678bd8e45b294fe3cf6d4364978fec94e49f7",
+      "width": 966,
+      "height": 412
+    },
+    {
+      "id": "go:204110",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 46,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 14,
+          "box": [
+            43.0,
+            454.77001953125,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            1080,
+            454
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-46.webp",
+      "imageSha256": "fde555e6e5ee0b394a9b82c4164adaae056fc3b87030fd6ad2d07903674d887e",
+      "width": 1080,
+      "height": 454
+    },
+    {
+      "id": "go:204111",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 47,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            43.0,
+            88.47996520996094,
+            557.4400024414062,
+            348.5500183105469
+          ],
+          "imagePartSize": [
+            1116,
+            503
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-47.webp",
+      "imageSha256": "cddc4263bca7edfbba2d54362724a0673c98c4c0a9efba8abf2327d0e14fde6d",
+      "width": 1116,
+      "height": 503
+    },
+    {
+      "id": "go:204112",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 48,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            43.0,
+            345.5500183105469,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            1103,
+            597
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-48.webp",
+      "imageSha256": "84c703ec7f44e99720c2e8d1203a7fe36f081821f9c86685d7eed304a7a4ca2b",
+      "width": 1103,
+      "height": 597
+    },
+    {
+      "id": "go:204113",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 49,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            43.0,
+            88.47996520996094,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            1115,
+            890
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-49.webp",
+      "imageSha256": "9b645444a31791313d8f77860f36f24155423f89847f605130eea0e01ba9c600",
+      "width": 1115,
+      "height": 890
+    },
+    {
+      "id": "go:204114",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 50,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 17,
+          "box": [
+            43.0,
+            88.47996520996094,
+            557.4400024414062,
+            492.33001708984375
+          ],
+          "imagePartSize": [
+            1115,
+            862
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-50.webp",
+      "imageSha256": "219707a94c887b54ff418510c6579b261958f1f825028db71c1ff4e8bab4c81d",
+      "width": 1115,
+      "height": 862
+    },
+    {
+      "id": "go:204115",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 51,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 17,
+          "box": [
+            43.0,
+            489.33001708984375,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            1116,
+            438
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-51.webp",
+      "imageSha256": "064b67909aa5acec3c3428e2d5f7b6edc60fd44e0e66c8176471268fd1f817df",
+      "width": 1116,
+      "height": 438
+    },
+    {
+      "id": "go:204116",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 52,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 18,
+          "box": [
+            43.0,
+            88.47996520996094,
+            557.4400024414062,
+            528.9299926757812
+          ],
+          "imagePartSize": [
+            1115,
+            938
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-52.webp",
+      "imageSha256": "095c9e1b5872bbc4195bc97ac9c056b1c7750742669568615d04062936bcd73b",
+      "width": 1115,
+      "height": 938
+    },
+    {
+      "id": "go:204117",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 53,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 18,
+          "box": [
+            43.0,
+            525.9299926757812,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            1117,
+            184
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-53.webp",
+      "imageSha256": "f69f5757433ccc47239e7f001313af141273bdf75a9e4e61b686d13f45f6e34d",
+      "width": 1117,
+      "height": 184
+    },
+    {
+      "id": "go:204119",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 54,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 19,
+          "box": [
+            43.0,
+            88.47996520996094,
+            557.4400024414062,
+            442.0500183105469
+          ],
+          "imagePartSize": [
+            1116,
+            743
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-54.webp",
+      "imageSha256": "16131cbb429c559daa85f3502d96fe31a42b0f488e822896a890757c578713f7",
+      "width": 1116,
+      "height": 743
+    },
+    {
+      "id": "go:204120",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 55,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 19,
+          "box": [
+            43.0,
+            439.0500183105469,
+            557.4400024414062,
+            712.0999755859375
+          ],
+          "imagePartSize": [
+            1115,
+            555
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-55.webp",
+      "imageSha256": "7e35a14ef539f942e5d07c4ff946862be0b6d6bf1de58e9fc53c7ccf9e0cbce6",
+      "width": 1115,
+      "height": 555
+    },
+    {
+      "id": "go:204121",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 56,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 19,
+          "box": [
+            43.0,
+            709.0999755859375,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            1115,
+            84
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-56.webp",
+      "imageSha256": "555a0e9e0730a4a8ff514f03b76d1e32eef814b3dc11f89dd8d2e9bc2efb8470",
+      "width": 1115,
+      "height": 84
+    },
+    {
+      "id": "go:204122",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 57,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 20,
+          "box": [
+            43.0,
+            88.47996520996094,
+            557.4400024414062,
+            347.1100158691406
+          ],
+          "imagePartSize": [
+            1114,
+            492
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-57.webp",
+      "imageSha256": "65884ffd7e9dacae41558525274bd3608499f046b1c136fa9ae9cd236d8d3247",
+      "width": 1114,
+      "height": 492
+    },
+    {
+      "id": "go:204123",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 58,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 20,
+          "box": [
+            43.0,
+            344.1100158691406,
+            557.4400024414062,
+            673.0800170898438
+          ],
+          "imagePartSize": [
+            1115,
+            655
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-58.webp",
+      "imageSha256": "d39bbcdda1f5bc8c1847e01735cb7c596c7617e3aa20f1e1ecca2e1a096de58e",
+      "width": 1115,
+      "height": 655
+    },
+    {
+      "id": "go:204124",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 59,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 20,
+          "box": [
+            43.0,
+            670.0800170898438,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            1115,
+            235
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-59.webp",
+      "imageSha256": "37b456fda9d0e4f56d0d41275f593fe263ebef743378711dc7425ac350a5f402",
+      "width": 1115,
+      "height": 235
+    },
+    {
+      "id": "go:204125",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 60,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 21,
+          "box": [
+            43.0,
+            88.47996520996094,
+            557.4400024414062,
+            278.1099853515625
+          ],
+          "imagePartSize": [
+            1116,
+            301
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-60.webp",
+      "imageSha256": "a4ee9d3d05a33989727b6e380fc6fb3fe147df979db223f3d6ba2363bf622122",
+      "width": 1116,
+      "height": 301
+    },
+    {
+      "id": "go:204126",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 61,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 21,
+          "box": [
+            43.0,
+            275.1099853515625,
+            557.4400024414062,
+            450.92999267578125
+          ],
+          "imagePartSize": [
+            1115,
+            333
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-61.webp",
+      "imageSha256": "5e613b99d6c5de84f9314ca8f235a6207a402a22607384e3345532c2718ab386",
+      "width": 1115,
+      "height": 333
+    },
+    {
+      "id": "go:204127",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 62,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 21,
+          "box": [
+            43.0,
+            447.92999267578125,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            1001,
+            468
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-62.webp",
+      "imageSha256": "0015d89940d9624608d688acade93eabed0ccc721604643d6acd3dbd1a24b230",
+      "width": 1001,
+      "height": 468
+    },
+    {
+      "id": "go:204128",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 63,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 22,
+          "box": [
+            43.0,
+            88.47996520996094,
+            557.4400024414062,
+            347.1100158691406
+          ],
+          "imagePartSize": [
+            1115,
+            493
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-63.webp",
+      "imageSha256": "03d10aae64b4adadd79049ebe31a884cdd0d616f4e3024b56bfc6b793e9ccb99",
+      "width": 1115,
+      "height": 493
+    },
+    {
+      "id": "go:204129",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 64,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 22,
+          "box": [
+            43.0,
+            344.1100158691406,
+            557.4400024414062,
+            791.0
+          ],
+          "imagePartSize": [
+            1116,
+            239
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-64.webp",
+      "imageSha256": "d2f00f4da948806dabe3dfd6b7d4e7ae72071143558bed874c817c4e388c4ad8",
+      "width": 1116,
+      "height": 239
+    },
+    {
+      "id": "go:204130",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 65,
+      "paperUrl": "https://web.archive.org/web/20190915101259id_/http://gate.iitk.ac.in/OldQP/2018QP_CS.pdf",
+      "paperSha256": "8e763db87f05123a0958579976fb37e7f9441b796358595ca96431ba83469a7d",
+      "parts": [
+        {
+          "page": 23,
+          "box": [
+            43.0,
+            88.47996520996094,
+            557.4400024414062,
+            401.4580078125
+          ],
+          "imagePartSize": [
+            1115,
+            586
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-cs0-65.webp",
+      "imageSha256": "b5a5f3feaed8eaff6b06a869861d7432e8fe7fb4ca864b4ae9265035cbb0d7e9",
+      "width": 1115,
+      "height": 586
+    },
+    {
       "id": "go:302872",
       "year": 2019,
       "set": null,

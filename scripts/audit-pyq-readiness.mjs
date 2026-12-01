@@ -122,7 +122,7 @@ const expectedCseLabels = Array.from({ length: 37 }, (_, i) => 1990 + i).flatMap
     : [`GATE CSE ${year}`];
 });
 const report = {
-  auditedOn: '2026-11-29',
+  auditedOn: '2026-12-02',
   bankVersion: manifest.bankVersion,
   counts: {
     questions: questions.length,
@@ -143,7 +143,7 @@ const report = {
   papers,
   limits: [
     'Structure-complete checks counts, slots and marks, not every word, option or diagram against the original paper.',
-    'Only the 715 keys from the eleven 2020–2026 CS master papers were freshly reconciled with official key PDFs in this audit.',
+    'Only the 780 keys from the twelve 2019–2026 CS master papers were freshly reconciled with official key PDFs in this audit.',
     'Older CSE and filtered supplemental collections must not be called complete official papers without original-paper reconciliation.',
     'Available objective keys and stored integrity labels do not certify independent answer correctness.',
     'Missing supplemental marks and quarantined conflicts are retained explicitly; no values were guessed.'

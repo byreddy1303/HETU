@@ -2,6 +2,8 @@ import { expect, test } from '@playwright/test';
 
 // This config starts a disposable SQLite backend on 18766, never the learner's 8765 workspace.
 for (const example of [
+  { id: 'go:302836', selected: ['D'], key: 'C or D', thirds: 3 },
+  { id: 'go:302806', selected: '4.1', key: '3.7–3.8 or 4–4.1', thirds: 6 },
   { id: 'go:399294', selected: ['C', 'D'], key: 'A, C, D or C, D', thirds: 3 },
   { id: 'go:357468', selected: ['D'], key: 'C or D', thirds: 6 },
   { id: 'go:357428', selected: '819', key: '819–820 or 205', thirds: 3 },
@@ -53,7 +55,7 @@ for (const example of [
 
 test('all checked full papers remain available, including the 2020 bonus question', async ({ page, request }) => {
   await page.goto('/pyq?mode=exam&examKind=full-paper');
-  await expect(page.getByRole('heading', { name: '11 complete GATE CSE papers' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: '12 complete GATE CSE papers' })).toBeVisible();
   await page.getByRole('button', { name: /^2020\b/ }).click();
   await page.getByRole('button', { name: 'Start 3-hour full paper', exact: true }).click();
   await expect(page.locator('.pyq-official-question img')).toBeVisible();

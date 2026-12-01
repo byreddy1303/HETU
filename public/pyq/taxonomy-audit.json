@@ -1,20 +1,20 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v16-checked-practice-topics",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v17-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
   "subjectCount": 14,
-  "topicCount": 98,
+  "topicCount": 99,
   "classificationBasis": {
     "audited-source-scope": 1255,
     "broad-topic-tag": 11,
     "content-rule": 92,
-    "manual-content-audit": 204,
-    "ordered-topic-tag": 2180,
+    "manual-content-audit": 212,
+    "ordered-topic-tag": 2174,
     "subject-rule": 267,
-    "topic-rule": 325
+    "topic-rule": 323
   },
-  "manualCorrectionCount": 204,
+  "manualCorrectionCount": 212,
   "manualCorrections": [
     {
       "id": "go:1003",
@@ -710,6 +710,24 @@
       "reason": "The output depends on array-pointer arithmetic inside the loop."
     },
     {
+      "id": "go:302809",
+      "year": 2019,
+      "set": null,
+      "number": "39",
+      "subjectSlug": "operating-systems",
+      "topicSlug": "deadlock",
+      "reason": "Checks whether processes can finish with their outstanding resource requests."
+    },
+    {
+      "id": "go:302810",
+      "year": 2019,
+      "set": null,
+      "number": "38",
+      "subjectSlug": "algorithms",
+      "topicSlug": "minimum-spanning-tree",
+      "reason": "Tests conditions for a unique minimum spanning tree."
+    },
+    {
       "id": "go:302819",
       "year": 2019,
       "set": null,
@@ -719,6 +737,24 @@
       "reason": "Uses ARP to resolve an IP address to a MAC address."
     },
     {
+      "id": "go:302821",
+      "year": 2019,
+      "set": null,
+      "number": "27",
+      "subjectSlug": "c-programming",
+      "topicSlug": "function",
+      "reason": "Traces a static local variable across repeated calls."
+    },
+    {
+      "id": "go:302822",
+      "year": 2019,
+      "set": null,
+      "number": "26",
+      "subjectSlug": "c-programming",
+      "topicSlug": "function",
+      "reason": "Checks the stopping condition in a recursive C function."
+    },
+    {
       "id": "go:302823",
       "year": 2019,
       "set": null,
@@ -726,6 +762,42 @@
       "subjectSlug": "algorithms",
       "topicSlug": "divide-and-conquer",
       "reason": "Asks for maximum subarray sum using divide and conquer."
+    },
+    {
+      "id": "go:302826",
+      "year": 2019,
+      "set": null,
+      "number": "22",
+      "subjectSlug": "engineering-mathematics",
+      "topicSlug": "probability-statistics",
+      "reason": "Calculates the chance that independently sampled values share a bit."
+    },
+    {
+      "id": "go:302827",
+      "year": 2019,
+      "set": null,
+      "number": "21",
+      "subjectSlug": "discrete-mathematics",
+      "topicSlug": "modular-arithmetic",
+      "reason": "Computes a power modulo five."
+    },
+    {
+      "id": "go:302830",
+      "year": 2019,
+      "set": null,
+      "number": "18",
+      "subjectSlug": "c-programming",
+      "topicSlug": "function",
+      "reason": "Traces the values returned by successive C function calls."
+    },
+    {
+      "id": "go:302834",
+      "year": 2019,
+      "set": null,
+      "number": "14",
+      "subjectSlug": "databases",
+      "topicSlug": "file-system",
+      "reason": "Tests B+ trees specifically as database indexes."
     },
     {
       "id": "go:318",
@@ -1867,7 +1939,7 @@
     },
     {
       "slug": "discrete-mathematics",
-      "count": 409,
+      "count": 408,
       "topics": [
         {
           "slug": "propositional-logic",
@@ -1900,9 +1972,14 @@
           "count": 34
         },
         {
+          "slug": "modular-arithmetic",
+          "label": "Modular Arithmetic",
+          "count": 1
+        },
+        {
           "slug": "graph-theory",
           "label": "Graph Theory",
-          "count": 91
+          "count": 90
         },
         {
           "slug": "planar-graph",
@@ -1912,7 +1989,7 @@
         {
           "slug": "combination",
           "label": "Combination",
-          "count": 60
+          "count": 59
         },
         {
           "slug": "recurrence",
@@ -1923,7 +2000,7 @@
     },
     {
       "slug": "engineering-mathematics",
-      "count": 751,
+      "count": 752,
       "topics": [
         {
           "slug": "linear-algebra",
@@ -1938,18 +2015,18 @@
         {
           "slug": "probability-statistics",
           "label": "Probability & Statistics",
-          "count": 300
+          "count": 301
         }
       ]
     },
     {
       "slug": "digital-logic",
-      "count": 516,
+      "count": 515,
       "topics": [
         {
           "slug": "number-system",
           "label": "Number System",
-          "count": 90
+          "count": 89
         },
         {
           "slug": "boolean-algebra",
@@ -2021,7 +2098,7 @@
     },
     {
       "slug": "c-programming",
-      "count": 155,
+      "count": 157,
       "topics": [
         {
           "slug": "arithmetic-operation",
@@ -2036,7 +2113,7 @@
         {
           "slug": "loops",
           "label": "Loops",
-          "count": 25
+          "count": 24
         },
         {
           "slug": "array-and-pointer",
@@ -2046,13 +2123,13 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 63
+          "count": 66
         }
       ]
     },
     {
       "slug": "data-structure",
-      "count": 240,
+      "count": 239,
       "topics": [
         {
           "slug": "array",
@@ -2097,7 +2174,7 @@
         {
           "slug": "b-plus-tree",
           "label": "B+ Tree",
-          "count": 5
+          "count": 4
         },
         {
           "slug": "heap-tree",
@@ -2118,12 +2195,12 @@
     },
     {
       "slug": "algorithms",
-      "count": 368,
+      "count": 367,
       "topics": [
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 107
+          "count": 105
         },
         {
           "slug": "recurrence-relation",
@@ -2153,7 +2230,7 @@
         {
           "slug": "minimum-spanning-tree",
           "label": "Minimum Spanning Tree",
-          "count": 43
+          "count": 44
         },
         {
           "slug": "shortest-path",
@@ -2291,12 +2368,12 @@
         {
           "slug": "process-synchronization",
           "label": "Process Synchronization",
-          "count": 53
+          "count": 52
         },
         {
           "slug": "deadlock",
           "label": "Deadlock",
-          "count": 27
+          "count": 28
         },
         {
           "slug": "memory-management",
@@ -2327,7 +2404,7 @@
     },
     {
       "slug": "databases",
-      "count": 241,
+      "count": 242,
       "topics": [
         {
           "slug": "er-model",
@@ -2372,7 +2449,7 @@
         {
           "slug": "file-system",
           "label": "File Organization and Indexing",
-          "count": 19
+          "count": 20
         }
       ]
     },

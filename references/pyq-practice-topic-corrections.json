@@ -233,5 +233,45 @@
     "subjectSlug": "theory-of-computation",
     "topicSlug": "undecidability",
     "reason": "Distinguishes decidable and undecidable Turing machine properties."
+  },
+  "go:302834": {
+    "subjectSlug": "databases",
+    "topicSlug": "file-system",
+    "reason": "Tests B+ trees specifically as database indexes."
+  },
+  "go:302830": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "function",
+    "reason": "Traces the values returned by successive C function calls."
+  },
+  "go:302827": {
+    "subjectSlug": "discrete-mathematics",
+    "topicSlug": "modular-arithmetic",
+    "reason": "Computes a power modulo five."
+  },
+  "go:302826": {
+    "subjectSlug": "engineering-mathematics",
+    "topicSlug": "probability-statistics",
+    "reason": "Calculates the chance that independently sampled values share a bit."
+  },
+  "go:302822": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "function",
+    "reason": "Checks the stopping condition in a recursive C function."
+  },
+  "go:302821": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "function",
+    "reason": "Traces a static local variable across repeated calls."
+  },
+  "go:302810": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "minimum-spanning-tree",
+    "reason": "Tests conditions for a unique minimum spanning tree."
+  },
+  "go:302809": {
+    "subjectSlug": "operating-systems",
+    "topicSlug": "deadlock",
+    "reason": "Checks whether processes can finish with their outstanding resource requests."
   }
 }

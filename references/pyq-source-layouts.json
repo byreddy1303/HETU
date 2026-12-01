@@ -1,7 +1,1762 @@
 {
-  "reviewedOn": "2026-11-30",
+  "reviewedOn": "2026-12-02",
   "renderScale": 2.3,
   "records": [
+    {
+      "id": "go:302872",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 1,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            77.724,
+            118.41781403263079,
+            540.396,
+            200.07669751613375
+          ],
+          "imagePartSize": [
+            1052,
+            155
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-01.webp",
+      "imageSha256": "de83023707f68cab0773418f1b9ad2d03b9fe535f7f1e1b4277b822319e2b830",
+      "width": 1052,
+      "height": 155
+    },
+    {
+      "id": "go:302871",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 2,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            77.724,
+            202.45269751613375,
+            540.396,
+            272.448
+          ],
+          "imagePartSize": [
+            913,
+            126
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-02.webp",
+      "imageSha256": "8b4a46c3d29ea54f94a955b7f078c03ad2b9bf80bf01d8eaeca165ba164c3ab4",
+      "width": 913,
+      "height": 126
+    },
+    {
+      "id": "go:302870",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 3,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            77.724,
+            274.82399999999996,
+            540.396,
+            370.44879085595926
+          ],
+          "imagePartSize": [
+            1056,
+            185
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-03.webp",
+      "imageSha256": "2110994006612621d4073b150a32e3c394dd01ae5c68f65f2aff4bd158e07b0c",
+      "width": 1056,
+      "height": 185
+    },
+    {
+      "id": "go:302869",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 4,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            77.724,
+            372.82479085595924,
+            540.396,
+            467.7220465806977
+          ],
+          "imagePartSize": [
+            1056,
+            184
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-04.webp",
+      "imageSha256": "7a464540a0a4862b1b76f797ecd52f0b508c37bc79812b9c8c3ae6052cb8dd14",
+      "width": 1056,
+      "height": 184
+    },
+    {
+      "id": "go:302868",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 5,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            77.724,
+            470.09804658069766,
+            540.396,
+            555.984
+          ],
+          "imagePartSize": [
+            923,
+            125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-05.webp",
+      "imageSha256": "fb45d9fae1d40c709bf0c4de72e1fff92eaa38f52ede91038e224a84847ebf94",
+      "width": 923,
+      "height": 125
+    },
+    {
+      "id": "go:302867",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 6,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            77.724,
+            580.7073490942679,
+            540.396,
+            736.5600000000001
+          ],
+          "imagePartSize": [
+            1053,
+            334
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-06.webp",
+      "imageSha256": "a18c88f011e12d153d2fbd176d8c8b7a1f182dc6537fca9a7afecabd3d72f9bf",
+      "width": 1053,
+      "height": 334
+    },
+    {
+      "id": "go:302866",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 7,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            77.724,
+            72.94688379767443,
+            540.396,
+            389.664
+          ],
+          "imagePartSize": [
+            1056,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-07.webp",
+      "imageSha256": "045a715b4cf713aa02af6b9f348feb148d9db4ca61b4fa276f0fb74d3b6e10e5",
+      "width": 1056,
+      "height": 697
+    },
+    {
+      "id": "go:302865",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 8,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            77.724,
+            392.04,
+            540.396,
+            566.1464649579941
+          ],
+          "imagePartSize": [
+            1053,
+            365
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-08.webp",
+      "imageSha256": "b88b8b7ac7d4bd4ccaa869204c1a602e2020737b22bb76d9afcde4d791b80bd8",
+      "width": 1053,
+      "height": 365
+    },
+    {
+      "id": "go:302864",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 9,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            77.724,
+            568.5224649579942,
+            540.396,
+            736.5600000000001
+          ],
+          "imagePartSize": [
+            1055,
+            274
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-09.webp",
+      "imageSha256": "0b1cb4ce0c27deec34ffd519b98990ceaf1354c926add0eb60b718ba3f8287d4",
+      "width": 1055,
+      "height": 274
+    },
+    {
+      "id": "go:302863",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 10,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            77.724,
+            48.19688382645345,
+            540.396,
+            578.8879997593101
+          ],
+          "imagePartSize": [
+            1082,
+            1182
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-10.webp",
+      "imageSha256": "a5f439d1a13246db4254e0b904f3e57ff70cf6ad5fc1ba69ac5a91309bbb4638",
+      "width": 1082,
+      "height": 1182
+    },
+    {
+      "id": "go:302847",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 11,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            77.724,
+            72.7792439834301,
+            540.396,
+            194.8964652889535
+          ],
+          "imagePartSize": [
+            1053,
+            231
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-11.webp",
+      "imageSha256": "df0e205a8fb09a4c61b529ad34caada601d7e38bca0927a0a4a4bc82f13d8806",
+      "width": 1053,
+      "height": 231
+    },
+    {
+      "id": "go:302846",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 12,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            77.724,
+            197.2724652889535,
+            540.396,
+            395.1987905595349
+          ],
+          "imagePartSize": [
+            1052,
+            406
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-12.webp",
+      "imageSha256": "4d293f662e346cdea50392c5cb1cd0d55aba22c3c5a25d2ebad5a213e0dd8a1f",
+      "width": 1052,
+      "height": 406
+    },
+    {
+      "id": "go:302845",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 13,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            77.724,
+            397.5747905595349,
+            540.396,
+            468.29762780625
+          ],
+          "imagePartSize": [
+            829,
+            125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-13.webp",
+      "imageSha256": "6eafd6b7bbf3c5fb75b77a7a188f855fef524bc65394aad220725f558de683fe",
+      "width": 829,
+      "height": 125
+    },
+    {
+      "id": "go:302844",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 14,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            77.724,
+            470.67362780625,
+            540.396,
+            540.9127441681978
+          ],
+          "imagePartSize": [
+            847,
+            125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-14.webp",
+      "imageSha256": "4a1f9df83256462e670022fb51afb882591cb8902a2e9f2082433c7c5851910f",
+      "width": 847,
+      "height": 125
+    },
+    {
+      "id": "go:302843",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 15,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            77.724,
+            543.2887441681979,
+            540.396,
+            736.5600000000001
+          ],
+          "imagePartSize": [
+            1052,
+            255
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-15.webp",
+      "imageSha256": "20ed8930d027a7b7b972eaefa3084b3c545e01991fa4693be587d49f399726f6",
+      "width": 1052,
+      "height": 255
+    },
+    {
+      "id": "go:302842",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 16,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            77.724,
+            48.120139364268354,
+            540.396,
+            118.91972098779075
+          ],
+          "imagePartSize": [
+            929,
+            150
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-16.webp",
+      "imageSha256": "dc5af5de504466e7296568b21bea0d49f474b80b46a79b73b57c46f1087c440b",
+      "width": 929,
+      "height": 150
+    },
+    {
+      "id": "go:302841",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 17,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            77.724,
+            121.29572098779074,
+            540.396,
+            243.7441393858526
+          ],
+          "imagePartSize": [
+            1052,
+            236
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-17.webp",
+      "imageSha256": "ef73707fc04cd040d4476d656c872d37003f2111e822256c47a87e3398f41228",
+      "width": 1052,
+      "height": 236
+    },
+    {
+      "id": "go:302840",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 18,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            77.724,
+            246.1201393858526,
+            540.396,
+            353.75693027093024
+          ],
+          "imagePartSize": [
+            1053,
+            201
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-18.webp",
+      "imageSha256": "dcde6c8413a72289f6b3a6d529e53316895b0c95dea1f49864cbc955cf397c77",
+      "width": 1053,
+      "height": 201
+    },
+    {
+      "id": "go:302839",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 19,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            77.724,
+            356.1329302709302,
+            540.396,
+            503.9836744761629
+          ],
+          "imagePartSize": [
+            829,
+            304
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-19.webp",
+      "imageSha256": "88b258dcb2d8cc5c991be62752e6beb344c0b29c92c76ceb6074c8220cead63a",
+      "width": 829,
+      "height": 304
+    },
+    {
+      "id": "go:302838",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 20,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            77.724,
+            506.35967447616287,
+            540.396,
+            736.5600000000001
+          ],
+          "imagePartSize": [
+            1022,
+            277
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-20.webp",
+      "imageSha256": "ae6a9b15a96e353f69362e6b63003e9ead8063dc023d286f3df336103c29d44e",
+      "width": 1022,
+      "height": 277
+    },
+    {
+      "id": "go:302837",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 21,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            77.724,
+            47.54455817692184,
+            540.396,
+            216.7359999877494
+          ],
+          "imagePartSize": [
+            1053,
+            322
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-21.webp",
+      "imageSha256": "c65ec05e1d6fbe9cac62909806129d103b22f3f779250e2c8002b352930692b3",
+      "width": 1053,
+      "height": 322
+    },
+    {
+      "id": "go:302836",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 22,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            77.724,
+            219.1119999877494,
+            540.396,
+            314.04181379520344
+          ],
+          "imagePartSize": [
+            1056,
+            158
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-22.webp",
+      "imageSha256": "ef37b8a9eb70a3565f68cef07e4c6d9afc125411af5fd50fd9770b1722c400ee",
+      "width": 1056,
+      "height": 158
+    },
+    {
+      "id": "go:302835",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 23,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            77.724,
+            316.4178137952035,
+            540.396,
+            421.34399999999994
+          ],
+          "imagePartSize": [
+            867,
+            194
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-23.webp",
+      "imageSha256": "517f231af08206213520fa740d544bfd32447203166b3ae8e47f09506b6d7a63",
+      "width": 867,
+      "height": 194
+    },
+    {
+      "id": "go:302834",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 24,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            77.724,
+            423.7199999999999,
+            540.396,
+            543.1232091152617
+          ],
+          "imagePartSize": [
+            1052,
+            218
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-24.webp",
+      "imageSha256": "d776dfc99c21c04fa6f6a1151a9a4f0d1a8d79cdfcac9b21cb9e463353accdd5",
+      "width": 1052,
+      "height": 218
+    },
+    {
+      "id": "go:302833",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 25,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            77.724,
+            545.4992091152617,
+            540.396,
+            653.7197208344297
+          ],
+          "imagePartSize": [
+            1053,
+            172
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-25.webp",
+      "imageSha256": "9c70ce305b1369e3720471bdbdff7b355c5915dfb0df28f3179acb1b9e43d51e",
+      "width": 1053,
+      "height": 172
+    },
+    {
+      "id": "go:302832",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 26,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            77.724,
+            656.0957208344298,
+            540.396,
+            736.5600000000001
+          ],
+          "imagePartSize": [
+            1052,
+            123
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-26.webp",
+      "imageSha256": "967402830268e38f543e59e35f2d4197966d0359892aa4b0b969d2c07bf1ccc7",
+      "width": 1052,
+      "height": 123
+    },
+    {
+      "id": "go:302831",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 27,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            77.724,
+            59.11200034186613,
+            540.396,
+            257.1359998474968
+          ],
+          "imagePartSize": [
+            750,
+            378
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-27.webp",
+      "imageSha256": "b82f78cd44f75e8e948dd765209ddfa67752e30f5934f99cb6b0c7c4a7f58405",
+      "width": 750,
+      "height": 378
+    },
+    {
+      "id": "go:302830",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 28,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            77.724,
+            259.5119998474968,
+            540.396,
+            476.93134864534886
+          ],
+          "imagePartSize": [
+            586,
+            451
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-28.webp",
+      "imageSha256": "6dc154ab404d1d20fa8a72040299b5187a87447cc37c0dce621f9beb98230aeb",
+      "width": 586,
+      "height": 451
+    },
+    {
+      "id": "go:302829",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 29,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            77.724,
+            479.3073486453489,
+            540.396,
+            736.5600000000001
+          ],
+          "imagePartSize": [
+            1051,
+            553
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-29.webp",
+      "imageSha256": "c419af6b27e1e3a08d8560a0fe0dac626c91c74ef9ebb831bc76ef63ff936844",
+      "width": 1051,
+      "height": 553
+    },
+    {
+      "id": "go:302828",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 30,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            77.724,
+            60.91199998403974,
+            540.396,
+            142.16224738385444
+          ],
+          "imagePartSize": [
+            1055,
+            139
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-30.webp",
+      "imageSha256": "35420e0f01f22bf9c52c7dca6776397e7456e4247bcab45f00e6d2a072206696",
+      "width": 1055,
+      "height": 139
+    },
+    {
+      "id": "go:302827",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 31,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            77.724,
+            144.53824738385444,
+            540.396,
+            199.53600010212685
+          ],
+          "imagePartSize": [
+            498,
+            53
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-31.webp",
+      "imageSha256": "94487fa48515d41ec7c20f8986dfc36f793307a63f7e2fcacf679e86732ad823",
+      "width": 498,
+      "height": 53
+    },
+    {
+      "id": "go:302826",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 32,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            77.724,
+            201.91200010212685,
+            540.396,
+            270.78251155559843
+          ],
+          "imagePartSize": [
+            1053,
+            110
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-32.webp",
+      "imageSha256": "61d05b8e1f61969507acd83a6523c37245b8ce99dc15632d8e9059d25f78b357",
+      "width": 1053,
+      "height": 110
+    },
+    {
+      "id": "go:302825",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 33,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            77.724,
+            273.15851155559847,
+            540.396,
+            497.07669762405527
+          ],
+          "imagePartSize": [
+            1052,
+            436
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-33.webp",
+      "imageSha256": "baa751c68c7f0f1f063788e29fb5f64371a3199aa207a0750c1408e1f017c3c0",
+      "width": 1052,
+      "height": 436
+    },
+    {
+      "id": "go:302824",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 34,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            77.724,
+            499.4526976240553,
+            540.396,
+            736.5600000000001
+          ],
+          "imagePartSize": [
+            930,
+            291
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-34.webp",
+      "imageSha256": "d804c6aceb134d143dfc85f79bd535004d7d61713fc6ec9df10dd721cdeec3fe",
+      "width": 930,
+      "height": 291
+    },
+    {
+      "id": "go:302823",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 35,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            77.724,
+            48.120139376602246,
+            540.396,
+            147.12320925436043
+          ],
+          "imagePartSize": [
+            1050,
+            183
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-35.webp",
+      "imageSha256": "b94f380ba0de861550088fe428276a3c4bede45e7927450e9ed407ee173e5560",
+      "width": 1050,
+      "height": 183
+    },
+    {
+      "id": "go:302822",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 36,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            77.724,
+            149.49920925436044,
+            540.396,
+            393.9697208593673
+          ],
+          "imagePartSize": [
+            1054,
+            529
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-36.webp",
+      "imageSha256": "7ceda320228c38f476dbce42880209155f4ffba2a0b44122d26aa92f33f8e2bc",
+      "width": 1054,
+      "height": 529
+    },
+    {
+      "id": "go:302821",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 37,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            77.724,
+            396.34572085936736,
+            540.396,
+            736.5600000000001
+          ],
+          "imagePartSize": [
+            964,
+            477
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-37.webp",
+      "imageSha256": "4c7779d95ec85a3fc6e597a94a840e5ad0278371cc83543ba12649be3ab87d65",
+      "width": 964,
+      "height": 477
+    },
+    {
+      "id": "go:302820",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 38,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            77.724,
+            48.12013949857062,
+            540.396,
+            179.93599990572477
+          ],
+          "imagePartSize": [
+            1053,
+            250
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-38.webp",
+      "imageSha256": "e331c67d283224520c5a728bb99a26b67df399543176fbcdaf313c9b25a94660",
+      "width": 1053,
+      "height": 250
+    },
+    {
+      "id": "go:302819",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 39,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            77.724,
+            182.31199990572478,
+            540.396,
+            342.91274406267456
+          ],
+          "imagePartSize": [
+            1052,
+            318
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-39.webp",
+      "imageSha256": "f624ff7be69a7b724dd850434eff9e57de4e7db487dce3ccf6259e6066259cf1",
+      "width": 1052,
+      "height": 318
+    },
+    {
+      "id": "go:302818",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 40,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            77.724,
+            345.28874406267454,
+            540.396,
+            584.5360001743956
+          ],
+          "imagePartSize": [
+            1052,
+            485
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-40.webp",
+      "imageSha256": "9a655cb3498fccc9afc5e69157fef115dbd466738c23771e81261a709360c5af",
+      "width": 1052,
+      "height": 485
+    },
+    {
+      "id": "go:302817",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 41,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            77.724,
+            586.9120001743955,
+            540.396,
+            736.5600000000001
+          ],
+          "imagePartSize": [
+            896,
+            223
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-41.webp",
+      "imageSha256": "519f6aa77b517900b0d1a1b6ad9019ded2a5673f45fe3c47e69b6b90043301b9",
+      "width": 896,
+      "height": 223
+    },
+    {
+      "id": "go:302816",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 42,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            77.724,
+            48.12013940264042,
+            540.396,
+            244.93600001680932
+          ],
+          "imagePartSize": [
+            1053,
+            390
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-42.webp",
+      "imageSha256": "0072ac3dba7ca6b01d58327733d25d13b0453804c12d8cac36b059e6c864ae91",
+      "width": 1053,
+      "height": 390
+    },
+    {
+      "id": "go:302815",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 43,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            77.724,
+            247.31200001680932,
+            540.396,
+            366.3557674845278
+          ],
+          "imagePartSize": [
+            1053,
+            214
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-43.webp",
+      "imageSha256": "e6f10fe941dde35912b5837fd0d2451e03baafcaf30ee6643d2b1bbcb02d2ae9",
+      "width": 1053,
+      "height": 214
+    },
+    {
+      "id": "go:302814",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 44,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            77.724,
+            368.7317674845278,
+            540.396,
+            514.9197208726742
+          ],
+          "imagePartSize": [
+            954,
+            273
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-44.webp",
+      "imageSha256": "0b646270f051f00f208f0e6375ece0e35dc1aaa7906c2ce40c1e6262d33ad9b7",
+      "width": 954,
+      "height": 273
+    },
+    {
+      "id": "go:302813",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 45,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            77.724,
+            517.2957208726743,
+            540.396,
+            736.5600000000001
+          ],
+          "imagePartSize": [
+            1033,
+            331
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-45.webp",
+      "imageSha256": "23f3fa3f44c3a35e0420ff2733598f3d5205084db00138ece6c6609f4c00356a",
+      "width": 1033,
+      "height": 331
+    },
+    {
+      "id": "go:302812",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 46,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            77.724,
+            47.621302276245835,
+            540.396,
+            320.9359999889636
+          ],
+          "imagePartSize": [
+            1052,
+            582
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-46.webp",
+      "imageSha256": "b4f8ffd1bc41c87c045fa622dab25df6da1ea4dfe2c8c9c5ecc723880f19c6ec",
+      "width": 1052,
+      "height": 582
+    },
+    {
+      "id": "go:302811",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 47,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            77.724,
+            323.31199998896363,
+            540.396,
+            430.78832550988125
+          ],
+          "imagePartSize": [
+            1059,
+            184
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-47.webp",
+      "imageSha256": "9848dc714e43db1af8c7c50d93ac5eb718e090ec30f18127e911d9edf697d4e7",
+      "width": 1059,
+      "height": 184
+    },
+    {
+      "id": "go:302810",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 48,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            77.724,
+            433.1643255098813,
+            540.396,
+            736.5600000000001
+          ],
+          "imagePartSize": [
+            1059,
+            282
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-48.webp",
+      "imageSha256": "8ff631793644f1499e9397eba4eb88061cd7584239cdd29fcdbbe7e294f44201",
+      "width": 1059,
+      "height": 282
+    },
+    {
+      "id": "go:302809",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 49,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            77.724,
+            47.54455818843341,
+            540.396,
+            230.10576754528154
+          ],
+          "imagePartSize": [
+            1053,
+            375
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-49.webp",
+      "imageSha256": "d46c3b6cdcb2736dfd10ca5ca2fced50f3f657a500577c588a5b3796a5f81c53",
+      "width": 1053,
+      "height": 375
+    },
+    {
+      "id": "go:302808",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 50,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            77.724,
+            232.48176754528154,
+            540.396,
+            392.3208836469269
+          ],
+          "imagePartSize": [
+            1009,
+            285
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-50.webp",
+      "imageSha256": "2f4dc7637679a85e96af580cc52a83fd0c4197716c869df84f399289148340e0",
+      "width": 1009,
+      "height": 285
+    },
+    {
+      "id": "go:302807",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 51,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            77.724,
+            394.69688364692695,
+            540.396,
+            556.3359999779274
+          ],
+          "imagePartSize": [
+            1035,
+            323
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-51.webp",
+      "imageSha256": "78ff4327c76c2ac2169d5889bc96742d2873b35c50e22c481e11e5620b103111",
+      "width": 1035,
+      "height": 323
+    },
+    {
+      "id": "go:302806",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 52,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            77.724,
+            558.7119999779273,
+            540.396,
+            736.5600000000001
+          ],
+          "imagePartSize": [
+            1052,
+            108
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-52.webp",
+      "imageSha256": "d45bc488f6b7b1edb0e336037eb77a0ba785c4f98782b8336c58031cd121e0fb",
+      "width": 1052,
+      "height": 108
+    },
+    {
+      "id": "go:302805",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 53,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 14,
+          "box": [
+            77.724,
+            48.12013955612877,
+            540.396,
+            183.3848371435216
+          ],
+          "imagePartSize": [
+            972,
+            236
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-53.webp",
+      "imageSha256": "a8430031607f735cffb11d4fc2f99e3ca3b33b1a72d773c1373cc5f5783239d6",
+      "width": 972,
+      "height": 236
+    },
+    {
+      "id": "go:302804",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 54,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 14,
+          "box": [
+            77.724,
+            185.7608371435216,
+            540.396,
+            304.9185579895488
+          ],
+          "imagePartSize": [
+            819,
+            224
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-54.webp",
+      "imageSha256": "bdfbdf7f55f0bb97af9bb678942c56f4dde458ae89fdde7ba0a815671440738a",
+      "width": 819,
+      "height": 224
+    },
+    {
+      "id": "go:302803",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 55,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 14,
+          "box": [
+            77.724,
+            307.2945579895488,
+            540.396,
+            429.1580929656977
+          ],
+          "imagePartSize": [
+            1053,
+            228
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-55.webp",
+      "imageSha256": "7af0c0613630739796ac518456db20f1719050f2f94147795ca9ab4f30376f08",
+      "width": 1053,
+      "height": 228
+    },
+    {
+      "id": "go:302802",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 56,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 14,
+          "box": [
+            77.724,
+            431.5340929656977,
+            540.396,
+            514.3441394773256
+          ],
+          "imagePartSize": [
+            1055,
+            142
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-56.webp",
+      "imageSha256": "40cc167c7558487fcc8cdd69093b704739041a31b027f24f569c906a9d6d1bab",
+      "width": 1055,
+      "height": 142
+    },
+    {
+      "id": "go:302801",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 57,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 14,
+          "box": [
+            77.724,
+            516.7201394773256,
+            540.396,
+            586.9359999764214
+          ],
+          "imagePartSize": [
+            1053,
+            111
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-57.webp",
+      "imageSha256": "f13f2c42efac84ab94e36bcf5e082ae13e635572a405f2046984cd48955d252a",
+      "width": 1053,
+      "height": 111
+    },
+    {
+      "id": "go:302800",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 58,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 14,
+          "box": [
+            77.724,
+            589.3119999764215,
+            540.396,
+            736.5600000000001
+          ],
+          "imagePartSize": [
+            1053,
+            172
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-58.webp",
+      "imageSha256": "81d17b952059bb93d74522276afa8de9bece897ee79f2fe31a5cffd7e4a9ee05",
+      "width": 1053,
+      "height": 172
+    },
+    {
+      "id": "go:302799",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 59,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            77.724,
+            47.4527970988615,
+            540.396,
+            128.70460459360459
+          ],
+          "imagePartSize": [
+            1056,
+            110
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-59.webp",
+      "imageSha256": "bdd7891aaa88e05cb37a0bf09274c9bcbbe87e77fa84c3bac678c9127469567b",
+      "width": 1056,
+      "height": 110
+    },
+    {
+      "id": "go:302798",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 60,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            77.724,
+            131.0806045936046,
+            540.396,
+            200.6522789776743
+          ],
+          "imagePartSize": [
+            1054,
+            110
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-60.webp",
+      "imageSha256": "010e031661140569734694e2143e00f1c7ca160bf51858dec84389c160a60435",
+      "width": 1054,
+      "height": 110
+    },
+    {
+      "id": "go:302797",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 61,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            77.724,
+            203.02827897767432,
+            540.396,
+            513.7685579668604
+          ],
+          "imagePartSize": [
+            1053,
+            639
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-61.webp",
+      "imageSha256": "3647a998f7fd79672590c9d216046e11cc32aed17b92ea6affac2f283870a67d",
+      "width": 1053,
+      "height": 639
+    },
+    {
+      "id": "go:302796",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 62,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            77.724,
+            516.1445579668604,
+            540.396,
+            736.5600000000001
+          ],
+          "imagePartSize": [
+            1051,
+            422
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-62.webp",
+      "imageSha256": "f4494c6db25fb6dfb1cda495b0ccabec1bab81c3d9c80592797d92b781631c52",
+      "width": 1051,
+      "height": 422
+    },
+    {
+      "id": "go:302795",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 63,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            77.724,
+            59.70851152718029,
+            540.396,
+            254.73599970555458
+          ],
+          "imagePartSize": [
+            681,
+            399
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-63.webp",
+      "imageSha256": "071b5101e4ad976bcc0f66369272430697ee54e7b1265adcba7006150e852b24",
+      "width": 681,
+      "height": 399
+    },
+    {
+      "id": "go:302794",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 64,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            77.724,
+            257.1119997055546,
+            540.396,
+            327.761581202449
+          ],
+          "imagePartSize": [
+            1053,
+            111
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-64.webp",
+      "imageSha256": "f0be84e64be2ecc40c9133e884a7fc5378ccb9ba8be552ac61c99874b373f7d6",
+      "width": 1053,
+      "height": 111
+    },
+    {
+      "id": "go:302793",
+      "year": 2019,
+      "set": null,
+      "masterNumber": 65,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2019/cs_2019.pdf",
+      "paperSha256": "aa80100a9136a07aaba70b48a9e86b23246e53f2f5fc80760784d8ce3b8994cd",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            77.724,
+            330.137581202449,
+            540.396,
+            736.5600000000001
+          ],
+          "imagePartSize": [
+            989,
+            612
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2019-cs0-65.webp",
+      "imageSha256": "0971a60af22adf741859b30c228b1a034e39d39c4bb9abac0254cb99b14de322",
+      "width": 989,
+      "height": 612
+    },
     {
       "id": "go:333240",
       "year": 2020,

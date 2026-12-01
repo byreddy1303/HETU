@@ -4,7 +4,7 @@ const practiceTopicCorrections = JSON.parse(
   readFileSync(new URL('../references/pyq-practice-topic-corrections.json', import.meta.url), 'utf8')
 );
 
-export const PYQ_BANK_VERSION = 'gate-and-cs-exams-1990-2026-v16-checked-practice-topics';
+export const PYQ_BANK_VERSION = 'gate-and-cs-exams-1990-2026-v17-checked-practice';
 export const PYQ_BANK_QUESTION_COUNT = 4334;
 
 export const PYQ_TAXONOMY = [
@@ -23,6 +23,7 @@ export const PYQ_TAXONOMY = [
       { slug: 'functions', label: 'Functions' },
       { slug: 'lattice', label: 'Lattice' },
       { slug: 'group-theory', label: 'Group Theory' },
+      { slug: 'modular-arithmetic', label: 'Modular Arithmetic' },
       { slug: 'graph-theory', label: 'Graph Theory' },
       { slug: 'planar-graph', label: 'Planar Graph' },
       { slug: 'combination', label: 'Combination' },

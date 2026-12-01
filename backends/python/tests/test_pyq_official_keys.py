@@ -7,9 +7,9 @@ from app.services.pyq_catalog import _read_bundled_bank
 from app.services.pyq_practice import evaluate_answer, score_question, question_snapshot
 
 
-def test_official_2020_2026_keys_and_range_boundaries():
+def test_official_2019_2026_keys_and_range_boundaries():
     root = Path(__file__).resolve().parents[3]
-    evidence = json.loads((root / 'references/pyq-official-keys/2020-2026.json').read_text())
+    evidence = json.loads((root / 'references/pyq-official-keys/2019-2026.json').read_text())
     bank = _read_bundled_bank()
     checked = 0
     for paper in evidence['papers']:
@@ -26,7 +26,7 @@ def test_official_2020_2026_keys_and_range_boundaries():
                 assert q.answer is None
                 assert score_question(q, 'SKIP', None)['score_thirds'] == key['marks'] * 3
             elif key['type'] == 'NAT':
-                ranges = key.get('rangeAlternatives', [[key['minimum'], key['maximum']]])
+                ranges = key.get('rangeAlternatives') or [[key['minimum'], key['maximum']]]
                 for low, high in ranges:
                     for answer in [low, high, (low + high) / 2]:
                         assert evaluate_answer(q, answer) is True, (key['id'], answer)
@@ -54,7 +54,7 @@ def test_official_2020_2026_keys_and_range_boundaries():
                 wrong_answer = [wrong] if wrong else correct[:-1]
                 assert evaluate_answer(q, wrong_answer) is False
                 assert score_question(q, 'MARK', False)['score_thirds'] == (-key['marks'] if key['type'] == 'MCQ' else 0)
-    assert checked == 715
+    assert checked == 780
 
 
 def test_official_alternatives_survive_backend_snapshot():

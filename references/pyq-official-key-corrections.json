@@ -1,7 +1,7 @@
 {
-  "reviewedOn": "2026-11-29",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v14-official-2020-2026",
-  "checked": 715,
+  "reviewedOn": "2026-12-02",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v17-checked-practice",
+  "checked": 780,
   "changes": [
     {
       "id": "go:333229",
@@ -3891,6 +3891,469 @@
         "tolerance": {
           "abs": 0.01
         }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302836",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 22,
+      "fields": [
+        "type"
+      ],
+      "before": {
+        "type": "MSQ"
+      },
+      "after": {
+        "type": "MCQ"
+      }
+    },
+    {
+      "id": "go:302831",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 27,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302830",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 28,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302829",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 29,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302828",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 30,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 0,
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "answer": 0.08,
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302827",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 31,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302826",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 32,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "min": 0.5,
+          "max": 0.51
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.001
+        }
+      }
+    },
+    {
+      "id": "go:302825",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 33,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302824",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 34,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302823",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 35,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302807",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 51,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302806",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 52,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 4.05,
+        "tolerance": {
+          "abs": 0.04999999999999982
+        }
+      },
+      "after": {
+        "answer": [
+          3.75,
+          4.05
+        ],
+        "tolerance": {
+          "ranges": [
+            [
+              3.7,
+              3.8
+            ],
+            [
+              4,
+              4.1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "go:302805",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 53,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302804",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 54,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302803",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 55,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302802",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 56,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302801",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 57,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302800",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 58,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302799",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 59,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302798",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 60,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302797",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 61,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302796",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 62,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302795",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 63,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302794",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 64,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:302793",
+      "paper": "GATE CSE 2019",
+      "masterNumber": 65,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
       },
       "after": {
         "tolerance": {

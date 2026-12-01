@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v16-checked-practice-topics",
-  "generatedAt": "2026-12-01T21:46:47.072Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v17-checked-practice",
+  "generatedAt": "2026-12-01T21:51:35.041Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -181,7 +181,7 @@
     {
       "slug": "discrete-mathematics",
       "label": "Discrete Mathematics",
-      "count": 409,
+      "count": 408,
       "file": "/pyq/subjects/discrete-mathematics.json",
       "topics": [
         {
@@ -215,9 +215,14 @@
           "count": 34
         },
         {
+          "slug": "modular-arithmetic",
+          "label": "Modular Arithmetic",
+          "count": 1
+        },
+        {
           "slug": "graph-theory",
           "label": "Graph Theory",
-          "count": 91
+          "count": 90
         },
         {
           "slug": "planar-graph",
@@ -227,7 +232,7 @@
         {
           "slug": "combination",
           "label": "Combination",
-          "count": 60
+          "count": 59
         },
         {
           "slug": "recurrence",
@@ -239,7 +244,7 @@
     {
       "slug": "engineering-mathematics",
       "label": "Engineering Mathematics",
-      "count": 751,
+      "count": 752,
       "file": "/pyq/subjects/engineering-mathematics.json",
       "topics": [
         {
@@ -255,20 +260,20 @@
         {
           "slug": "probability-statistics",
           "label": "Probability & Statistics",
-          "count": 300
+          "count": 301
         }
       ]
     },
     {
       "slug": "digital-logic",
       "label": "Digital Logic",
-      "count": 516,
+      "count": 515,
       "file": "/pyq/subjects/digital-logic.json",
       "topics": [
         {
           "slug": "number-system",
           "label": "Number System",
-          "count": 90
+          "count": 89
         },
         {
           "slug": "boolean-algebra",
@@ -343,7 +348,7 @@
     {
       "slug": "c-programming",
       "label": "C Programming",
-      "count": 155,
+      "count": 157,
       "file": "/pyq/subjects/c-programming.json",
       "topics": [
         {
@@ -359,7 +364,7 @@
         {
           "slug": "loops",
           "label": "Loops",
-          "count": 25
+          "count": 24
         },
         {
           "slug": "array-and-pointer",
@@ -369,14 +374,14 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 63
+          "count": 66
         }
       ]
     },
     {
       "slug": "data-structure",
       "label": "Data Structure",
-      "count": 240,
+      "count": 239,
       "file": "/pyq/subjects/data-structure.json",
       "topics": [
         {
@@ -422,7 +427,7 @@
         {
           "slug": "b-plus-tree",
           "label": "B+ Tree",
-          "count": 5
+          "count": 4
         },
         {
           "slug": "heap-tree",
@@ -444,13 +449,13 @@
     {
       "slug": "algorithms",
       "label": "Algorithms",
-      "count": 368,
+      "count": 367,
       "file": "/pyq/subjects/algorithms.json",
       "topics": [
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 107
+          "count": 105
         },
         {
           "slug": "recurrence-relation",
@@ -480,7 +485,7 @@
         {
           "slug": "minimum-spanning-tree",
           "label": "Minimum Spanning Tree",
-          "count": 43
+          "count": 44
         },
         {
           "slug": "shortest-path",
@@ -624,12 +629,12 @@
         {
           "slug": "process-synchronization",
           "label": "Process Synchronization",
-          "count": 53
+          "count": 52
         },
         {
           "slug": "deadlock",
           "label": "Deadlock",
-          "count": 27
+          "count": 28
         },
         {
           "slug": "memory-management",
@@ -661,7 +666,7 @@
     {
       "slug": "databases",
       "label": "Database Management System",
-      "count": 241,
+      "count": 242,
       "file": "/pyq/subjects/databases.json",
       "topics": [
         {
@@ -707,7 +712,7 @@
         {
           "slug": "file-system",
           "label": "File Organization and Indexing",
-          "count": 19
+          "count": 20
         }
       ]
     },
@@ -773,7 +778,7 @@
       "slug": "gate-cse",
       "label": "GATE CSE Core",
       "shortLabel": "GATE CSE",
-      "description": "CSE PYQs from 1990–2026. Older archives include partial coverage and written questions; 2020–2026 keys are reconciled with official PDFs.",
+      "description": "CSE PYQs from 1990–2026. Older archives include partial coverage and written questions; 2019–2026 keys are reconciled with official PDFs.",
       "difficultyFloor": "gate",
       "sourceClass": "official-exam",
       "source": "GATE CSE",
@@ -954,7 +959,7 @@
         {
           "slug": "discrete-mathematics",
           "label": "Discrete Mathematics",
-          "count": 293,
+          "count": 292,
           "file": "/pyq/subjects/discrete-mathematics.json",
           "topics": [
             {
@@ -988,9 +993,14 @@
               "count": 32
             },
             {
+              "slug": "modular-arithmetic",
+              "label": "Modular Arithmetic",
+              "count": 1
+            },
+            {
               "slug": "graph-theory",
               "label": "Graph Theory",
-              "count": 61
+              "count": 60
             },
             {
               "slug": "planar-graph",
@@ -1000,7 +1010,7 @@
             {
               "slug": "combination",
               "label": "Combination",
-              "count": 37
+              "count": 36
             },
             {
               "slug": "recurrence",
@@ -1012,7 +1022,7 @@
         {
           "slug": "engineering-mathematics",
           "label": "Engineering Mathematics",
-          "count": 239,
+          "count": 240,
           "file": "/pyq/subjects/engineering-mathematics.json",
           "topics": [
             {
@@ -1028,20 +1038,20 @@
             {
               "slug": "probability-statistics",
               "label": "Probability & Statistics",
-              "count": 78
+              "count": 79
             }
           ]
         },
         {
           "slug": "digital-logic",
           "label": "Digital Logic",
-          "count": 216,
+          "count": 215,
           "file": "/pyq/subjects/digital-logic.json",
           "topics": [
             {
               "slug": "number-system",
               "label": "Number System",
-              "count": 66
+              "count": 65
             },
             {
               "slug": "boolean-algebra",
@@ -1116,7 +1126,7 @@
         {
           "slug": "c-programming",
           "label": "C Programming",
-          "count": 121,
+          "count": 123,
           "file": "/pyq/subjects/c-programming.json",
           "topics": [
             {
@@ -1132,7 +1142,7 @@
             {
               "slug": "loops",
               "label": "Loops",
-              "count": 16
+              "count": 15
             },
             {
               "slug": "array-and-pointer",
@@ -1142,14 +1152,14 @@
             {
               "slug": "function",
               "label": "Function",
-              "count": 52
+              "count": 55
             }
           ]
         },
         {
           "slug": "data-structure",
           "label": "Data Structure",
-          "count": 185,
+          "count": 184,
           "file": "/pyq/subjects/data-structure.json",
           "topics": [
             {
@@ -1195,7 +1205,7 @@
             {
               "slug": "b-plus-tree",
               "label": "B+ Tree",
-              "count": 5
+              "count": 4
             },
             {
               "slug": "heap-tree",
@@ -1217,13 +1227,13 @@
         {
           "slug": "algorithms",
           "label": "Algorithms",
-          "count": 276,
+          "count": 275,
           "file": "/pyq/subjects/algorithms.json",
           "topics": [
             {
               "slug": "asymptotic-notation",
               "label": "Asymptotic Notation",
-              "count": 83
+              "count": 81
             },
             {
               "slug": "recurrence-relation",
@@ -1253,7 +1263,7 @@
             {
               "slug": "minimum-spanning-tree",
               "label": "Minimum Spanning Tree",
-              "count": 36
+              "count": 37
             },
             {
               "slug": "shortest-path",
@@ -1397,12 +1407,12 @@
             {
               "slug": "process-synchronization",
               "label": "Process Synchronization",
-              "count": 41
+              "count": 40
             },
             {
               "slug": "deadlock",
               "label": "Deadlock",
-              "count": 23
+              "count": 24
             },
             {
               "slug": "memory-management",
@@ -1434,7 +1444,7 @@
         {
           "slug": "databases",
           "label": "Database Management System",
-          "count": 183,
+          "count": 184,
           "file": "/pyq/subjects/databases.json",
           "topics": [
             {
@@ -1480,7 +1490,7 @@
             {
               "slug": "file-system",
               "label": "File Organization and Indexing",
-              "count": 15
+              "count": 16
             }
           ]
         },
@@ -3674,9 +3684,9 @@
   "verifiedPdfMarkMetadata": {
     "policyVersion": "pdf-answer-key-marks-v1",
     "authoritativeSourceKind": "pdf_answer_key",
-    "questionCount": 715,
-    "oneMarkCount": 330,
-    "twoMarkCount": 385,
+    "questionCount": 780,
+    "oneMarkCount": 360,
+    "twoMarkCount": 420,
     "correctedQuestionIds": [
       "go:523026",
       "go:523027",

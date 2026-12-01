@@ -4,7 +4,7 @@
 import { readFileSync } from 'node:fs';
 
 export const OFFICIAL_KEY_REVIEW = JSON.parse(
-  readFileSync(new URL('../references/pyq-official-keys/2020-2026.json', import.meta.url), 'utf8')
+  readFileSync(new URL('../references/pyq-official-keys/2019-2026.json', import.meta.url), 'utf8')
 );
 export const OFFICIAL_ANSWER_OVERRIDES = Object.fromEntries(
   OFFICIAL_KEY_REVIEW.papers.flatMap((paper) =>
@@ -68,7 +68,7 @@ export const OFFICIAL_ANSWER_OVERRIDES = Object.fromEntries(
             official_key: row.key,
             question_paper_url: paper.questionPaperUrl,
             ...(row.id === 'go:460798' ? { question_paper_page: 36 } : {}),
-            reviewed_on: OFFICIAL_KEY_REVIEW.retrievedOn,
+            reviewed_on: paper.retrievedOn ?? OFFICIAL_KEY_REVIEW.retrievedOn,
             mapping:
               paper.numbering === 'section-relative'
                 ? 'GA 1-10 and CS 1-55 use their printed section numbers.'

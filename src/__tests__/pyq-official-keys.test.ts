@@ -8,7 +8,7 @@ import {
   createPyqAttemptRow,
   pyqQuestionFromAttempt
 } from '@/lib/pyq-session';
-import evidence from '../../references/pyq-official-keys/2020-2026.json';
+import evidence from '../../references/pyq-official-keys/2019-2026.json';
 
 const manifest = JSON.parse(readFileSync('public/pyq/manifest.json', 'utf8'));
 const rows: PyqQuestion[] = manifest.subjects.flatMap(
@@ -16,7 +16,7 @@ const rows: PyqQuestion[] = manifest.subjects.flatMap(
 );
 const byId = new Map(rows.map((q) => [q.id, q]));
 
-describe('independently extracted official 2020–2026 master keys', () => {
+describe('independently extracted official 2019–2026 master keys', () => {
   for (const paper of evidence.papers) {
     it(`matches all 65 types, marks and answers for ${paper.year} CS${paper.set ?? ''}`, () => {
       expect(paper.rows).toHaveLength(65);

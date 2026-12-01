@@ -30,13 +30,13 @@ def main():
     manifest = json.loads((ROOT / 'public/pyq/manifest.json').read_text())
     questions = {q['id']: q for s in manifest['subjects']
                  for q in json.loads((ROOT / 'public' / s['file'].lstrip('/')).read_text())['questions']}
-    evidence = json.loads((ROOT / 'references/pyq-official-keys/2020-2026.json').read_text())
+    evidence = json.loads((ROOT / 'references/pyq-official-keys/2019-2026.json').read_text())
     keys = {r['id']: (p, r) for p in evidence['papers'] for r in p['rows']}
     reviews = json.loads((ROOT / 'public/pyq/practice-verification.json').read_text())['questions']
     layouts = json.loads((ROOT / 'references/pyq-source-layouts.json').read_text())
     by_id = {q['id']: q for q in layouts['records']}
     topic_corrections = json.loads((ROOT / 'references/pyq-practice-topic-corrections.json').read_text())
-    assert len(reviews) == len({r['id'] for r in reviews}) == len(keys) == 715
+    assert len(reviews) == len({r['id'] for r in reviews}) == len(keys) == 780
     documents = {}
     for review in reviews:
         uid = review['id']; q = questions[uid]; layout = by_id[uid]; paper, key = keys[uid]
@@ -65,7 +65,7 @@ def main():
                 pieces = []
                 for part in layout['parts']:
                     page = documents[name][part['page']-1]
-                    if year != 2021:
+                    if year not in (2019, 2021):
                         page.get_text('dict')  # Match font initialization used during source review.
                     pix = page.get_pixmap(
                         matrix=pymupdf.Matrix(layouts['renderScale'], layouts['renderScale']),

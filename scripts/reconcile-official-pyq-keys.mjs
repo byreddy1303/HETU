@@ -81,7 +81,7 @@ if (process.argv.includes('--write')) {
   };
   // The archive is useful, but older partial/descriptive papers are not certified complete.
   manifest.books.find((b) => b.slug === 'gate-cse').description =
-    'CSE PYQs from 1990–2026. Older archives include partial coverage and written questions; 2020–2026 keys are reconciled with official PDFs.';
+    'CSE PYQs from 1990–2026. Older archives include partial coverage and written questions; 2019–2026 keys are reconciled with official PDFs.';
   const countStatuses = (rows) =>
     Object.fromEntries(
       ['available', 'ambiguous', 'marks-to-all', 'unsupported'].map((status) => [
@@ -105,7 +105,7 @@ if (process.argv.includes('--write')) {
     write(
       'references/pyq-official-key-corrections.json',
       {
-        reviewedOn: OFFICIAL_KEY_REVIEW.retrievedOn,
+        reviewedOn: OFFICIAL_KEY_REVIEW.lastUpdatedOn ?? OFFICIAL_KEY_REVIEW.retrievedOn,
         bankVersion: PYQ_BANK_VERSION,
         checked: OFFICIAL_KEY_COUNTS.total,
         changes: combined

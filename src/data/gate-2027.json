@@ -73,6 +73,12 @@
       ],
       "supporting": [
         {
+          "id": "modular-arithmetic",
+          "label": "Modular arithmetic",
+          "bankTopicKeys": ["discrete-mathematics/modular-arithmetic"],
+          "reason": "Modular computation supports discrete mathematics problems from past papers."
+        },
+        {
           "id": "planarity",
           "label": "Planar graphs",
           "bankTopicKeys": ["discrete-mathematics/planar-graph"],
@@ -688,7 +694,7 @@
         "combination",
         "recurrence"
       ],
-      "supporting": ["planar-graph"],
+      "supporting": ["planar-graph", "modular-arithmetic"],
       "historical": [],
       "reviewRequired": []
     },

@@ -1,20 +1,20 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v23-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v24-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
   "subjectCount": 14,
   "topicCount": 100,
   "classificationBasis": {
-    "audited-source-scope": 1240,
+    "audited-source-scope": 1239,
     "broad-topic-tag": 11,
     "content-rule": 92,
-    "manual-content-audit": 283,
+    "manual-content-audit": 284,
     "ordered-topic-tag": 2132,
     "subject-rule": 267,
     "topic-rule": 309
   },
-  "manualCorrectionCount": 283,
+  "manualCorrectionCount": 284,
   "manualCorrections": [
     {
       "id": "es:gate-da:mdj6jatk",
@@ -123,6 +123,15 @@
       "subjectSlug": "databases",
       "topicSlug": "tuple-calculus",
       "reason": "Evaluate tuple relational calculus over the supplied relations."
+    },
+    {
+      "id": "es:gate-ece:orMOGMkDDMxU4tXt",
+      "year": 2014,
+      "set": 3,
+      "number": "34",
+      "subjectSlug": "digital-logic",
+      "topicSlug": "combinational-circuit",
+      "reason": "Evaluate a combinational circuit built from two multiplexers."
     },
     {
       "id": "go:1003",
@@ -2675,12 +2684,12 @@
         {
           "slug": "combinational-circuit",
           "label": "Combinational Circuit",
-          "count": 116
+          "count": 117
         },
         {
           "slug": "sequential-circuit",
           "label": "Sequential Circuit",
-          "count": 137
+          "count": 136
         }
       ]
     },

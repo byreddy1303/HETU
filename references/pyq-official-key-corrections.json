@@ -1,7 +1,7 @@
 {
   "reviewedOn": "2026-12-02",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v23-checked-practice",
-  "checked": 2071,
+  "bankVersion": "gate-and-cs-exams-1990-2026-v24-checked-practice",
+  "checked": 2163,
   "changes": [
     {
       "id": "go:333229",
@@ -12440,6 +12440,925 @@
       "id": "es:gate-ee:mnakdcje",
       "paper": "GATE EE 2026",
       "masterNumber": 64,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ce:wFpUZlzhUsGaFPYp",
+      "paper": "GATE CE 2014 Set 1",
+      "masterNumber": 13,
+      "fields": [
+        "tolerance",
+        "marks"
+      ],
+      "before": {
+        "tolerance": null,
+        "marks": 2
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        },
+        "marks": 1
+      }
+    },
+    {
+      "id": "es:gate-ce:jieb2JPlWh1zIFr0",
+      "paper": "GATE CE 2014 Set 1",
+      "masterNumber": 39,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.005
+        }
+      }
+    },
+    {
+      "id": "es:gate-ce:2Bdt8rEOc208EbEL",
+      "paper": "GATE CE 2014 Set 1",
+      "masterNumber": 12,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ce:jMaLZlh64z3ARJvg",
+      "paper": "GATE CE 2014 Set 2",
+      "masterNumber": 15,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": 2
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "es:gate-ce:I20TQ13agHoM5429",
+      "paper": "GATE CE 2014 Set 2",
+      "masterNumber": 37,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 0.27,
+        "tolerance": null
+      },
+      "after": {
+        "answer": 0.265,
+        "tolerance": {
+          "abs": 0.015
+        }
+      }
+    },
+    {
+      "id": "es:gate-ce:OeioJohaUaoBmyej",
+      "paper": "GATE CE 2014 Set 2",
+      "masterNumber": 12,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ce:J3IusdhcJwNqtziS",
+      "paper": "GATE CE 2014 Set 2",
+      "masterNumber": 38,
+      "fields": [
+        "tolerance",
+        "marks"
+      ],
+      "before": {
+        "tolerance": null,
+        "marks": 1
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        },
+        "marks": 2
+      }
+    },
+    {
+      "id": "es:gate-ece:O8fXyTIMPVyBQQaq",
+      "paper": "GATE ECE 2014 Set 1",
+      "masterNumber": 26,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.1
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:6qmJ5mMU8Qk4t22h",
+      "paper": "GATE ECE 2014 Set 1",
+      "masterNumber": 59,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": 1
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "es:gate-ece:RF9zMDn1ziFIjEZL",
+      "paper": "GATE ECE 2014 Set 1",
+      "masterNumber": 15,
+      "fields": [
+        "tolerance",
+        "marks"
+      ],
+      "before": {
+        "tolerance": null,
+        "marks": 2
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.01
+        },
+        "marks": 1
+      }
+    },
+    {
+      "id": "es:gate-ece:P3rtOuIHaA9PwMvU",
+      "paper": "GATE ECE 2014 Set 1",
+      "masterNumber": 14,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:LEPM7IVAgesvBakO",
+      "paper": "GATE ECE 2014 Set 1",
+      "masterNumber": 12,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 0.66,
+        "tolerance": null
+      },
+      "after": {
+        "answer": 0.665,
+        "tolerance": {
+          "abs": 0.015
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:TTLDcNo4rteTkvsF",
+      "paper": "GATE ECE 2014 Set 1",
+      "masterNumber": 39,
+      "fields": [
+        "tolerance",
+        "marks"
+      ],
+      "before": {
+        "tolerance": null,
+        "marks": 1
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.01
+        },
+        "marks": 2
+      }
+    },
+    {
+      "id": "es:gate-ece:5a103e0ebe11c",
+      "paper": "GATE ECE 2014 Set 2",
+      "masterNumber": 25,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.1
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:C8n3q7rrNqrappuq",
+      "paper": "GATE ECE 2014 Set 2",
+      "masterNumber": 24,
+      "fields": [
+        "answer"
+      ],
+      "before": {
+        "answer": "B"
+      },
+      "after": {
+        "answer": "D"
+      }
+    },
+    {
+      "id": "es:gate-ece:B5GGI9gSsjTKJx4I",
+      "paper": "GATE ECE 2014 Set 2",
+      "masterNumber": 12,
+      "fields": [
+        "tolerance",
+        "marks"
+      ],
+      "before": {
+        "tolerance": null,
+        "marks": 2
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.1
+        },
+        "marks": 1
+      }
+    },
+    {
+      "id": "es:gate-ece:sTQ96OT2NnknxbGF",
+      "paper": "GATE ECE 2014 Set 2",
+      "masterNumber": 38,
+      "fields": [
+        "tolerance",
+        "marks"
+      ],
+      "before": {
+        "tolerance": null,
+        "marks": 1
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.1
+        },
+        "marks": 2
+      }
+    },
+    {
+      "id": "es:gate-ece:utcVlk2zRke8ziQU",
+      "paper": "GATE ECE 2014 Set 2",
+      "masterNumber": 11,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 1
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:6hlMc9JgtAWOVveb",
+      "paper": "GATE ECE 2014 Set 2",
+      "masterNumber": 36,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": 1
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "es:gate-ece:T2AUnpWqUl6C8pK8",
+      "paper": "GATE ECE 2014 Set 3",
+      "masterNumber": 39,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 0.16,
+        "tolerance": null
+      },
+      "after": {
+        "answer": 0.165,
+        "tolerance": {
+          "abs": 0.015
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:PVxHrxlI65rkvN9j",
+      "paper": "GATE ECE 2014 Set 3",
+      "masterNumber": 38,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.1
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:xtneu5p6q22RIn8V",
+      "paper": "GATE ECE 2014 Set 3",
+      "masterNumber": 37,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": 1
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "es:gate-ece:7jyOWGWkYnP2lXRt",
+      "paper": "GATE ECE 2014 Set 4",
+      "masterNumber": 51,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.1
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:SRd1bMUEQc5yxjFY",
+      "paper": "GATE ECE 2014 Set 4",
+      "masterNumber": 13,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:38BtkXBQYOeZ7b6m",
+      "paper": "GATE ECE 2014 Set 4",
+      "masterNumber": 37,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      }
+    },
+    {
+      "id": "es:gate-ee:62OPj77JpfAvDPfn",
+      "paper": "GATE EE 2014 Set 1",
+      "masterNumber": 37,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": 1
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "es:gate-ee:Z26Ephi9A1gMgzYx",
+      "paper": "GATE EE 2014 Set 1",
+      "masterNumber": 56,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.1
+        }
+      }
+    },
+    {
+      "id": "es:gate-ee:0dyy0y7eiwLmiRF9",
+      "paper": "GATE EE 2014 Set 2",
+      "masterNumber": 12,
+      "fields": [
+        "tolerance",
+        "marks"
+      ],
+      "before": {
+        "tolerance": null,
+        "marks": 2
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.01
+        },
+        "marks": 1
+      }
+    },
+    {
+      "id": "es:gate-ee:ZbgvJEyXZ2hqOdA2",
+      "paper": "GATE EE 2014 Set 2",
+      "masterNumber": 37,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.05
+        }
+      }
+    },
+    {
+      "id": "es:gate-ee:tzVf0jvsFupYbZzU",
+      "paper": "GATE EE 2014 Set 3",
+      "masterNumber": 14,
+      "fields": [
+        "answer",
+        "tolerance",
+        "marks"
+      ],
+      "before": {
+        "answer": 0.4,
+        "tolerance": null,
+        "marks": 2
+      },
+      "after": {
+        "answer": 0.45,
+        "tolerance": {
+          "abs": 0.05
+        },
+        "marks": 1
+      }
+    },
+    {
+      "id": "es:gate-ee:ZcN48LAQzxlPB2iz",
+      "paper": "GATE EE 2014 Set 3",
+      "masterNumber": 11,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": 2
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "es:gate-in:dZfevGxhcNHJwKSk",
+      "paper": "GATE IN 2014",
+      "masterNumber": 12,
+      "fields": [
+        "tolerance",
+        "marks"
+      ],
+      "before": {
+        "tolerance": null,
+        "marks": 2
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        },
+        "marks": 1
+      }
+    },
+    {
+      "id": "es:gate-in:W77tn9FaPa90TdkT",
+      "paper": "GATE IN 2014",
+      "masterNumber": 36,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": 1
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "es:gate-in:SEwBfE7Hz3tA4lzn",
+      "paper": "GATE IN 2014",
+      "masterNumber": 38,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": 1
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "es:gate-in:x3TWBlhyuEGLWjv6",
+      "paper": "GATE IN 2014",
+      "masterNumber": 15,
+      "fields": [
+        "answer",
+        "tolerance",
+        "marks"
+      ],
+      "before": {
+        "answer": 0.89,
+        "tolerance": null,
+        "marks": 2
+      },
+      "after": {
+        "answer": 0.8945,
+        "tolerance": {
+          "abs": 0.0045
+        },
+        "marks": 1
+      }
+    },
+    {
+      "id": "es:gate-me:YiPX0sCuoZYvcVIH",
+      "paper": "GATE ME 2014 Set 2",
+      "masterNumber": 14,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": 2
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "es:gate-me:ApZx910EK9502rna",
+      "paper": "GATE ME 2014 Set 2",
+      "masterNumber": 38,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      }
+    },
+    {
+      "id": "es:gate-me:3msIuoj7nRGLArps",
+      "paper": "GATE ME 2014 Set 3",
+      "masterNumber": 14,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      }
+    },
+    {
+      "id": "es:gate-me:AxeoT6jBvLXUBCNK",
+      "paper": "GATE ME 2014 Set 4",
+      "masterNumber": 38,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": 1
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "es:gate-me:FjrMuR9BillXe8Bn",
+      "paper": "GATE ME 2014 Set 4",
+      "masterNumber": 14,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 1
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:mh2mj6sc",
+      "paper": "GATE ECE 2020",
+      "masterNumber": 48,
+      "fields": [
+        "answer"
+      ],
+      "before": {
+        "answer": "D"
+      },
+      "after": {
+        "answer": "A"
+      }
+    },
+    {
+      "id": "es:gate-ece:mh2mjlv4",
+      "paper": "GATE ECE 2020",
+      "masterNumber": 20,
+      "fields": [
+        "answer"
+      ],
+      "before": {
+        "answer": "D"
+      },
+      "after": {
+        "answer": "A"
+      }
+    },
+    {
+      "id": "es:gate-ece:mh2mjlsp",
+      "paper": "GATE ECE 2020",
+      "masterNumber": 60,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 77,
+        "tolerance": null
+      },
+      "after": {
+        "answer": 76.5,
+        "tolerance": {
+          "abs": 0.5
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:mh2mjlm9",
+      "paper": "GATE ECE 2020",
+      "masterNumber": 49,
+      "fields": [
+        "answer"
+      ],
+      "before": {
+        "answer": "D"
+      },
+      "after": {
+        "answer": "A"
+      }
+    },
+    {
+      "id": "es:gate-ece:mh2mho0l",
+      "paper": "GATE ECE 2020",
+      "masterNumber": 35,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:mh2mjlxt",
+      "paper": "GATE ECE 2020",
+      "masterNumber": 64,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.02
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.001
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:mh2mhnyz",
+      "paper": "GATE ECE 2020",
+      "masterNumber": 11,
+      "fields": [
+        "answer"
+      ],
+      "before": {
+        "answer": "A"
+      },
+      "after": {
+        "answer": "C"
+      }
+    },
+    {
+      "id": "es:gate-ece:mh2mik9u",
+      "paper": "GATE ECE 2020",
+      "masterNumber": 36,
+      "fields": [
+        "answer"
+      ],
+      "before": {
+        "answer": "C"
+      },
+      "after": {
+        "answer": "A"
+      }
+    },
+    {
+      "id": "es:gate-ece:mh0zb9mx",
+      "paper": "GATE ECE 2021",
+      "masterNumber": 41,
+      "fields": [
+        "answer",
+        "marks"
+      ],
+      "before": {
+        "answer": "B",
+        "marks": 1
+      },
+      "after": {
+        "answer": "C",
+        "marks": 2
+      }
+    },
+    {
+      "id": "es:gate-ece:mh0zba5a",
+      "paper": "GATE ECE 2021",
+      "masterNumber": 56,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 4,
+        "tolerance": null
+      },
+      "after": {
+        "answer": 5,
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:ghuu9Zn9SiFiiUf56L1klnrjmmn",
+      "paper": "GATE ECE 2021",
+      "masterNumber": 61,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 0.585,
+        "tolerance": null
+      },
+      "after": {
+        "answer": 3.3225,
+        "tolerance": {
+          "abs": 0.0025
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:AOEzw8EouIbwulPq7d1klon7err",
+      "paper": "GATE ECE 2021",
+      "masterNumber": 37,
+      "fields": [
+        "answer"
+      ],
+      "before": {
+        "answer": "D"
+      },
+      "after": {
+        "answer": "B"
+      }
+    },
+    {
+      "id": "es:gate-ece:F5vrvVNtf2nFSOCgwi1klnqq1vo",
+      "paper": "GATE ECE 2021",
+      "masterNumber": 46,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:U8nZ9crkQvObJieSSr1klnsarge",
+      "paper": "GATE ECE 2021",
+      "masterNumber": 26,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ee:mh6e1drx",
+      "paper": "GATE EE 2021",
+      "masterNumber": 32,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.05
+        }
+      }
+    },
+    {
+      "id": "es:gate-ee:mh6dz6q9",
+      "paper": "GATE EE 2021",
+      "masterNumber": 48,
       "fields": [
         "tolerance"
       ],

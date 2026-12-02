@@ -648,5 +648,10 @@
     "subjectSlug": "computer-networks",
     "topicSlug": "osi-layer",
     "reason": "Identify the role of the OSI presentation layer."
+  },
+  "es:gate-ece:orMOGMkDDMxU4tXt": {
+    "subjectSlug": "digital-logic",
+    "topicSlug": "combinational-circuit",
+    "reason": "Evaluate a combinational circuit built from two multiplexers."
   }
 }

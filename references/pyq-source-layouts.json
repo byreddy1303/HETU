@@ -59508,6 +59508,2502 @@
       "width": 1063,
       "height": 1529,
       "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-ce:wFpUZlzhUsGaFPYp",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 13,
+      "printedNumber": 3,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ce_2014.pdf",
+      "paperSha256": "8690af9cee78d5d0d2e6ca42f483c99d22b4aeb7b1c10846fb575c60bde97bcd",
+      "paperFile": "cross-legacy/2014-ce.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            35,
+            256.923,
+            563.4400024414062,
+            404.803
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ce-1-13.webp",
+      "imageSha256": "594624e071b4ecdd37722e3722355f28a29b8619556f6ba2b48f4d4f2ddaf4ae",
+      "width": 1116,
+      "height": 366,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:jieb2JPlWh1zIFr0",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 39,
+      "printedNumber": 29,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ce_2014.pdf",
+      "paperSha256": "8690af9cee78d5d0d2e6ca42f483c99d22b4aeb7b1c10846fb575c60bde97bcd",
+      "paperFile": "cross-legacy/2014-ce.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            35,
+            719.883,
+            563.4400024414062,
+            800.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ce-1-39.webp",
+      "imageSha256": "d02612c1ecc6bd1bac2169659e3a9bc8e4d423a8863c4c55031823b173f8420f",
+      "width": 1153,
+      "height": 194,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:2Bdt8rEOc208EbEL",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 12,
+      "printedNumber": 2,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ce_2014.pdf",
+      "paperSha256": "8690af9cee78d5d0d2e6ca42f483c99d22b4aeb7b1c10846fb575c60bde97bcd",
+      "paperFile": "cross-legacy/2014-ce.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            35,
+            175.751,
+            563.4400024414062,
+            257.923
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ce-1-12.webp",
+      "imageSha256": "aaef14620b5b6e24d75ff4772d48b84730d8cde274fa6dd665702ba2190a08a4",
+      "width": 1095,
+      "height": 190,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:1uC7pz5mrzbOuDCX",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 14,
+      "printedNumber": 4,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ce_2014.pdf",
+      "paperSha256": "8690af9cee78d5d0d2e6ca42f483c99d22b4aeb7b1c10846fb575c60bde97bcd",
+      "paperFile": "cross-legacy/2014-ce.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            35,
+            403.803,
+            563.4400024414062,
+            553.843
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ce-1-14.webp",
+      "imageSha256": "8c8a67ff65bd65c78470e328dbc0d9142c854566ac86fa7e3a61935c312dcec3",
+      "width": 927,
+      "height": 370,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:jMaLZlh64z3ARJvg",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 15,
+      "printedNumber": 5,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ce_2014.pdf",
+      "paperSha256": "8690af9cee78d5d0d2e6ca42f483c99d22b4aeb7b1c10846fb575c60bde97bcd",
+      "paperFile": "cross-legacy/2014-ce.pdf",
+      "parts": [
+        {
+          "page": 29,
+          "box": [
+            35,
+            477.836,
+            563.4400024414062,
+            800.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ce-2-15.webp",
+      "imageSha256": "d631ed46f1bf050ab3621b49048c61cde6c74ad64dee53c5972bc17bb7207372",
+      "width": 1153,
+      "height": 767,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:I20TQ13agHoM5429",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 37,
+      "printedNumber": 27,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ce_2014.pdf",
+      "paperSha256": "8690af9cee78d5d0d2e6ca42f483c99d22b4aeb7b1c10846fb575c60bde97bcd",
+      "paperFile": "cross-legacy/2014-ce.pdf",
+      "parts": [
+        {
+          "page": 33,
+          "box": [
+            35,
+            195.003,
+            563.4400024414062,
+            275.443
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ce-2-37.webp",
+      "imageSha256": "d77dabec2bbdf2df7db19a9afa8b3a84152e68ff4bffacb6e13b45d39b92d3f9",
+      "width": 1116,
+      "height": 197,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:jVVx5G518V6QpYV4",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ce_2014.pdf",
+      "paperSha256": "8690af9cee78d5d0d2e6ca42f483c99d22b4aeb7b1c10846fb575c60bde97bcd",
+      "paperFile": "cross-legacy/2014-ce.pdf",
+      "parts": [
+        {
+          "page": 29,
+          "box": [
+            35,
+            97.443,
+            563.4400024414062,
+            194.443
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ce-2-11.webp",
+      "imageSha256": "95263179de081297957a2aaf0aad0a96efa7b8dba51f091d115e434f15dc853c",
+      "width": 1115,
+      "height": 192,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:OeioJohaUaoBmyej",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 12,
+      "printedNumber": 2,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ce_2014.pdf",
+      "paperSha256": "8690af9cee78d5d0d2e6ca42f483c99d22b4aeb7b1c10846fb575c60bde97bcd",
+      "paperFile": "cross-legacy/2014-ce.pdf",
+      "parts": [
+        {
+          "page": 29,
+          "box": [
+            35,
+            193.443,
+            563.4400024414062,
+            287.083
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ce-2-12.webp",
+      "imageSha256": "ae70f2c31a4a6eaef455bf2b3db9735ca78e77270d6947f8e73cda813de22ac2",
+      "width": 1096,
+      "height": 224,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:J3IusdhcJwNqtziS",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 38,
+      "printedNumber": 28,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ce_2014.pdf",
+      "paperSha256": "8690af9cee78d5d0d2e6ca42f483c99d22b4aeb7b1c10846fb575c60bde97bcd",
+      "paperFile": "cross-legacy/2014-ce.pdf",
+      "parts": [
+        {
+          "page": 33,
+          "box": [
+            35,
+            274.443,
+            563.4400024414062,
+            351.523
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ce-2-38.webp",
+      "imageSha256": "41f3a500bce8c551d1743ada6e0571e3c6cf8df82a6794f06dbf2d25a0ec8f80",
+      "width": 976,
+      "height": 202,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ece:hqEU8UPibNBivIx7",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 51,
+      "printedNumber": 41,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            35,
+            581.283,
+            563.4400024414062,
+            800.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-1-51.webp",
+      "imageSha256": "6daf54c097aafb9fd74391f58d3ee4b6b40609e01b6ee383a8b5309931327312",
+      "width": 1153,
+      "height": 530,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:BEqlUdz7YBCAgpyh",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 25,
+      "printedNumber": 15,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            35,
+            398.643,
+            563.4400024414062,
+            447.043
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-1-25.webp",
+      "imageSha256": "0dd8447de28cec88f8e60ec6d5eaf55f9b2e8dde1a458ec9f844ce0852c9fd37",
+      "width": 934,
+      "height": 137,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:LT0ukg2vCTsyyIic",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 50,
+      "printedNumber": 40,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            35,
+            331.563,
+            563.4400024414062,
+            582.283
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-1-50.webp",
+      "imageSha256": "d1676c9d655794bc1f118bc2c315776e6d65d89e04c2bbab712d066749f5ad39",
+      "width": 854,
+      "height": 602,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:O8fXyTIMPVyBQQaq",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 26,
+      "printedNumber": 16,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            35,
+            446.043,
+            563.4400024414062,
+            638.203
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-1-26.webp",
+      "imageSha256": "4e07ba4218d095308d604d83f555a413864d4a09cdb03c6ed3da822b1a5c6113",
+      "width": 1118,
+      "height": 467,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:g5v2PVoLemdJL0XX",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 52,
+      "printedNumber": 42,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            35,
+            48.843,
+            563.4400024414062,
+            328.372
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-1-52.webp",
+      "imageSha256": "db5b2c95c39c8403a5cb0bf72890602c8a7f082d33635a020c0e2a4a039b359d",
+      "width": 1153,
+      "height": 664,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:6qmJ5mMU8Qk4t22h",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 59,
+      "printedNumber": 49,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 17,
+          "box": [
+            35,
+            299.748,
+            563.4400024414062,
+            431.443
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-1-59.webp",
+      "imageSha256": "cfc691a7cf271a7faf3df062975f267d3478e45dc0344a73b74f13c1552f0f59",
+      "width": 1085,
+      "height": 328,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:RF9zMDn1ziFIjEZL",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 15,
+      "printedNumber": 5,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            35,
+            325.083,
+            563.4400024414062,
+            371.203
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-1-15.webp",
+      "imageSha256": "9e94b5f86f2586406ba67e706734501633dcebe813018c5706e8b8354500ddda",
+      "width": 1071,
+      "height": 131,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:P3rtOuIHaA9PwMvU",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 14,
+      "printedNumber": 4,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            35,
+            272.268,
+            563.4400024414062,
+            326.083
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-1-14.webp",
+      "imageSha256": "4748a1d47a84b332b69b9b37d06dffe8a3ef4b30062000d122ad2d0ac709a83c",
+      "width": 1095,
+      "height": 148,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:spqB2d0vPVc0a9ob",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            35,
+            81.843,
+            563.4400024414062,
+            180.283
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-1-11.webp",
+      "imageSha256": "995fcf7a0f44e95025d2fd012bcb3d0b6d8cf22a5e0d8b10c67a9f575f99fe18",
+      "width": 1051,
+      "height": 213,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:LEPM7IVAgesvBakO",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 12,
+      "printedNumber": 2,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            35,
+            176.131,
+            563.4400024414062,
+            225.403
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-1-12.webp",
+      "imageSha256": "cefc72c290cd62282407cf91984e19deb285df697217861312794f59d42c3e7c",
+      "width": 1098,
+      "height": 114,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:TTLDcNo4rteTkvsF",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 39,
+      "printedNumber": 29,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            35,
+            369.708,
+            563.4400024414062,
+            550.603
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-1-39.webp",
+      "imageSha256": "933324582b1c0158110f35621a81d8db5782dd12133a7868db99c66a9cf723bd",
+      "width": 1073,
+      "height": 441,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:5a103e0ebe11c",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 25,
+      "printedNumber": 15,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 29,
+          "box": [
+            35,
+            504.603,
+            563.4400024414062,
+            550.723
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-2-25.webp",
+      "imageSha256": "aae757d76075b40f42e0373ec73b55a0d4b02a486f3f805412a47b23be6be744",
+      "width": 1077,
+      "height": 131,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:C8n3q7rrNqrappuq",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 24,
+      "printedNumber": 14,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 29,
+          "box": [
+            35,
+            459.483,
+            563.4400024414062,
+            505.603
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-2-24.webp",
+      "imageSha256": "0aba3e1ab30313469cfa4cd91cb1f2f46c666cf455e2f7d81bddfba57a23d355",
+      "width": 928,
+      "height": 131,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:KuT5qpzTdImU9Mw3",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 26,
+      "printedNumber": 16,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 29,
+          "box": [
+            35,
+            549.723,
+            563.4400024414062,
+            650.932
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-2-26.webp",
+      "imageSha256": "aadf6a3b01bce127afecb41bd625ffdb10bfe0d3a89becfd88958c0b9fdc34f7",
+      "width": 1099,
+      "height": 243,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:GPt4HA4lsImVTFYu",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 50,
+      "printedNumber": 40,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 34,
+          "box": [
+            35,
+            299.403,
+            563.4400024414062,
+            800.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-2-50.webp",
+      "imageSha256": "f097fb67beb6568cfd49d541e130dcd03c445f6e567110e16d572db07536f393",
+      "width": 1153,
+      "height": 1178,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:xK5LWUe3Eujvmajz",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 51,
+      "printedNumber": 41,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 35,
+          "box": [
+            35,
+            74.163,
+            563.4400024414062,
+            319.123
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-2-51.webp",
+      "imageSha256": "ace6595a15f00bd9ef589343f98bcf7670a1f59b0e4c687b61a225f8a27cd42e",
+      "width": 1096,
+      "height": 571,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:B5GGI9gSsjTKJx4I",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 12,
+      "printedNumber": 2,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 27,
+          "box": [
+            35,
+            119.508,
+            563.4400024414062,
+            161.203
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-2-12.webp",
+      "imageSha256": "d378aa5eba61d2125931db360bf9109e87220faa2d0fb0e205bda37b02e82d65",
+      "width": 1075,
+      "height": 77,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:sTQ96OT2NnknxbGF",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 38,
+      "printedNumber": 28,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 31,
+          "box": [
+            35,
+            572.283,
+            563.4400024414062,
+            606.043
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-2-38.webp",
+      "imageSha256": "a391f35bdce1934c00718f10b92b813b0c2efec2936c81d50b720876a04e2a9e",
+      "width": 1087,
+      "height": 102,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:utcVlk2zRke8ziQU",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 27,
+          "box": [
+            35,
+            74.628,
+            563.4400024414062,
+            128.443
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-2-11.webp",
+      "imageSha256": "43e6b63d23ae92c3e57c8a4c02ffb66c1e2ed4bf8320976ef344720d2ed12d63",
+      "width": 1099,
+      "height": 110,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:6hlMc9JgtAWOVveb",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 36,
+      "printedNumber": 26,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 31,
+          "box": [
+            35,
+            370.203,
+            563.4400024414062,
+            514.723
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-2-36.webp",
+      "imageSha256": "9fed284077635de0f44b5ee90fc94f9f8a969428e3c8117c5cee75651f637223",
+      "width": 765,
+      "height": 357,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:BXAnDF8YERNBGGqU",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 3,
+      "masterNumber": 52,
+      "printedNumber": 42,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 58,
+          "box": [
+            35,
+            61.233,
+            563.4400024414062,
+            349.468
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-3-52.webp",
+      "imageSha256": "fea2561fe6c6f612154ab3bac06ab528bf587d26226c9f27e95a312b696e0f1d",
+      "width": 1096,
+      "height": 670,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:L8eTHX1y1J5GEPci",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 3,
+      "masterNumber": 51,
+      "printedNumber": 41,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 57,
+          "box": [
+            35,
+            398.748,
+            563.4400024414062,
+            800.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-3-51.webp",
+      "imageSha256": "dcd41fbcb17d2f47031c6d319a3b41a7885e7ad902c73c705b1a0d0dd491c769",
+      "width": 1153,
+      "height": 949,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:mlrBA0qPI3pfVY6Z",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 3,
+      "masterNumber": 25,
+      "printedNumber": 15,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 51,
+          "box": [
+            35,
+            48.843,
+            563.4400024414062,
+            263.083
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-3-25.webp",
+      "imageSha256": "6fc6b0e162d1af6392df1fd661c94763fdab2ae740138d3317bc6c3e55074e30",
+      "width": 1153,
+      "height": 514,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:orMOGMkDDMxU4tXt",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 3,
+      "masterNumber": 26,
+      "printedNumber": 16,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 51,
+          "box": [
+            35,
+            262.083,
+            563.4400024414062,
+            470.668
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-3-26.webp",
+      "imageSha256": "cb5d385c7f26d37194f0f3c3275c5125c5f2d5e17c6782a1ef7027908583715f",
+      "width": 976,
+      "height": 505,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:T2AUnpWqUl6C8pK8",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 3,
+      "masterNumber": 39,
+      "printedNumber": 29,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 53,
+          "box": [
+            35,
+            499.626,
+            563.4400024414062,
+            800.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-3-39.webp",
+      "imageSha256": "55197734631fbb36b9ddaf57bb81e606f6d728284dc32aa3eed20723dc9de228",
+      "width": 1153,
+      "height": 717,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:yDJKppBzpDDZoNvo",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 3,
+      "masterNumber": 14,
+      "printedNumber": 4,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 48,
+          "box": [
+            35,
+            483.123,
+            563.4400024414062,
+            554.563
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-3-14.webp",
+      "imageSha256": "9f498166ff345aa88e5fd34b797adf67afa129dd23a11d1302041c3b409ca0c8",
+      "width": 1111,
+      "height": 189,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:PVxHrxlI65rkvN9j",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 3,
+      "masterNumber": 38,
+      "printedNumber": 28,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 53,
+          "box": [
+            35,
+            454.683,
+            563.4400024414062,
+            500.626
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-3-38.webp",
+      "imageSha256": "d0b1a4d8a9417c018b211bb93110b392740def90ab0290861822a446c366d55a",
+      "width": 1093,
+      "height": 131,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:xtneu5p6q22RIn8V",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 3,
+      "masterNumber": 37,
+      "printedNumber": 27,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 53,
+          "box": [
+            35,
+            368,
+            563.4400024414062,
+            455.683
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-3-37.webp",
+      "imageSha256": "c47696ac187334e951a4adb58bbdc5eb9a8402ddd12b01c112760720e343f636",
+      "width": 997,
+      "height": 227,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:sgPkTvhKtIQI2lCD",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 4,
+      "masterNumber": 25,
+      "printedNumber": 15,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 72,
+          "box": [
+            35,
+            318.963,
+            563.4400024414062,
+            800.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-4-25.webp",
+      "imageSha256": "567ae1c35b15c84e46bdefdfcdc471a4e2a048a96121eb36c56df3386d0f4013",
+      "width": 1153,
+      "height": 1133,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:7jyOWGWkYnP2lXRt",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 4,
+      "masterNumber": 51,
+      "printedNumber": 41,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 78,
+          "box": [
+            35,
+            519.363,
+            563.4400024414062,
+            697.363
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-4-51.webp",
+      "imageSha256": "29dbefa1009fb9c5e5e8d7f43be99b6f851213b6490b7ddf116a2fa30fd51440",
+      "width": 1115,
+      "height": 391,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:Ab28Ll5eGSQb7CzT",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 4,
+      "masterNumber": 50,
+      "printedNumber": 40,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 78,
+          "box": [
+            35,
+            258.348,
+            563.4400024414062,
+            521.811
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-4-50.webp",
+      "imageSha256": "febb9113d150627198d1b52bbadc745f82a243ffa0db79209d3e1cb5ac70c830",
+      "width": 1100,
+      "height": 631,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:SRd1bMUEQc5yxjFY",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 4,
+      "masterNumber": 13,
+      "printedNumber": 3,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 70,
+          "box": [
+            35,
+            176.131,
+            563.4400024414062,
+            214.243
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-4-13.webp",
+      "imageSha256": "7945ca835136c46d5c4e6ee68aa73f76db7fdd62dcbd9d5c30012dded4fad4b0",
+      "width": 1059,
+      "height": 86,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:38BtkXBQYOeZ7b6m",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 4,
+      "masterNumber": 37,
+      "printedNumber": 27,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 75,
+          "box": [
+            35,
+            176.131,
+            563.4400024414062,
+            250.003
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-4-37.webp",
+      "imageSha256": "a0ff2e2c0eb9f3c66a18e6a402c4aae385360e3ba3a410ca20639054ae9c5d9d",
+      "width": 1113,
+      "height": 157,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:glwbHN6EdNAf24TO",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 4,
+      "masterNumber": 32,
+      "printedNumber": 22,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ec_2014.pdf",
+      "paperSha256": "4a7a429f29d087881a663b48760c9f2750d50eba67f22b4cb7086e58f4520fc3",
+      "paperFile": "cross-legacy/2014-ec.pdf",
+      "parts": [
+        {
+          "page": 74,
+          "box": [
+            35,
+            376.803,
+            563.4400024414062,
+            448.243
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ec-4-32.webp",
+      "imageSha256": "969dd84e4403235ae62f7869b2468beff3c6105b96404570a904122a602fa93f",
+      "width": 1103,
+      "height": 189,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ee:I75vwqfNvUq4gTk5",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 60,
+      "printedNumber": 50,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ee_2014.pdf",
+      "paperSha256": "185d823e6d70c110a45d57a9727820201b930edd2290f844d999de96a03a37f4",
+      "paperFile": "cross-legacy/2014-ee.pdf",
+      "parts": [
+        {
+          "page": 19,
+          "box": [
+            35,
+            49.094,
+            563.219970703125,
+            801.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ee-1-60.webp",
+      "imageSha256": "ed8252e4a69ec0793c9121f9bd5bbc2023092438c28dd45f309147c4cb7d4e42",
+      "width": 1153,
+      "height": 1751,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:bytLaThOKf2eAC8H",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 31,
+      "printedNumber": 21,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ee_2014.pdf",
+      "paperSha256": "185d823e6d70c110a45d57a9727820201b930edd2290f844d999de96a03a37f4",
+      "paperFile": "cross-legacy/2014-ee.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            35,
+            49.094,
+            563.219970703125,
+            107.874
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ee-1-31.webp",
+      "imageSha256": "6a7849e62a00bac981de8ac6c0d3f97d79afbeb2535684492b235462f603b25e",
+      "width": 1153,
+      "height": 107,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:62OPj77JpfAvDPfn",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 37,
+      "printedNumber": 27,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ee_2014.pdf",
+      "paperSha256": "185d823e6d70c110a45d57a9727820201b930edd2290f844d999de96a03a37f4",
+      "paperFile": "cross-legacy/2014-ee.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            35,
+            461.594,
+            563.219970703125,
+            533.874
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ee-1-37.webp",
+      "imageSha256": "f5bed0f87068535c7015986b37ed898360deac6f4451da5ee56378337685167e",
+      "width": 1116,
+      "height": 191,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:4GbfBIwYSpThBbRv",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ee_2014.pdf",
+      "paperSha256": "185d823e6d70c110a45d57a9727820201b930edd2290f844d999de96a03a37f4",
+      "paperFile": "cross-legacy/2014-ee.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            35,
+            82.034,
+            563.219970703125,
+            218.214
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ee-1-11.webp",
+      "imageSha256": "bd7de39f0d028cddaecf94683d86058d535c2d55b0409f55a8f1e4b73b5759d8",
+      "width": 1067,
+      "height": 321,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:Z26Ephi9A1gMgzYx",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 56,
+      "printedNumber": 46,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ee_2014.pdf",
+      "paperSha256": "185d823e6d70c110a45d57a9727820201b930edd2290f844d999de96a03a37f4",
+      "paperFile": "cross-legacy/2014-ee.pdf",
+      "parts": [
+        {
+          "page": 17,
+          "box": [
+            35,
+            535.214,
+            563.219970703125,
+            801.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ee-1-56.webp",
+      "imageSha256": "8bde61928dc970bb376a83ac8b96bba34b8a06e9f526a00984ded91058f65090",
+      "width": 1153,
+      "height": 637,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:xIs238Ag9dIHw9EV",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 60,
+      "printedNumber": 50,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ee_2014.pdf",
+      "paperSha256": "185d823e6d70c110a45d57a9727820201b930edd2290f844d999de96a03a37f4",
+      "paperFile": "cross-legacy/2014-ee.pdf",
+      "parts": [
+        {
+          "page": 40,
+          "box": [
+            35,
+            282.003,
+            563.219970703125,
+            444.588
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ee-2-60.webp",
+      "imageSha256": "d7e0d220dd6e8a0f47c7c5489cd7ffeb4f2fdd8d1f88a6003f5507a111e67cfd",
+      "width": 1107,
+      "height": 399,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:QtGFxv8HHCaHY1r6",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 61,
+      "printedNumber": 51,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ee_2014.pdf",
+      "paperSha256": "185d823e6d70c110a45d57a9727820201b930edd2290f844d999de96a03a37f4",
+      "paperFile": "cross-legacy/2014-ee.pdf",
+      "parts": [
+        {
+          "page": 40,
+          "box": [
+            35,
+            443.588,
+            563.219970703125,
+            801.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ee-2-61.webp",
+      "imageSha256": "fe964f7fb19614bfecfef6f51026de7867627fd5d2e1dc4fc62f26d7cbd25f54",
+      "width": 1153,
+      "height": 847,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:0dyy0y7eiwLmiRF9",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 12,
+      "printedNumber": 2,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ee_2014.pdf",
+      "paperSha256": "185d823e6d70c110a45d57a9727820201b930edd2290f844d999de96a03a37f4",
+      "paperFile": "cross-legacy/2014-ee.pdf",
+      "parts": [
+        {
+          "page": 31,
+          "box": [
+            35,
+            176.339,
+            563.219970703125,
+            227.871
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ee-2-12.webp",
+      "imageSha256": "39246ec8d56696abe907fd76e66479220f9b197c7455384c924d0c840c942ced",
+      "width": 1115,
+      "height": 123,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:ZbgvJEyXZ2hqOdA2",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 37,
+      "printedNumber": 27,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ee_2014.pdf",
+      "paperSha256": "185d823e6d70c110a45d57a9727820201b930edd2290f844d999de96a03a37f4",
+      "paperFile": "cross-legacy/2014-ee.pdf",
+      "parts": [
+        {
+          "page": 35,
+          "box": [
+            35,
+            334.511,
+            563.219970703125,
+            456.895
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ee-2-37.webp",
+      "imageSha256": "c5a7a0dee600803ab338de4cb66cc0268f436ae588587b525e078d54180efdfc",
+      "width": 847,
+      "height": 306,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:rOxa5RzfducI5KJR",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ee_2014.pdf",
+      "paperSha256": "185d823e6d70c110a45d57a9727820201b930edd2290f844d999de96a03a37f4",
+      "paperFile": "cross-legacy/2014-ee.pdf",
+      "parts": [
+        {
+          "page": 31,
+          "box": [
+            35,
+            82.034,
+            563.219970703125,
+            178.79
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ee-2-11.webp",
+      "imageSha256": "5b2bcf0e82569c2c1a4b33bfea0e5bc132e3cde33199bd8d9c13607762e03d4b",
+      "width": 892,
+      "height": 181,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:1U55uIEKgWyWASeB",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 3,
+      "masterNumber": 61,
+      "printedNumber": 51,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ee_2014.pdf",
+      "paperSha256": "185d823e6d70c110a45d57a9727820201b930edd2290f844d999de96a03a37f4",
+      "paperFile": "cross-legacy/2014-ee.pdf",
+      "parts": [
+        {
+          "page": 62,
+          "box": [
+            35,
+            486.963,
+            563.4400024414062,
+            800.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ee-3-61.webp",
+      "imageSha256": "46356c4f359c39c3b7e6b797b47c6603dd9d95215b1d2b38b46373536d5191c9",
+      "width": 1153,
+      "height": 746,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:UxYaIognEz8UXDP9",
+      "bookSlug": "gate-cross-digital",
+      "year": 2014,
+      "set": 3,
+      "masterNumber": 31,
+      "printedNumber": 21,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ee_2014.pdf",
+      "paperSha256": "185d823e6d70c110a45d57a9727820201b930edd2290f844d999de96a03a37f4",
+      "paperFile": "cross-legacy/2014-ee.pdf",
+      "parts": [
+        {
+          "page": 54,
+          "box": [
+            35,
+            487.263,
+            563.4400024414062,
+            800.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ee-3-31.webp",
+      "imageSha256": "42cc1531b3e3c3ab62fb0c32ac429a179fd4fd9586c46d29169f42a6f2152a2a",
+      "width": 1153,
+      "height": 746,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:tzVf0jvsFupYbZzU",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 3,
+      "masterNumber": 14,
+      "printedNumber": 4,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ee_2014.pdf",
+      "paperSha256": "185d823e6d70c110a45d57a9727820201b930edd2290f844d999de96a03a37f4",
+      "paperFile": "cross-legacy/2014-ee.pdf",
+      "parts": [
+        {
+          "page": 50,
+          "box": [
+            35,
+            434.643,
+            563.4400024414062,
+            544.063
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ee-3-14.webp",
+      "imageSha256": "0477e29624c241b290ec07ba8421cfb3f84f7bd7640b06e28101430c8d209a09",
+      "width": 1116,
+      "height": 277,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:ZcN48LAQzxlPB2iz",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 3,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/ee_2014.pdf",
+      "paperSha256": "185d823e6d70c110a45d57a9727820201b930edd2290f844d999de96a03a37f4",
+      "paperFile": "cross-legacy/2014-ee.pdf",
+      "parts": [
+        {
+          "page": 50,
+          "box": [
+            35,
+            82.023,
+            563.4400024414062,
+            203.623
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-ee-3-11.webp",
+      "imageSha256": "bd8256b5f496797203cdc0fcd11bf74d093d474725aec13dc46b2543fb9fc8a5",
+      "width": 1019,
+      "height": 288,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-in:dZfevGxhcNHJwKSk",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": null,
+      "masterNumber": 12,
+      "printedNumber": 2,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/in_2014.pdf",
+      "paperSha256": "006aaada53fa48ab2f8e1ce2a37fc26af4860cda459f6b99727640bbc3fdda01",
+      "paperFile": "cross-legacy/2014-in.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            35,
+            225.651,
+            563.4400024414062,
+            314.083
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-in-1-12.webp",
+      "imageSha256": "62d5c5194d367d85484a65ded21edf208f701cba35485dc28fef5a76cb24c17e",
+      "width": 1116,
+      "height": 229,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-in:W77tn9FaPa90TdkT",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": null,
+      "masterNumber": 36,
+      "printedNumber": 26,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/in_2014.pdf",
+      "paperSha256": "006aaada53fa48ab2f8e1ce2a37fc26af4860cda459f6b99727640bbc3fdda01",
+      "paperFile": "cross-legacy/2014-in.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            35,
+            109.443,
+            563.4400024414062,
+            265.723
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-in-1-36.webp",
+      "imageSha256": "de4553274de96fcc5874af5d5348ae15082b31d3ed346af3d3ca4d7720e6092a",
+      "width": 1094,
+      "height": 368,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-in:SEwBfE7Hz3tA4lzn",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": null,
+      "masterNumber": 38,
+      "printedNumber": 28,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/in_2014.pdf",
+      "paperSha256": "006aaada53fa48ab2f8e1ce2a37fc26af4860cda459f6b99727640bbc3fdda01",
+      "paperFile": "cross-legacy/2014-in.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            35,
+            420.723,
+            563.4400024414062,
+            562.972
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-in-1-38.webp",
+      "imageSha256": "4ecceb400852fb3040c20234a2c6744f2fcd5b4876c30e1635b33a2a842bfff9",
+      "width": 845,
+      "height": 352,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-in:x3TWBlhyuEGLWjv6",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": null,
+      "masterNumber": 15,
+      "printedNumber": 5,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/in_2014.pdf",
+      "paperSha256": "006aaada53fa48ab2f8e1ce2a37fc26af4860cda459f6b99727640bbc3fdda01",
+      "paperFile": "cross-legacy/2014-in.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            35,
+            61.443,
+            563.4400024414062,
+            282.523
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-in-1-15.webp",
+      "imageSha256": "8aa54d2ab7aacd709f30733008d1660b2b7fdb5fa694525326e7eaae1aa83af2",
+      "width": 1116,
+      "height": 516,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-me:f7mvg0ngqjNBkKtj",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 15,
+      "printedNumber": 5,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/me_2014.pdf",
+      "paperSha256": "0d72885cf5ed0ac2365d25bc729c24836322b26ff46edc0fe4e4981ef9ed1432",
+      "paperFile": "cross-legacy/2014-me.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            35,
+            521.658,
+            563.0,
+            617.21
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-me-1-15.webp",
+      "imageSha256": "9be60506325526cca44230c7fd71e290f121521d61be897d184e043cfd037d24",
+      "width": 1115,
+      "height": 245,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:owwxnKA5oZboOQtw",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/me_2014.pdf",
+      "paperSha256": "0d72885cf5ed0ac2365d25bc729c24836322b26ff46edc0fe4e4981ef9ed1432",
+      "paperFile": "cross-legacy/2014-me.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            35,
+            108.974,
+            563.0,
+            225.165
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-me-1-11.webp",
+      "imageSha256": "f427caf4a7696d021a90ef84111194a91209580651bff633813afa54c7256750",
+      "width": 1108,
+      "height": 277,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:Lo521Edd8ATGUlCa",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 1,
+      "masterNumber": 38,
+      "printedNumber": 28,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/me_2014.pdf",
+      "paperSha256": "0d72885cf5ed0ac2365d25bc729c24836322b26ff46edc0fe4e4981ef9ed1432",
+      "paperFile": "cross-legacy/2014-me.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            35,
+            288.797,
+            563.0,
+            387.054
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-me-1-38.webp",
+      "imageSha256": "95d6684a3d12e57b2e8f2c75ac50c87e03ea756a44fa0a701061cc66183e89f6",
+      "width": 1116,
+      "height": 251,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:YiPX0sCuoZYvcVIH",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 14,
+      "printedNumber": 4,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/me_2014.pdf",
+      "paperSha256": "0d72885cf5ed0ac2365d25bc729c24836322b26ff46edc0fe4e4981ef9ed1432",
+      "paperFile": "cross-legacy/2014-me.pdf",
+      "parts": [
+        {
+          "page": 26,
+          "box": [
+            35,
+            361.443,
+            563.4400024414062,
+            426.036
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-me-2-14.webp",
+      "imageSha256": "641b60d6a1874413c96482aaf8e0c0fa04919407ba6167ff59f33ece6b00d412",
+      "width": 1116,
+      "height": 173,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:ApZx910EK9502rna",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 2,
+      "masterNumber": 38,
+      "printedNumber": 28,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/me_2014.pdf",
+      "paperSha256": "0d72885cf5ed0ac2365d25bc729c24836322b26ff46edc0fe4e4981ef9ed1432",
+      "paperFile": "cross-legacy/2014-me.pdf",
+      "parts": [
+        {
+          "page": 30,
+          "box": [
+            35,
+            525.243,
+            563.4400024414062,
+            610.123
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-me-2-38.webp",
+      "imageSha256": "13a64789903c7b9720eb137ed936d414d85acf7c671acd6751a43ffe8354ed0a",
+      "width": 1129,
+      "height": 220,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:p1fWJmXKIwYjLCwB",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 3,
+      "masterNumber": 38,
+      "printedNumber": 28,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/me_2014.pdf",
+      "paperSha256": "0d72885cf5ed0ac2365d25bc729c24836322b26ff46edc0fe4e4981ef9ed1432",
+      "paperFile": "cross-legacy/2014-me.pdf",
+      "parts": [
+        {
+          "page": 51,
+          "box": [
+            35,
+            349.388,
+            563.0,
+            448.78
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-me-3-38.webp",
+      "imageSha256": "592967be40e20985e670f22083ac17dd9a24f3878202ed5915471d94db0de780",
+      "width": 1116,
+      "height": 254,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:wa85JVYnbH6Pfnx5",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 3,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/me_2014.pdf",
+      "paperSha256": "0d72885cf5ed0ac2365d25bc729c24836322b26ff46edc0fe4e4981ef9ed1432",
+      "paperFile": "cross-legacy/2014-me.pdf",
+      "parts": [
+        {
+          "page": 46,
+          "box": [
+            35,
+            82.934,
+            563.0,
+            176.031
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-me-3-11.webp",
+      "imageSha256": "bae7b820490ce1a63c445fb2728727dce368afa019844bec417f07438f2230ec",
+      "width": 1118,
+      "height": 174,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:3msIuoj7nRGLArps",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 3,
+      "masterNumber": 14,
+      "printedNumber": 4,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/me_2014.pdf",
+      "paperSha256": "0d72885cf5ed0ac2365d25bc729c24836322b26ff46edc0fe4e4981ef9ed1432",
+      "paperFile": "cross-legacy/2014-me.pdf",
+      "parts": [
+        {
+          "page": 46,
+          "box": [
+            35,
+            346.21,
+            563.0,
+            433.733
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-me-3-14.webp",
+      "imageSha256": "94a6ba67997b741b63ba723d5d663606281b79b09dd933818d6b175838185c31",
+      "width": 1119,
+      "height": 226,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:BnBtbAPUep5imfcO",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 4,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/me_2014.pdf",
+      "paperSha256": "0d72885cf5ed0ac2365d25bc729c24836322b26ff46edc0fe4e4981ef9ed1432",
+      "paperFile": "cross-legacy/2014-me.pdf",
+      "parts": [
+        {
+          "page": 66,
+          "box": [
+            35,
+            79.316,
+            563.4400024414062,
+            208.483
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-me-4-11.webp",
+      "imageSha256": "ff1fd722a5331b40673c9d21f5d344719314e7109025a2b078348e1c9f12cd8b",
+      "width": 1120,
+      "height": 299,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:AxeoT6jBvLXUBCNK",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 4,
+      "masterNumber": 38,
+      "printedNumber": 28,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/me_2014.pdf",
+      "paperSha256": "0d72885cf5ed0ac2365d25bc729c24836322b26ff46edc0fe4e4981ef9ed1432",
+      "paperFile": "cross-legacy/2014-me.pdf",
+      "parts": [
+        {
+          "page": 69,
+          "box": [
+            35,
+            640.443,
+            563.4400024414062,
+            800.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-me-4-38.webp",
+      "imageSha256": "8006ca1784fdd11cb11876c5cb31f35ab5dc9f81c1e3d66f3c31ff1df2b899c3",
+      "width": 1153,
+      "height": 393,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:FjrMuR9BillXe8Bn",
+      "bookSlug": "gate-cross-math",
+      "year": 2014,
+      "set": 4,
+      "masterNumber": 14,
+      "printedNumber": 4,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2014/me_2014.pdf",
+      "paperSha256": "0d72885cf5ed0ac2365d25bc729c24836322b26ff46edc0fe4e4981ef9ed1432",
+      "paperFile": "cross-legacy/2014-me.pdf",
+      "parts": [
+        {
+          "page": 66,
+          "box": [
+            35,
+            367.083,
+            563.4400024414062,
+            455.923
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2014-me-4-14.webp",
+      "imageSha256": "1a8e864b57ea207a13002a6938e16167d04f81941ce4e9c39e02aedbec17b685",
+      "width": 1118,
+      "height": 229,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-ece:mh2mj6sc",
+      "bookSlug": "gate-cross-digital",
+      "year": 2020,
+      "set": null,
+      "masterNumber": 48,
+      "printedNumber": 38,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2020/ec_2020.pdf",
+      "paperSha256": "f6b51c7f9f433cd7eaaeb276e66abe5b9e9b2e7b8b14034d551515b6d6e7de2d",
+      "paperFile": "cross-legacy/2020-ec.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            38,
+            271.927,
+            568.9599609375,
+            411.579
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2020-ec-1-48.webp",
+      "imageSha256": "3efc92a3e89d6dc6c8b1026343bee844b9d61d7662c2bc254b385ad0dba4c563",
+      "width": 897,
+      "height": 300,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:mh2mjlv4",
+      "bookSlug": "gate-cross-digital",
+      "year": 2020,
+      "set": null,
+      "masterNumber": 20,
+      "printedNumber": 10,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2020/ec_2020.pdf",
+      "paperSha256": "f6b51c7f9f433cd7eaaeb276e66abe5b9e9b2e7b8b14034d551515b6d6e7de2d",
+      "paperFile": "cross-legacy/2020-ec.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            38,
+            200.999,
+            568.9599609375,
+            503.522
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2020-ec-1-20.webp",
+      "imageSha256": "1ebae4aa8103c2cfe61f657d2e69a7150ec7d895e19594500b2974530bae2e5c",
+      "width": 915,
+      "height": 673,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:mh2mjlsp",
+      "bookSlug": "gate-cross-digital",
+      "year": 2020,
+      "set": null,
+      "masterNumber": 60,
+      "printedNumber": 50,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2020/ec_2020.pdf",
+      "paperSha256": "f6b51c7f9f433cd7eaaeb276e66abe5b9e9b2e7b8b14034d551515b6d6e7de2d",
+      "paperFile": "cross-legacy/2020-ec.pdf",
+      "parts": [
+        {
+          "page": 17,
+          "box": [
+            38,
+            121.665,
+            568.9599609375,
+            447.83
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2020-ec-1-60.webp",
+      "imageSha256": "b9c6c2e2449ed8ea6136340a1bcdd0f6b9d79ba028c0745af806c061eb95ec1e",
+      "width": 901,
+      "height": 727,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:mh2mjlm9",
+      "bookSlug": "gate-cross-digital",
+      "year": 2020,
+      "set": null,
+      "masterNumber": 49,
+      "printedNumber": 39,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2020/ec_2020.pdf",
+      "paperSha256": "f6b51c7f9f433cd7eaaeb276e66abe5b9e9b2e7b8b14034d551515b6d6e7de2d",
+      "paperFile": "cross-legacy/2020-ec.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            38,
+            409.579,
+            568.9599609375,
+            736.27
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2020-ec-1-49.webp",
+      "imageSha256": "1a42be572edf4d78aeb945eddc1b6601d6ab16312b34f62fcb88de483dc8a306",
+      "width": 901,
+      "height": 728,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:mh2mho0l",
+      "bookSlug": "gate-cross-math",
+      "year": 2020,
+      "set": null,
+      "masterNumber": 35,
+      "printedNumber": 25,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2020/ec_2020.pdf",
+      "paperSha256": "f6b51c7f9f433cd7eaaeb276e66abe5b9e9b2e7b8b14034d551515b6d6e7de2d",
+      "paperFile": "cross-legacy/2020-ec.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            38,
+            139.003,
+            568.9599609375,
+            222.266
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2020-ec-1-35.webp",
+      "imageSha256": "0bcea9ea9533f944fe32f61daf0cfdea89ebd39a5760dcb659de89dea5df5a8b",
+      "width": 919,
+      "height": 175,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:mh2mjlxt",
+      "bookSlug": "gate-cross-math",
+      "year": 2020,
+      "set": null,
+      "masterNumber": 64,
+      "printedNumber": 54,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2020/ec_2020.pdf",
+      "paperSha256": "f6b51c7f9f433cd7eaaeb276e66abe5b9e9b2e7b8b14034d551515b6d6e7de2d",
+      "paperFile": "cross-legacy/2020-ec.pdf",
+      "parts": [
+        {
+          "page": 18,
+          "box": [
+            38,
+            325.516,
+            568.9599609375,
+            392.664
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2020-ec-1-64.webp",
+      "imageSha256": "37f45d83e036a46be904183b25f50b7fa68f7af5b179d56789b088c62d3add28",
+      "width": 899,
+      "height": 131,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:mh2mhnyz",
+      "bookSlug": "gate-cross-math",
+      "year": 2020,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2020/ec_2020.pdf",
+      "paperSha256": "f6b51c7f9f433cd7eaaeb276e66abe5b9e9b2e7b8b14034d551515b6d6e7de2d",
+      "paperFile": "cross-legacy/2020-ec.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            38,
+            358.616,
+            568.9599609375,
+            484.083
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2020-ec-1-11.webp",
+      "imageSha256": "dfc10f431091f4b9cf93779805d305963bc026c00e050caf7a3b37fb2845f7b6",
+      "width": 915,
+      "height": 265,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:mh2mik9u",
+      "bookSlug": "gate-cross-math",
+      "year": 2020,
+      "set": null,
+      "masterNumber": 36,
+      "printedNumber": 26,
+      "paperUrl": "https://gate2024.iisc.ac.in/wp-content/uploads/2020/ec_2020.pdf",
+      "paperSha256": "f6b51c7f9f433cd7eaaeb276e66abe5b9e9b2e7b8b14034d551515b6d6e7de2d",
+      "paperFile": "cross-legacy/2020-ec.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            38,
+            242.505,
+            568.9599609375,
+            417.358
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2020-ec-1-36.webp",
+      "imageSha256": "6de0e4aba60b7b187093538d0aff30483e1bdb561028b0b611b5407af41359b8",
+      "width": 901,
+      "height": 379,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:mh0zb9mx",
+      "bookSlug": "gate-cross-digital",
+      "year": 2021,
+      "set": null,
+      "masterNumber": 41,
+      "printedNumber": 31,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/ec_2021.pdf",
+      "paperSha256": "cab9167225d3c92c96e7397bce53f3ebdc0f39a64c9740996a166e9913ff415c",
+      "paperFile": "cross-legacy/2021-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 24,
+          "box": [
+            40,
+            95.634,
+            580.0,
+            720.72
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2021-ec-1-41.webp",
+      "imageSha256": "6a9b14974465fc1bb58ca90d36e80e042bbc1c4c95ddd8e294b4b6f221054724",
+      "width": 1002,
+      "height": 815,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:mh0zba5a",
+      "bookSlug": "gate-cross-digital",
+      "year": 2021,
+      "set": null,
+      "masterNumber": 56,
+      "printedNumber": 46,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/ec_2021.pdf",
+      "paperSha256": "cab9167225d3c92c96e7397bce53f3ebdc0f39a64c9740996a166e9913ff415c",
+      "paperFile": "cross-legacy/2021-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 33,
+          "box": [
+            40,
+            352.919,
+            580.0,
+            720.72
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2021-ec-1-56.webp",
+      "imageSha256": "bd790b7813e506a0df4f253b072850f9cdae52ad0342fb419f53091b07c4f700",
+      "width": 1003,
+      "height": 520,
+      "wrongAnswerPenaltyThirds": 0,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:ghuu9Zn9SiFiiUf56L1klnrjmmn",
+      "bookSlug": "gate-cross-math",
+      "year": 2021,
+      "set": null,
+      "masterNumber": 61,
+      "printedNumber": 51,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/ec_2021.pdf",
+      "paperSha256": "cab9167225d3c92c96e7397bce53f3ebdc0f39a64c9740996a166e9913ff415c",
+      "paperFile": "cross-legacy/2021-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 35,
+          "box": [
+            40,
+            529.047,
+            580.0,
+            720.72
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2021-ec-1-61.webp",
+      "imageSha256": "fc357e0afeef345ceb86774a0fdf2043461a3a84798b04a391dfc9c0d042979f",
+      "width": 1002,
+      "height": 230,
+      "wrongAnswerPenaltyThirds": 0,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:AOEzw8EouIbwulPq7d1klon7err",
+      "bookSlug": "gate-cross-math",
+      "year": 2021,
+      "set": null,
+      "masterNumber": 37,
+      "printedNumber": 27,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/ec_2021.pdf",
+      "paperSha256": "cab9167225d3c92c96e7397bce53f3ebdc0f39a64c9740996a166e9913ff415c",
+      "paperFile": "cross-legacy/2021-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 21,
+          "box": [
+            40,
+            430.047,
+            580.0,
+            720.72
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2021-ec-1-37.webp",
+      "imageSha256": "22742ae8d0725f9622f3c14b69b4205bc491d4efd9e4ebd802bd0b40cb9b0c59",
+      "width": 1002,
+      "height": 627,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:Mjf1DqicAAnrCv4ReS1klop2jgg",
+      "bookSlug": "gate-cross-math",
+      "year": 2021,
+      "set": null,
+      "masterNumber": 13,
+      "printedNumber": 3,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/ec_2021.pdf",
+      "paperSha256": "cab9167225d3c92c96e7397bce53f3ebdc0f39a64c9740996a166e9913ff415c",
+      "paperFile": "cross-legacy/2021-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            40,
+            307.448,
+            580.0,
+            498.901
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2021-ec-1-13.webp",
+      "imageSha256": "d16308cc35a7fa0c082359fcad2ddad9ec0b6fedffa8b3709f5a60c15b6daa8e",
+      "width": 1002,
+      "height": 428,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:F5vrvVNtf2nFSOCgwi1klnqq1vo",
+      "bookSlug": "gate-cross-math",
+      "year": 2021,
+      "set": null,
+      "masterNumber": 46,
+      "printedNumber": 36,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/ec_2021.pdf",
+      "paperSha256": "cab9167225d3c92c96e7397bce53f3ebdc0f39a64c9740996a166e9913ff415c",
+      "paperFile": "cross-legacy/2021-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 29,
+          "box": [
+            40,
+            151.465,
+            580.0,
+            265.215
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2021-ec-1-46.webp",
+      "imageSha256": "86e07016da73d6f0797101e7a4eb94f52eb786694c9ccc6789c3d80376a22d11",
+      "width": 1002,
+      "height": 249,
+      "wrongAnswerPenaltyThirds": 0,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:U8nZ9crkQvObJieSSr1klnsarge",
+      "bookSlug": "gate-cross-math",
+      "year": 2021,
+      "set": null,
+      "masterNumber": 26,
+      "printedNumber": 16,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/ec_2021.pdf",
+      "paperSha256": "cab9167225d3c92c96e7397bce53f3ebdc0f39a64c9740996a166e9913ff415c",
+      "paperFile": "cross-legacy/2021-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 18,
+          "box": [
+            40,
+            157.797,
+            580.0,
+            211.686
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2021-ec-1-26.webp",
+      "imageSha256": "74dd46e76ec2b649757015cef90c88da00bc68c053ad15af80d0dd48a2ca93a3",
+      "width": 1002,
+      "height": 113,
+      "wrongAnswerPenaltyThirds": 0,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ee:mh6e1drx",
+      "bookSlug": "gate-cross-digital",
+      "year": 2021,
+      "set": null,
+      "masterNumber": 32,
+      "printedNumber": 22,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/ee_2021.pdf",
+      "paperSha256": "198f5ebecf32291aaaa1468bab5ed6b163100b5cc2b7674bb77c0153890c201f",
+      "paperFile": "cross-legacy/2021-ee-paper.pdf",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            40,
+            214.203,
+            580.0,
+            338.314
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2021-ee-1-32.webp",
+      "imageSha256": "5cbaa38f3099d277842c2fde13c6f11da70b3c2ed2d8ae8b608ba35383d50c35",
+      "width": 1004,
+      "height": 273,
+      "wrongAnswerPenaltyThirds": 0,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:mh6e1dp3",
+      "bookSlug": "gate-cross-digital",
+      "year": 2021,
+      "set": null,
+      "masterNumber": 47,
+      "printedNumber": 37,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/ee_2021.pdf",
+      "paperSha256": "198f5ebecf32291aaaa1468bab5ed6b163100b5cc2b7674bb77c0153890c201f",
+      "paperFile": "cross-legacy/2021-ee-paper.pdf",
+      "parts": [
+        {
+          "page": 23,
+          "box": [
+            40,
+            103.116,
+            580.0,
+            720.72
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2021-ee-1-47.webp",
+      "imageSha256": "3389c4c49d9addb7963d3a41a8aca55a5db02d30cc67094b79151f77c9a226fe",
+      "width": 1004,
+      "height": 539,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:mh6dzp3w",
+      "bookSlug": "gate-cross-math",
+      "year": 2021,
+      "set": null,
+      "masterNumber": 37,
+      "printedNumber": 27,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/ee_2021.pdf",
+      "paperSha256": "198f5ebecf32291aaaa1468bab5ed6b163100b5cc2b7674bb77c0153890c201f",
+      "paperFile": "cross-legacy/2021-ee-paper.pdf",
+      "parts": [
+        {
+          "page": 18,
+          "box": [
+            40,
+            319.535,
+            580.0,
+            515.593
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2021-ee-1-37.webp",
+      "imageSha256": "e044243745c46351bddbcdb1a641e0e4d7bce60eaa1646c8972c56dcb7e9b66c",
+      "width": 1004,
+      "height": 422,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:mh6dyp1k",
+      "bookSlug": "gate-cross-math",
+      "year": 2021,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/ee_2021.pdf",
+      "paperSha256": "198f5ebecf32291aaaa1468bab5ed6b163100b5cc2b7674bb77c0153890c201f",
+      "paperFile": "cross-legacy/2021-ee-paper.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            40,
+            196.36,
+            580.0,
+            398.174
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2021-ee-1-11.webp",
+      "imageSha256": "a26fda2bf0175f0e4e7f9ba3e803ae28133814d30cfb83c88df424c6efcb93e2",
+      "width": 1004,
+      "height": 411,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:mh6dz6q9",
+      "bookSlug": "gate-cross-math",
+      "year": 2021,
+      "set": null,
+      "masterNumber": 48,
+      "printedNumber": 38,
+      "paperUrl": "https://gate2026.iitg.ac.in/doc/download/2021/ee_2021.pdf",
+      "paperSha256": "198f5ebecf32291aaaa1468bab5ed6b163100b5cc2b7674bb77c0153890c201f",
+      "paperFile": "cross-legacy/2021-ee-paper.pdf",
+      "parts": [
+        {
+          "page": 24,
+          "box": [
+            40,
+            165.855,
+            580.0,
+            234.709
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2021-ee-1-48.webp",
+      "imageSha256": "8918898f3c59ac5be3ce2ccc9fddc42731fc3e69057d77d27303d3a97f4c5f72",
+      "width": 1004,
+      "height": 145,
+      "wrongAnswerPenaltyThirds": 0,
+      "sourcePaperCode": "EE"
     }
   ]
 }

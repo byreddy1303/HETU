@@ -633,5 +633,20 @@
     "subjectSlug": "databases",
     "topicSlug": "tuple-calculus",
     "reason": "Evaluate tuple relational calculus over the supplied relations."
+  },
+  "ugc-net-cs:2012-06:6": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "osi-layer",
+    "reason": "Compare layers used by end hosts and routers."
+  },
+  "ugc-net-cs:2012-06:13": {
+    "subjectSlug": "data-structure",
+    "topicSlug": "b-tree",
+    "reason": "Use the equal leaf-depth property of B-trees."
+  },
+  "ugc-net-cs:2012-06:15": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "osi-layer",
+    "reason": "Identify the role of the OSI presentation layer."
   }
 }

@@ -403,6 +403,7 @@ export interface PyqQuestionSnapshot {
   tolerance: { abs?: number; ranges?: readonly (readonly [number, number])[] } | null;
   answer_alternatives?: readonly (readonly string[])[] | null;
   linked_prerequisite_uid?: string;
+  wrong_answer_penalty_thirds?: number;
   answer_status: PyqAttemptAnswerStatus;
   answer_source: unknown;
   html: string;

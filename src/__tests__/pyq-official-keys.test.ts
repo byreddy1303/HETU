@@ -16,10 +16,10 @@ const rows: PyqQuestion[] = manifest.subjects.flatMap(
 );
 const byId = new Map(rows.map((q) => [q.id, q]));
 
-describe('independently extracted official CSE and DA master keys', () => {
+describe('independently extracted official keys', () => {
   for (const paper of evidence.papers) {
-    it(`matches reviewed types, marks and answers for ${paper.year} ${paper.bookSlug === 'gate-da-overlap' ? 'DA' : `CS${paper.set ?? ''}`}`, () => {
-      const bookSlug = paper.bookSlug ?? 'gate-cse';
+    const bookSlug = paper.bookSlug ?? 'gate-cse';
+    it(`matches reviewed types, marks and answers for ${bookSlug} ${paper.year} ${paper.set ?? ''}`, () => {
       if (bookSlug === 'gate-cse') {
         expect(paper.rows).toHaveLength(65);
         expect(paper.rows.reduce((sum, r) => sum + r.marks, 0)).toBe(100);
@@ -44,6 +44,8 @@ describe('independently extracted official CSE and DA master keys', () => {
           correctAnswer: q.answer,
           tolerance: q.tolerance,
           answerAlternatives: q.answerAlternatives,
+          wrongAnswerPenaltyThirds:
+            'wrongAnswerPenaltyThirds' in key ? key.wrongAnswerPenaltyThirds : undefined,
           linkedQuestion: 'linkedPrerequisiteUid' in key && !!key.linkedPrerequisiteUid
         };
         if (bonus) {
@@ -122,7 +124,12 @@ describe('independently extracted official CSE and DA master keys', () => {
           const wrong = ['A', 'B', 'C', 'D'].find((v) => !correct.includes(v));
           const wrongAnswer = wrong ? [wrong] : correct.slice(0, -1);
           expect(scoreGateAnswer({ ...input, selectedAnswer: wrongAnswer }), key.id).toMatchObject({
-            scoreThirds: key.type === 'MCQ' && !input.linkedQuestion ? -key.marks : 0,
+            scoreThirds:
+              input.wrongAnswerPenaltyThirds === 0
+                ? 0
+                : key.type === 'MCQ' && !input.linkedQuestion
+                  ? -key.marks
+                  : 0,
             correctness: false
           });
         }

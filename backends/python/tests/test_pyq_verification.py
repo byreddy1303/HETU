@@ -57,8 +57,8 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     monkeypatch.setattr('app.services.pyq_catalog.local_test_bank_path', lambda: None)
     bank = _read_bundled_bank()
     manifest = practice_manifest(bank)
-    assert manifest['questionCount'] == 1779
-    assert len(manifest['practiceQuestionUids']) == 1779
+    assert manifest['questionCount'] == 1800
+    assert len(manifest['practiceQuestionUids']) == 1800
     assert manifest['firstYear'] == 2011
     assert manifest['lastYear'] == 2026
     papers = {}
@@ -76,4 +76,4 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     for questions in papers.values():
         assert len(questions) == 65
         assert sum(q.marks for q in questions) == 100
-    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 1768
+    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 1789

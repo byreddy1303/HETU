@@ -293,8 +293,14 @@ def _frozen_score(raw: dict) -> dict | None:
         return None
     if (decision == "SKIP") != (raw.get("selected_answer") is None):
         return None
+    penalty = snapshot.get("wrong_answer_penalty_thirds")
+    if "wrong_answer_penalty_thirds" in snapshot and (
+        type(penalty) is not int or not 0 <= penalty <= marks * 3
+    ):
+        return None
     question = SimpleNamespace(
         question_type=kind,
+        wrong_answer_penalty_thirds=penalty,
         marks=marks,
         answer_status="available",
         integrity_status="verified",

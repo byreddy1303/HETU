@@ -1,7 +1,7 @@
 {
   "reviewedOn": "2026-12-02",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v21-checked-practice",
-  "checked": 1779,
+  "bankVersion": "gate-and-cs-exams-1990-2026-v22-checked-practice",
+  "checked": 1800,
   "changes": [
     {
       "id": "go:333229",
@@ -9414,6 +9414,303 @@
         "answer": [
           "A"
         ]
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:1",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 1,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:5",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 5,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:6",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 6,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:7",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 7,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:8",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 8,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:11",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 11,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:12",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 12,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:13",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 13,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:15",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 15,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:17",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 17,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:18",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 18,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:27",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 27,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:29",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 29,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:31",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 31,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:32",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 32,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:34",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 34,
+      "fields": [
+        "answer",
+        "marks"
+      ],
+      "before": {
+        "answer": "B",
+        "marks": null
+      },
+      "after": {
+        "answer": "D",
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:35",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 35,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:38",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 38,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:40",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 40,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:49",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 49,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "ugc-net-cs:2012-06:50",
+      "paper": "UGC NET CS June 2012 · Paper II (filtered)",
+      "masterNumber": 50,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 2
       }
     }
   ]

@@ -136,7 +136,7 @@ def test_shipped_bank_passes_server_validation() -> None:
         questions, {uid for conflict in conflicts for uid in conflict["ids"]}
     )
     assert len(rows) == manifest["questionCount"] == 4334
-    assert stats["missing_marks"] == 261
+    assert stats["missing_marks"] == 240
     assert stats["quarantined"] == 4
     assert stats["duplicates"] == 13
 
@@ -190,7 +190,7 @@ async def test_catalog_http_contract_reads_bundled_json_without_catalog_database
             response = await client.get("/v1/pyq/manifest")
             assert response.status_code == 200
             manifest = response.json()
-            assert manifest["questionCount"] == 1779
+            assert manifest["questionCount"] == 1800
             for subject in manifest["subjects"]:
                 response = await client.get(
                     f"/v1/pyq/subjects/{subject['slug']}",
@@ -206,7 +206,7 @@ async def test_catalog_http_contract_reads_bundled_json_without_catalog_database
             assert response.json() == question
             response = await client.get("/v1/pyq/search", params={"limit": 1})
             assert response.status_code == 200
-            assert response.json()["total_matches"] == 1779
+            assert response.json()["total_matches"] == 1800
             assert "answer" not in response.json()["items"][0]
             assert (
                 await client.get("/v1/pyq/subjects/algorithms?bank_version=stale")

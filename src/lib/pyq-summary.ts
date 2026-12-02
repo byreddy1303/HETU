@@ -88,6 +88,7 @@ function exactStoredScore(attempt: PyqAttemptRow): GateScoreResult | null {
     answerStatus: attempt.answer_status,
     decision: attempt.mark_decision,
     correctness: attempt.mark_correct,
+    wrongAnswerPenaltyThirds: attempt.question_snapshot?.wrong_answer_penalty_thirds,
     linkedQuestion: !!attempt.question_snapshot?.linked_prerequisite_uid,
     linkedPrerequisiteMet: attempt.linked_prerequisite_met
   });

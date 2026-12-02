@@ -312,6 +312,7 @@ export function pyqQuestionFromAttempt(attempt: PyqAttemptRow): PyqQuestion | nu
     ...(choices ? { choices } : {}),
     answer: attempt.correct_answer as PyqQuestion['answer'],
     linkedPrerequisiteUid: snapshot.linked_prerequisite_uid,
+    wrongAnswerPenaltyThirds: snapshot.wrong_answer_penalty_thirds,
     ...(snapshot.answer_alternatives
       ? { answerAlternatives: snapshot.answer_alternatives.map((set) => [...set]) }
       : {}),
@@ -407,6 +408,7 @@ export function validatedPyqAttemptScore(
     scoreThirds: attempt.score_thirds,
     scoringStatus: attempt.scoring_status,
     scoringVersion: attempt.scoring_version,
+    wrongAnswerPenaltyThirds: attempt.question_snapshot?.wrong_answer_penalty_thirds,
     linkedQuestion: !!attempt.question_snapshot?.linked_prerequisite_uid,
     linkedPrerequisiteMet: attempt.linked_prerequisite_met
   });
@@ -445,6 +447,17 @@ export function pyqAttemptScorePresentation(
             ? String(magnitude / 3)
             : (magnitude / 3).toFixed(2).replace(/0+$/, '').replace(/\.$/, '');
   const delta = thirds > 0 ? `+${marks}` : thirds < 0 ? `-${marks}` : marks;
+  const penalty = attempt.question_snapshot?.wrong_answer_penalty_thirds;
+  if (penalty !== undefined) {
+    return {
+      label: `Score ${delta}`,
+      covered: true,
+      detail:
+        penalty === 0
+          ? 'The paper applies no deduction for a wrong answer.'
+          : 'Score uses the paper’s marking rule.'
+    };
+  }
   return {
     label: `GATE ${delta}`,
     covered: true,
@@ -860,6 +873,9 @@ export function pyqQuestionSnapshot(question: PyqQuestion): PyqQuestionSnapshot 
     marks: question.marks,
     type: question.type,
     ...(choices ? { choices } : {}),
+    ...(question.wrongAnswerPenaltyThirds === undefined
+      ? {}
+      : { wrong_answer_penalty_thirds: question.wrongAnswerPenaltyThirds }),
     ...(question.linkedPrerequisiteUid
       ? { linked_prerequisite_uid: question.linkedPrerequisiteUid }
       : {}),
@@ -971,6 +987,7 @@ export function createPyqAttemptRow(args: {
     answerStatus: args.question.answerStatus,
     decision: args.decision,
     correctness: markCorrect,
+    wrongAnswerPenaltyThirds: args.question.wrongAnswerPenaltyThirds,
     linkedQuestion: !!args.question.linkedPrerequisiteUid,
     linkedPrerequisiteMet: args.linkedPrerequisiteMet
   });

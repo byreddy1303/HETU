@@ -33,6 +33,7 @@ export interface GateOutcomeScoreInput {
    * legacy or defective questions are never silently counted as wrong.
    */
   correctness: boolean | null;
+  wrongAnswerPenaltyThirds?: number;
   linkedQuestion?: boolean;
   linkedPrerequisiteMet?: boolean;
 }
@@ -228,7 +229,8 @@ export function scoreGateOutcome(input: GateOutcomeScoreInput): GateScoreResult 
     };
   }
 
-  const negativeThirds = type === 'MCQ' && !input.linkedQuestion ? -marks : 0;
+  const penaltyThirds = input.wrongAnswerPenaltyThirds ?? (type === 'MCQ' ? marks : 0);
+  const negativeThirds = input.linkedQuestion || penaltyThirds === 0 ? 0 : -penaltyThirds;
   return {
     ...base,
     status: 'scored',
@@ -346,6 +348,7 @@ export function scoreGateAnswer(input: GateAnswerScoreInput): GateScoreResult {
     marks: input.marks,
     answerStatus: input.answerStatus,
     decision: input.decision,
+    wrongAnswerPenaltyThirds: input.wrongAnswerPenaltyThirds,
     linkedQuestion: input.linkedQuestion,
     linkedPrerequisiteMet: input.linkedPrerequisiteMet,
     correctness: evaluateGateAnswer(input)
@@ -383,6 +386,12 @@ export function validatedStoredGateScore(
   if (input.decision !== 'MARK' && input.decision !== 'SKIP' && input.decision !== 'FIFTY_FIFTY') {
     return null;
   }
+  const penalty = input.wrongAnswerPenaltyThirds;
+  if (
+    penalty !== undefined &&
+    (!Number.isInteger(penalty) || penalty < 0 || penalty > input.marks * GATE_THIRDS_PER_MARK)
+  )
+    return null;
   if (input.correctness !== null && typeof input.correctness !== 'boolean') return null;
   if (
     input.linkedPrerequisiteMet !== undefined &&

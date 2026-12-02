@@ -41,6 +41,11 @@ def reviewed_practice_content(question: dict, review: dict | None, static_dir: P
     for key in ("printedNumber", "paperOrder"):
         if key in review and (type(review[key]) is not int or not 1 <= review[key] <= 65):
             return None
+    penalty = review.get("wrongAnswerPenaltyThirds")
+    if "wrongAnswerPenaltyThirds" in review and (
+        type(penalty) is not int or not 0 <= penalty <= 3 * question["marks"]
+    ):
+        return None
     prerequisite = review.get("linkedPrerequisiteUid")
     if prerequisite is not None and (
         question["type"] != "MCQ" or question["answerStatus"] != "available"

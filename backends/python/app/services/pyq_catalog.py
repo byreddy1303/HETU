@@ -149,6 +149,7 @@ class CatalogQuestion:
     practice_paper_order: int | None = None
     practice_source_url: str | None = None
     linked_prerequisite_uid: str | None = None
+    wrong_answer_penalty_thirds: int | None = None
     ordinal: int = 0
 
 
@@ -201,6 +202,7 @@ def build_catalog(
             practice_paper_order=review.get("paperOrder") if content else None,
             practice_source_url=review.get("paperUrl") if content else None,
             linked_prerequisite_uid=review.get("linkedPrerequisiteUid") if content else None,
+            wrong_answer_penalty_thirds=review.get("wrongAnswerPenaltyThirds") if content else None,
         ))
     by_uid = {question.question_uid: question for question in catalog_rows}
     # An eligible follow-up requires a verified, independent preceding question.
@@ -300,6 +302,8 @@ def question_payload(question: CatalogQuestion) -> dict[str, Any]:
         "number": question.practice_number or question.number,
         **({"paperOrder": question.practice_paper_order} if question.practice_paper_order is not None else {}),
         **({"linkedPrerequisiteUid": question.linked_prerequisite_uid} if question.linked_prerequisite_uid else {}),
+        **({"wrongAnswerPenaltyThirds": question.wrong_answer_penalty_thirds}
+           if question.practice_ready and question.wrong_answer_penalty_thirds is not None else {}),
         "paperLabel": question.paper_label,
         "subject": question.subject,
         "subjectSlug": question.subject_slug,

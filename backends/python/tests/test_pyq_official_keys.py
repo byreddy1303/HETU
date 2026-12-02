@@ -58,14 +58,17 @@ def test_official_2011_2026_keys_and_range_boundaries():
                 assert evaluate_answer(q, wrong_answer) is False
                 linked = key.get('linkedPrerequisiteUid')
                 assert q.linked_prerequisite_uid == linked
-                assert score_question(q, 'MARK', False)['score_thirds'] == (
-                    -key['marks'] if key['type'] == 'MCQ' and not linked else 0
+                penalty = key.get('wrongAnswerPenaltyThirds')
+                assert q.wrong_answer_penalty_thirds == penalty
+                default_penalty = key['marks'] if key['type'] == 'MCQ' and not linked else 0
+                assert score_question(q, 'MARK', False)['score_thirds'] == -(
+                    default_penalty if penalty is None else penalty
                 )
                 if linked:
                     assert score_question(q, 'MARK', True, linked_prerequisite_met=True)['score_thirds'] == key['marks'] * 3
                     blocked = score_question(q, 'MARK', True, linked_prerequisite_met=False)
                     assert (blocked['outcome'], blocked['score_thirds'], blocked['mark_correct']) == ('not-evaluated', 0, None)
-    assert checked == 1779
+    assert checked == 1800
 
 
 def test_official_alternatives_survive_backend_snapshot():

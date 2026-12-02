@@ -191,3 +191,38 @@ test('selects the checked GATE DA collection for topic practice', async ({ page,
   expect(active.question_uids.length).toBeGreaterThan(0);
   expect(active.question_uids.every((uid: string) => uid.startsWith('es:gate-da:'))).toBe(true);
 });
+
+test('UGC NET practice uses the revised key and gives zero marks for a wrong answer', async ({
+  page,
+  request
+}) => {
+  const uid = 'ugc-net-cs:2012-06:34';
+  await page.goto(
+    `/pyq?questionUids=${encodeURIComponent(uid)}&count=all&mode=practice&protectSealed=0`
+  );
+  await page
+    .getByRole('button', { name: /Start (?:selected practice|practice set|fresh set)/ })
+    .click();
+  await expect(page.locator('.pyq-official-question img')).toHaveAttribute(
+    'alt',
+    'Official question 34'
+  );
+  await page.getByRole('button', { name: 'B', exact: true }).click();
+  await page.getByRole('button', { name: 'Commit & reveal key', exact: true }).click();
+  await page.getByRole('button', { name: 'Worked it out on paper first', exact: true }).click();
+  const receipt = page.getByRole('region', { name: 'PYQ attempt receipt' });
+  await expect(receipt.getByText(/the revised UGC key awards credit/i)).toBeVisible();
+  await expect(receipt.getByText('Score 0', { exact: true })).toBeVisible();
+  const response = await request.post('http://127.0.0.1:18766/v1/records/pyq_attempts/query', {
+    data: { filters: [{ field: 'question_uid', value: uid }], limit: 10 }
+  });
+  expect(response.ok()).toBe(true);
+  expect((await response.json()).items[0]).toMatchObject({
+    question_uid: uid,
+    correct_answer: 'D',
+    mark_correct: false,
+    question_marks: 2,
+    score_thirds: 0,
+    question_snapshot: { wrong_answer_penalty_thirds: 0 }
+  });
+});

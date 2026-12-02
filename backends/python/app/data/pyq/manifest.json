@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v21-checked-practice",
-  "generatedAt": "2026-12-02T11:28:10.373Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v22-checked-practice",
+  "generatedAt": "2026-12-02T13:13:42.026Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -422,7 +422,7 @@
         {
           "slug": "b-tree",
           "label": "B Tree",
-          "count": 15
+          "count": 16
         },
         {
           "slug": "heap-tree",
@@ -432,7 +432,7 @@
         {
           "slug": "n-ary-tree",
           "label": "n-ary Tree",
-          "count": 9
+          "count": 8
         },
         {
           "slug": "hashing",
@@ -730,7 +730,7 @@
         {
           "slug": "osi-layer",
           "label": "OSI Layer",
-          "count": 21
+          "count": 23
         },
         {
           "slug": "physical-layer",
@@ -755,7 +755,7 @@
         {
           "slug": "application-layer-protocols",
           "label": "Application Layer Protocols",
-          "count": 33
+          "count": 31
         },
         {
           "slug": "network-security",
@@ -3560,9 +3560,14 @@
               "count": 2
             },
             {
+              "slug": "b-tree",
+              "label": "B Tree",
+              "count": 1
+            },
+            {
               "slug": "n-ary-tree",
               "label": "n-ary Tree",
-              "count": 2
+              "count": 1
             }
           ]
         },
@@ -3622,6 +3627,11 @@
           "file": "/pyq/subjects/computer-networks.json",
           "topics": [
             {
+              "slug": "osi-layer",
+              "label": "OSI Layer",
+              "count": 2
+            },
+            {
               "slug": "physical-layer",
               "label": "Physical Layer",
               "count": 1
@@ -3634,11 +3644,6 @@
             {
               "slug": "network-layer-protocol",
               "label": "Network Layer Protocol",
-              "count": 2
-            },
-            {
-              "slug": "application-layer-protocols",
-              "label": "Application Layer Protocols",
               "count": 2
             }
           ]
@@ -3709,9 +3714,9 @@
   "verifiedPdfMarkMetadata": {
     "policyVersion": "pdf-answer-key-marks-v1",
     "authoritativeSourceKind": "pdf_answer_key",
-    "questionCount": 1779,
+    "questionCount": 1800,
     "oneMarkCount": 820,
-    "twoMarkCount": 959,
+    "twoMarkCount": 980,
     "correctedQuestionIds": [
       "go:523026",
       "go:523027",

@@ -236,7 +236,10 @@ def score_question(
             "score_thirds": marks * 3,
             "mark_correct": True,
         }
-    penalty = -marks if kind == "MCQ" and not linked else 0
+    penalty = getattr(question, "wrong_answer_penalty_thirds", None)
+    if penalty is None:
+        penalty = marks if kind == "MCQ" else 0
+    penalty = 0 if linked else -penalty
     return {
         **base,
         "scoring_status": "scored",
@@ -268,6 +271,8 @@ def question_snapshot(question: CatalogQuestion) -> dict[str, Any]:
         "tolerance": visible["tolerance"],
         **({"answer_alternatives": visible["answerAlternatives"]} if visible.get("answerAlternatives") else {}),
         **({"linked_prerequisite_uid": question.linked_prerequisite_uid} if question.linked_prerequisite_uid else {}),
+        **({"wrong_answer_penalty_thirds": visible["wrongAnswerPenaltyThirds"]}
+           if "wrongAnswerPenaltyThirds" in visible else {}),
         "answer_status": visible["answerStatus"],
         "answer_source": visible["answerSource"],
         "html": visible["html"],

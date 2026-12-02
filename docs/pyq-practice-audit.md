@@ -1,20 +1,20 @@
 # PYQ practice reliability audit
 
-Audited 29 November–2 December 2026. Bank: `gate-and-cs-exams-1990-2026-v21-checked-practice`.
+Audited 29 November–2 December 2026. Bank: `gate-and-cs-exams-1990-2026-v22-checked-practice`.
 
 The bank has 4,334 distinct records across 11 books and 298 paper groups. All 47 expected GATE CSE year/set labels from 1990 through 2026 are present. Presence is separate from a complete original-paper transcription or a trustworthy answer key.
 
 ## Checked practice collection
 
-Fresh practice now uses 1,690 source-reviewed questions from 26 GATE CSE papers in 2011–2026. There are 1,680 ordinary questions and ten official marks-to-all questions. Each of the 26 full papers has 65 questions and 100 marks. The ten CSE bonus questions are available in full papers. The checked catalog also includes 89 CSE-overlap questions from GATE DA 2024–2026, including 88 graded questions and one official marks-to-all entry. Select **Question source** under **More settings** in Custom practice to study the DA questions. The existing 2026 mock reserve remains protected.
+Fresh practice now uses 1,690 source-reviewed questions from 26 GATE CSE papers in 2011–2026. There are 1,680 ordinary questions and ten official marks-to-all questions. Each of the 26 full papers has 65 questions and 100 marks. The ten CSE bonus questions are available in full papers. The checked catalog also includes 89 CSE-overlap questions from GATE DA 2024–2026, including 88 graded questions and one official marks-to-all entry. Select **Question source** under **More settings** in Custom practice to study the DA questions. The same selector offers the 21 checked UGC NET CS questions from June 2012 Paper II. Each carries two marks and a wrong answer earns zero.
 
 Each checked prompt displays a lossless crop of the official paper, preserving formulae, diagrams, tables, options and page continuations. The review records the source PDF digest, page rectangles, image digest and exact question, key and mark fields. Crop boundaries were visually inspected and checked for cut text and omitted source lines. OCR helped locate labels on the scanned 2019 and 2021 papers. The prompts display original paper pixels.
 
-The primary topic pass checked the 1,430 technical questions against their prompts and the 260 aptitude entries against their paper section. It corrected 115 CSE subject or topic assignments and 12 in the DA overlap collection. Examples include IPv4 fragmentation under Network Layer, B+ trees under database indexing, and liveness analysis under compiler optimization. Similar-question selection uses the checked primary topic. Each current label is locked in the admission records.
+The primary topic pass checked the 1,430 technical questions against their prompts and the 260 aptitude entries against their paper section. It corrected 115 CSE subject or topic assignments, 12 in the DA overlap collection and three in the UGC NET collection. Examples include IPv4 fragmentation under Network Layer, B+ trees under database indexing, and liveness analysis under compiler optimization. Similar-question selection uses the checked primary topic. Each current label is locked in the admission records.
 
 The local API filters subject lists, search, counts and recommendations to these approved records. Changed content, choices, keys, marks or missing/corrupt images fail admission. Direct submissions and recovery answers are also checked. Older paused sets with unchecked questions are withheld from the resume list; saved attempts and session membership are retained. Recovery loads the current checked prompt before accepting another response.
 
-The 2,555 bundled records remain outside checked practice. That includes 2,525 records awaiting source review and 30 test-series entries outside review scope. Private test imports were excluded as well.
+The 2,534 bundled records remain outside checked practice. That includes 2,504 records awaiting source review and 30 test-series entries outside review scope. Private test imports were excluded as well.
 
 ## What was checked
 
@@ -25,6 +25,8 @@ The 2,555 bundled records remain outside checked practice. That includes 2,525 r
 - All 4,043 GATE-derived records have marks. Older allocations include archive/rule evidence; this does not mean every allocation was checked against an original paper.
 
 ## Corrections in the checked collection
+
+The UGC NET review filled 21 previously missing mark allocations, reconciled one archive key against the post-grievance key, and corrected three primary-topic labels. After submission, the app explains how the published answer to the checksum question differs from the Internet checksum procedure in RFC 1071.
 
 The DA review covered the 89 bundled CSE-overlap records. All 89 mark allocations matched the original papers. It corrected 14 numerical tolerance fields and one MCQ that the official key lists as MSQ. Its 12 topic corrections include binary search, graph traversal and tuple relational calculus.
 
@@ -53,8 +55,8 @@ The builder consumes the official overrides, so rebuilding from the archive will
 | --- | --- |
 | CSE 1990–2002 | 13 paper groups; completeness and written portions need original-paper reconciliation |
 | CSE 2003–2010 | Structural checks pass. The 2010 original booklet confirms 65 questions and 100 marks and uses the same linked-answer format. The official CSE key has yet to be located. An independent key would require solving and cross-checking the paper. |
-| Question text and diagrams | Official paper crops checked for CSE 2011–2026 and the bundled 2024–2026 DA overlap. The remaining archive is withheld from new practice. |
-| Supplemental marks | 261 missing: TIFR 65, CMI 122, ISRO 45, IIIT-H PGEE 8, UGC NET 21 |
+| Question text and diagrams | Official paper crops checked for CSE 2011–2026 and the bundled DA 2024–2026 and UGC NET June 2012 overlaps. The remaining archive is withheld from new practice. |
+| Supplemental marks | 240 missing across TIFR, CMI, ISRO and IIIT-H PGEE. CMI publishes original Part A papers and solutions. Its objective section uses three marks per question, and the 2025 booklet requires exact-set answers. |
 | Conflicting archive keys | Four rows across two duplicate pairs remain excluded from automatic grading |
 | Supplemental collections | Often filtered for CS/GATE overlap; do not treat them as complete original papers |
 | Explanations | A stored key is not a worked solution; worked explanations for every question were not verified |
@@ -119,14 +121,14 @@ There are ten exact-content duplicate groups and 82 archive-number collision gro
 
 ## Reproducible checks
 
-- `npm run pyq:practice:audit`: checks all 1,779 admission records, source identities and image hashes. `scripts/audit-pyq-practice.py --pdf-dir <source-directory> --render-dir <scratch-directory>` reproduces the paper crops from recorded rectangles.
+- `npm run pyq:practice:audit`: checks all 1,800 admission records, source identities and image hashes. `scripts/audit-pyq-practice.py --pdf-dir <source-directory> --render-dir <scratch-directory>` reproduces the paper crops from recorded rectangles.
 - `backends/python/tests/test_pyq_verification.py`: rejects missing evidence, changed content/keys/marks and missing/corrupt images; checks all 26 paper totals and archive retention.
 
 - `npm run pyq:readiness`: complete per-paper inventory and local assets; `-- --write` refreshes `references/pyq-readiness-audit.json`.
 - `npm run pyq:keys:audit`: compares the bank to the independent official-key fixture, fails on identity drift or differing keys/types/marks.
 - `node scripts/audit-pyq-practice.mjs`: provenance mappings, duplicate keys and quarantine coverage.
 - `npm run pyq:marks:audit` and `npm run pyq:audit`: mark-evidence and taxonomy checks.
-- `src/__tests__/pyq-official-keys.test.ts` and `backends/python/tests/test_pyq_official_keys.py`: all 1,779 key rows, every MSQ selection, numerical boundaries and gaps, bonus marks and snapshot preservation.
+- `src/__tests__/pyq-official-keys.test.ts` and `backends/python/tests/test_pyq_official_keys.py`: all 1,800 key rows, every MSQ selection, numerical boundaries and gaps, bonus marks and snapshot preservation.
 - `src/__tests__/pyq-bank-render-audit.test.ts`: rendering and keyed-option access for all 4,334 records.
 - `tests/local-skills/pyq-official-grading.spec.ts`: real browser → disposable SQLite API → saved receipt checks. Never submits an answer in the learner’s workspace.
 
@@ -141,6 +143,9 @@ There are ten exact-content duplicate groups and 82 archive-number collision gro
 - [Historical mark-evidence ledger](../public/pyq/marks-audit.json)
 
 ## Official sources
+
+- UGC NET June 2012 CS Paper II [booklet](https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf), [post-grievance answer key](https://ugcnetonline.in/updated_keys/J2012_updatekeys/SC087_II.pdf) and [scoring notice](https://ugcnetonline.in/notifications/Notification_JUNE2012.pdf). [RFC 1071](https://www.rfc-editor.org/rfc/rfc1071).
+- [CMI admissions archive](https://www.cmi.ac.in/admissions/syllabus.php) and [2025 Part A instructions](https://www.cmi.ac.in/admissions/sample-qp/pgcs2025.pdf#page=1).
 
 - GATE DA 2024 [paper](https://gate2024.iisc.ac.in/wp-content/uploads/2024/DA24S1.pdf) and [final key](https://gate2024.iisc.ac.in/wp-content/uploads/2024/DAFinalAnswerKey.pdf).
 - GATE DA 2025 [paper](https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf) and [key](https://gate2025.iitr.ac.in/doc/2025/2025_Key/DA_Keys.pdf).
@@ -174,7 +179,7 @@ Source downloads stay in ignored local scratch storage; only their provenance an
 
 ## Validation and local installation
 
-- The browser tests use a disposable local SQLite API. They cover alternate MCQ answers and MSQ sets, disjoint NAT ranges, inclusive decimal boundaries, a complete paper containing an official bonus question, and the original 2017 question order.
+- The browser tests use a disposable local SQLite API. They cover alternate MCQ answers and MSQ sets, disjoint NAT ranges, inclusive decimal boundaries, official bonus questions, original booklet order, linked grading and UGC NET’s zero deduction for a wrong answer.
 - The image audit can reproduce the reviewed images from the recorded source rectangles.
 
 Start a new practice set to use the corrected bank. Old sessions and receipts retain their recorded bank version and historical evidence. This audit does not certify every older or supplemental key, mark, worked explanation, or original-paper transcription.

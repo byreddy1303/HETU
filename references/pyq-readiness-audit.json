@@ -1,6 +1,6 @@
 {
   "auditedOn": "2026-12-02",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v21-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v22-checked-practice",
   "counts": {
     "questions": 4334,
     "books": 11,
@@ -9,10 +9,10 @@
     "missingCsePaperLabels": [],
     "locallyPresentImages": 706,
     "availableObjectiveKeys": 4208,
-    "standardScorableQuestions": 3927,
-    "missingMarks": 261,
+    "standardScorableQuestions": 3948,
+    "missingMarks": 240,
     "quarantinedRows": 4,
-    "officialKeysReviewedThisAudit": 1779
+    "officialKeysReviewedThisAudit": 1800
   },
   "errors": [],
   "papers": [
@@ -5596,43 +5596,21 @@
       "year": 2012,
       "set": null,
       "questionCount": 21,
-      "marksRepresented": 0,
+      "marksRepresented": 42,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
       "availableObjectiveKeys": 21,
-      "standardScorableQuestions": 0,
+      "standardScorableQuestions": 21,
       "unavailableObjectiveKeyIds": [],
-      "missingMarkIds": [
-        "ugc-net-cs:2012-06:35",
-        "ugc-net-cs:2012-06:32",
-        "ugc-net-cs:2012-06:38",
-        "ugc-net-cs:2012-06:1",
-        "ugc-net-cs:2012-06:8",
-        "ugc-net-cs:2012-06:13",
-        "ugc-net-cs:2012-06:27",
-        "ugc-net-cs:2012-06:49",
-        "ugc-net-cs:2012-06:50",
-        "ugc-net-cs:2012-06:40",
-        "ugc-net-cs:2012-06:29",
-        "ugc-net-cs:2012-06:31",
-        "ugc-net-cs:2012-06:7",
-        "ugc-net-cs:2012-06:11",
-        "ugc-net-cs:2012-06:12",
-        "ugc-net-cs:2012-06:5",
-        "ugc-net-cs:2012-06:6",
-        "ugc-net-cs:2012-06:15",
-        "ugc-net-cs:2012-06:17",
-        "ugc-net-cs:2012-06:18",
-        "ugc-net-cs:2012-06:34"
-      ],
-      "officialKeysReviewedThisAudit": 0
+      "missingMarkIds": [],
+      "officialKeysReviewedThisAudit": 21
     }
   ],
   "limits": [
     "Structure-complete checks counts, slots and marks, not every word, option or diagram against the original paper.",
-    "Independent source-key reconciliation covers 1779 questions across CSE and reviewed supplemental collections.",
+    "Independent source-key reconciliation covers 1800 questions across CSE and reviewed supplemental collections.",
     "Older CSE and filtered supplemental collections must not be called complete official papers without original-paper reconciliation.",
     "Available objective keys and stored integrity labels do not certify independent answer correctness.",
     "Missing supplemental marks and quarantined conflicts are retained explicitly; no values were guessed."

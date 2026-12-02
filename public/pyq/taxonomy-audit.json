@@ -1,20 +1,20 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v21-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v22-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
   "subjectCount": 14,
   "topicCount": 100,
   "classificationBasis": {
-    "audited-source-scope": 1243,
+    "audited-source-scope": 1240,
     "broad-topic-tag": 11,
     "content-rule": 92,
-    "manual-content-audit": 280,
+    "manual-content-audit": 283,
     "ordered-topic-tag": 2132,
     "subject-rule": 267,
     "topic-rule": 309
   },
-  "manualCorrectionCount": 280,
+  "manualCorrectionCount": 283,
   "manualCorrections": [
     {
       "id": "es:gate-da:mdj6jatk",
@@ -2535,6 +2535,33 @@
       "subjectSlug": "theory-of-computation",
       "topicSlug": "regular-language",
       "reason": "Tests regularity of a language defined by modular constraints."
+    },
+    {
+      "id": "ugc-net-cs:2012-06:13",
+      "year": 2012,
+      "set": null,
+      "number": "13",
+      "subjectSlug": "data-structure",
+      "topicSlug": "b-tree",
+      "reason": "Use the equal leaf-depth property of B-trees."
+    },
+    {
+      "id": "ugc-net-cs:2012-06:15",
+      "year": 2012,
+      "set": null,
+      "number": "15",
+      "subjectSlug": "computer-networks",
+      "topicSlug": "osi-layer",
+      "reason": "Identify the role of the OSI presentation layer."
+    },
+    {
+      "id": "ugc-net-cs:2012-06:6",
+      "year": 2012,
+      "set": null,
+      "number": "6",
+      "subjectSlug": "computer-networks",
+      "topicSlug": "osi-layer",
+      "reason": "Compare layers used by end hosts and routers."
     }
   ],
   "subjects": [
@@ -2781,7 +2808,7 @@
         {
           "slug": "b-tree",
           "label": "B Tree",
-          "count": 15
+          "count": 16
         },
         {
           "slug": "heap-tree",
@@ -2791,7 +2818,7 @@
         {
           "slug": "n-ary-tree",
           "label": "n-ary Tree",
-          "count": 9
+          "count": 8
         },
         {
           "slug": "hashing",
@@ -3077,7 +3104,7 @@
         {
           "slug": "osi-layer",
           "label": "OSI Layer",
-          "count": 21
+          "count": 23
         },
         {
           "slug": "physical-layer",
@@ -3102,7 +3129,7 @@
         {
           "slug": "application-layer-protocols",
           "label": "Application Layer Protocols",
-          "count": 33
+          "count": 31
         },
         {
           "slug": "network-security",

@@ -1475,10 +1475,25 @@ async function main() {
   questions.push(...supplementalCrossBranchMath);
   questions.push(
     ...customQuestionPayloads.flatMap((payload) =>
-      payload.questions.map((question) => ({
-        ...customQuestionWithImage(question),
-        bookSlug: payload.bookSlug ?? 'go-classes-coa'
-      }))
+      payload.questions.map((question) => {
+        const row = customQuestionWithImage(question);
+        const official = OFFICIAL_ANSWER_OVERRIDES[row.id];
+        return {
+          ...row,
+          bookSlug: payload.bookSlug ?? 'go-classes-coa',
+          ...(official
+            ? {
+                type: official.type,
+                answer: official.answer,
+                tolerance: official.tolerance,
+                answerStatus: official.answerStatus,
+                answerAlternatives: official.answerAlternatives,
+                marks: official.source.marks,
+                answerSource: official.source
+              }
+            : {})
+        };
+      })
     )
   );
   for (const question of questions) {

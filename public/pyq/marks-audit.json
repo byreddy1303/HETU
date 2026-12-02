@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-08-29T02:06:35.098Z",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v21-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v22-checked-practice",
   "policyVersion": "gate-paper-allocation-marks-v2",
   "scope": "Every GATE-derived row shipped in the bank (CSE, IT, DA/AI overlap, ECE/EE Digital Logic, and cross-branch Engineering Mathematics). Non-GATE collections are reported but not modified.",
   "result": {
@@ -12,7 +12,7 @@
     "gateCorrectedExisting": 96,
     "gateAssignedAfter": 4043,
     "gateMissingAfter": 0,
-    "nonGateMissingUnchanged": 261
+    "nonGateMissingUnchanged": 240
   },
   "markDistributionAfter": {
     "1": 1720,
@@ -174,10 +174,10 @@
     {
       "bookSlug": "ugc-net-cs-overlap",
       "questionCount": 21,
-      "assignedCount": 0,
-      "missingCount": 21,
+      "assignedCount": 21,
+      "missingCount": 0,
       "markDistribution": {
-        "null": 21
+        "2": 21
       }
     }
   ],

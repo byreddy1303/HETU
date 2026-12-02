@@ -55,12 +55,13 @@ def main():
         assert q['marks'] == key['marks'] and review['masterNumber'] == key['number'], uid
         assert layout['paperUrl'] == paper['questionPaperUrl'], uid
         assert all(review[k] == layout[k] for k in ('image', 'imageSha256', 'width', 'height', 'paperSha256')), uid
-        for field in ('printedNumber', 'paperOrder', 'clarification', 'linkedPrerequisiteUid'):
+        for field in ('printedNumber', 'paperOrder', 'clarification', 'linkedPrerequisiteUid', 'wrongAnswerPenaltyThirds'):
             assert review.get(field) == layout.get(field), (uid, field)
         if 'printedNumber' in review:
             assert review['printedNumber'] == key['printedNumber'], uid
         assert review.get('clarification') == key.get('clarification'), uid
         assert review.get('linkedPrerequisiteUid') == key.get('linkedPrerequisiteUid'), uid
+        assert review.get('wrongAnswerPenaltyThirds') == key.get('wrongAnswerPenaltyThirds'), uid
         if prerequisite := key.get('linkedPrerequisiteUid'):
             first_paper, first_key = keys[prerequisite]
             first_layout = by_id[prerequisite]

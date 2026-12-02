@@ -51480,6 +51480,573 @@
       "imageSha256": "d86f62e62308eb799bcac87062aa83e3968fcec08de315b27c19a5378ec35599",
       "width": 1063,
       "height": 270
+    },
+    {
+      "id": "ugc-net-cs:2012-06:1",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 1,
+      "printedNumber": 1,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-01.webp",
+      "imageSha256": "60c375b9a877b5699ff5a469382eb447c77891bcb728c44a2760f3bde363ad7b",
+      "width": 567,
+      "height": 336,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            58,
+            130.112,
+            304,
+            266.792
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:5",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 5,
+      "printedNumber": 5,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-05.webp",
+      "imageSha256": "a28b57de2b39dd7a046bc0aa1970d81bee19b0d4586b748688584c628e572a30",
+      "width": 524,
+      "height": 283,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            312,
+            129.392,
+            539,
+            267.032
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:6",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 6,
+      "printedNumber": 6,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-06.webp",
+      "imageSha256": "44b69e8f014cb4e7d3f2b18ca2a521205dbc08accf64dabc914c864eee3500f6",
+      "width": 524,
+      "height": 346,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            312,
+            267.032,
+            539,
+            431.792
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:7",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 7,
+      "printedNumber": 7,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-07.webp",
+      "imageSha256": "6a67bdb926031502c7326e0010a1b80978c7304a01389bf66386af1b18976edf",
+      "width": 524,
+      "height": 312,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            312,
+            431.792,
+            539,
+            581.912
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:8",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 8,
+      "printedNumber": 8,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-08.webp",
+      "imageSha256": "32b9ffcd36636db46702153d7f916a6dbc1bc05fa4507b7670e1e845254b2829",
+      "width": 524,
+      "height": 312,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            312,
+            581.912,
+            539,
+            715
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:11",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 11,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-11.webp",
+      "imageSha256": "df674003b0ccc99e863130170d4aec9f0813de2d6ef484c4590f93aea3d3e847",
+      "width": 567,
+      "height": 506,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            58,
+            366.992,
+            304,
+            576.152
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:12",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 12,
+      "printedNumber": 12,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-12.webp",
+      "imageSha256": "26b544e03510a8bf474e578f9ddea0433d24a61c2bed77d9e37f219c566d2d18",
+      "width": 567,
+      "height": 344,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            58,
+            576.152,
+            304,
+            715
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:13",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 13,
+      "printedNumber": 13,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-13.webp",
+      "imageSha256": "921cc705c09da6dddac31aa9cb7f53e3e1cf41c3582e6df440b7743199adb1a7",
+      "width": 522,
+      "height": 298,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            312,
+            70.232,
+            539,
+            224.432
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:15",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 15,
+      "printedNumber": 15,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-15.webp",
+      "imageSha256": "6d0ba75d122d24a0c2c7eeef5e0fd67649655184a1c4afd20ea67b7fbbfafa55",
+      "width": 523,
+      "height": 332,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            312,
+            409.112,
+            539,
+            578.552
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:17",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 17,
+      "printedNumber": 17,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-17.webp",
+      "imageSha256": "a78bf481ad1e14ab8efe566454a326fd2ca7225079b36814e93fd2956837e701",
+      "width": 567,
+      "height": 329,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            58,
+            59.312,
+            304,
+            191.552
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:18",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 18,
+      "printedNumber": 18,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-18.webp",
+      "imageSha256": "1cff7688a1c6f42ba894588daf27d95a6102bdec4aaae19cd28855176e9eae7e",
+      "width": 567,
+      "height": 336,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            58,
+            191.552,
+            304,
+            326.912
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:27",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 27,
+      "printedNumber": 27,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-27.webp",
+      "imageSha256": "751c51a0f5ca20a1008f78edb4c0da061a29bebd3fe5f93457c8a193456f4264",
+      "width": 568,
+      "height": 340,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            58,
+            70.232,
+            304,
+            207.752
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:29",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 29,
+      "printedNumber": 29,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-29.webp",
+      "imageSha256": "3628eb2632f4bf96869dd91fa6e8d117775d972c1f88c91ee6340da3704ff31b",
+      "width": 568,
+      "height": 341,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            58,
+            330.152,
+            304,
+            467.792
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:31",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 31,
+      "printedNumber": 31,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-31.webp",
+      "imageSha256": "baa958a9fe69d7b9b9c71db92b6db528669000271da2035077d0c4e56a95887e",
+      "width": 568,
+      "height": 263,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            58,
+            605.432,
+            304,
+            715
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:32",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 32,
+      "printedNumber": 32,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-32.webp",
+      "imageSha256": "fbcd07d7c5590e31e8c44a7a9dafcbff6f71688477f7f9a7efbc1a7f5a373233",
+      "width": 525,
+      "height": 706,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            312,
+            70.232,
+            539,
+            393.512
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:34",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 34,
+      "printedNumber": 34,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-34.webp",
+      "imageSha256": "2c7f119b1d0b58c1bbb1be4f1c988c2f07696101ff3c84c3e1838518f6e72f28",
+      "width": 524,
+      "height": 290,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            312,
+            588.512,
+            539,
+            715
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:35",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 35,
+      "printedNumber": 35,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-35.webp",
+      "imageSha256": "7365971be084672ba123ba1a869db337506da1371c33260d6b565504db234e2d",
+      "width": 568,
+      "height": 386,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            58,
+            59.312,
+            304,
+            216.392
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:38",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 38,
+      "printedNumber": 38,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-38.webp",
+      "imageSha256": "e12fa7873959b6277ce7561c7378e2c9adf011a25b45d3aa048dcfaed21fb26c",
+      "width": 568,
+      "height": 297,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            58,
+            482.912,
+            304,
+            600.992
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:40",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 40,
+      "printedNumber": 40,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-40.webp",
+      "imageSha256": "69246908a38b76083668800c90baa6006f053c81928eec7757a94a891b684182",
+      "width": 524,
+      "height": 567,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            312,
+            59.312,
+            539,
+            329.792
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:49",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 49,
+      "printedNumber": 49,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-49.webp",
+      "imageSha256": "c3d8b3dab288a1edc7d0fe5dab776a95b2fcf40fc95390578d2f5ed79c28f0c3",
+      "width": 524,
+      "height": 314,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            312,
+            387.512,
+            539,
+            553.712
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "ugc-net-cs:2012-06:50",
+      "bookSlug": "ugc-net-cs-overlap",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 50,
+      "printedNumber": 50,
+      "image": "/pyq/images/official/ugc-net-2012-june-cs-50.webp",
+      "imageSha256": "d3b5a294f70ce2c568f13cf29d1b2e0eb6c3d6012346c33cf20f126be67eb027",
+      "width": 535,
+      "height": 385,
+      "paperUrl": "https://ugcnetonline.in/question_papers/June2012_paper-II/J-87-12%20%28Comp%20Sci%29.pdf",
+      "paperSha256": "e32c8368dc4b16e461e238199917959cf49b0bd743b864ca1ef9d10ed74095b6",
+      "paperFile": "2012-UGC-P2-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            312,
+            553.712,
+            539,
+            715
+          ]
+        }
+      ],
+      "wrongAnswerPenaltyThirds": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v22-checked-practice",
-  "generatedAt": "2026-12-02T13:13:42.026Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v23-checked-practice",
+  "generatedAt": "2026-12-02T16:33:24.546Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -3714,9 +3714,9 @@
   "verifiedPdfMarkMetadata": {
     "policyVersion": "pdf-answer-key-marks-v1",
     "authoritativeSourceKind": "pdf_answer_key",
-    "questionCount": 1800,
-    "oneMarkCount": 820,
-    "twoMarkCount": 980,
+    "questionCount": 2071,
+    "oneMarkCount": 919,
+    "twoMarkCount": 1030,
     "correctedQuestionIds": [
       "go:523026",
       "go:523027",
@@ -3923,10 +3923,10 @@
     "assignedCount": 4043,
     "missingCount": 0,
     "newlyAssignedCount": 2722,
-    "correctedExistingCount": 96,
+    "correctedExistingCount": 98,
     "distribution": {
-      "1": 1720,
-      "2": 2252,
+      "1": 1718,
+      "2": 2254,
       "4": 1,
       "5": 62,
       "6": 1,

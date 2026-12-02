@@ -123,13 +123,11 @@ describe('independently extracted official keys', () => {
           }
           const wrong = ['A', 'B', 'C', 'D'].find((v) => !correct.includes(v));
           const wrongAnswer = wrong ? [wrong] : correct.slice(0, -1);
+          const penalty = input.linkedQuestion
+            ? 0
+            : (input.wrongAnswerPenaltyThirds ?? (key.type === 'MCQ' ? key.marks : 0));
           expect(scoreGateAnswer({ ...input, selectedAnswer: wrongAnswer }), key.id).toMatchObject({
-            scoreThirds:
-              input.wrongAnswerPenaltyThirds === 0
-                ? 0
-                : key.type === 'MCQ' && !input.linkedQuestion
-                  ? -key.marks
-                  : 0,
+            scoreThirds: penalty === 0 ? 0 : -penalty,
             correctness: false
           });
         }

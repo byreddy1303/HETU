@@ -6,7 +6,7 @@ approved image, key, or mark requires a new review, never automatic re-approval.
 """
 from __future__ import annotations
 import argparse
-from collections import defaultdict
+from collections import Counter, defaultdict
 import hashlib
 import json
 from pathlib import Path
@@ -40,6 +40,17 @@ def main():
     assert len(reviews) == len({r['id'] for r in reviews}) == len(keys) == len(by_id)
     assert len(keys) == sum(len(p['rows']) for p in evidence['papers']) == len(layouts['records'])
     assert len({r['image'] for r in reviews}) == len(reviews)
+    excluded_rows = evidence.get('excludedQuestions', [])
+    excluded = {row['id'] for row in excluded_rows}
+    assert len(excluded) == len(excluded_rows) and not excluded.intersection(keys)
+    for row in excluded_rows:
+        question = questions[row['id']]
+        assert question['bookSlug'] != 'go-classes-coa'
+        assert str(row['number']) == question['number']
+        assert row['sourceUrl'].startswith('https://') and row['reason']
+    test_series = {uid for uid, q in questions.items() if q['bookSlug'] == 'go-classes-coa'}
+    assert not test_series.intersection(keys)
+    pending = set(questions) - keys.keys() - excluded - test_series
     paper_orders = defaultdict(list)
     documents = {}
     # Reproduce embedded source images in the original render order.
@@ -68,7 +79,8 @@ def main():
             assert first_paper is paper and first_layout['paperOrder'] + 1 == layout['paperOrder'], uid
             assert first_key['type'] == key['type'] == 'MCQ' and first_key['key'] != 'MTA', uid
             assert not first_key.get('linkedPrerequisiteUid'), uid
-        paper_orders[(book_slug, paper['year'], paper['set'])].append(review.get('paperOrder', key['number']))
+        assert layout.get('sourcePaperCode') == paper.get('sourcePaperCode'), uid
+        paper_orders[(book_slug, paper['year'], paper['set'], paper.get('sourcePaperCode'))].append(review.get('paperOrder', key['number']))
         assert review['question'] == {f: q.get(f) for f in REVIEW_FIELDS}, uid
         if correction := topic_corrections.get(uid):
             assert q['subjectSlug'] == correction['subjectSlug'], uid
@@ -112,7 +124,8 @@ def main():
                 combined.save(target, 'WEBP', lossless=True)
                 assert digest(target) == review['imageSha256'], f'Render differs: {uid}'
     for paper, order in paper_orders.items():
-        assert len(order) == len(set(order)) and all(1 <= n <= 65 for n in order), paper
+        max_slot = 65 if paper[0] == 'gate-cse' else 100
+        assert len(order) == len(set(order)) and all(1 <= n <= max_slot for n in order), paper
         if paper[0] == 'gate-cse':
             assert sorted(order) == list(range(1, 66)), f'Invalid question order: {paper}'
     print(json.dumps({'verifiedQuestions': len(reviews), 'officialCsePapers': sum(p[0] == 'gate-cse' for p in paper_orders),
@@ -120,7 +133,10 @@ def main():
                       'ordinaryQuestions': sum(r['question']['answerStatus'] == 'available' for r in reviews),
                       'officialBonusQuestions': sum(r['question']['answerStatus'] == 'marks-to-all' for r in reviews),
                       'topicCorrections': len(topic_corrections),
-                      'uncheckedArchiveQuestions': len(questions)-len(reviews), 'errors': 0}))
+                      'uncheckedArchiveQuestions': len(pending), 'officiallyExcludedQuestions': len(excluded),
+                      'outOfScopeTestSeriesQuestions': len(test_series),
+                      'uncheckedByBook': dict(sorted(Counter(questions[uid]['bookSlug'] for uid in pending).items())),
+                      'errors': 0}))
 
 
 if __name__ == '__main__':

@@ -813,7 +813,7 @@ export default function PyqSessionSummary({ session, attempts }: PyqSessionSumma
       question.attempt.capture_version >= 2 &&
       question.attempt.question_snapshot
   ).length;
-  const knownMarkCount = summary.oneMarkQuestions + summary.twoMarkQuestions;
+  const { knownMarkCount } = summary;
   const exactScoreCoverage =
     summary.totalQuestions > 0 && summary.scoringCoverageCount === summary.totalQuestions;
   const exactSnapshotCoverage =

@@ -15,6 +15,14 @@ REVIEW_FIELDS = (
 )
 
 
+def normalized_scoring_marks(marks: int | None, penalty: int | None = None) -> int | None:
+    if type(marks) is not int or not 1 <= marks <= 100:
+        return None
+    if penalty is None:
+        return marks if marks in (1, 2) else None
+    return marks if type(penalty) is int and 0 <= penalty <= 3 * marks else None
+
+
 def reviewed_practice_content(question: dict, review: dict | None, static_dir: Path | None) -> str | None:
     if not isinstance(review, dict) or review.get("status") != "source-verified":
         return None
@@ -26,8 +34,6 @@ def reviewed_practice_content(question: dict, review: dict | None, static_dir: P
         return None
     if hashlib.sha256(question["html"].encode()).hexdigest() != review.get("archiveContentSha256"):
         return None
-    if question.get("marks") not in (1, 2):
-        return None
     if question.get("answerStatus") not in ("available", "marks-to-all"):
         return None
     image = review.get("image", "")
@@ -38,13 +44,14 @@ def reviewed_practice_content(question: dict, review: dict | None, static_dir: P
         return None
     if any(type(review.get(key)) is not int or review[key] <= 0 for key in ("width", "height", "masterNumber")):
         return None
+    max_slot = 65 if question.get("bookSlug", "gate-cse") == "gate-cse" else 100
     for key in ("printedNumber", "paperOrder"):
-        if key in review and (type(review[key]) is not int or not 1 <= review[key] <= 65):
+        if key in review and (type(review.get(key)) is not int or not 1 <= review[key] <= max_slot):
             return None
     penalty = review.get("wrongAnswerPenaltyThirds")
-    if "wrongAnswerPenaltyThirds" in review and (
-        type(penalty) is not int or not 0 <= penalty <= 3 * question["marks"]
-    ):
+    if "wrongAnswerPenaltyThirds" in review and penalty is None:
+        return None
+    if normalized_scoring_marks(question.get("marks"), penalty) is None:
         return None
     prerequisite = review.get("linkedPrerequisiteUid")
     if prerequisite is not None and (

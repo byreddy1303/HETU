@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v22-checked-practice",
-  "bankGeneratedAt": "2026-12-02T13:13:42.026Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v23-checked-practice",
+  "bankGeneratedAt": "2026-12-02T16:33:24.546Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -63,21 +63,22 @@
     "questionTypes": {
       "AMBIGUOUS": 1,
       "MARKS_TO_ALL": 11,
-      "MCQ": 3316,
-      "MSQ": 239,
+      "MCQ": 3310,
+      "MSQ": 245,
       "NAT": 657,
       "SUBJECTIVE": 20,
       "UNSUPPORTED": 90
     },
     "marks": {
-      "1": 1730,
-      "2": 2293,
+      "1": 1768,
+      "2": 2295,
+      "3": 122,
       "4": 1,
       "5": 62,
       "6": 1,
       "8": 2,
       "10": 5,
-      "unknown": 240
+      "unknown": 78
     },
     "answerStatuses": {
       "ambiguous": 1,
@@ -86,7 +87,7 @@
       "unsupported": 90
     },
     "answerProvenanceKinds": {
-      "examside-key": 875,
+      "examside-key": 766,
       "gateoverflow_top_answer": 46,
       "independent-audit": 8,
       "learner-provided-screenshot": 30,
@@ -94,10 +95,9 @@
       "manual-audit": 3,
       "missing": 3,
       "official_key": 2,
-      "official-answer-key": 45,
+      "official-answer-key": 5,
       "official-marked-solution": 65,
-      "official-solution": 122,
-      "pdf_answer_key": 1800
+      "pdf_answer_key": 2071
     },
     "books": [
       {
@@ -192,17 +192,17 @@
     "scoringMetadata": {
       "standardQuestionCount": 4212,
       "answerAvailableStandardQuestionCount": 4212,
-      "standardRuleEvaluableQuestionCount": 3952,
-      "standardRuleEvaluablePercentOfAnswerAvailableStandard": 93.8,
+      "standardRuleEvaluableQuestionCount": 4114,
+      "standardRuleEvaluablePercentOfAnswerAvailableStandard": 97.7,
       "marksToAllQuestionCount": 11,
       "ruleEvaluableMarksToAllQuestionCount": 11,
-      "totalRuleEvaluableQuestionCount": 3963,
-      "officialKeyVerifiedExactQuestionCount": 1800,
-      "officialKeyVerifiedOneMarkCount": 820,
-      "officialKeyVerifiedTwoMarkCount": 980,
-      "unverifiedMarkProvenanceRuleEvaluableCount": 2163,
+      "totalRuleEvaluableQuestionCount": 4125,
+      "officialKeyVerifiedExactQuestionCount": 2071,
+      "officialKeyVerifiedOneMarkCount": 919,
+      "officialKeyVerifiedTwoMarkCount": 1030,
+      "unverifiedMarkProvenanceRuleEvaluableCount": 2054,
       "pdfMarkConflicts": [],
-      "policy": "Stored MCQ/MSQ/NAT rows with a valid answer, answer provenance, and 1/2-mark metadata are standard GATE-rule-evaluable rows. MARKS_TO_ALL rows are counted separately and are rule-evaluable only when 1/2-mark metadata and provenance are present. Only matching structured PDF-answer-key marks are labelled official-key verified exact; tag-only marks are not promoted to verified provenance."
+      "policy": "Stored MCQ/MSQ/NAT rows with a valid answer, answer provenance, and a supported mark scheme are rule-evaluable rows. MARKS_TO_ALL rows are counted separately and require supported marks and provenance. Only matching structured PDF-answer-key marks are labelled official-key verified exact; tag-only marks are not promoted to verified provenance."
     }
   },
   "officialTopicCoverage": {
@@ -1520,7 +1520,7 @@
     "Historical and supporting questions remain available but are excluded from current-syllabus coverage evidence.",
     "Broad and review-required leaves are visible gaps, not claims of verified row-level coverage.",
     "Book sourceClass and difficultyFloor describe a source collection; row-level answer and mark authority remains explicit in answerSource.",
-    "3,952 standard rows and 11 marks-to-all rows are GATE-rule-evaluable from stored metadata; only 1,800 rows have official PDF-key-verified marks.",
+    "4,114 standard rows and 11 marks-to-all rows are rule-evaluable from stored metadata; only 2,071 rows have official PDF-key-verified marks.",
     "Structured PDF-answer-key marks are authoritative over contradictory archive tags; the 2026 split is locked at 60 one-mark and 70 two-mark questions."
   ]
 }

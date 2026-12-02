@@ -2,6 +2,7 @@
 // corrections in the builder as well as the reconciliation command so rebuilding
 // from the third-party archive cannot restore a wrong type or numeric range.
 import { readFileSync } from 'node:fs';
+import { hasVerifiedMarkScheme } from './pyq-marks.mjs';
 
 export const OFFICIAL_KEY_REVIEW = JSON.parse(
   readFileSync(new URL('../references/pyq-official-keys/reviewed.json', import.meta.url), 'utf8')
@@ -17,13 +18,13 @@ export const OFFICIAL_ANSWER_OVERRIDES = Object.fromEntries(
         : row.key.split(/\s+or\s+/i).map((part) => part.split(/[;,]/).map((value) => value.trim()));
       const options = row.type === 'MCQ' ? sets.flat() : (sets[0] ?? []);
       const answerAlternatives = row.type === 'MSQ' && sets.length > 1 ? sets : undefined;
-      if (!['MCQ', 'MSQ', 'NAT'].includes(row.type) || ![1, 2].includes(row.marks))
+      if (!['MCQ', 'MSQ', 'NAT'].includes(row.type) || !hasVerifiedMarkScheme(row.marks, row.wrongAnswerPenaltyThirds))
         throw new Error(`Invalid official type/marks: ${row.id}`);
       if (
         !numeric &&
         !bonus &&
         (!sets.length ||
-          sets.some((set) => !set.length || set.some((option) => !/^[A-D]$/.test(option))))
+          sets.some((set) => !set.length || set.some((option) => !/^[A-E]$/.test(option))))
       )
         throw new Error(`Invalid official options: ${row.id}`);
       if (
@@ -62,6 +63,9 @@ export const OFFICIAL_ANSWER_OVERRIDES = Object.fromEntries(
             question_no: row.printedNumber ?? row.number,
             numbering: paper.numbering ?? 'master',
             marks: row.marks,
+            ...(row.wrongAnswerPenaltyThirds === undefined
+              ? {}
+              : { wrong_answer_penalty_thirds: row.wrongAnswerPenaltyThirds }),
             pdf: paper.answerKeyUrl,
             pdf_sha256: paper.answerKeySha256,
             key_page: row.keyPage,

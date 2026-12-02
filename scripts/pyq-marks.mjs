@@ -69,10 +69,18 @@ export function sourceArchiveMark(value, sourceUrl) {
  * provenance captured beside the answer. A bare tag is useful source metadata,
  * but it is not independent evidence when contradictory tags are present.
  */
+export function hasVerifiedMarkScheme(marks, wrongAnswerPenaltyThirds) {
+  if (!Number.isInteger(marks) || marks < 1 || marks > 100) return false;
+  if (wrongAnswerPenaltyThirds === undefined) return marks === 1 || marks === 2;
+  return Number.isInteger(wrongAnswerPenaltyThirds) &&
+    wrongAnswerPenaltyThirds >= 0 &&
+    wrongAnswerPenaltyThirds <= marks * 3;
+}
+
 export function verifiedPdfAnswerKeyMark(answerSource) {
   if (!answerSource || typeof answerSource !== 'object') return null;
   if (answerSource.kind !== 'pdf_answer_key') return null;
-  if (answerSource.marks !== 1 && answerSource.marks !== 2) return null;
+  if (!hasVerifiedMarkScheme(answerSource.marks, answerSource.wrong_answer_penalty_thirds)) return null;
   if (!Number.isInteger(answerSource.year)) return null;
   if (!Number.isInteger(answerSource.question_no)) return null;
   if (typeof answerSource.pdf !== 'string' || !answerSource.pdf.trim()) return null;

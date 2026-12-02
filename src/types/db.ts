@@ -563,7 +563,7 @@ export interface PyqAttemptRow {
   attempted_at: string;
   /** Frozen GATE scoring facts. Nullable/absent only on pre-v3 receipts. */
   question_type?: string | null;
-  question_marks?: 1 | 2 | null;
+  question_marks?: number | null;
   score_thirds?: number | null;
   scoring_status?: PyqAttemptScoringStatus | null;
   scoring_version?: number | null;

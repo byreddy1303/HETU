@@ -1497,6 +1497,18 @@ async function main() {
     )
   );
   for (const question of questions) {
+    const official = OFFICIAL_ANSWER_OVERRIDES[question.id];
+    if (official && ['gate-cross-digital', 'gate-cross-math'].includes(question.bookSlug)) {
+      Object.assign(question, {
+        type: official.type,
+        answer: official.answer,
+        tolerance: official.tolerance,
+        answerAlternatives: official.answerAlternatives,
+        answerStatus: official.answerStatus,
+        marks: official.source.marks,
+        answerSource: official.source
+      });
+    }
     const classification = classifyPyqQuestion(question);
     question.subject = classification.subject;
     question.subjectSlug = classification.subjectSlug;

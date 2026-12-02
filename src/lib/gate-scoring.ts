@@ -49,14 +49,14 @@ interface GateScoreBase {
   scoringVersion: typeof GATE_SCORING_VERSION;
   confidence: GateConfidence;
   questionType: GateQuestionType | string | null;
-  marks: 1 | 2 | null;
+  marks: number | null;
 }
 
 export interface GateScoredResult extends GateScoreBase {
   status: 'scored';
   outcome: 'correct' | 'wrong' | 'skipped' | 'not-evaluated';
   scoreThirds: number;
-  maxThirds: 3 | 6;
+  maxThirds: number;
   correctness: boolean | null;
   negativeApplied: boolean;
 }
@@ -64,8 +64,8 @@ export interface GateScoredResult extends GateScoreBase {
 export interface GateBonusResult extends GateScoreBase {
   status: 'bonus';
   outcome: 'bonus';
-  scoreThirds: 3 | 6;
-  maxThirds: 3 | 6;
+  scoreThirds: number;
+  maxThirds: number;
   correctness: null;
   negativeApplied: false;
 }
@@ -86,7 +86,7 @@ export interface GateUnscorableResult extends GateScoreBase {
   outcome: 'unscorable';
   scoreThirds: null;
   /** Known potential marks are retained for diagnostics but never aggregated. */
-  maxThirds: 3 | 6 | null;
+  maxThirds: number | null;
   correctness: null;
   negativeApplied: false;
   reason: GateUnscorableReason;
@@ -101,8 +101,17 @@ function confidenceFor(decision: GateMarkDecision): GateConfidence {
   return 'committed';
 }
 
-function normalizedMarks(marks: number | null | undefined): 1 | 2 | null {
-  return marks === 1 || marks === 2 ? marks : null;
+export function normalizedScoringMarks(
+  marks: number | null | undefined,
+  wrongAnswerPenaltyThirds?: number
+): number | null {
+  if (marks == null || !Number.isInteger(marks) || marks < 1 || marks > 100) return null;
+  if (wrongAnswerPenaltyThirds === undefined) return marks === 1 || marks === 2 ? marks : null;
+  return Number.isInteger(wrongAnswerPenaltyThirds) &&
+    wrongAnswerPenaltyThirds >= 0 &&
+    wrongAnswerPenaltyThirds <= marks * GATE_THIRDS_PER_MARK
+    ? marks
+    : null;
 }
 
 function normalizedQuestionType(
@@ -114,13 +123,13 @@ function normalizedQuestionType(
 function unscorable(
   input: GateOutcomeScoreInput,
   reason: GateUnscorableReason,
-  marks = normalizedMarks(input.marks)
+  marks = normalizedScoringMarks(input.marks, input.wrongAnswerPenaltyThirds)
 ): GateUnscorableResult {
   return {
     status: 'unscorable',
     outcome: 'unscorable',
     scoreThirds: null,
-    maxThirds: marks == null ? null : ((marks * GATE_THIRDS_PER_MARK) as 3 | 6),
+    maxThirds: marks == null ? null : marks * GATE_THIRDS_PER_MARK,
     correctness: null,
     negativeApplied: false,
     reason,
@@ -143,7 +152,7 @@ function unscorable(
  */
 export function scoreGateOutcome(input: GateOutcomeScoreInput): GateScoreResult {
   const type = normalizedQuestionType(input.questionType);
-  const marks = normalizedMarks(input.marks);
+  const marks = normalizedScoringMarks(input.marks, input.wrongAnswerPenaltyThirds);
   const base = {
     scoringVersion: GATE_SCORING_VERSION,
     confidence: confidenceFor(input.decision),
@@ -159,7 +168,7 @@ export function scoreGateOutcome(input: GateOutcomeScoreInput): GateScoreResult 
         : 'invalid-marks';
     return unscorable(input, reason);
   }
-  const maxThirds = (marks * GATE_THIRDS_PER_MARK) as 3 | 6;
+  const maxThirds = marks * GATE_THIRDS_PER_MARK;
 
   const bonusByType = type === 'MARKS_TO_ALL';
   const bonusByStatus = input.answerStatus === 'marks-to-all';
@@ -379,19 +388,12 @@ export function validatedStoredGateScore(
   ) {
     return null;
   }
-  if (input.marks !== 1 && input.marks !== 2) return null;
   if (input.answerStatus !== 'available' && input.answerStatus !== 'marks-to-all') {
     return null;
   }
   if (input.decision !== 'MARK' && input.decision !== 'SKIP' && input.decision !== 'FIFTY_FIFTY') {
     return null;
   }
-  const penalty = input.wrongAnswerPenaltyThirds;
-  if (
-    penalty !== undefined &&
-    (!Number.isInteger(penalty) || penalty < 0 || penalty > input.marks * GATE_THIRDS_PER_MARK)
-  )
-    return null;
   if (input.correctness !== null && typeof input.correctness !== 'boolean') return null;
   if (
     input.linkedPrerequisiteMet !== undefined &&

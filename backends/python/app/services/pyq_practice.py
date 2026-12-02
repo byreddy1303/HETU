@@ -14,6 +14,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.db.models import Record
 from app.services.learning_library import fingerprint, stable_id
 from app.services.pyq_catalog import CatalogQuestion, active_bank, question_payload
+from app.services.pyq_verification import normalized_scoring_marks
 from app.services.records import lock_identity, to_api, upsert_records
 
 
@@ -162,7 +163,8 @@ def score_question(
     linked_prerequisite_met: bool | None = None,
 ) -> dict[str, Any]:
     """Use integer thirds so repeated MCQ penalties have no float drift."""
-    marks = question.marks
+    penalty = getattr(question, "wrong_answer_penalty_thirds", None)
+    marks = normalized_scoring_marks(question.marks, penalty)
     kind = question.question_type
     status = question.answer_status
     if question.integrity_status == "quarantined":
@@ -172,9 +174,9 @@ def score_question(
         "scoring_version": 1,
         "confidence": confidence,
         "question_type": kind,
-        "marks": marks if marks in {1, 2} else None,
+        "marks": marks,
         "negative_applied": False,
-        "max_thirds": marks * 3 if marks in {1, 2} else None,
+        "max_thirds": marks * 3 if marks is not None else None,
     }
 
     def unscorable(reason: str) -> dict[str, Any]:
@@ -187,9 +189,9 @@ def score_question(
             "reason": reason,
         }
 
-    if marks is None:
+    if question.marks is None:
         return unscorable("missing-marks")
-    if marks not in {1, 2}:
+    if marks is None:
         return unscorable("unsupported-mark-scheme")
     if kind == "MARKS_TO_ALL" or status == "marks-to-all":
         if kind != "MARKS_TO_ALL" or status != "marks-to-all":
@@ -236,7 +238,6 @@ def score_question(
             "score_thirds": marks * 3,
             "mark_correct": True,
         }
-    penalty = getattr(question, "wrong_answer_penalty_thirds", None)
     if penalty is None:
         penalty = marks if kind == "MCQ" else 0
     penalty = 0 if linked else -penalty

@@ -1,7 +1,7 @@
 {
   "reviewedOn": "2026-12-02",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v22-checked-practice",
-  "checked": 1800,
+  "bankVersion": "gate-and-cs-exams-1990-2026-v23-checked-practice",
+  "checked": 2071,
   "changes": [
     {
       "id": "go:333229",
@@ -9711,6 +9711,2745 @@
       },
       "after": {
         "marks": 2
+      }
+    },
+    {
+      "id": "cmi-cs:2013:1",
+      "paper": "CMI MSc/PhD CS 2013 · Part A",
+      "masterNumber": 1,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2013:2",
+      "paper": "CMI MSc/PhD CS 2013 · Part A",
+      "masterNumber": 2,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2013:3",
+      "paper": "CMI MSc/PhD CS 2013 · Part A",
+      "masterNumber": 3,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2013:4",
+      "paper": "CMI MSc/PhD CS 2013 · Part A",
+      "masterNumber": 4,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2013:5",
+      "paper": "CMI MSc/PhD CS 2013 · Part A",
+      "masterNumber": 5,
+      "fields": [
+        "type",
+        "marks"
+      ],
+      "before": {
+        "type": "MSQ",
+        "marks": null
+      },
+      "after": {
+        "type": "MCQ",
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2013:6",
+      "paper": "CMI MSc/PhD CS 2013 · Part A",
+      "masterNumber": 6,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2013:7",
+      "paper": "CMI MSc/PhD CS 2013 · Part A",
+      "masterNumber": 7,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2013:8",
+      "paper": "CMI MSc/PhD CS 2013 · Part A",
+      "masterNumber": 8,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2013:9",
+      "paper": "CMI MSc/PhD CS 2013 · Part A",
+      "masterNumber": 9,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2013:10",
+      "paper": "CMI MSc/PhD CS 2013 · Part A",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2014:1",
+      "paper": "CMI MSc/PhD CS 2014 · Part A",
+      "masterNumber": 1,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2014:2",
+      "paper": "CMI MSc/PhD CS 2014 · Part A",
+      "masterNumber": 2,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2014:3",
+      "paper": "CMI MSc/PhD CS 2014 · Part A",
+      "masterNumber": 3,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2014:4",
+      "paper": "CMI MSc/PhD CS 2014 · Part A",
+      "masterNumber": 4,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2014:5",
+      "paper": "CMI MSc/PhD CS 2014 · Part A",
+      "masterNumber": 5,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2014:6",
+      "paper": "CMI MSc/PhD CS 2014 · Part A",
+      "masterNumber": 6,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2014:9",
+      "paper": "CMI MSc/PhD CS 2014 · Part A",
+      "masterNumber": 9,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2014:10",
+      "paper": "CMI MSc/PhD CS 2014 · Part A",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2015:1",
+      "paper": "CMI MSc/PhD CS 2015 · Part A",
+      "masterNumber": 1,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2015:2",
+      "paper": "CMI MSc/PhD CS 2015 · Part A",
+      "masterNumber": 2,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2015:3",
+      "paper": "CMI MSc/PhD CS 2015 · Part A",
+      "masterNumber": 3,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2015:4",
+      "paper": "CMI MSc/PhD CS 2015 · Part A",
+      "masterNumber": 4,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2015:5",
+      "paper": "CMI MSc/PhD CS 2015 · Part A",
+      "masterNumber": 5,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2015:6",
+      "paper": "CMI MSc/PhD CS 2015 · Part A",
+      "masterNumber": 6,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2015:7",
+      "paper": "CMI MSc/PhD CS 2015 · Part A",
+      "masterNumber": 7,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2015:8",
+      "paper": "CMI MSc/PhD CS 2015 · Part A",
+      "masterNumber": 8,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2015:9",
+      "paper": "CMI MSc/PhD CS 2015 · Part A",
+      "masterNumber": 9,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2015:10",
+      "paper": "CMI MSc/PhD CS 2015 · Part A",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2016:1",
+      "paper": "CMI MSc/PhD CS 2016 · Part A",
+      "masterNumber": 1,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2016:2",
+      "paper": "CMI MSc/PhD CS 2016 · Part A",
+      "masterNumber": 2,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2016:3",
+      "paper": "CMI MSc/PhD CS 2016 · Part A",
+      "masterNumber": 3,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2016:4",
+      "paper": "CMI MSc/PhD CS 2016 · Part A",
+      "masterNumber": 4,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2016:5",
+      "paper": "CMI MSc/PhD CS 2016 · Part A",
+      "masterNumber": 5,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2016:6",
+      "paper": "CMI MSc/PhD CS 2016 · Part A",
+      "masterNumber": 6,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2016:7",
+      "paper": "CMI MSc/PhD CS 2016 · Part A",
+      "masterNumber": 7,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2016:8",
+      "paper": "CMI MSc/PhD CS 2016 · Part A",
+      "masterNumber": 8,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2016:9",
+      "paper": "CMI MSc/PhD CS 2016 · Part A",
+      "masterNumber": 9,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2016:10",
+      "paper": "CMI MSc/PhD CS 2016 · Part A",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2017:1",
+      "paper": "CMI MSc/PhD CS 2017 · Part A",
+      "masterNumber": 1,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2017:2",
+      "paper": "CMI MSc/PhD CS 2017 · Part A",
+      "masterNumber": 2,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2017:3",
+      "paper": "CMI MSc/PhD CS 2017 · Part A",
+      "masterNumber": 3,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2017:4",
+      "paper": "CMI MSc/PhD CS 2017 · Part A",
+      "masterNumber": 4,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2017:5",
+      "paper": "CMI MSc/PhD CS 2017 · Part A",
+      "masterNumber": 5,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2017:6",
+      "paper": "CMI MSc/PhD CS 2017 · Part A",
+      "masterNumber": 6,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2017:7",
+      "paper": "CMI MSc/PhD CS 2017 · Part A",
+      "masterNumber": 7,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2017:8",
+      "paper": "CMI MSc/PhD CS 2017 · Part A",
+      "masterNumber": 8,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2017:10",
+      "paper": "CMI MSc/PhD CS 2017 · Part A",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2018:1",
+      "paper": "CMI MSc/PhD CS 2018 · Part A",
+      "masterNumber": 1,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2018:2",
+      "paper": "CMI MSc/PhD CS 2018 · Part A",
+      "masterNumber": 2,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2018:3",
+      "paper": "CMI MSc/PhD CS 2018 · Part A",
+      "masterNumber": 3,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2018:4",
+      "paper": "CMI MSc/PhD CS 2018 · Part A",
+      "masterNumber": 4,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2018:5",
+      "paper": "CMI MSc/PhD CS 2018 · Part A",
+      "masterNumber": 5,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2018:6",
+      "paper": "CMI MSc/PhD CS 2018 · Part A",
+      "masterNumber": 6,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2018:7",
+      "paper": "CMI MSc/PhD CS 2018 · Part A",
+      "masterNumber": 7,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2018:8",
+      "paper": "CMI MSc/PhD CS 2018 · Part A",
+      "masterNumber": 8,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2018:9",
+      "paper": "CMI MSc/PhD CS 2018 · Part A",
+      "masterNumber": 9,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2018:10",
+      "paper": "CMI MSc/PhD CS 2018 · Part A",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2019:1",
+      "paper": "CMI MSc/PhD CS 2019 · Part A",
+      "masterNumber": 1,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2019:2",
+      "paper": "CMI MSc/PhD CS 2019 · Part A",
+      "masterNumber": 2,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2019:4",
+      "paper": "CMI MSc/PhD CS 2019 · Part A",
+      "masterNumber": 4,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2019:5",
+      "paper": "CMI MSc/PhD CS 2019 · Part A",
+      "masterNumber": 5,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2019:6",
+      "paper": "CMI MSc/PhD CS 2019 · Part A",
+      "masterNumber": 6,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2019:7",
+      "paper": "CMI MSc/PhD CS 2019 · Part A",
+      "masterNumber": 7,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2019:8",
+      "paper": "CMI MSc/PhD CS 2019 · Part A",
+      "masterNumber": 8,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2019:9",
+      "paper": "CMI MSc/PhD CS 2019 · Part A",
+      "masterNumber": 9,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2019:10",
+      "paper": "CMI MSc/PhD CS 2019 · Part A",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2020:1",
+      "paper": "CMI MSc/PhD CS 2020 · Part A",
+      "masterNumber": 1,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2020:2",
+      "paper": "CMI MSc/PhD CS 2020 · Part A",
+      "masterNumber": 2,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2020:3",
+      "paper": "CMI MSc/PhD CS 2020 · Part A",
+      "masterNumber": 3,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2020:4",
+      "paper": "CMI MSc/PhD CS 2020 · Part A",
+      "masterNumber": 4,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2020:5",
+      "paper": "CMI MSc/PhD CS 2020 · Part A",
+      "masterNumber": 5,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2020:6",
+      "paper": "CMI MSc/PhD CS 2020 · Part A",
+      "masterNumber": 6,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2020:7",
+      "paper": "CMI MSc/PhD CS 2020 · Part A",
+      "masterNumber": 7,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2020:8",
+      "paper": "CMI MSc/PhD CS 2020 · Part A",
+      "masterNumber": 8,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2020:9",
+      "paper": "CMI MSc/PhD CS 2020 · Part A",
+      "masterNumber": 9,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2020:10",
+      "paper": "CMI MSc/PhD CS 2020 · Part A",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2021:1",
+      "paper": "CMI MSc/PhD CS 2021 · Part A",
+      "masterNumber": 1,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2021:2",
+      "paper": "CMI MSc/PhD CS 2021 · Part A",
+      "masterNumber": 2,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2021:3",
+      "paper": "CMI MSc/PhD CS 2021 · Part A",
+      "masterNumber": 3,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2021:4",
+      "paper": "CMI MSc/PhD CS 2021 · Part A",
+      "masterNumber": 4,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2021:6",
+      "paper": "CMI MSc/PhD CS 2021 · Part A",
+      "masterNumber": 6,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2021:7",
+      "paper": "CMI MSc/PhD CS 2021 · Part A",
+      "masterNumber": 7,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2021:8",
+      "paper": "CMI MSc/PhD CS 2021 · Part A",
+      "masterNumber": 8,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2021:9",
+      "paper": "CMI MSc/PhD CS 2021 · Part A",
+      "masterNumber": 9,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2021:10",
+      "paper": "CMI MSc/PhD CS 2021 · Part A",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2022:1",
+      "paper": "CMI MSc/PhD CS 2022 · Part A",
+      "masterNumber": 1,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2022:2",
+      "paper": "CMI MSc/PhD CS 2022 · Part A",
+      "masterNumber": 2,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2022:3",
+      "paper": "CMI MSc/PhD CS 2022 · Part A",
+      "masterNumber": 3,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2022:4",
+      "paper": "CMI MSc/PhD CS 2022 · Part A",
+      "masterNumber": 4,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2022:5",
+      "paper": "CMI MSc/PhD CS 2022 · Part A",
+      "masterNumber": 5,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2022:6",
+      "paper": "CMI MSc/PhD CS 2022 · Part A",
+      "masterNumber": 6,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2022:7",
+      "paper": "CMI MSc/PhD CS 2022 · Part A",
+      "masterNumber": 7,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2022:8",
+      "paper": "CMI MSc/PhD CS 2022 · Part A",
+      "masterNumber": 8,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2022:9",
+      "paper": "CMI MSc/PhD CS 2022 · Part A",
+      "masterNumber": 9,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2022:10",
+      "paper": "CMI MSc/PhD CS 2022 · Part A",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2023:1",
+      "paper": "CMI MSc/PhD CS 2023 · Part A",
+      "masterNumber": 1,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2023:2",
+      "paper": "CMI MSc/PhD CS 2023 · Part A",
+      "masterNumber": 2,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2023:3",
+      "paper": "CMI MSc/PhD CS 2023 · Part A",
+      "masterNumber": 3,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2023:4",
+      "paper": "CMI MSc/PhD CS 2023 · Part A",
+      "masterNumber": 4,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2023:5",
+      "paper": "CMI MSc/PhD CS 2023 · Part A",
+      "masterNumber": 5,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2023:7",
+      "paper": "CMI MSc/PhD CS 2023 · Part A",
+      "masterNumber": 7,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2023:8",
+      "paper": "CMI MSc/PhD CS 2023 · Part A",
+      "masterNumber": 8,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2023:9",
+      "paper": "CMI MSc/PhD CS 2023 · Part A",
+      "masterNumber": 9,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2023:10",
+      "paper": "CMI MSc/PhD CS 2023 · Part A",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2024:1",
+      "paper": "CMI MSc/PhD CS 2024 · Part A",
+      "masterNumber": 1,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2024:2",
+      "paper": "CMI MSc/PhD CS 2024 · Part A",
+      "masterNumber": 2,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2024:4",
+      "paper": "CMI MSc/PhD CS 2024 · Part A",
+      "masterNumber": 4,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2024:5",
+      "paper": "CMI MSc/PhD CS 2024 · Part A",
+      "masterNumber": 5,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2024:6",
+      "paper": "CMI MSc/PhD CS 2024 · Part A",
+      "masterNumber": 6,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2024:7",
+      "paper": "CMI MSc/PhD CS 2024 · Part A",
+      "masterNumber": 7,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2024:8",
+      "paper": "CMI MSc/PhD CS 2024 · Part A",
+      "masterNumber": 8,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2024:9",
+      "paper": "CMI MSc/PhD CS 2024 · Part A",
+      "masterNumber": 9,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2024:10",
+      "paper": "CMI MSc/PhD CS 2024 · Part A",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2025:2",
+      "paper": "CMI MSc/PhD CS 2025 · Part A",
+      "masterNumber": 2,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2025:3",
+      "paper": "CMI MSc/PhD CS 2025 · Part A",
+      "masterNumber": 3,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2025:4",
+      "paper": "CMI MSc/PhD CS 2025 · Part A",
+      "masterNumber": 4,
+      "fields": [
+        "type",
+        "answer",
+        "marks"
+      ],
+      "before": {
+        "type": "MCQ",
+        "answer": "C",
+        "marks": null
+      },
+      "after": {
+        "type": "MSQ",
+        "answer": [
+          "C"
+        ],
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2025:5",
+      "paper": "CMI MSc/PhD CS 2025 · Part A",
+      "masterNumber": 5,
+      "fields": [
+        "type",
+        "answer",
+        "marks"
+      ],
+      "before": {
+        "type": "MCQ",
+        "answer": "A",
+        "marks": null
+      },
+      "after": {
+        "type": "MSQ",
+        "answer": [
+          "A"
+        ],
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2025:6",
+      "paper": "CMI MSc/PhD CS 2025 · Part A",
+      "masterNumber": 6,
+      "fields": [
+        "type",
+        "answer",
+        "marks"
+      ],
+      "before": {
+        "type": "MCQ",
+        "answer": "B",
+        "marks": null
+      },
+      "after": {
+        "type": "MSQ",
+        "answer": [
+          "B"
+        ],
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2025:7",
+      "paper": "CMI MSc/PhD CS 2025 · Part A",
+      "masterNumber": 7,
+      "fields": [
+        "type",
+        "answer",
+        "marks"
+      ],
+      "before": {
+        "type": "MCQ",
+        "answer": "D",
+        "marks": null
+      },
+      "after": {
+        "type": "MSQ",
+        "answer": [
+          "D"
+        ],
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2025:8",
+      "paper": "CMI MSc/PhD CS 2025 · Part A",
+      "masterNumber": 8,
+      "fields": [
+        "type",
+        "answer",
+        "marks"
+      ],
+      "before": {
+        "type": "MCQ",
+        "answer": "C",
+        "marks": null
+      },
+      "after": {
+        "type": "MSQ",
+        "answer": [
+          "C"
+        ],
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2025:9",
+      "paper": "CMI MSc/PhD CS 2025 · Part A",
+      "masterNumber": 9,
+      "fields": [
+        "type",
+        "answer",
+        "marks"
+      ],
+      "before": {
+        "type": "MCQ",
+        "answer": "D",
+        "marks": null
+      },
+      "after": {
+        "type": "MSQ",
+        "answer": [
+          "D"
+        ],
+        "marks": 3
+      }
+    },
+    {
+      "id": "cmi-cs:2025:10",
+      "paper": "CMI MSc/PhD CS 2025 · Part A",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 3
+      }
+    },
+    {
+      "id": "isro-cs:2023:2",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 2,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:8",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 8,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:9",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 9,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:10",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:11",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 11,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:13",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 13,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:14",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 14,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:17",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 17,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:18",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 18,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:20",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 20,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:21",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 21,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:22",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 22,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:27",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 27,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:29",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 29,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:30",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 30,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:31",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 31,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:32",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 32,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:33",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 33,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:34",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 34,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:35",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 35,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:36",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 36,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:37",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 37,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:39",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 39,
+      "fields": [
+        "answer",
+        "marks"
+      ],
+      "before": {
+        "answer": "C",
+        "marks": null
+      },
+      "after": {
+        "answer": "D",
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:40",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 40,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:42",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 42,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:43",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 43,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:45",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 45,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:47",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 47,
+      "fields": [
+        "answer",
+        "marks"
+      ],
+      "before": {
+        "answer": "C",
+        "marks": null
+      },
+      "after": {
+        "answer": [
+          "C",
+          "D"
+        ],
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:48",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 48,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:49",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 49,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:50",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 50,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:51",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 51,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:52",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 52,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:53",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 53,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:54",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 54,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:57",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 57,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:58",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 58,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:59",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 59,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:60",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 60,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "isro-cs:2023:80",
+      "paper": "ISRO Scientist/Engineer CS 2023 · Part A",
+      "masterNumber": 80,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "es:gate-ce:1l0gbtmge",
+      "paper": "GATE CE 2022 Set 1",
+      "masterNumber": 36,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": 1
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "es:gate-ce:1l0ngefam",
+      "paper": "GATE CE 2022 Set 2",
+      "masterNumber": 25,
+      "fields": [
+        "answer"
+      ],
+      "before": {
+        "answer": [
+          "A",
+          "C"
+        ]
+      },
+      "after": {
+        "answer": [
+          "A",
+          "B"
+        ]
+      }
+    },
+    {
+      "id": "es:gate-ce:1l0nfghkk",
+      "paper": "GATE CE 2022 Set 2",
+      "masterNumber": 30,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ce:1l0m4n0nv",
+      "paper": "GATE CE 2022 Set 2",
+      "masterNumber": 45,
+      "fields": [
+        "answer",
+        "marks"
+      ],
+      "before": {
+        "answer": [
+          "A",
+          "D"
+        ],
+        "marks": 1
+      },
+      "after": {
+        "answer": [
+          "A",
+          "B"
+        ],
+        "marks": 2
+      }
+    },
+    {
+      "id": "es:gate-ece:1l040pi30",
+      "paper": "GATE ECE 2022",
+      "masterNumber": 31,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ee:1l0cn6wx4",
+      "paper": "GATE EE 2022",
+      "masterNumber": 54,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      }
+    },
+    {
+      "id": "es:gate-ee:1l0cfzz3p",
+      "paper": "GATE EE 2022",
+      "masterNumber": 26,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ee:1l0cg7kri",
+      "paper": "GATE EE 2022",
+      "masterNumber": 29,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.2
+        }
+      }
+    },
+    {
+      "id": "es:gate-me:tllyh6un5q",
+      "paper": "GATE ME 2022 Set 2",
+      "masterNumber": 48,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ce:tllyh766n1",
+      "paper": "GATE CE 2023 Set 1",
+      "masterNumber": 29,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:1lfgj4iwh",
+      "paper": "GATE ECE 2023",
+      "masterNumber": 34,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:1lfgqbu10",
+      "paper": "GATE ECE 2023",
+      "masterNumber": 63,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 250,
+        "tolerance": null
+      },
+      "after": {
+        "answer": [
+          250,
+          500
+        ],
+        "tolerance": {
+          "ranges": [
+            [
+              250,
+              250
+            ],
+            [
+              500,
+              500
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "es:gate-ee:1lfjh1dg3",
+      "paper": "GATE EE 2023",
+      "masterNumber": 56,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ce:lxt37h49",
+      "paper": "GATE CE 2024 Set 2",
+      "masterNumber": 48,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:lxkz8xxw",
+      "paper": "GATE ECE 2024",
+      "masterNumber": 29,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:lxkz8y3h",
+      "paper": "GATE ECE 2024",
+      "masterNumber": 30,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:lxkzbjy8",
+      "paper": "GATE ECE 2024",
+      "masterNumber": 33,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ee:lxolgrqr",
+      "paper": "GATE EE 2024",
+      "masterNumber": 32,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:mbf4yuvt",
+      "paper": "GATE ECE 2025",
+      "masterNumber": 58,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.05
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:mbf4xrb2",
+      "paper": "GATE ECE 2025",
+      "masterNumber": 59,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.05
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:mbf4yxy5",
+      "paper": "GATE ECE 2025",
+      "masterNumber": 62,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ece:mnakf1uz",
+      "paper": "GATE ECE 2026",
+      "masterNumber": 27,
+      "fields": [
+        "type",
+        "answer"
+      ],
+      "before": {
+        "type": "MCQ",
+        "answer": "B"
+      },
+      "after": {
+        "type": "MSQ",
+        "answer": [
+          "B"
+        ]
+      }
+    },
+    {
+      "id": "es:gate-ee:mnakenrj",
+      "paper": "GATE EE 2026",
+      "masterNumber": 35,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-ee:mnakdcje",
+      "paper": "GATE EE 2026",
+      "masterNumber": 64,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
       }
     }
   ]

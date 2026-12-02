@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Whole-bank structural inventory. Source review is reported separately from
 // availability: an existing key or a 100-mark total does not prove correctness.
+import { verifiedPdfAnswerKeyMark } from './pyq-marks.mjs';
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -22,7 +23,10 @@ const objective = (q) =>
   q.answerStatus === 'available' &&
   q.answer != null &&
   !quarantine.has(q.id);
-const scoreable = (q) => objective(q) && [1, 2].includes(q.marks);
+const scoreable = (q) => objective(q) && (
+  [1, 2].includes(q.marks) ||
+  (q.marks != null && verifiedPdfAnswerKeyMark(q.answerSource) === q.marks)
+);
 const ga = (q) => q.subjectSlug === 'general-aptitude' || /^GA[-_\s]*\d+/i.test(q.number);
 const groups = new Map();
 const images = new Set();

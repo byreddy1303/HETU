@@ -11,7 +11,7 @@ import type {
   PyqSessionRow
 } from '@/types';
 import type { PyqQuestion } from '@/lib/pyq';
-import { evaluateGateAnswer } from '@/lib/gate-scoring';
+import { evaluateGateAnswer, normalizedScoringMarks } from '@/lib/gate-scoring';
 import { completePyqSession, createPyqAttemptRow } from '@/lib/pyq-session';
 
 export const PYQ_EXAM_SECONDS_PER_QUESTION = 3 * 60;
@@ -492,13 +492,17 @@ function finalizedPyqExamValidity(args: {
 } {
   const allowedQuestionUids = new Set(args.session.question_uids);
   const totalMarks = args.questions.reduce(
-    (sum, question) => sum + (question.marks === 1 || question.marks === 2 ? question.marks : 0),
+    (sum, question) =>
+      sum + (normalizedScoringMarks(question.marks, question.wrongAnswerPenaltyThirds) ?? 0),
     0
   );
   const scorableAttempts = args.attempts.filter(
     (attempt) =>
       (attempt.scoring_status === 'scored' || attempt.scoring_status === 'bonus') &&
-      (attempt.question_marks === 1 || attempt.question_marks === 2)
+      normalizedScoringMarks(
+        attempt.question_marks,
+        attempt.question_snapshot?.wrong_answer_penalty_thirds
+      ) !== null
   );
   const scorableMarks = scorableAttempts.reduce(
     (sum, attempt) => sum + (attempt.question_marks ?? 0),

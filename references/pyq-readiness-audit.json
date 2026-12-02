@@ -1,6 +1,6 @@
 {
   "auditedOn": "2026-12-02",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v22-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v23-checked-practice",
   "counts": {
     "questions": 4334,
     "books": 11,
@@ -9,10 +9,10 @@
     "missingCsePaperLabels": [],
     "locallyPresentImages": 706,
     "availableObjectiveKeys": 4208,
-    "standardScorableQuestions": 3948,
-    "missingMarks": 240,
+    "standardScorableQuestions": 4110,
+    "missingMarks": 78,
     "quarantinedRows": 4,
-    "officialKeysReviewedThisAudit": 1800
+    "officialKeysReviewedThisAudit": 2071
   },
   "errors": [],
   "papers": [
@@ -22,27 +22,16 @@
       "year": 2013,
       "set": null,
       "questionCount": 10,
-      "marksRepresented": 0,
+      "marksRepresented": 30,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
       "availableObjectiveKeys": 10,
-      "standardScorableQuestions": 0,
+      "standardScorableQuestions": 10,
       "unavailableObjectiveKeyIds": [],
-      "missingMarkIds": [
-        "cmi-cs:2013:1",
-        "cmi-cs:2013:6",
-        "cmi-cs:2013:7",
-        "cmi-cs:2013:8",
-        "cmi-cs:2013:2",
-        "cmi-cs:2013:3",
-        "cmi-cs:2013:5",
-        "cmi-cs:2013:9",
-        "cmi-cs:2013:10",
-        "cmi-cs:2013:4"
-      ],
-      "officialKeysReviewedThisAudit": 0
+      "missingMarkIds": [],
+      "officialKeysReviewedThisAudit": 10
     },
     {
       "book": "cmi-cs-objective",
@@ -50,25 +39,16 @@
       "year": 2014,
       "set": null,
       "questionCount": 8,
-      "marksRepresented": 0,
+      "marksRepresented": 24,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
       "availableObjectiveKeys": 8,
-      "standardScorableQuestions": 0,
+      "standardScorableQuestions": 8,
       "unavailableObjectiveKeyIds": [],
-      "missingMarkIds": [
-        "cmi-cs:2014:1",
-        "cmi-cs:2014:9",
-        "cmi-cs:2014:10",
-        "cmi-cs:2014:2",
-        "cmi-cs:2014:3",
-        "cmi-cs:2014:4",
-        "cmi-cs:2014:5",
-        "cmi-cs:2014:6"
-      ],
-      "officialKeysReviewedThisAudit": 0
+      "missingMarkIds": [],
+      "officialKeysReviewedThisAudit": 8
     },
     {
       "book": "cmi-cs-objective",
@@ -76,27 +56,16 @@
       "year": 2015,
       "set": null,
       "questionCount": 10,
-      "marksRepresented": 0,
+      "marksRepresented": 30,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
       "availableObjectiveKeys": 10,
-      "standardScorableQuestions": 0,
+      "standardScorableQuestions": 10,
       "unavailableObjectiveKeyIds": [],
-      "missingMarkIds": [
-        "cmi-cs:2015:1",
-        "cmi-cs:2015:2",
-        "cmi-cs:2015:3",
-        "cmi-cs:2015:4",
-        "cmi-cs:2015:5",
-        "cmi-cs:2015:10",
-        "cmi-cs:2015:7",
-        "cmi-cs:2015:8",
-        "cmi-cs:2015:6",
-        "cmi-cs:2015:9"
-      ],
-      "officialKeysReviewedThisAudit": 0
+      "missingMarkIds": [],
+      "officialKeysReviewedThisAudit": 10
     },
     {
       "book": "cmi-cs-objective",
@@ -104,27 +73,16 @@
       "year": 2016,
       "set": null,
       "questionCount": 10,
-      "marksRepresented": 0,
+      "marksRepresented": 30,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
       "availableObjectiveKeys": 10,
-      "standardScorableQuestions": 0,
+      "standardScorableQuestions": 10,
       "unavailableObjectiveKeyIds": [],
-      "missingMarkIds": [
-        "cmi-cs:2016:2",
-        "cmi-cs:2016:5",
-        "cmi-cs:2016:8",
-        "cmi-cs:2016:9",
-        "cmi-cs:2016:7",
-        "cmi-cs:2016:6",
-        "cmi-cs:2016:1",
-        "cmi-cs:2016:4",
-        "cmi-cs:2016:3",
-        "cmi-cs:2016:10"
-      ],
-      "officialKeysReviewedThisAudit": 0
+      "missingMarkIds": [],
+      "officialKeysReviewedThisAudit": 10
     },
     {
       "book": "cmi-cs-objective",
@@ -132,26 +90,16 @@
       "year": 2017,
       "set": null,
       "questionCount": 9,
-      "marksRepresented": 0,
+      "marksRepresented": 27,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
       "availableObjectiveKeys": 9,
-      "standardScorableQuestions": 0,
+      "standardScorableQuestions": 9,
       "unavailableObjectiveKeyIds": [],
-      "missingMarkIds": [
-        "cmi-cs:2017:3",
-        "cmi-cs:2017:4",
-        "cmi-cs:2017:5",
-        "cmi-cs:2017:2",
-        "cmi-cs:2017:6",
-        "cmi-cs:2017:8",
-        "cmi-cs:2017:10",
-        "cmi-cs:2017:1",
-        "cmi-cs:2017:7"
-      ],
-      "officialKeysReviewedThisAudit": 0
+      "missingMarkIds": [],
+      "officialKeysReviewedThisAudit": 9
     },
     {
       "book": "cmi-cs-objective",
@@ -159,27 +107,16 @@
       "year": 2018,
       "set": null,
       "questionCount": 10,
-      "marksRepresented": 0,
+      "marksRepresented": 30,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
       "availableObjectiveKeys": 10,
-      "standardScorableQuestions": 0,
+      "standardScorableQuestions": 10,
       "unavailableObjectiveKeyIds": [],
-      "missingMarkIds": [
-        "cmi-cs:2018:2",
-        "cmi-cs:2018:3",
-        "cmi-cs:2018:5",
-        "cmi-cs:2018:7",
-        "cmi-cs:2018:8",
-        "cmi-cs:2018:9",
-        "cmi-cs:2018:6",
-        "cmi-cs:2018:10",
-        "cmi-cs:2018:4",
-        "cmi-cs:2018:1"
-      ],
-      "officialKeysReviewedThisAudit": 0
+      "missingMarkIds": [],
+      "officialKeysReviewedThisAudit": 10
     },
     {
       "book": "cmi-cs-objective",
@@ -187,26 +124,16 @@
       "year": 2019,
       "set": null,
       "questionCount": 9,
-      "marksRepresented": 0,
+      "marksRepresented": 27,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
       "availableObjectiveKeys": 9,
-      "standardScorableQuestions": 0,
+      "standardScorableQuestions": 9,
       "unavailableObjectiveKeyIds": [],
-      "missingMarkIds": [
-        "cmi-cs:2019:4",
-        "cmi-cs:2019:5",
-        "cmi-cs:2019:7",
-        "cmi-cs:2019:6",
-        "cmi-cs:2019:8",
-        "cmi-cs:2019:9",
-        "cmi-cs:2019:10",
-        "cmi-cs:2019:1",
-        "cmi-cs:2019:2"
-      ],
-      "officialKeysReviewedThisAudit": 0
+      "missingMarkIds": [],
+      "officialKeysReviewedThisAudit": 9
     },
     {
       "book": "cmi-cs-objective",
@@ -214,27 +141,16 @@
       "year": 2020,
       "set": null,
       "questionCount": 10,
-      "marksRepresented": 0,
+      "marksRepresented": 30,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
       "availableObjectiveKeys": 10,
-      "standardScorableQuestions": 0,
+      "standardScorableQuestions": 10,
       "unavailableObjectiveKeyIds": [],
-      "missingMarkIds": [
-        "cmi-cs:2020:3",
-        "cmi-cs:2020:4",
-        "cmi-cs:2020:5",
-        "cmi-cs:2020:6",
-        "cmi-cs:2020:7",
-        "cmi-cs:2020:8",
-        "cmi-cs:2020:9",
-        "cmi-cs:2020:10",
-        "cmi-cs:2020:1",
-        "cmi-cs:2020:2"
-      ],
-      "officialKeysReviewedThisAudit": 0
+      "missingMarkIds": [],
+      "officialKeysReviewedThisAudit": 10
     },
     {
       "book": "cmi-cs-objective",
@@ -242,26 +158,16 @@
       "year": 2021,
       "set": null,
       "questionCount": 9,
-      "marksRepresented": 0,
+      "marksRepresented": 27,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
       "availableObjectiveKeys": 9,
-      "standardScorableQuestions": 0,
+      "standardScorableQuestions": 9,
       "unavailableObjectiveKeyIds": [],
-      "missingMarkIds": [
-        "cmi-cs:2021:1",
-        "cmi-cs:2021:4",
-        "cmi-cs:2021:8",
-        "cmi-cs:2021:6",
-        "cmi-cs:2021:9",
-        "cmi-cs:2021:10",
-        "cmi-cs:2021:7",
-        "cmi-cs:2021:2",
-        "cmi-cs:2021:3"
-      ],
-      "officialKeysReviewedThisAudit": 0
+      "missingMarkIds": [],
+      "officialKeysReviewedThisAudit": 9
     },
     {
       "book": "cmi-cs-objective",
@@ -269,27 +175,16 @@
       "year": 2022,
       "set": null,
       "questionCount": 10,
-      "marksRepresented": 0,
+      "marksRepresented": 30,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
       "availableObjectiveKeys": 10,
-      "standardScorableQuestions": 0,
+      "standardScorableQuestions": 10,
       "unavailableObjectiveKeyIds": [],
-      "missingMarkIds": [
-        "cmi-cs:2022:1",
-        "cmi-cs:2022:2",
-        "cmi-cs:2022:6",
-        "cmi-cs:2022:5",
-        "cmi-cs:2022:7",
-        "cmi-cs:2022:8",
-        "cmi-cs:2022:9",
-        "cmi-cs:2022:10",
-        "cmi-cs:2022:3",
-        "cmi-cs:2022:4"
-      ],
-      "officialKeysReviewedThisAudit": 0
+      "missingMarkIds": [],
+      "officialKeysReviewedThisAudit": 10
     },
     {
       "book": "cmi-cs-objective",
@@ -297,26 +192,16 @@
       "year": 2023,
       "set": null,
       "questionCount": 9,
-      "marksRepresented": 0,
+      "marksRepresented": 27,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
       "availableObjectiveKeys": 9,
-      "standardScorableQuestions": 0,
+      "standardScorableQuestions": 9,
       "unavailableObjectiveKeyIds": [],
-      "missingMarkIds": [
-        "cmi-cs:2023:1",
-        "cmi-cs:2023:2",
-        "cmi-cs:2023:4",
-        "cmi-cs:2023:5",
-        "cmi-cs:2023:3",
-        "cmi-cs:2023:9",
-        "cmi-cs:2023:10",
-        "cmi-cs:2023:8",
-        "cmi-cs:2023:7"
-      ],
-      "officialKeysReviewedThisAudit": 0
+      "missingMarkIds": [],
+      "officialKeysReviewedThisAudit": 9
     },
     {
       "book": "cmi-cs-objective",
@@ -324,26 +209,16 @@
       "year": 2024,
       "set": null,
       "questionCount": 9,
-      "marksRepresented": 0,
+      "marksRepresented": 27,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
       "availableObjectiveKeys": 9,
-      "standardScorableQuestions": 0,
+      "standardScorableQuestions": 9,
       "unavailableObjectiveKeyIds": [],
-      "missingMarkIds": [
-        "cmi-cs:2024:1",
-        "cmi-cs:2024:2",
-        "cmi-cs:2024:4",
-        "cmi-cs:2024:10",
-        "cmi-cs:2024:7",
-        "cmi-cs:2024:8",
-        "cmi-cs:2024:9",
-        "cmi-cs:2024:5",
-        "cmi-cs:2024:6"
-      ],
-      "officialKeysReviewedThisAudit": 0
+      "missingMarkIds": [],
+      "officialKeysReviewedThisAudit": 9
     },
     {
       "book": "cmi-cs-objective",
@@ -351,26 +226,16 @@
       "year": 2025,
       "set": null,
       "questionCount": 9,
-      "marksRepresented": 0,
+      "marksRepresented": 27,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
       "availableObjectiveKeys": 9,
-      "standardScorableQuestions": 0,
+      "standardScorableQuestions": 9,
       "unavailableObjectiveKeyIds": [],
-      "missingMarkIds": [
-        "cmi-cs:2025:3",
-        "cmi-cs:2025:5",
-        "cmi-cs:2025:6",
-        "cmi-cs:2025:4",
-        "cmi-cs:2025:7",
-        "cmi-cs:2025:8",
-        "cmi-cs:2025:9",
-        "cmi-cs:2025:2",
-        "cmi-cs:2025:10"
-      ],
-      "officialKeysReviewedThisAudit": 0
+      "missingMarkIds": [],
+      "officialKeysReviewedThisAudit": 9
     },
     {
       "book": "gate-cross-digital",
@@ -1574,7 +1439,7 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 2
     },
     {
       "book": "gate-cross-digital",
@@ -1591,7 +1456,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-digital",
@@ -1608,7 +1473,7 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 1
     },
     {
       "book": "gate-cross-digital",
@@ -1625,7 +1490,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-digital",
@@ -1642,7 +1507,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-digital",
@@ -1659,7 +1524,7 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 5
     },
     {
       "book": "gate-cross-digital",
@@ -1676,7 +1541,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-digital",
@@ -1693,7 +1558,7 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 1
     },
     {
       "book": "gate-cross-digital",
@@ -1710,7 +1575,7 @@
       "standardScorableQuestions": 6,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 6
     },
     {
       "book": "gate-cross-digital",
@@ -1727,7 +1592,7 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 1
     },
     {
       "book": "gate-cross-math",
@@ -3767,7 +3632,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -3784,7 +3649,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-math",
@@ -3801,7 +3666,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -3809,7 +3674,7 @@
       "year": 2022,
       "set": 1,
       "questionCount": 2,
-      "marksRepresented": 2,
+      "marksRepresented": 3,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -3818,7 +3683,7 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 2
     },
     {
       "book": "gate-cross-math",
@@ -3835,7 +3700,7 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 2
     },
     {
       "book": "gate-cross-math",
@@ -3843,7 +3708,7 @@
       "year": 2022,
       "set": 2,
       "questionCount": 3,
-      "marksRepresented": 3,
+      "marksRepresented": 4,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -3852,7 +3717,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -3869,7 +3734,7 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 2
     },
     {
       "book": "gate-cross-math",
@@ -3886,7 +3751,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -3903,7 +3768,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -3920,7 +3785,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -3937,7 +3802,7 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 5
     },
     {
       "book": "gate-cross-math",
@@ -3954,7 +3819,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -3971,7 +3836,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -3988,7 +3853,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -4005,7 +3870,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -4022,7 +3887,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -4039,7 +3904,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -4056,7 +3921,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-math",
@@ -4073,7 +3938,7 @@
       "standardScorableQuestions": 6,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 6
     },
     {
       "book": "gate-cross-math",
@@ -4090,7 +3955,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-math",
@@ -4107,7 +3972,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-math",
@@ -4124,7 +3989,7 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 2
     },
     {
       "book": "gate-cross-math",
@@ -4141,7 +4006,7 @@
       "standardScorableQuestions": 6,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 6
     },
     {
       "book": "gate-cross-math",
@@ -4158,7 +4023,7 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 1
     },
     {
       "book": "gate-cse",
@@ -5378,62 +5243,22 @@
       "year": 2023,
       "set": null,
       "questionCount": 45,
-      "marksRepresented": 0,
+      "marksRepresented": 40,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
       "availableObjectiveKeys": 45,
-      "standardScorableQuestions": 0,
+      "standardScorableQuestions": 40,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [
-        "isro-cs:2023:42",
-        "isro-cs:2023:43",
         "isro-cs:2023:46",
-        "isro-cs:2023:35",
-        "isro-cs:2023:36",
-        "isro-cs:2023:37",
-        "isro-cs:2023:39",
-        "isro-cs:2023:40",
-        "isro-cs:2023:47",
-        "isro-cs:2023:18",
-        "isro-cs:2023:20",
-        "isro-cs:2023:21",
-        "isro-cs:2023:51",
-        "isro-cs:2023:27",
         "isro-cs:2023:4",
-        "isro-cs:2023:17",
         "isro-cs:2023:23",
         "isro-cs:2023:28",
-        "isro-cs:2023:2",
-        "isro-cs:2023:29",
-        "isro-cs:2023:45",
-        "isro-cs:2023:57",
-        "isro-cs:2023:58",
-        "isro-cs:2023:59",
-        "isro-cs:2023:60",
-        "isro-cs:2023:8",
-        "isro-cs:2023:10",
-        "isro-cs:2023:11",
-        "isro-cs:2023:9",
-        "isro-cs:2023:48",
-        "isro-cs:2023:49",
-        "isro-cs:2023:50",
-        "isro-cs:2023:52",
-        "isro-cs:2023:53",
-        "isro-cs:2023:54",
-        "isro-cs:2023:30",
-        "isro-cs:2023:31",
-        "isro-cs:2023:32",
-        "isro-cs:2023:33",
-        "isro-cs:2023:34",
-        "isro-cs:2023:80",
-        "isro-cs:2023:12",
-        "isro-cs:2023:13",
-        "isro-cs:2023:14",
-        "isro-cs:2023:22"
+        "isro-cs:2023:12"
       ],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 40
     },
     {
       "book": "tifr-gs-cs",
@@ -5610,7 +5435,7 @@
   ],
   "limits": [
     "Structure-complete checks counts, slots and marks, not every word, option or diagram against the original paper.",
-    "Independent source-key reconciliation covers 1800 questions across CSE and reviewed supplemental collections.",
+    "Independent source-key reconciliation covers 2071 questions across CSE and reviewed supplemental collections.",
     "Older CSE and filtered supplemental collections must not be called complete official papers without original-paper reconciliation.",
     "Available objective keys and stored integrity labels do not certify independent answer correctness.",
     "Missing supplemental marks and quarantined conflicts are retained explicitly; no values were guessed."

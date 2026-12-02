@@ -290,15 +290,20 @@ function hasValidScoringAnswer(question) {
   return false;
 }
 
+const hasScoringMarks = (question) =>
+  question.marks === 1 ||
+  question.marks === 2 ||
+  verifiedPdfAnswerKeyMark(question.answerSource) === question.marks && question.marks != null;
+
 const marksPresentRuleEvaluable = answerAvailableStandard.filter(
   (question) =>
-    (question.marks === 1 || question.marks === 2) &&
+    hasScoringMarks(question) &&
     hasValidScoringAnswer(question) &&
     hasAnswerProvenance(question)
 );
 const invalidRuleCandidates = answerAvailableStandard.filter(
   (question) =>
-    (question.marks === 1 || question.marks === 2) &&
+    hasScoringMarks(question) &&
     (!hasValidScoringAnswer(question) || !hasAnswerProvenance(question))
 );
 for (const question of invalidRuleCandidates) {
@@ -317,7 +322,7 @@ for (const question of bonusQuestions) {
 }
 const ruleEvaluableBonus = bonusQuestions.filter(
   (question) =>
-    (question.marks === 1 || question.marks === 2) && hasAnswerProvenance(question)
+    hasScoringMarks(question) && hasAnswerProvenance(question)
 );
 check(bonusQuestions.length === 11, `Expected eleven marks-to-all rows, found ${bonusQuestions.length}`);
 check(
@@ -413,7 +418,7 @@ const report = {
         marksPresentRuleEvaluable.filter((q) => !verifiedPdfExact.includes(q)).length,
       pdfMarkConflicts,
       policy:
-        'Stored MCQ/MSQ/NAT rows with a valid answer, answer provenance, and 1/2-mark metadata are standard GATE-rule-evaluable rows. MARKS_TO_ALL rows are counted separately and are rule-evaluable only when 1/2-mark metadata and provenance are present. Only matching structured PDF-answer-key marks are labelled official-key verified exact; tag-only marks are not promoted to verified provenance.'
+        'Stored MCQ/MSQ/NAT rows with a valid answer, answer provenance, and a supported mark scheme are rule-evaluable rows. MARKS_TO_ALL rows are counted separately and require supported marks and provenance. Only matching structured PDF-answer-key marks are labelled official-key verified exact; tag-only marks are not promoted to verified provenance.'
     }
   },
   officialTopicCoverage: {
@@ -435,7 +440,7 @@ const report = {
     'Historical and supporting questions remain available but are excluded from current-syllabus coverage evidence.',
     'Broad and review-required leaves are visible gaps, not claims of verified row-level coverage.',
     'Book sourceClass and difficultyFloor describe a source collection; row-level answer and mark authority remains explicit in answerSource.',
-    `${marksPresentRuleEvaluable.length.toLocaleString()} standard rows and ${ruleEvaluableBonus.length.toLocaleString()} marks-to-all rows are GATE-rule-evaluable from stored metadata; only ${verifiedPdfExact.length.toLocaleString()} rows have official PDF-key-verified marks.`,
+    `${marksPresentRuleEvaluable.length.toLocaleString()} standard rows and ${ruleEvaluableBonus.length.toLocaleString()} marks-to-all rows are rule-evaluable from stored metadata; only ${verifiedPdfExact.length.toLocaleString()} rows have official PDF-key-verified marks.`,
     'Structured PDF-answer-key marks are authoritative over contradictory archive tags; the 2026 split is locked at 60 one-mark and 70 two-mark questions.'
   ]
 };

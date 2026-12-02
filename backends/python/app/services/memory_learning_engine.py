@@ -33,6 +33,7 @@ from app.services.local_models import (
 )
 from app.services.pyq_catalog import active_bank
 from app.services.pyq_practice import evaluate_answer, score_question
+from app.services.pyq_verification import normalized_scoring_marks
 from app.services.records import lock_identity, snapshot_for_sqlite, to_api
 from app.services.study_memory import StudyMemoryDraft, save_entry
 
@@ -276,7 +277,8 @@ def _frozen_score(raw: dict) -> dict | None:
     ):
         return None
     kind, marks = snapshot.get("type"), snapshot.get("marks")
-    if kind not in {"MCQ", "MSQ", "NAT"} or type(marks) is not int or marks not in {1, 2}:
+    penalty = snapshot.get("wrong_answer_penalty_thirds")
+    if kind not in {"MCQ", "MSQ", "NAT"} or normalized_scoring_marks(marks, penalty) is None:
         return None
     if snapshot.get("answer_status") != "available" or raw.get("answer_status") != "available":
         return None
@@ -293,10 +295,7 @@ def _frozen_score(raw: dict) -> dict | None:
         return None
     if (decision == "SKIP") != (raw.get("selected_answer") is None):
         return None
-    penalty = snapshot.get("wrong_answer_penalty_thirds")
-    if "wrong_answer_penalty_thirds" in snapshot and (
-        type(penalty) is not int or not 0 <= penalty <= marks * 3
-    ):
+    if "wrong_answer_penalty_thirds" in snapshot and penalty is None:
         return None
     question = SimpleNamespace(
         question_type=kind,

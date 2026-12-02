@@ -11,7 +11,9 @@ for (const example of [
   { id: 'go:357468', selected: ['D'], key: 'C or D', thirds: 6 },
   { id: 'go:357428', selected: '819', key: '819–820 or 205', thirds: 3 },
   { id: 'go:523099', selected: '2.3', key: '2.35', thirds: 6 },
-  { id: 'es:gate-da:msp62wrl', selected: ['A'], key: 'A', thirds: 6 }
+  { id: 'es:gate-da:msp62wrl', selected: ['A'], key: 'A', thirds: 6 },
+  { id: 'cmi-cs:2013:5', selected: ['D'], key: 'B or D', thirds: 9 },
+  { id: 'cmi-cs:2025:2', selected: ['B', 'D'], key: 'B, D', thirds: 9 }
 ]) {
   test(`official accepted answer saves and reveals correctly: ${example.id}`, async ({
     page,

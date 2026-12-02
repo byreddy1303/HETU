@@ -25,10 +25,11 @@ const changes = [];
 const fields = ['type', 'answer', 'tolerance', 'marks', 'answerStatus', 'answerAlternatives'];
 for (const paper of OFFICIAL_KEY_REVIEW.papers) {
   const bookSlug = paper.bookSlug ?? 'gate-cse';
+  const maxSlot = bookSlug === 'gate-cse' ? 65 : 100;
   if (
     !paper.rows.length ||
     new Set(paper.rows.map((r) => r.number)).size !== paper.rows.length ||
-    paper.rows.some((r) => !Number.isInteger(r.number) || r.number < 1 || r.number > 65) ||
+    paper.rows.some((r) => !Number.isInteger(r.number) || r.number < 1 || r.number > maxSlot) ||
     (bookSlug === 'gate-cse' &&
       (paper.rows.length !== 65 || paper.rows.reduce((sum, r) => sum + r.marks, 0) !== 100))
   )

@@ -1,11 +1,10 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v22-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v23-checked-practice",
   "questionCount": 4334,
   "uniqueIdCount": 4334,
   "missingMarksByBook": {
     "tifr-gs-cs": 65,
-    "cmi-cs-objective": 122,
-    "isro-cs-overlap": 45,
+    "isro-cs-overlap": 5,
     "iiith-pgee": 8
   },
   "unavailableAutomaticKeysByType": {
@@ -15,9 +14,9 @@
     "AMBIGUOUS/ambiguous": 1
   },
   "provenance": {
-    "pdfMappingsChecked": 1800,
+    "pdfMappingsChecked": 2071,
     "uidMappingsChecked": 46,
-    "archiveUrlMappingsChecked": 875,
+    "archiveUrlMappingsChecked": 766,
     "mismatches": []
   },
   "duplicateContentGroups": [

@@ -41,6 +41,7 @@ export interface PyqSessionSummaryData {
   confidence: Record<PyqExamConfidence | 'unset', number>;
   oneMarkQuestions: number;
   twoMarkQuestions: number;
+  knownMarkCount: number;
   knownMaxMarks: number;
   correctMarks: number;
   penaltyMarks: number;
@@ -108,8 +109,10 @@ function outcomeForAttempt(attempt: PyqAttemptRow | null): PyqSummaryOutcome {
   return 'unscorable';
 }
 
-function knownQuestionMarks(attempt: PyqAttemptRow | null): 1 | 2 | null {
+function knownQuestionMarks(attempt: PyqAttemptRow | null): number | null {
   if (!attempt) return null;
+  const confirmed = exactStoredScore(attempt)?.marks;
+  if (confirmed != null) return confirmed;
   if (attempt.question_marks === 1 || attempt.question_marks === 2) return attempt.question_marks;
   const snapshotMarks = attempt.question_snapshot?.marks;
   return snapshotMarks === 1 || snapshotMarks === 2 ? snapshotMarks : null;
@@ -220,6 +223,7 @@ export function buildPyqSessionSummary(
   };
   let oneMarkQuestions = 0;
   let twoMarkQuestions = 0;
+  let knownMarkCount = 0;
   let knownMaxMarks = 0;
   let scoreThirds = 0;
   let coveredMaxThirds = 0;
@@ -239,7 +243,10 @@ export function buildPyqSessionSummary(
     const marks = knownQuestionMarks(question.attempt);
     if (marks === 1) oneMarkQuestions += 1;
     if (marks === 2) twoMarkQuestions += 1;
-    if (marks) knownMaxMarks += marks;
+    if (marks) {
+      knownMarkCount += 1;
+      knownMaxMarks += marks;
+    }
     if (question.scoringCovered && question.scoreThirds != null && question.maxThirds != null) {
       scoreThirds += question.scoreThirds;
       coveredMaxThirds += question.maxThirds;
@@ -274,6 +281,7 @@ export function buildPyqSessionSummary(
     confidence,
     oneMarkQuestions,
     twoMarkQuestions,
+    knownMarkCount,
     knownMaxMarks,
     correctMarks: correctThirds / 3,
     penaltyMarks: penaltyThirds / 3,

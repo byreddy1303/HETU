@@ -288,5 +288,215 @@
     "subjectSlug": "computer-networks",
     "topicSlug": "data-link-layer",
     "reason": "Tests carrier sensing, propagation and collision avoidance on a shared link."
+  },
+  "go:118412": {
+    "subjectSlug": "general-aptitude",
+    "topicSlug": "general-aptitude",
+    "reason": "The official booklet places this counting question in General Aptitude."
+  },
+  "go:118331": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "searching",
+    "reason": "Finds the first 1 in a binary array by minimizing probes."
+  },
+  "go:118746": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "code-optimization",
+    "reason": "Minimizes the registers required to evaluate an expression."
+  },
+  "go:118245": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "array-and-pointer",
+    "reason": "Traces assignments made through a pointer to a local variable."
+  },
+  "go:118143": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "context-free-language",
+    "reason": "Tests closure properties of context-free languages."
+  },
+  "go:118592": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Matches compiler stages to their input representations."
+  },
+  "go:118561": {
+    "subjectSlug": "databases",
+    "topicSlug": "file-system",
+    "reason": "Computes the order of a B+ tree from key, pointer and disk block sizes."
+  },
+  "go:118307": {
+    "subjectSlug": "operating-systems",
+    "topicSlug": "deadlock",
+    "reason": "Determines when non-reentrant locking can cause deadlock."
+  },
+  "go:118707": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "algorithm-design",
+    "reason": "Matches examples to greedy, divide-and-conquer and dynamic programming paradigms."
+  },
+  "go:39632": {
+    "subjectSlug": "coa",
+    "topicSlug": "memory-chip-design",
+    "reason": "Computes address-bus width for a word-addressable memory."
+  },
+  "go:39548": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Matches compiler phases to the work performed at each stage."
+  },
+  "go:39569": {
+    "subjectSlug": "databases",
+    "topicSlug": "file-system",
+    "reason": "Asks why a B+ database index is balanced."
+  },
+  "go:39588": {
+    "subjectSlug": "discrete-mathematics",
+    "topicSlug": "modular-arithmetic",
+    "reason": "Evaluates a modular power."
+  },
+  "go:39592": {
+    "subjectSlug": "operating-systems",
+    "topicSlug": "file-systems",
+    "reason": "Computes block access latency in the file system\u2019s in-memory cache."
+  },
+  "go:8030": {
+    "subjectSlug": "general-aptitude",
+    "topicSlug": "general-aptitude",
+    "reason": "The official booklet places this question in General Aptitude."
+  },
+  "go:8040": {
+    "subjectSlug": "general-aptitude",
+    "topicSlug": "general-aptitude",
+    "reason": "The official booklet places this question in General Aptitude."
+  },
+  "go:1784": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "code-optimization",
+    "reason": "Distinguishes code optimizations and the data-flow analyses used for them."
+  },
+  "go:1916": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "complexity-theory",
+    "reason": "Asks how a polynomial-time clique algorithm would affect P, NP and NP-complete."
+  },
+  "go:1975": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Distinguishes compile-time operations and run-time memory allocation."
+  },
+  "go:1997": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "greedy-technique",
+    "reason": "Uses the optimal merge pattern to minimize worst-case comparisons."
+  },
+  "go:2022": {
+    "subjectSlug": "coa",
+    "topicSlug": "memory-chip-design",
+    "reason": "Computes memory throughput with multiple modules on a shared bus."
+  },
+  "go:2045": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "code-optimization",
+    "reason": "Minimizes arithmetic operations and temporary storage for polynomial evaluation."
+  },
+  "go:2068": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "code-optimization",
+    "reason": "Constructs a DAG for a basic block with common subexpressions."
+  },
+  "go:2069": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "undecidability",
+    "reason": "Distinguishes decidable grammar properties from the undecidability of ambiguity."
+  },
+  "go:2072": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "complexity-theory",
+    "reason": "Classifies 2-SAT by a polynomial reduction to graph reachability."
+  },
+  "go:2076": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "searching",
+    "reason": "Determines the correctness of a binary search implementation."
+  },
+  "go:8088": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "algorithm-design",
+    "reason": "Matches algorithms to greedy, dynamic programming, divide-and-conquer and backtracking."
+  },
+  "go:8096": {
+    "subjectSlug": "coa",
+    "topicSlug": "machine-instruction",
+    "reason": "Identifies operands encoded in three-address machine instructions."
+  },
+  "go:8248": {
+    "subjectSlug": "engineering-mathematics",
+    "topicSlug": "calculus",
+    "reason": "Evaluates a finite telescoping sum by writing each term as a difference."
+  },
+  "go:8253": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "data-link-layer",
+    "reason": "Computes the chance of collision-free transmission on a shared link."
+  },
+  "go:8356": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "code-optimization",
+    "reason": "Determines which variables are live across a control-flow graph."
+  },
+  "go:8048": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "complexity-theory",
+    "reason": "Infers complexity classes from polynomial reductions involving 3-SAT."
+  },
+  "go:8052": {
+    "subjectSlug": "databases",
+    "topicSlug": "file-system",
+    "reason": "Traces insertion into a B+ tree database index."
+  },
+  "go:8098": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Matches lexical analysis, parsing, register allocation and expression evaluation to techniques."
+  },
+  "go:8124": {
+    "subjectSlug": "engineering-mathematics",
+    "topicSlug": "calculus",
+    "reason": "Computes an area bounded by a function curve."
+  },
+  "go:8161": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "algorithm-design",
+    "reason": "Matches algorithms to their design paradigms."
+  },
+  "go:8243": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "searching",
+    "reason": "Completes a partition-based kth-smallest selection algorithm."
+  },
+  "go:8393": {
+    "subjectSlug": "digital-logic",
+    "topicSlug": "boolean-algebra",
+    "reason": "Tests associativity and commutativity of a Boolean operator."
+  },
+  "go:8400": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "data-link-layer",
+    "reason": "Uses CSMA/CD collision detection to compute minimum frame size."
+  },
+  "go:8555": {
+    "subjectSlug": "databases",
+    "topicSlug": "file-system",
+    "reason": "Computes B+ tree node capacity from storage sizes."
+  },
+  "go:8557": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "conditional-statement",
+    "reason": "Counts print calls using switch fall-through in a loop."
+  },
+  "go:8562": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "complexity-theory",
+    "reason": "Infers class P membership from chains of polynomial reductions."
   }
 }

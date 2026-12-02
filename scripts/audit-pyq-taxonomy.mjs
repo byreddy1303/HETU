@@ -88,7 +88,7 @@ check(manifest.imageCount === EXPECTED_IMAGE_COUNT, 'Manifest image count is sta
 check(manifest.defaultBookSlug === 'gate-cse', 'Default PYQ book must remain GATE CSE');
 check(manifest.subjects.length === PYQ_TAXONOMY.length, 'Manifest subject count is incomplete');
 check(
-  manifest.subjects.reduce((total, subject) => total + subject.topics.length, 0) === 99,
+  manifest.subjects.reduce((total, subject) => total + subject.topics.length, 0) === 100,
   'Manifest topic count is incomplete'
 );
 check(
@@ -254,7 +254,7 @@ if (failures.length > 0) {
 }
 
 console.log(
-  `Audited ${questions.length.toLocaleString()} unique PYQs across ${manifest.subjects.length} subjects and 99 topics; ${manualEntries.length} content corrections are locked.`
+  `Audited ${questions.length.toLocaleString()} unique PYQs across ${manifest.subjects.length} subjects and 100 topics; ${manualEntries.length} content corrections are locked.`
 );
 
 // Keep the existing classifier-regression audit and the independent official

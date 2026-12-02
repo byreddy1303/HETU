@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import copy
 import hashlib
+from html import escape
 import json
 import os
 from collections import Counter
@@ -35,6 +36,12 @@ def reviewed_practice_content(question: dict, review: dict | None, static_dir: P
         return None
     if any(type(review.get(key)) is not int or review[key] <= 0 for key in ("width", "height", "masterNumber")):
         return None
+    for key in ("printedNumber", "paperOrder"):
+        if key in review and (type(review[key]) is not int or not 1 <= review[key] <= 65):
+            return None
+    clarification = review.get("clarification")
+    if clarification is not None and (not isinstance(clarification, str) or not clarification.strip()):
+        return None
     path = static_dir / image.lstrip("/")
     try:
         intact = path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest() == review.get("imageSha256")
@@ -42,9 +49,12 @@ def reviewed_practice_content(question: dict, review: dict | None, static_dir: P
         intact = False
     if not intact:
         return None
-    return (f'<figure class="pyq-official-question"><img src="{image}" '
-            f'alt="Official question {review["masterNumber"]}" '
-            f'width="{review["width"]}" height="{review["height"]}" /></figure>')
+    prompt = (f'<figure class="pyq-official-question"><img src="{image}" '
+              f'alt="Official question {review.get("printedNumber", review["masterNumber"])}" '
+              f'width="{review["width"]}" height="{review["height"]}" /></figure>')
+    if clarification:
+        prompt += f'<p><strong>Clarification.</strong> {escape(clarification)}</p>'
+    return prompt
 
 
 def load_practice_reviews(data_dir: Path) -> dict[str, dict]:

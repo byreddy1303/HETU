@@ -146,6 +146,7 @@ class CatalogQuestion:
     practice_ready: bool = False
     practice_html: str | None = None
     practice_number: str | None = None
+    practice_paper_order: int | None = None
     practice_source_url: str | None = None
     ordinal: int = 0
 
@@ -185,12 +186,18 @@ def build_catalog(
         content = None
         if row["integrity_status"] != "quarantined":
             content = reviewed_practice_content(source, review, static_dir)
+        display_number = None
+        if content:
+            display_number = review.get("printedNumber")
+            if display_number is None and row["year"] >= 2022:
+                display_number = review["masterNumber"]
         catalog_rows.append(CatalogQuestion(
             **row,
             ordinal=index,
             practice_ready=content is not None,
             practice_html=content,
-            practice_number=str(review["masterNumber"]) if content and row["year"] >= 2022 else None,
+            practice_number=str(display_number) if display_number is not None else None,
+            practice_paper_order=review.get("paperOrder") if content else None,
             practice_source_url=review.get("paperUrl") if content else None,
         ))
     catalog = tuple(catalog_rows)
@@ -273,6 +280,7 @@ def question_payload(question: CatalogQuestion) -> dict[str, Any]:
         "year": question.year,
         "set": question.set_number,
         "number": question.practice_number or question.number,
+        **({"paperOrder": question.practice_paper_order} if question.practice_paper_order is not None else {}),
         "paperLabel": question.paper_label,
         "subject": question.subject,
         "subjectSlug": question.subject_slug,

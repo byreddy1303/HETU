@@ -32,40 +32,40 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v18-checked-practice",
-  "bankGeneratedAt": "2026-12-01T21:54:47.181Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v19-checked-practice",
+  "bankGeneratedAt": "2026-12-02T03:09:29.114Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
     "questionCount": 4334,
     "bankSubjectCount": 14,
-    "bankTopicCount": 99,
+    "bankTopicCount": 100,
     "canonicalSubjectQuestionCounts": {
-      "discrete-mathematics": 408,
-      "engineering-mathematics": 752,
-      "digital-logic": 515,
-      "coa": 281,
-      "programming-data-structures": 396,
-      "algorithms": 367,
-      "theory-of-computation": 309,
-      "compiler-design": 182,
+      "discrete-mathematics": 402,
+      "engineering-mathematics": 754,
+      "digital-logic": 516,
+      "coa": 282,
+      "programming-data-structures": 392,
+      "algorithms": 369,
+      "theory-of-computation": 307,
+      "compiler-design": 181,
       "operating-systems": 325,
-      "databases": 242,
+      "databases": 246,
       "computer-networks": 257,
-      "general-aptitude": 267
+      "general-aptitude": 270
     },
     "questionScopeCounts": {
       "current": 4135,
-      "supporting": 95,
+      "supporting": 104,
       "historical": 44,
-      "review-required": 60
+      "review-required": 51
     },
     "questionTypes": {
-      "AMBIGUOUS": 3,
+      "AMBIGUOUS": 2,
       "MARKS_TO_ALL": 4,
-      "MCQ": 3319,
-      "MSQ": 240,
-      "NAT": 658,
+      "MCQ": 3318,
+      "MSQ": 239,
+      "NAT": 661,
       "SUBJECTIVE": 20,
       "UNSUPPORTED": 90
     },
@@ -80,25 +80,24 @@
       "unknown": 261
     },
     "answerStatuses": {
-      "ambiguous": 3,
-      "available": 4237,
+      "ambiguous": 2,
+      "available": 4238,
       "marks-to-all": 4,
       "unsupported": 90
     },
     "answerProvenanceKinds": {
       "examside-key": 963,
-      "gateoverflow_top_answer": 78,
+      "gateoverflow_top_answer": 57,
       "independent-audit": 8,
       "learner-provided-screenshot": 30,
-      "legacy-structured": 2082,
+      "legacy-structured": 1519,
       "manual-audit": 3,
       "missing": 3,
-      "official_key": 5,
+      "official_key": 3,
       "official-answer-key": 66,
       "official-marked-solution": 65,
       "official-solution": 122,
-      "pdf_answer_key": 845,
-      "question_uid": 64
+      "pdf_answer_key": 1495
     },
     "books": [
       {
@@ -191,17 +190,17 @@
       }
     ],
     "scoringMetadata": {
-      "standardQuestionCount": 4217,
-      "answerAvailableStandardQuestionCount": 4217,
-      "standardRuleEvaluableQuestionCount": 3936,
+      "standardQuestionCount": 4218,
+      "answerAvailableStandardQuestionCount": 4218,
+      "standardRuleEvaluableQuestionCount": 3937,
       "standardRuleEvaluablePercentOfAnswerAvailableStandard": 93.3,
       "marksToAllQuestionCount": 4,
       "ruleEvaluableMarksToAllQuestionCount": 4,
-      "totalRuleEvaluableQuestionCount": 3940,
-      "officialKeyVerifiedExactQuestionCount": 845,
-      "officialKeyVerifiedOneMarkCount": 390,
-      "officialKeyVerifiedTwoMarkCount": 455,
-      "unverifiedMarkProvenanceRuleEvaluableCount": 3093,
+      "totalRuleEvaluableQuestionCount": 3941,
+      "officialKeyVerifiedExactQuestionCount": 1495,
+      "officialKeyVerifiedOneMarkCount": 690,
+      "officialKeyVerifiedTwoMarkCount": 805,
+      "unverifiedMarkProvenanceRuleEvaluableCount": 2444,
       "pdfMarkConflicts": [],
       "policy": "Stored MCQ/MSQ/NAT rows with a valid answer, answer provenance, and 1/2-mark metadata are standard GATE-rule-evaluable rows. MARKS_TO_ALL rows are counted separately and are rule-evaluable only when 1/2-mark metadata and provenance are present. Only matching structured PDF-answer-key marks are labelled official-key verified exact; tag-only marks are not promoted to verified provenance."
     }
@@ -481,8 +480,7 @@
         "coverage": "broad",
         "bankTopicKeys": [
           "databases/file-system",
-          "data-structure/b-tree",
-          "data-structure/b-plus-tree"
+          "data-structure/b-tree"
         ]
       },
       {
@@ -711,12 +709,11 @@
       "historical": [
         {
           "id": "misplaced-database-index-trees",
-          "label": "B and B+ trees under Data Structures",
+          "label": "B trees under Data Structures",
           "bankTopicKeys": [
-            "data-structure/b-tree",
-            "data-structure/b-plus-tree"
+            "data-structure/b-tree"
           ],
-          "reason": "B and B+ indexing belongs to the current Databases scope and should be re-homed without deleting historical questions."
+          "reason": "B-tree indexing belongs to the current Databases scope."
         },
         {
           "id": "misplaced-hashing",
@@ -738,6 +735,14 @@
             "algorithms/recurrence-relation"
           ],
           "reason": "Useful for complexity analysis; recurrence relations are named under Discrete Mathematics rather than Algorithms."
+        },
+        {
+          "id": "complexity-classes",
+          "label": "Complexity classes and polynomial reductions",
+          "bankTopicKeys": [
+            "algorithms/complexity-theory"
+          ],
+          "reason": "These topics appear in earlier papers and are outside the named 2027 algorithm syllabus."
         }
       ],
       "historical": []
@@ -807,7 +812,7 @@
       "canonicalSubjectId": "general-aptitude",
       "topicSlug": "general-aptitude",
       "status": "current",
-      "questionCount": 267
+      "questionCount": 270
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -821,7 +826,7 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "set-theory",
       "status": "current",
-      "questionCount": 36
+      "questionCount": 35
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -835,7 +840,7 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "functions",
       "status": "current",
-      "questionCount": 31
+      "questionCount": 28
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -849,14 +854,14 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "group-theory",
       "status": "current",
-      "questionCount": 34
+      "questionCount": 33
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "modular-arithmetic",
       "status": "supporting",
-      "questionCount": 1
+      "questionCount": 2
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -877,7 +882,7 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "combination",
       "status": "current",
-      "questionCount": 59
+      "questionCount": 57
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -898,7 +903,7 @@
       "canonicalSubjectId": "engineering-mathematics",
       "topicSlug": "calculus",
       "status": "current",
-      "questionCount": 97
+      "questionCount": 99
     },
     {
       "bankSubjectSlug": "engineering-mathematics",
@@ -919,7 +924,7 @@
       "canonicalSubjectId": "digital-logic",
       "topicSlug": "boolean-algebra",
       "status": "current",
-      "questionCount": 174
+      "questionCount": 175
     },
     {
       "bankSubjectSlug": "digital-logic",
@@ -940,7 +945,7 @@
       "canonicalSubjectId": "coa",
       "topicSlug": "machine-instruction",
       "status": "current",
-      "questionCount": 64
+      "questionCount": 65
     },
     {
       "bankSubjectSlug": "coa",
@@ -961,7 +966,7 @@
       "canonicalSubjectId": "coa",
       "topicSlug": "io-interface",
       "status": "current",
-      "questionCount": 14
+      "questionCount": 13
     },
     {
       "bankSubjectSlug": "coa",
@@ -982,7 +987,7 @@
       "canonicalSubjectId": "coa",
       "topicSlug": "cache-memory",
       "status": "current",
-      "questionCount": 74
+      "questionCount": 73
     },
     {
       "bankSubjectSlug": "coa",
@@ -996,7 +1001,7 @@
       "canonicalSubjectId": "coa",
       "topicSlug": "memory-chip-design",
       "status": "current",
-      "questionCount": 12
+      "questionCount": 14
     },
     {
       "bankSubjectSlug": "c-programming",
@@ -1010,21 +1015,21 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "conditional-statement",
       "status": "current",
-      "questionCount": 3
+      "questionCount": 4
     },
     {
       "bankSubjectSlug": "c-programming",
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "loops",
       "status": "current",
-      "questionCount": 24
+      "questionCount": 23
     },
     {
       "bankSubjectSlug": "c-programming",
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "array-and-pointer",
       "status": "current",
-      "questionCount": 46
+      "questionCount": 47
     },
     {
       "bankSubjectSlug": "c-programming",
@@ -1038,7 +1043,7 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "array",
       "status": "current",
-      "questionCount": 11
+      "questionCount": 10
     },
     {
       "bankSubjectSlug": "data-structure",
@@ -1092,13 +1097,6 @@
     {
       "bankSubjectSlug": "data-structure",
       "canonicalSubjectId": "programming-data-structures",
-      "topicSlug": "b-plus-tree",
-      "status": "review-required",
-      "questionCount": 4
-    },
-    {
-      "bankSubjectSlug": "data-structure",
-      "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "heap-tree",
       "status": "current",
       "questionCount": 32
@@ -1122,7 +1120,7 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "asymptotic-notation",
       "status": "current",
-      "questionCount": 105
+      "questionCount": 101
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1134,30 +1132,44 @@
     {
       "bankSubjectSlug": "algorithms",
       "canonicalSubjectId": "algorithms",
-      "topicSlug": "divide-and-conquer",
-      "status": "current",
-      "questionCount": 10
-    },
-    {
-      "bankSubjectSlug": "algorithms",
-      "canonicalSubjectId": "algorithms",
-      "topicSlug": "searching",
+      "topicSlug": "algorithm-design",
       "status": "current",
       "questionCount": 3
     },
     {
       "bankSubjectSlug": "algorithms",
       "canonicalSubjectId": "algorithms",
+      "topicSlug": "complexity-theory",
+      "status": "supporting",
+      "questionCount": 4
+    },
+    {
+      "bankSubjectSlug": "algorithms",
+      "canonicalSubjectId": "algorithms",
+      "topicSlug": "divide-and-conquer",
+      "status": "current",
+      "questionCount": 7
+    },
+    {
+      "bankSubjectSlug": "algorithms",
+      "canonicalSubjectId": "algorithms",
+      "topicSlug": "searching",
+      "status": "current",
+      "questionCount": 6
+    },
+    {
+      "bankSubjectSlug": "algorithms",
+      "canonicalSubjectId": "algorithms",
       "topicSlug": "sorting",
       "status": "current",
-      "questionCount": 56
+      "questionCount": 54
     },
     {
       "bankSubjectSlug": "algorithms",
       "canonicalSubjectId": "algorithms",
       "topicSlug": "greedy-technique",
       "status": "current",
-      "questionCount": 14
+      "questionCount": 15
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1206,7 +1218,7 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "regular-language",
       "status": "current",
-      "questionCount": 62
+      "questionCount": 61
     },
     {
       "bankSubjectSlug": "theory-of-computation",
@@ -1255,7 +1267,7 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "undecidability",
       "status": "current",
-      "questionCount": 29
+      "questionCount": 28
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1269,7 +1281,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "parsing",
       "status": "current",
-      "questionCount": 94
+      "questionCount": 91
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1283,35 +1295,35 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "intermediate-code-generation",
       "status": "current",
-      "questionCount": 15
+      "questionCount": 14
     },
     {
       "bankSubjectSlug": "compiler-design",
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "runtime-environment",
       "status": "current",
-      "questionCount": 20
+      "questionCount": 19
     },
     {
       "bankSubjectSlug": "compiler-design",
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "compiler-phases",
       "status": "supporting",
-      "questionCount": 6
+      "questionCount": 10
     },
     {
       "bankSubjectSlug": "compiler-design",
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "code-optimization",
       "status": "current",
-      "questionCount": 7
+      "questionCount": 12
     },
     {
       "bankSubjectSlug": "compiler-design",
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "matching",
       "status": "review-required",
-      "questionCount": 17
+      "questionCount": 12
     },
     {
       "bankSubjectSlug": "operating-systems",
@@ -1332,28 +1344,28 @@
       "canonicalSubjectId": "operating-systems",
       "topicSlug": "process-synchronization",
       "status": "current",
-      "questionCount": 52
+      "questionCount": 51
     },
     {
       "bankSubjectSlug": "operating-systems",
       "canonicalSubjectId": "operating-systems",
       "topicSlug": "deadlock",
       "status": "current",
-      "questionCount": 28
+      "questionCount": 29
     },
     {
       "bankSubjectSlug": "operating-systems",
       "canonicalSubjectId": "operating-systems",
       "topicSlug": "memory-management",
       "status": "current",
-      "questionCount": 98
+      "questionCount": 97
     },
     {
       "bankSubjectSlug": "operating-systems",
       "canonicalSubjectId": "operating-systems",
       "topicSlug": "file-systems",
       "status": "current",
-      "questionCount": 19
+      "questionCount": 20
     },
     {
       "bankSubjectSlug": "operating-systems",
@@ -1437,7 +1449,7 @@
       "canonicalSubjectId": "databases",
       "topicSlug": "file-system",
       "status": "current",
-      "questionCount": 20
+      "questionCount": 24
     },
     {
       "bankSubjectSlug": "computer-networks",
@@ -1458,7 +1470,7 @@
       "canonicalSubjectId": "computer-networks",
       "topicSlug": "data-link-layer",
       "status": "current",
-      "questionCount": 67
+      "questionCount": 69
     },
     {
       "bankSubjectSlug": "computer-networks",
@@ -1472,7 +1484,7 @@
       "canonicalSubjectId": "computer-networks",
       "topicSlug": "transport-layer-protocol",
       "status": "current",
-      "questionCount": 41
+      "questionCount": 39
     },
     {
       "bankSubjectSlug": "computer-networks",
@@ -1508,7 +1520,7 @@
     "Historical and supporting questions remain available but are excluded from current-syllabus coverage evidence.",
     "Broad and review-required leaves are visible gaps, not claims of verified row-level coverage.",
     "Book sourceClass and difficultyFloor describe a source collection; row-level answer and mark authority remains explicit in answerSource.",
-    "3,936 standard rows and 4 marks-to-all rows are GATE-rule-evaluable from stored metadata; only 845 rows have official PDF-key-verified marks.",
+    "3,937 standard rows and 4 marks-to-all rows are GATE-rule-evaluable from stored metadata; only 1,495 rows have official PDF-key-verified marks.",
     "Structured PDF-answer-key marks are authoritative over contradictory archive tags; the 2026 split is locked at 60 one-mark and 70 two-mark questions."
   ]
 }

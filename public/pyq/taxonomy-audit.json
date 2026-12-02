@@ -1,20 +1,20 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v18-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v19-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
   "subjectCount": 14,
-  "topicCount": 99,
+  "topicCount": 100,
   "classificationBasis": {
     "audited-source-scope": 1255,
     "broad-topic-tag": 11,
     "content-rule": 92,
-    "manual-content-audit": 215,
-    "ordered-topic-tag": 2172,
+    "manual-content-audit": 253,
+    "ordered-topic-tag": 2145,
     "subject-rule": 267,
-    "topic-rule": 322
+    "topic-rule": 311
   },
-  "manualCorrectionCount": 215,
+  "manualCorrectionCount": 253,
   "manualCorrections": [
     {
       "id": "go:1003",
@@ -107,6 +107,15 @@
       "reason": "Classifies a three-block counting language in the Chomsky hierarchy."
     },
     {
+      "id": "go:118143",
+      "year": 2017,
+      "set": 2,
+      "number": "04",
+      "subjectSlug": "theory-of-computation",
+      "topicSlug": "context-free-language",
+      "reason": "Tests closure properties of context-free languages."
+    },
+    {
       "id": "go:118171",
       "year": 2017,
       "set": 2,
@@ -123,6 +132,15 @@
       "subjectSlug": "digital-logic",
       "topicSlug": "number-system",
       "reason": "Solves arithmetic in an unknown positional base."
+    },
+    {
+      "id": "go:118245",
+      "year": 2017,
+      "set": 2,
+      "number": "14",
+      "subjectSlug": "c-programming",
+      "topicSlug": "array-and-pointer",
+      "reason": "Traces assignments made through a pointer to a local variable."
     },
     {
       "id": "go:118300",
@@ -143,6 +161,15 @@
       "reason": "The primary claim is MST uniqueness under distinct weights."
     },
     {
+      "id": "go:118307",
+      "year": 2017,
+      "set": 1,
+      "number": "27",
+      "subjectSlug": "operating-systems",
+      "topicSlug": "deadlock",
+      "reason": "Determines when non-reentrant locking can cause deadlock."
+    },
+    {
       "id": "go:118328",
       "year": 2017,
       "set": 1,
@@ -150,6 +177,15 @@
       "subjectSlug": "computer-networks",
       "topicSlug": "data-link-layer",
       "reason": "Computes Stop-and-Wait ARQ efficiency."
+    },
+    {
+      "id": "go:118331",
+      "year": 2017,
+      "set": 1,
+      "number": "48",
+      "subjectSlug": "algorithms",
+      "topicSlug": "searching",
+      "reason": "Finds the first 1 in a binary array by minimizing probes."
     },
     {
       "id": "go:118388",
@@ -161,6 +197,15 @@
       "reason": "Traces nested loops implementing a bidirectional bubble pass."
     },
     {
+      "id": "go:118412",
+      "year": 2017,
+      "set": 1,
+      "number": "GA-9",
+      "subjectSlug": "general-aptitude",
+      "topicSlug": "general-aptitude",
+      "reason": "The official booklet places this counting question in General Aptitude."
+    },
+    {
       "id": "go:118537",
       "year": 2017,
       "set": 2,
@@ -168,6 +213,24 @@
       "subjectSlug": "computer-networks",
       "topicSlug": "physical-layer",
       "reason": "Computes transmission and propagation delay on a direct link."
+    },
+    {
+      "id": "go:118561",
+      "year": 2017,
+      "set": 2,
+      "number": "49",
+      "subjectSlug": "databases",
+      "topicSlug": "file-system",
+      "reason": "Computes the order of a B+ tree from key, pointer and disk block sizes."
+    },
+    {
+      "id": "go:118592",
+      "year": 2017,
+      "set": 2,
+      "number": "05",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "compiler-phases",
+      "reason": "Matches compiler stages to their input representations."
     },
     {
       "id": "go:118615",
@@ -184,8 +247,17 @@
       "set": 1,
       "number": "05",
       "subjectSlug": "algorithms",
-      "topicSlug": "divide-and-conquer",
-      "reason": "Matches algorithms to design paradigms; the source tag is algorithm-design-techniques."
+      "topicSlug": "algorithm-design",
+      "reason": "Matches examples to greedy, divide-and-conquer and dynamic programming paradigms."
+    },
+    {
+      "id": "go:118746",
+      "year": 2017,
+      "set": 1,
+      "number": "52",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "code-optimization",
+      "reason": "Minimizes the registers required to evaluate an expression."
     },
     {
       "id": "go:1209",
@@ -413,6 +485,15 @@
       "reason": "Tests the structural invariance of strongly connected components under edge reversal."
     },
     {
+      "id": "go:1784",
+      "year": 2014,
+      "set": 1,
+      "number": "17",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "code-optimization",
+      "reason": "Distinguishes code optimizations and the data-flow analyses used for them."
+    },
+    {
       "id": "go:1785",
       "year": 2014,
       "set": 1,
@@ -449,6 +530,15 @@
       "reason": "Traces semantic print actions in a translation scheme."
     },
     {
+      "id": "go:1916",
+      "year": 2014,
+      "set": 1,
+      "number": "38",
+      "subjectSlug": "algorithms",
+      "topicSlug": "complexity-theory",
+      "reason": "Asks how a polynomial-time clique algorithm would affect P, NP and NP-complete."
+    },
+    {
       "id": "go:1931",
       "year": 2014,
       "set": 1,
@@ -476,6 +566,15 @@
       "reason": "Tests implications of many-one reductions."
     },
     {
+      "id": "go:1975",
+      "year": 2014,
+      "set": 2,
+      "number": "18",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "compiler-phases",
+      "reason": "Distinguishes compile-time operations and run-time memory allocation."
+    },
+    {
       "id": "go:1976",
       "year": 2014,
       "set": 2,
@@ -492,6 +591,15 @@
       "subjectSlug": "theory-of-computation",
       "topicSlug": "undecidability",
       "reason": "Classifies a semantic property of encoded Turing machines."
+    },
+    {
+      "id": "go:1997",
+      "year": 2014,
+      "set": 2,
+      "number": "38",
+      "subjectSlug": "algorithms",
+      "topicSlug": "greedy-technique",
+      "reason": "Uses the optimal merge pattern to minimize worst-case comparisons."
     },
     {
       "id": "go:1999",
@@ -519,6 +627,15 @@
       "subjectSlug": "discrete-mathematics",
       "topicSlug": "combination",
       "reason": "Counts the possible positive factors from prime-factor exponent choices."
+    },
+    {
+      "id": "go:2022",
+      "year": 2014,
+      "set": 2,
+      "number": "55",
+      "subjectSlug": "coa",
+      "topicSlug": "memory-chip-design",
+      "reason": "Computes memory throughput with multiple modules on a shared bus."
     },
     {
       "id": "go:204082",
@@ -584,6 +701,15 @@
       "reason": "Asks which combinational block implements a multiplexer function."
     },
     {
+      "id": "go:2045",
+      "year": 2014,
+      "set": 3,
+      "number": "11",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "code-optimization",
+      "reason": "Minimizes arithmetic operations and temporary storage for polynomial evaluation."
+    },
+    {
       "id": "go:2046",
       "year": 2014,
       "set": 3,
@@ -609,6 +735,42 @@
       "subjectSlug": "other-optional",
       "topicSlug": "software-engineering",
       "reason": "Tests cohesion and coupling in modular software design."
+    },
+    {
+      "id": "go:2068",
+      "year": 2014,
+      "set": 3,
+      "number": "34",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "code-optimization",
+      "reason": "Constructs a DAG for a basic block with common subexpressions."
+    },
+    {
+      "id": "go:2069",
+      "year": 2014,
+      "set": 3,
+      "number": "35",
+      "subjectSlug": "theory-of-computation",
+      "topicSlug": "undecidability",
+      "reason": "Distinguishes decidable grammar properties from the undecidability of ambiguity."
+    },
+    {
+      "id": "go:2072",
+      "year": 2014,
+      "set": 3,
+      "number": "38",
+      "subjectSlug": "algorithms",
+      "topicSlug": "complexity-theory",
+      "reason": "Classifies 2-SAT by a polynomial reduction to graph reachability."
+    },
+    {
+      "id": "go:2076",
+      "year": 2014,
+      "set": 3,
+      "number": "42",
+      "subjectSlug": "algorithms",
+      "topicSlug": "searching",
+      "reason": "Determines the correctness of a binary search implementation."
     },
     {
       "id": "go:2079",
@@ -1061,6 +1223,24 @@
       "reason": "Counts IP subnets separated by routers."
     },
     {
+      "id": "go:39548",
+      "year": 2016,
+      "set": 2,
+      "number": "19",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "compiler-phases",
+      "reason": "Matches compiler phases to the work performed at each stage."
+    },
+    {
+      "id": "go:39569",
+      "year": 2016,
+      "set": 2,
+      "number": "21",
+      "subjectSlug": "databases",
+      "topicSlug": "file-system",
+      "reason": "Asks why a B+ database index is balanced."
+    },
+    {
       "id": "go:39570",
       "year": 2016,
       "set": 2,
@@ -1077,6 +1257,33 @@
       "subjectSlug": "algorithms",
       "topicSlug": "recurrence-relation",
       "reason": "Derives the running-time recurrence of a recursive flowchart."
+    },
+    {
+      "id": "go:39588",
+      "year": 2016,
+      "set": 2,
+      "number": "29",
+      "subjectSlug": "discrete-mathematics",
+      "topicSlug": "modular-arithmetic",
+      "reason": "Evaluates a modular power."
+    },
+    {
+      "id": "go:39592",
+      "year": 2016,
+      "set": 2,
+      "number": "50",
+      "subjectSlug": "operating-systems",
+      "topicSlug": "file-systems",
+      "reason": "Computes block access latency in the file system’s in-memory cache."
+    },
+    {
+      "id": "go:39632",
+      "year": 2016,
+      "set": 1,
+      "number": "09",
+      "subjectSlug": "coa",
+      "topicSlug": "memory-chip-design",
+      "reason": "Computes address-bus width for a word-addressable memory."
     },
     {
       "id": "go:39638",
@@ -1673,13 +1880,40 @@
       "reason": "Matches inorder, preorder, and postorder traversals of a binary tree."
     },
     {
+      "id": "go:8030",
+      "year": 2015,
+      "set": 2,
+      "number": "GA-3",
+      "subjectSlug": "general-aptitude",
+      "topicSlug": "general-aptitude",
+      "reason": "The official booklet places this question in General Aptitude."
+    },
+    {
+      "id": "go:8040",
+      "year": 2015,
+      "set": 2,
+      "number": "GA-9",
+      "subjectSlug": "general-aptitude",
+      "topicSlug": "general-aptitude",
+      "reason": "The official booklet places this question in General Aptitude."
+    },
+    {
       "id": "go:8048",
       "year": 2015,
       "set": 2,
       "number": "2",
       "subjectSlug": "algorithms",
-      "topicSlug": "asymptotic-notation",
-      "reason": "Tests polynomial reductions and NP-hardness, not divide and conquer."
+      "topicSlug": "complexity-theory",
+      "reason": "Infers complexity classes from polynomial reductions involving 3-SAT."
+    },
+    {
+      "id": "go:8052",
+      "year": 2015,
+      "set": 2,
+      "number": "6",
+      "subjectSlug": "databases",
+      "topicSlug": "file-system",
+      "reason": "Traces insertion into a B+ tree database index."
     },
     {
       "id": "go:8058",
@@ -1723,8 +1957,26 @@
       "set": 1,
       "number": "6",
       "subjectSlug": "algorithms",
-      "topicSlug": "divide-and-conquer",
-      "reason": "Matches algorithms to design paradigms rather than testing shortest-path execution."
+      "topicSlug": "algorithm-design",
+      "reason": "Matches algorithms to greedy, dynamic programming, divide-and-conquer and backtracking."
+    },
+    {
+      "id": "go:8096",
+      "year": 2015,
+      "set": 1,
+      "number": "8",
+      "subjectSlug": "coa",
+      "topicSlug": "machine-instruction",
+      "reason": "Identifies operands encoded in three-address machine instructions."
+    },
+    {
+      "id": "go:8098",
+      "year": 2015,
+      "set": 2,
+      "number": "19",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "compiler-phases",
+      "reason": "Matches lexical analysis, parsing, register allocation and expression evaluation to techniques."
     },
     {
       "id": "go:811",
@@ -1736,13 +1988,22 @@
       "reason": "Asks about a PDA whose stack is bounded."
     },
     {
+      "id": "go:8124",
+      "year": 2015,
+      "set": 2,
+      "number": "26",
+      "subjectSlug": "engineering-mathematics",
+      "topicSlug": "calculus",
+      "reason": "Computes an area bounded by a function curve."
+    },
+    {
       "id": "go:8161",
       "year": 2015,
       "set": 2,
       "number": "36",
       "subjectSlug": "algorithms",
-      "topicSlug": "divide-and-conquer",
-      "reason": "Matches algorithms to design paradigms rather than testing shortest-path execution."
+      "topicSlug": "algorithm-design",
+      "reason": "Matches algorithms to their design paradigms."
     },
     {
       "id": "go:8185",
@@ -1781,6 +2042,24 @@
       "reason": "Tests activation records and recursive function calls."
     },
     {
+      "id": "go:8243",
+      "year": 2015,
+      "set": 2,
+      "number": "45",
+      "subjectSlug": "algorithms",
+      "topicSlug": "searching",
+      "reason": "Completes a partition-based kth-smallest selection algorithm."
+    },
+    {
+      "id": "go:8248",
+      "year": 2015,
+      "set": 1,
+      "number": "26",
+      "subjectSlug": "engineering-mathematics",
+      "topicSlug": "calculus",
+      "reason": "Evaluates a finite telescoping sum by writing each term as a difference."
+    },
+    {
       "id": "go:8251",
       "year": 2015,
       "set": 2,
@@ -1788,6 +2067,15 @@
       "subjectSlug": "coa",
       "topicSlug": "secondary-storage",
       "reason": "Computes sector access time from disk hardware parameters."
+    },
+    {
+      "id": "go:8253",
+      "year": 2015,
+      "set": 1,
+      "number": "29",
+      "subjectSlug": "computer-networks",
+      "topicSlug": "data-link-layer",
+      "reason": "Computes the chance of collision-free transmission on a shared link."
     },
     {
       "id": "go:8281",
@@ -1817,6 +2105,15 @@
       "reason": "Computes file read time from seek and rotational latency."
     },
     {
+      "id": "go:8356",
+      "year": 2015,
+      "set": 1,
+      "number": "50",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "code-optimization",
+      "reason": "Determines which variables are live across a control-flow graph."
+    },
+    {
       "id": "go:8363",
       "year": 2015,
       "set": 1,
@@ -1833,6 +2130,24 @@
       "subjectSlug": "c-programming",
       "topicSlug": "array-and-pointer",
       "reason": "Computes a two-dimensional array element address."
+    },
+    {
+      "id": "go:8393",
+      "year": 2015,
+      "set": 3,
+      "number": "2",
+      "subjectSlug": "digital-logic",
+      "topicSlug": "boolean-algebra",
+      "reason": "Tests associativity and commutativity of a Boolean operator."
+    },
+    {
+      "id": "go:8400",
+      "year": 2015,
+      "set": 3,
+      "number": "6",
+      "subjectSlug": "computer-networks",
+      "topicSlug": "data-link-layer",
+      "reason": "Uses CSMA/CD collision detection to compute minimum frame size."
     },
     {
       "id": "go:8402",
@@ -1878,6 +2193,33 @@
       "subjectSlug": "operating-systems",
       "topicSlug": "system-call",
       "reason": "Tests a dynamic-linking security concern at load time."
+    },
+    {
+      "id": "go:8555",
+      "year": 2015,
+      "set": 3,
+      "number": "46",
+      "subjectSlug": "databases",
+      "topicSlug": "file-system",
+      "reason": "Computes B+ tree node capacity from storage sizes."
+    },
+    {
+      "id": "go:8557",
+      "year": 2015,
+      "set": 3,
+      "number": "48",
+      "subjectSlug": "c-programming",
+      "topicSlug": "conditional-statement",
+      "reason": "Counts print calls using switch fall-through in a loop."
+    },
+    {
+      "id": "go:8562",
+      "year": 2015,
+      "set": 3,
+      "number": "53",
+      "subjectSlug": "algorithms",
+      "topicSlug": "complexity-theory",
+      "reason": "Infers class P membership from chains of polynomial reductions."
     },
     {
       "id": "go:8563",
@@ -1955,18 +2297,18 @@
   "subjects": [
     {
       "slug": "general-aptitude",
-      "count": 267,
+      "count": 270,
       "topics": [
         {
           "slug": "general-aptitude",
           "label": "General Aptitude",
-          "count": 267
+          "count": 270
         }
       ]
     },
     {
       "slug": "discrete-mathematics",
-      "count": 408,
+      "count": 402,
       "topics": [
         {
           "slug": "propositional-logic",
@@ -1976,7 +2318,7 @@
         {
           "slug": "set-theory",
           "label": "Set Theory",
-          "count": 36
+          "count": 35
         },
         {
           "slug": "relation",
@@ -1986,7 +2328,7 @@
         {
           "slug": "functions",
           "label": "Functions",
-          "count": 31
+          "count": 28
         },
         {
           "slug": "lattice",
@@ -1996,12 +2338,12 @@
         {
           "slug": "group-theory",
           "label": "Group Theory",
-          "count": 34
+          "count": 33
         },
         {
           "slug": "modular-arithmetic",
           "label": "Modular Arithmetic",
-          "count": 1
+          "count": 2
         },
         {
           "slug": "graph-theory",
@@ -2016,7 +2358,7 @@
         {
           "slug": "combination",
           "label": "Combination",
-          "count": 59
+          "count": 57
         },
         {
           "slug": "recurrence",
@@ -2027,7 +2369,7 @@
     },
     {
       "slug": "engineering-mathematics",
-      "count": 752,
+      "count": 754,
       "topics": [
         {
           "slug": "linear-algebra",
@@ -2037,7 +2379,7 @@
         {
           "slug": "calculus",
           "label": "Calculus",
-          "count": 97
+          "count": 99
         },
         {
           "slug": "probability-statistics",
@@ -2048,7 +2390,7 @@
     },
     {
       "slug": "digital-logic",
-      "count": 515,
+      "count": 516,
       "topics": [
         {
           "slug": "number-system",
@@ -2058,7 +2400,7 @@
         {
           "slug": "boolean-algebra",
           "label": "Boolean Algebra",
-          "count": 174
+          "count": 175
         },
         {
           "slug": "combinational-circuit",
@@ -2074,12 +2416,12 @@
     },
     {
       "slug": "coa",
-      "count": 281,
+      "count": 282,
       "topics": [
         {
           "slug": "machine-instruction",
           "label": "Machine Instruction",
-          "count": 64
+          "count": 65
         },
         {
           "slug": "addressing-modes",
@@ -2094,7 +2436,7 @@
         {
           "slug": "io-interface",
           "label": "IO Interface",
-          "count": 14
+          "count": 13
         },
         {
           "slug": "interrupt",
@@ -2109,7 +2451,7 @@
         {
           "slug": "cache-memory",
           "label": "Cache Memory",
-          "count": 74
+          "count": 73
         },
         {
           "slug": "secondary-storage",
@@ -2119,13 +2461,13 @@
         {
           "slug": "memory-chip-design",
           "label": "Memory Chip Design",
-          "count": 12
+          "count": 14
         }
       ]
     },
     {
       "slug": "c-programming",
-      "count": 157,
+      "count": 158,
       "topics": [
         {
           "slug": "arithmetic-operation",
@@ -2135,17 +2477,17 @@
         {
           "slug": "conditional-statement",
           "label": "Conditional Statement",
-          "count": 3
+          "count": 4
         },
         {
           "slug": "loops",
           "label": "Loops",
-          "count": 24
+          "count": 23
         },
         {
           "slug": "array-and-pointer",
           "label": "Array and Pointer",
-          "count": 46
+          "count": 47
         },
         {
           "slug": "function",
@@ -2156,12 +2498,12 @@
     },
     {
       "slug": "data-structure",
-      "count": 239,
+      "count": 234,
       "topics": [
         {
           "slug": "array",
           "label": "Array",
-          "count": 11
+          "count": 10
         },
         {
           "slug": "linked-list",
@@ -2199,11 +2541,6 @@
           "count": 15
         },
         {
-          "slug": "b-plus-tree",
-          "label": "B+ Tree",
-          "count": 4
-        },
-        {
           "slug": "heap-tree",
           "label": "Heap Tree",
           "count": 32
@@ -2222,12 +2559,12 @@
     },
     {
       "slug": "algorithms",
-      "count": 367,
+      "count": 369,
       "topics": [
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 105
+          "count": 101
         },
         {
           "slug": "recurrence-relation",
@@ -2235,24 +2572,34 @@
           "count": 54
         },
         {
+          "slug": "algorithm-design",
+          "label": "Algorithm Design Paradigms",
+          "count": 3
+        },
+        {
+          "slug": "complexity-theory",
+          "label": "Complexity Classes and Reductions",
+          "count": 4
+        },
+        {
           "slug": "divide-and-conquer",
           "label": "Divide and Conquer",
-          "count": 10
+          "count": 7
         },
         {
           "slug": "searching",
           "label": "Searching",
-          "count": 3
+          "count": 6
         },
         {
           "slug": "sorting",
           "label": "Sorting",
-          "count": 56
+          "count": 54
         },
         {
           "slug": "greedy-technique",
           "label": "Greedy Technique",
-          "count": 14
+          "count": 15
         },
         {
           "slug": "minimum-spanning-tree",
@@ -2278,7 +2625,7 @@
     },
     {
       "slug": "theory-of-computation",
-      "count": 309,
+      "count": 307,
       "topics": [
         {
           "slug": "regular-expression",
@@ -2293,7 +2640,7 @@
         {
           "slug": "regular-language",
           "label": "Regular Language",
-          "count": 62
+          "count": 61
         },
         {
           "slug": "finite-automata",
@@ -2328,13 +2675,13 @@
         {
           "slug": "undecidability",
           "label": "Undecidability",
-          "count": 29
+          "count": 28
         }
       ]
     },
     {
       "slug": "compiler-design",
-      "count": 182,
+      "count": 181,
       "topics": [
         {
           "slug": "lexical-analysis",
@@ -2344,7 +2691,7 @@
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 94
+          "count": 91
         },
         {
           "slug": "syntax-directed-translation",
@@ -2354,27 +2701,27 @@
         {
           "slug": "intermediate-code-generation",
           "label": "Intermediate Code Generation",
-          "count": 15
+          "count": 14
         },
         {
           "slug": "runtime-environment",
           "label": "Runtime Environment",
-          "count": 20
+          "count": 19
         },
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 6
+          "count": 10
         },
         {
           "slug": "code-optimization",
           "label": "Code Optimization and Data Flow",
-          "count": 7
+          "count": 12
         },
         {
           "slug": "matching",
           "label": "Matching",
-          "count": 17
+          "count": 12
         }
       ]
     },
@@ -2395,22 +2742,22 @@
         {
           "slug": "process-synchronization",
           "label": "Process Synchronization",
-          "count": 52
+          "count": 51
         },
         {
           "slug": "deadlock",
           "label": "Deadlock",
-          "count": 28
+          "count": 29
         },
         {
           "slug": "memory-management",
           "label": "Memory Management",
-          "count": 98
+          "count": 97
         },
         {
           "slug": "file-systems",
           "label": "File Systems",
-          "count": 19
+          "count": 20
         },
         {
           "slug": "disk-scheduling",
@@ -2431,7 +2778,7 @@
     },
     {
       "slug": "databases",
-      "count": 242,
+      "count": 246,
       "topics": [
         {
           "slug": "er-model",
@@ -2476,7 +2823,7 @@
         {
           "slug": "file-system",
           "label": "File Organization and Indexing",
-          "count": 20
+          "count": 24
         }
       ]
     },
@@ -2497,7 +2844,7 @@
         {
           "slug": "data-link-layer",
           "label": "Data Link Layer",
-          "count": 67
+          "count": 69
         },
         {
           "slug": "network-layer-protocol",
@@ -2507,7 +2854,7 @@
         {
           "slug": "transport-layer-protocol",
           "label": "Transport Layer Protocol",
-          "count": 41
+          "count": 39
         },
         {
           "slug": "application-layer-protocols",

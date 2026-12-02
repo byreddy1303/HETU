@@ -4,7 +4,7 @@ const practiceTopicCorrections = JSON.parse(
   readFileSync(new URL('../references/pyq-practice-topic-corrections.json', import.meta.url), 'utf8')
 );
 
-export const PYQ_BANK_VERSION = 'gate-and-cs-exams-1990-2026-v18-checked-practice';
+export const PYQ_BANK_VERSION = 'gate-and-cs-exams-1990-2026-v19-checked-practice';
 export const PYQ_BANK_QUESTION_COUNT = 4334;
 
 export const PYQ_TAXONOMY = [
@@ -99,6 +99,8 @@ export const PYQ_TAXONOMY = [
     topics: [
       { slug: 'asymptotic-notation', label: 'Asymptotic Notation' },
       { slug: 'recurrence-relation', label: 'Recurrence Relation' },
+      { slug: 'algorithm-design', label: 'Algorithm Design Paradigms' },
+      { slug: 'complexity-theory', label: 'Complexity Classes and Reductions' },
       { slug: 'divide-and-conquer', label: 'Divide and Conquer' },
       { slug: 'searching', label: 'Searching' },
       { slug: 'sorting', label: 'Sorting' },

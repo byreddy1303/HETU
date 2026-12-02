@@ -32,6 +32,7 @@ export interface PyqBenchmarkQuestionInput {
   year: number;
   set: number | null;
   number: string;
+  paperOrder?: number;
   subjectSlug: string;
   marks: number | null;
   type: string;
@@ -108,6 +109,9 @@ function compareBenchmarkQuestions(
   left: PyqBenchmarkQuestionInput,
   right: PyqBenchmarkQuestionInput
 ): number {
+  if (left.paperOrder !== undefined && right.paperOrder !== undefined) {
+    return left.paperOrder - right.paperOrder;
+  }
   const sectionOrder = Number(isGeneralAptitude(right)) - Number(isGeneralAptitude(left));
   return (
     sectionOrder ||
@@ -118,6 +122,18 @@ function compareBenchmarkQuestions(
 }
 
 function isCompleteBenchmarkPaper(questions: readonly PyqBenchmarkQuestionInput[]): boolean {
+  const paperOrders = questions.flatMap(({ paperOrder }) =>
+    paperOrder === undefined ? [] : [paperOrder]
+  );
+  if (
+    paperOrders.length > 0 &&
+    (paperOrders.length !== PYQ_BENCHMARK_QUESTION_COUNT ||
+      new Set(paperOrders).size !== PYQ_BENCHMARK_QUESTION_COUNT ||
+      paperOrders.some(
+        (order) => !Number.isInteger(order) || order < 1 || order > PYQ_BENCHMARK_QUESTION_COUNT
+      ))
+  )
+    return false;
   return (
     questions.length === PYQ_BENCHMARK_QUESTION_COUNT &&
     questions.every((question) => question.marks === 1 || question.marks === 2) &&

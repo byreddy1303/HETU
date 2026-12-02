@@ -2,6 +2,8 @@ import { expect, test } from '@playwright/test';
 
 // This config starts a disposable SQLite backend on 18766, never the learner's 8765 workspace.
 for (const example of [
+  { id: 'go:8243', selected: ['A'], key: 'A', thirds: 6 },
+  { id: 'go:39535', selected: ['C'], key: 'C', thirds: 6 },
   { id: 'go:204122', selected: '4', key: '4', thirds: 6 },
   { id: 'go:302836', selected: ['D'], key: 'C or D', thirds: 3 },
   { id: 'go:302806', selected: '4.1', key: '3.7–3.8 or 4–4.1', thirds: 6 },
@@ -27,6 +29,10 @@ for (const example of [
     await expect
       .poll(() => sourceImage.evaluate((img: HTMLImageElement) => img.naturalWidth))
       .toBeGreaterThan(0);
+    if (example.id === 'go:8243') {
+      await expect(sourceImage).toHaveAttribute('alt', 'Official question 49');
+      await expect(page.getByText(/partition returns the zero-based index/)).toBeVisible();
+    }
     if (typeof example.selected === 'string') {
       await page.getByPlaceholder('Enter a number').fill(example.selected);
     } else {
@@ -38,7 +44,10 @@ for (const example of [
     await page.getByRole('button', { name: 'Worked it out on paper first', exact: true }).click();
     const receipt = page.getByRole('region', { name: 'PYQ attempt receipt' });
     await expect(receipt.getByText('Correct', { exact: true })).toBeVisible();
-    const shownKey = receipt.locator('dt').filter({ hasText: /^Correct answer$/ }).locator('+ dd');
+    const shownKey = receipt
+      .locator('dt')
+      .filter({ hasText: /^Correct answer$/ })
+      .locator('+ dd');
     await expect(shownKey).toHaveText(example.key);
     const response = await request.post('http://127.0.0.1:18766/v1/records/pyq_attempts/query', {
       data: { limit: 100 }
@@ -55,9 +64,12 @@ for (const example of [
   });
 }
 
-test('all checked full papers remain available, including the 2020 bonus question', async ({ page, request }) => {
+test('checked full papers preserve bonus questions and original booklet order', async ({
+  page,
+  request
+}) => {
   await page.goto('/pyq?mode=exam&examKind=full-paper');
-  await expect(page.getByRole('heading', { name: '13 complete GATE CSE papers' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: '23 complete GATE CSE papers' })).toBeVisible();
   await page.getByRole('button', { name: /^2020\b/ }).click();
   await page.getByRole('button', { name: 'Start 3-hour full paper', exact: true }).click();
   await expect(page.locator('.pyq-official-question img')).toBeVisible();
@@ -71,4 +83,23 @@ test('all checked full papers remain available, including the 2020 bonus questio
   );
   expect(session.question_uids).toHaveLength(65);
   expect(session.question_uids).toContain('go:333224');
+  await page.getByRole('button', { name: 'Submit exam', exact: true }).click();
+  await page.getByRole('dialog').getByRole('button', { name: 'Submit exam', exact: true }).click();
+  await expect(page.getByRole('dialog')).toBeHidden();
+
+  await page.goto('/pyq?mode=exam&examKind=full-paper');
+  await page.getByRole('button', { name: /^2017 Set 1\b/ }).click();
+  await page.getByRole('button', { name: 'Start 3-hour full paper', exact: true }).click();
+  await expect(page.locator('.pyq-official-question img')).toHaveAttribute(
+    'alt',
+    'Official question 1'
+  );
+  const olderResponse = await request.post('http://127.0.0.1:18766/v1/records/pyq_sessions/query', {
+    data: { limit: 100 }
+  });
+  const olderSession = (await olderResponse.json()).items.find(
+    (row: { status: string; config: { year?: number } }) => row.status === 'active'
+  );
+  expect(olderSession.question_uids[0]).toBe('go:118698');
+  expect(olderSession.question_uids[55]).toBe('go:118403');
 });

@@ -4,7 +4,7 @@
 import { readFileSync } from 'node:fs';
 
 export const OFFICIAL_KEY_REVIEW = JSON.parse(
-  readFileSync(new URL('../references/pyq-official-keys/2018-2026.json', import.meta.url), 'utf8')
+  readFileSync(new URL('../references/pyq-official-keys/reviewed.json', import.meta.url), 'utf8')
 );
 export const OFFICIAL_ANSWER_OVERRIDES = Object.fromEntries(
   OFFICIAL_KEY_REVIEW.papers.flatMap((paper) =>
@@ -72,7 +72,11 @@ export const OFFICIAL_ANSWER_OVERRIDES = Object.fromEntries(
             mapping:
               paper.numbering === 'section-relative'
                 ? 'GA 1-10 and CS 1-55 use their printed section numbers.'
-                : 'GA uses master 1-10; technical archive number + 10 uses master 11-65.'
+                : paper.numbering === 'technical-first'
+                  ? 'The source prints CS 1-55 followed by GA 56-65. Normalized slots keep GA 1-10.'
+                  : paper.numbering === 'content-matched-master'
+                    ? 'Questions were matched by prompt to the reordered annotated master.'
+                    : 'GA uses master 1-10; technical archive number + 10 uses master 11-65.'
           }
         }
       ];

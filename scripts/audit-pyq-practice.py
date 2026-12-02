@@ -6,6 +6,7 @@ approved image, key, or mark requires a new review, never automatic re-approval.
 """
 from __future__ import annotations
 import argparse
+from collections import defaultdict
 import hashlib
 import json
 from pathlib import Path
@@ -30,34 +31,53 @@ def main():
     manifest = json.loads((ROOT / 'public/pyq/manifest.json').read_text())
     questions = {q['id']: q for s in manifest['subjects']
                  for q in json.loads((ROOT / 'public' / s['file'].lstrip('/')).read_text())['questions']}
-    evidence = json.loads((ROOT / 'references/pyq-official-keys/2018-2026.json').read_text())
+    evidence = json.loads((ROOT / 'references/pyq-official-keys/reviewed.json').read_text())
     keys = {r['id']: (p, r) for p in evidence['papers'] for r in p['rows']}
     reviews = json.loads((ROOT / 'public/pyq/practice-verification.json').read_text())['questions']
     layouts = json.loads((ROOT / 'references/pyq-source-layouts.json').read_text())
     by_id = {q['id']: q for q in layouts['records']}
     topic_corrections = json.loads((ROOT / 'references/pyq-practice-topic-corrections.json').read_text())
-    assert len(reviews) == len({r['id'] for r in reviews}) == len(keys) == 845
+    assert len(reviews) == len({r['id'] for r in reviews}) == len(keys) == len(by_id)
+    assert len(keys) == len(evidence['papers']) * 65 == len(layouts['records'])
+    assert len({r['image'] for r in reviews}) == len(reviews)
+    paper_orders = defaultdict(list)
     documents = {}
-    for review in reviews:
+    # Reproduce embedded source images in the original render order.
+    render_order = sorted(
+        reviews, key=lambda r: (r['year'], r['set'] or 0, r.get('paperOrder', r['masterNumber']))
+    ) if args.render_dir else reviews
+    for review in render_order:
         uid = review['id']; q = questions[uid]; layout = by_id[uid]; paper, key = keys[uid]
+        assert q['bookSlug'] == 'gate-cse', uid
         assert reviewed_practice_content(q, review, ROOT / 'public'), f'Unverified content: {uid}'
         assert review['archiveContentSha256'] == key['contentSha256'], uid
         assert q['marks'] == key['marks'] and review['masterNumber'] == key['number'], uid
         assert layout['paperUrl'] == paper['questionPaperUrl'], uid
         assert all(review[k] == layout[k] for k in ('image', 'imageSha256', 'width', 'height', 'paperSha256')), uid
+        for field in ('printedNumber', 'paperOrder', 'clarification'):
+            assert review.get(field) == layout.get(field), (uid, field)
+        if 'printedNumber' in review:
+            assert review['printedNumber'] == key['printedNumber'], uid
+        assert review.get('clarification') == key.get('clarification'), uid
+        paper_orders[(paper['year'], paper['set'])].append(review.get('paperOrder', key['number']))
         assert review['question'] == {f: q.get(f) for f in REVIEW_FIELDS}, uid
         if correction := topic_corrections.get(uid):
             assert q['subjectSlug'] == correction['subjectSlug'], uid
             assert q['topicSlug'] == correction['topicSlug'], uid
         if args.pdf_dir:
             year, set_number = layout['year'], layout['set']
-            name = f'{year}-CS{set_number}-paper.pdf' if year >= 2024 else f'{year}-paper.pdf'
+            name = layout.get('paperFile') or (
+                f'{year}-CS{set_number}-paper.pdf' if year >= 2024 else f'{year}-paper.pdf'
+            )
             path = args.pdf_dir / name
             if name not in documents:
                 assert digest(path) == layout['paperSha256'], f'Changed source PDF: {name}'
                 if args.render_dir:
                     import pymupdf
                     documents[name] = pymupdf.open(path)
+                    if year == 2017:
+                        for page in list(documents[name])[1:]:
+                            page.get_text('dict')
                 else:
                     documents[name] = None
             if args.render_dir:
@@ -82,6 +102,8 @@ def main():
                 target = args.render_dir / Path(layout['image']).name
                 combined.save(target, 'WEBP', lossless=True)
                 assert digest(target) == review['imageSha256'], f'Render differs: {uid}'
+    for paper, order in paper_orders.items():
+        assert sorted(order) == list(range(1, 66)), f'Invalid question order: {paper}'
     print(json.dumps({'verifiedQuestions': len(reviews), 'officialPapers': len(evidence['papers']),
                       'ordinaryQuestions': sum(r['question']['answerStatus'] == 'available' for r in reviews),
                       'officialBonusQuestions': sum(r['question']['answerStatus'] == 'marks-to-all' for r in reviews),

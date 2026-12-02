@@ -7,9 +7,9 @@ from app.services.pyq_catalog import _read_bundled_bank
 from app.services.pyq_practice import evaluate_answer, score_question, question_snapshot
 
 
-def test_official_2018_2026_keys_and_range_boundaries():
+def test_official_2014_2026_keys_and_range_boundaries():
     root = Path(__file__).resolve().parents[3]
-    evidence = json.loads((root / 'references/pyq-official-keys/2018-2026.json').read_text())
+    evidence = json.loads((root / 'references/pyq-official-keys/reviewed.json').read_text())
     bank = _read_bundled_bank()
     checked = 0
     for paper in evidence['papers']:
@@ -54,7 +54,7 @@ def test_official_2018_2026_keys_and_range_boundaries():
                 wrong_answer = [wrong] if wrong else correct[:-1]
                 assert evaluate_answer(q, wrong_answer) is False
                 assert score_question(q, 'MARK', False)['score_thirds'] == (-key['marks'] if key['type'] == 'MCQ' else 0)
-    assert checked == 845
+    assert checked == 1495
 
 
 def test_official_alternatives_survive_backend_snapshot():

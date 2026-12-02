@@ -1,7 +1,7 @@
 {
   "reviewedOn": "2026-12-02",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v18-checked-practice",
-  "checked": 845,
+  "bankVersion": "gate-and-cs-exams-1990-2026-v19-checked-practice",
+  "checked": 1495,
   "changes": [
     {
       "id": "go:333229",
@@ -4786,6 +4786,4102 @@
     {
       "id": "go:204130",
       "paper": "GATE CSE 2018",
+      "masterNumber": 65,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:773",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 4,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:776",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 8,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:777",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 9,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:778",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 10,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1717",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 12,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": 0.015000000000000013
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.015
+        }
+      }
+    },
+    {
+      "id": "go:1757",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 14,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1760",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 15,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1766",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 18,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1767",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 19,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1776",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 22,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1786",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 29,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1793",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 36,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": 1
+      },
+      "after": {
+        "tolerance": {
+          "abs": 1
+        }
+      }
+    },
+    {
+      "id": "go:1794",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 37,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 1100,
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "answer": 1200,
+        "tolerance": {
+          "abs": 100
+        }
+      }
+    },
+    {
+      "id": "go:1795",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 38,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1803",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 42,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1805",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 43,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1915",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 47,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1917",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 49,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 148,
+        "tolerance": {
+          "abs": 0
+        }
+      },
+      "after": {
+        "answer": 147.6,
+        "tolerance": {
+          "abs": 0.5
+        }
+      }
+    },
+    {
+      "id": "go:1921",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 53,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1924",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 56,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1927",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 58,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1929",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 59,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.1
+        }
+      }
+    },
+    {
+      "id": "go:1930",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 60,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1931",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 61,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1935",
+      "paper": "GATE CSE 2014 Set 1",
+      "masterNumber": 65,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1951",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 9,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1953",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 11,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 11.899999999999999,
+        "tolerance": {
+          "abs": 0.04999999999999982
+        }
+      },
+      "after": {
+        "answer": 11.9,
+        "tolerance": {
+          "abs": 0.05
+        }
+      }
+    },
+    {
+      "id": "go:1954",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 12,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 3.8499999999999996,
+        "tolerance": {
+          "abs": 0.050000000000000044
+        }
+      },
+      "after": {
+        "answer": 3.85,
+        "tolerance": {
+          "abs": 0.05
+        }
+      }
+    },
+    {
+      "id": "go:1955",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 13,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1956",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 14,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1961",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 18,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1963",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 19,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1964",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 20,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1977",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 30,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.05000000000000426
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.05
+        }
+      }
+    },
+    {
+      "id": "go:1978",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 31,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1980",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 32,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1983",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 35,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1991",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 42,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1996",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 47,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1997",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 48,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:1999",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 49,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2000",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 50,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.010000000000000009
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      }
+    },
+    {
+      "id": "go:2013",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 57,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2014",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 58,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.0010000000000000009
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.001
+        }
+      }
+    },
+    {
+      "id": "go:2015",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 59,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2019",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 62,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 69,
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "answer": 6,
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2022",
+      "paper": "GATE CSE 2014 Set 2",
+      "masterNumber": 65,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2037",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 13,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2039",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 15,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2040",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 16,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2045",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 21,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2047",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 23,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2048",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 24,
+      "fields": [
+        "answer"
+      ],
+      "before": {
+        "answer": "B"
+      },
+      "after": {
+        "answer": "A"
+      }
+    },
+    {
+      "id": "go:2049",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 25,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2054",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 30,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2060",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 36,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2061",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 37,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2065",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 41,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2066",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 42,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2067",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 43,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2071",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 47,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2073",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 49,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2076",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 52,
+      "fields": [
+        "type",
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "type": "NAT",
+        "answer": 3,
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "type": "MCQ",
+        "answer": "B",
+        "tolerance": null
+      }
+    },
+    {
+      "id": "go:2077",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 53,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.050000000000000044
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.05
+        }
+      }
+    },
+    {
+      "id": "go:2078",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 54,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2082",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 58,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:2084",
+      "paper": "GATE CSE 2014 Set 3",
+      "masterNumber": 60,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8013",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 8,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8017",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 14,
+      "fields": [
+        "answer"
+      ],
+      "before": {
+        "answer": "A"
+      },
+      "after": {
+        "answer": "B"
+      }
+    },
+    {
+      "id": "go:8186",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 29,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8121",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 30,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8241",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 33,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8185",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 34,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8363",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 36,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 320,
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "answer": 160,
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8312",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 38,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8253",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 39,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 0.4404,
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "answer": 0.43,
+        "tolerance": {
+          "abs": 0.03
+        }
+      }
+    },
+    {
+      "id": "go:8248",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 41,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8364",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 44,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8365",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 47,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8309",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 48,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8362",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 49,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8330",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 52,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8354",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 54,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8288",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 55,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8227",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 56,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8314",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 58,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8225",
+      "paper": "GATE CSE 2015 Set 1",
+      "masterNumber": 61,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8040",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 8,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8092",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 12,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8058",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 14,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8051",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 15,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8054",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 17,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8119",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 18,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8120",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 19,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8059",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 23,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8060",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 24,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8052",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 32,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8056",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 34,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8251",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 42,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.050000000000000266
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.05
+        }
+      }
+    },
+    {
+      "id": "go:8247",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 43,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8256",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 45,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8148",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 48,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8243",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 49,
+      "fields": [
+        "type",
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "type": "NAT",
+        "answer": 0.08,
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "type": "MCQ",
+        "answer": "A",
+        "tolerance": null
+      }
+    },
+    {
+      "id": "go:8164",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 52,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8218",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 53,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8162",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 55,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8131",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 57,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8212",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 58,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8257",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 59,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8250",
+      "paper": "GATE CSE 2015 Set 2",
+      "masterNumber": 65,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8389",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 8,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8423",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 17,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 612.06,
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "answer": 612.5,
+        "tolerance": {
+          "abs": 0.5
+        }
+      }
+    },
+    {
+      "id": "go:8428",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 21,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8414",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 22,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8399",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 25,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8407",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 33,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8559",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 36,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 309.33,
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "answer": 309,
+        "tolerance": {
+          "abs": 1
+        }
+      }
+    },
+    {
+      "id": "go:8480",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 37,
+      "fields": [
+        "answer"
+      ],
+      "before": {
+        "answer": "C"
+      },
+      "after": {
+        "answer": "B"
+      }
+    },
+    {
+      "id": "go:8555",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 39,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8563",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 42,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8478",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 43,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8497",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 46,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8481",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 47,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8560",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 48,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8557",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 53,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8499",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 55,
+      "fields": [
+        "type",
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "type": "MCQ",
+        "answer": "A",
+        "tolerance": null
+      },
+      "after": {
+        "type": "NAT",
+        "answer": 995,
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8495",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 56,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8494",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 59,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8496",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 61,
+      "fields": [
+        "type",
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "type": "MCQ",
+        "answer": "C",
+        "tolerance": null
+      },
+      "after": {
+        "type": "NAT",
+        "answer": 0.75,
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8503",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 62,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:8558",
+      "paper": "GATE CSE 2015 Set 3",
+      "masterNumber": 63,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 9,
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "answer": 0,
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39663",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 11,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39630",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 13,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39661",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 14,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39634",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 15,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39649",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 17,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39632",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 19,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39669",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 21,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39673",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 24,
+      "fields": [
+        "type",
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "type": "NAT",
+        "answer": 7,
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "type": "MCQ",
+        "answer": "A",
+        "tolerance": null
+      }
+    },
+    {
+      "id": "go:39642",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 25,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39675",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 29,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39693",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 36,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39714",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 37,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.09999999999999432
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.1
+        }
+      }
+    },
+    {
+      "id": "go:39717",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 38,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39709",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 39,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.0050000000000000044
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.005
+        }
+      }
+    },
+    {
+      "id": "go:39698",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 41,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39731",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 48,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39725",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 49,
+      "fields": [
+        "type",
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "type": "MCQ",
+        "answer": "B",
+        "tolerance": null
+      },
+      "after": {
+        "type": "NAT",
+        "answer": 7,
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39727",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 50,
+      "fields": [
+        "type",
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "type": "NAT",
+        "answer": 4,
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "type": "MCQ",
+        "answer": "B",
+        "tolerance": null
+      }
+    },
+    {
+      "id": "go:39684",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 51,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39697",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 55,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39690",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 57,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39716",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 58,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39711",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 59,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39712",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 63,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39720",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 64,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 1.145,
+        "tolerance": {
+          "abs": 0.04499999999999993
+        }
+      },
+      "after": {
+        "answer": 1.1,
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39696",
+      "paper": "GATE CSE 2016 Set 1",
+      "masterNumber": 65,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39568",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 11,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39571",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 12,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39553",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 13,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39541",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 15,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39549",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 16,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.001
+        }
+      }
+    },
+    {
+      "id": "go:39575",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 17,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39546",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 19,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39547",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 20,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39563",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 21,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39565",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 22,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39561",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 23,
+      "fields": [
+        "answer"
+      ],
+      "before": {
+        "answer": "C"
+      },
+      "after": {
+        "answer": "D"
+      }
+    },
+    {
+      "id": "go:39562",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 26,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39588",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 39,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39627",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 40,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39601",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 41,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39622",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 42,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39580",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 43,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.1
+        }
+      }
+    },
+    {
+      "id": "go:39585",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 44,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39602",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 47,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39587",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 48,
+      "fields": [
+        "type",
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "type": "MCQ",
+        "answer": "C",
+        "tolerance": null
+      },
+      "after": {
+        "type": "NAT",
+        "answer": 1500,
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39581",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 49,
+      "fields": [
+        "type",
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "type": "MCQ",
+        "answer": "B",
+        "tolerance": null
+      },
+      "after": {
+        "type": "NAT",
+        "answer": 2.3,
+        "tolerance": {
+          "abs": 0.1
+        }
+      }
+    },
+    {
+      "id": "go:39586",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 50,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39625",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 57,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0.05
+        }
+      }
+    },
+    {
+      "id": "go:39576",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 59,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39592",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 60,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39604",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 62,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39589",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 63,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:39577",
+      "paper": "GATE CSE 2016 Set 2",
+      "masterNumber": 65,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118299",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 29,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118300",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 30,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118301",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 31,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118302",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 32,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118303",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 33,
+      "fields": [
+        "type",
+        "answer",
+        "tolerance",
+        "answerStatus"
+      ],
+      "before": {
+        "type": "AMBIGUOUS",
+        "answer": null,
+        "tolerance": null,
+        "answerStatus": "ambiguous"
+      },
+      "after": {
+        "type": "NAT",
+        "answer": 2.6,
+        "tolerance": {
+          "abs": 0
+        },
+        "answerStatus": "available"
+      }
+    },
+    {
+      "id": "go:118304",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 34,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118305",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 35,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118326",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 53,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118327",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 54,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118329",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 56,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118330",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 57,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118331",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 58,
+      "fields": [
+        "type",
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "type": "MSQ",
+        "answer": [
+          "B",
+          "C",
+          "D"
+        ],
+        "tolerance": null
+      },
+      "after": {
+        "type": "NAT",
+        "answer": 5,
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118332",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 59,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118719",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 60,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 1.508,
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "answer": 1.505,
+        "tolerance": {
+          "abs": 0.015
+        }
+      }
+    },
+    {
+      "id": "go:118745",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 61,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118746",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 62,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118473",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 63,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118748",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 64,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118442",
+      "paper": "GATE CSE 2017 Set 1",
+      "masterNumber": 65,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118236",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 29,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118427",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 30,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118363",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 32,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118594",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 33,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118185",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 34,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118160",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 35,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118623",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 40,
+      "fields": [
+        "answer"
+      ],
+      "before": {
+        "answer": "A"
+      },
+      "after": {
+        "answer": "B"
+      }
+    },
+    {
+      "id": "go:118388",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 53,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118640",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 54,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118597",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 55,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 4.75,
+        "tolerance": {
+          "abs": 0.04999999999999982
+        }
+      },
+      "after": {
+        "answer": 4.72,
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118391",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 56,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118392",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 57,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118513",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 58,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118561",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 59,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118395",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 60,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118558",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 61,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118618",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 62,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118613",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 63,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118272",
+      "paper": "GATE CSE 2017 Set 2",
+      "masterNumber": 64,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "go:118335",
+      "paper": "GATE CSE 2017 Set 2",
       "masterNumber": 65,
       "fields": [
         "tolerance"

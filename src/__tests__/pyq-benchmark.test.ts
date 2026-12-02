@@ -33,6 +33,18 @@ function completePaper(set = 1): PyqBenchmarkQuestionInput[] {
 }
 
 describe('PYQ benchmark-paper catalog', () => {
+  it('preserves a source booklet with technical questions before aptitude', () => {
+    const rows = completePaper().map((row) => ({
+      ...row,
+      paperOrder: Number(row.number) + (row.subjectSlug === 'general-aptitude' ? 55 : 0)
+    }));
+    const [paper] = derivePyqBenchmarkPaperManifests(rows);
+    expect(paper.questionUids[0]).toBe('gate-cse:2026:1:technical:1');
+    expect(paper.questionUids[55]).toBe('gate-cse:2026:1:ga:1');
+    rows[0].paperOrder = rows[1].paperOrder;
+    expect(derivePyqBenchmarkPaperManifests(rows)).toEqual([]);
+  });
+
   it('keeps official bonus questions in an intact 100-mark paper', () => {
     const rows = completePaper();
     rows[0] = { ...rows[0], type: 'MARKS_TO_ALL', answerStatus: 'marks-to-all' };

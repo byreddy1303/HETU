@@ -251,9 +251,9 @@
       "historical": [
         {
           "id": "misplaced-database-index-trees",
-          "label": "B and B+ trees under Data Structures",
-          "bankTopicKeys": ["data-structure/b-tree", "data-structure/b-plus-tree"],
-          "reason": "B and B+ indexing belongs to the current Databases scope and should be re-homed without deleting historical questions."
+          "label": "B trees under Data Structures",
+          "bankTopicKeys": ["data-structure/b-tree"],
+          "reason": "B-tree indexing belongs to the current Databases scope."
         },
         {
           "id": "misplaced-hashing",
@@ -283,6 +283,7 @@
           "label": "Greedy, dynamic programming and divide-and-conquer",
           "bankCoverage": "explicit",
           "bankTopicKeys": [
+            "algorithms/algorithm-design",
             "algorithms/greedy-technique",
             "algorithms/dynamic-programming",
             "algorithms/divide-and-conquer"
@@ -305,6 +306,12 @@
           "label": "Recurrence-relation analysis",
           "bankTopicKeys": ["algorithms/recurrence-relation"],
           "reason": "Useful for complexity analysis; recurrence relations are named under Discrete Mathematics rather than Algorithms."
+        },
+        {
+          "id": "complexity-classes",
+          "label": "Complexity classes and polynomial reductions",
+          "bankTopicKeys": ["algorithms/complexity-theory"],
+          "reason": "These topics appear in earlier papers and are outside the named 2027 algorithm syllabus."
         }
       ],
       "historical": []
@@ -517,11 +524,7 @@
           "id": "indexing",
           "label": "Indexing, including B and B+ trees",
           "bankCoverage": "broad",
-          "bankTopicKeys": [
-            "databases/file-system",
-            "data-structure/b-tree",
-            "data-structure/b-plus-tree"
-          ]
+          "bankTopicKeys": ["databases/file-system", "data-structure/b-tree"]
         },
         {
           "id": "transactions-concurrency",
@@ -765,13 +768,14 @@
       ],
       "supporting": ["avl-tree"],
       "historical": [],
-      "reviewRequired": ["b-tree", "b-plus-tree", "hashing"]
+      "reviewRequired": ["b-tree", "hashing"]
     },
     {
       "bankSubjectSlug": "algorithms",
       "canonicalSubjectId": "algorithms",
       "current": [
         "asymptotic-notation",
+        "algorithm-design",
         "divide-and-conquer",
         "searching",
         "sorting",
@@ -781,7 +785,7 @@
         "graph-traversal",
         "dynamic-programming"
       ],
-      "supporting": ["recurrence-relation"],
+      "supporting": ["recurrence-relation", "complexity-theory"],
       "historical": [],
       "reviewRequired": []
     },

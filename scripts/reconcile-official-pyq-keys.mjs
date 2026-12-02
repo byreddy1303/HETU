@@ -80,8 +80,9 @@ if (process.argv.includes('--write')) {
     twoMarkCount: OFFICIAL_KEY_COUNTS.twoMark
   };
   // The archive is useful, but older partial/descriptive papers are not certified complete.
+  const verifiedYears = OFFICIAL_KEY_REVIEW.papers.map((paper) => paper.year);
   manifest.books.find((b) => b.slug === 'gate-cse').description =
-    'CSE PYQs from 1990–2026. Older archives include partial coverage and written questions; 2018–2026 keys are reconciled with official PDFs.';
+    `CSE PYQs from 1990–2026. Older archives include partial coverage and written questions. Keys for ${Math.min(...verifiedYears)}–${Math.max(...verifiedYears)} were reconciled with official PDFs.`;
   const countStatuses = (rows) =>
     Object.fromEntries(
       ['available', 'ambiguous', 'marks-to-all', 'unsupported'].map((status) => [

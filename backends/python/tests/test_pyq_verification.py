@@ -25,7 +25,7 @@ def test_requires_exact_review_and_intact_image(tmp_path):
     for field, value in [('answer', 'D'), ('marks', 2), ('html', '<p>Changed</p>'), ('choices', ['A', 'B']), ('type', 'MSQ'), ('number', '2')]:
         changed = {**q, field: value}
         assert reviewed_practice_content(changed, review, tmp_path) is None
-    for invalid in [None, {}, {'status': 'source-verified'}, {**review, 'question': []}, {**review, 'width': None}]:
+    for invalid in [None, {}, {'status': 'source-verified'}, {**review, 'question': []}, {**review, 'width': None}, {**review, 'paperOrder': 0}]:
         assert reviewed_practice_content(q, invalid, tmp_path) is None
     image.write_bytes(b'corrupt')
     assert reviewed_practice_content(q, review, tmp_path) is None
@@ -57,9 +57,9 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     monkeypatch.setattr('app.services.pyq_catalog.local_test_bank_path', lambda: None)
     bank = _read_bundled_bank()
     manifest = practice_manifest(bank)
-    assert manifest['questionCount'] == 845
-    assert len(manifest['practiceQuestionUids']) == 845
-    assert manifest['firstYear'] == 2018
+    assert manifest['questionCount'] == 1495
+    assert len(manifest['practiceQuestionUids']) == 1495
+    assert manifest['firstYear'] == 2014
     assert manifest['lastYear'] == 2026
     papers = {}
     for q in bank.questions:
@@ -68,8 +68,8 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
             if q.year >= 2022:
                 assert f'Official question {question_payload(q)["number"]}' in question_payload(q)['html']
             papers.setdefault((q.year, q.set_number), []).append(q)
-    assert len(papers) == 13
+    assert len(papers) == 23
     for questions in papers.values():
         assert len(questions) == 65
         assert sum(q.marks for q in questions) == 100
-    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 843
+    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 1493

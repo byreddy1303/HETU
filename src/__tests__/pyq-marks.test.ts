@@ -80,18 +80,14 @@ describe('PYQ source mark tags', () => {
     expect(
       marksFromGateQuestionNumber({ bookSlug: 'gate-cse', year: 1993, number: '7.1,2,3' })
     ).toBe(6);
-    expect(
-      marksFromGateQuestionNumber({ bookSlug: 'gate-cse', year: 1994, number: '1.2' })
-    ).toBe(2);
-    expect(
-      marksFromGateQuestionNumber({ bookSlug: 'gate-cse', year: 1994, number: '9' })
-    ).toBe(5);
-    expect(
-      marksFromGateQuestionNumber({ bookSlug: 'gate-cse', year: 1997, number: '4.3' })
-    ).toBe(2);
-    expect(
-      marksFromGateQuestionNumber({ bookSlug: 'gate-cse', year: 2000, number: '18' })
-    ).toBe(5);
+    expect(marksFromGateQuestionNumber({ bookSlug: 'gate-cse', year: 1994, number: '1.2' })).toBe(
+      2
+    );
+    expect(marksFromGateQuestionNumber({ bookSlug: 'gate-cse', year: 1994, number: '9' })).toBe(5);
+    expect(marksFromGateQuestionNumber({ bookSlug: 'gate-cse', year: 1997, number: '4.3' })).toBe(
+      2
+    );
+    expect(marksFromGateQuestionNumber({ bookSlug: 'gate-cse', year: 2000, number: '18' })).toBe(5);
   });
 
   it('lets the published paper allocation repair a stale archive tag', () => {
@@ -133,10 +129,12 @@ describe('PYQ source mark tags', () => {
           (question.answerSource as { kind?: unknown } | null)?.kind === 'pdf_answer_key'
       );
 
-    expect(verified).toHaveLength(1495);
-    expect(verified.filter((question) => question.marks === 1)).toHaveLength(690);
-    expect(verified.filter((question) => question.marks === 2)).toHaveLength(805);
-    const rows2026 = verified.filter((question) => question.year === 2026);
+    expect(verified).toHaveLength(1779);
+    expect(verified.filter((question) => question.marks === 1)).toHaveLength(820);
+    expect(verified.filter((question) => question.marks === 2)).toHaveLength(959);
+    const rows2026 = verified.filter(
+      (question) => question.year === 2026 && question.bookSlug === 'gate-cse'
+    );
     expect(rows2026).toHaveLength(130);
     expect(rows2026.filter((question) => question.marks === 1)).toHaveLength(60);
     expect(rows2026.filter((question) => question.marks === 2)).toHaveLength(70);
@@ -148,9 +146,9 @@ describe('PYQ source mark tags', () => {
       )
     ).toBe(true);
     expect(manifest.verifiedPdfMarkMetadata).toMatchObject({
-      questionCount: 1495,
-      oneMarkCount: 690,
-      twoMarkCount: 805
+      questionCount: 1779,
+      oneMarkCount: 820,
+      twoMarkCount: 959
     });
   });
 

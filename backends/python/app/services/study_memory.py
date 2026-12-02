@@ -105,12 +105,19 @@ async def commit_exam(db: AsyncSession, *, owner_id: str, draft: ExamSubmissionD
         raise HTTPException(422, "Exam requires exactly one receipt for every question")
     if len({row.get("id") for row in draft.attempts}) != len(draft.attempts):
         raise HTTPException(422, "Duplicate exam attempt ids")
+    receipts_by_uid = {row["question_uid"]: row for row in draft.attempts}
     for row in draft.attempts:
         if row.get("pyq_session_id") != session_id or row.get("user_id") != owner_id:
             raise HTTPException(422, "Exam attempt ownership or session does not match")
         existing = await _owned(db, owner_id, "pyq_attempts", row["id"])
         if existing is None:
-            await validate_app_attempt(db, owner_id=owner_id, row=row, allow_paused_exam=True)
+            await validate_app_attempt(db, owner_id=owner_id, row=row, exam_receipts=receipts_by_uid)
+        elif current.data.get("config", {}).get("examKind") == "full-paper" and any(
+            row.get(key) != existing.data.get(key)
+            for key in ("question_uid", "selected_answer", "mark_decision", "mark_correct",
+                        "linked_prerequisite_met", "score_thirds", "scoring_status")
+        ):
+            raise HTTPException(409, "A submitted full-paper answer cannot be changed")
     await upsert_records(db, collection="pyq_attempts", owner_id=owner_id, items=draft.attempts)
     for collection, raw in [
         ("pyq_sessions", draft.session),

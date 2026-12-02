@@ -3,7 +3,7 @@ import { scoreGateOutcome, type GateScoreResult } from '@/lib/gate-scoring';
 import { getPyqPracticeDraft } from '@/lib/pyq-session';
 
 export type PyqSummaryOutcome =
-  'correct' | 'wrong' | 'skipped' | 'bonus' | 'unscorable' | 'not-submitted';
+  'correct' | 'wrong' | 'skipped' | 'bonus' | 'unscorable' | 'not-evaluated' | 'not-submitted';
 
 export interface PyqQuestionSummary {
   questionUid: string;
@@ -35,6 +35,7 @@ export interface PyqSessionSummaryData {
   notSubmitted: number;
   bonus: number;
   unscorable: number;
+  notEvaluated: number;
   notVisited: number;
   markedForReview: number;
   confidence: Record<PyqExamConfidence | 'unset', number>;
@@ -86,7 +87,9 @@ function exactStoredScore(attempt: PyqAttemptRow): GateScoreResult | null {
     marks: attempt.question_marks,
     answerStatus: attempt.answer_status,
     decision: attempt.mark_decision,
-    correctness: attempt.mark_correct
+    correctness: attempt.mark_correct,
+    linkedQuestion: !!attempt.question_snapshot?.linked_prerequisite_uid,
+    linkedPrerequisiteMet: attempt.linked_prerequisite_met
   });
   if (result.status !== attempt.scoring_status || result.scoreThirds !== attempt.score_thirds) {
     return null;
@@ -98,6 +101,7 @@ function outcomeForAttempt(attempt: PyqAttemptRow | null): PyqSummaryOutcome {
   if (!attempt) return 'not-submitted';
   if (attempt.mark_decision === 'SKIP') return 'skipped';
   if (attempt.scoring_status === 'bonus') return 'bonus';
+  if (attempt.linked_prerequisite_met === false) return 'not-evaluated';
   if (attempt.mark_correct === true) return 'correct';
   if (attempt.mark_correct === false) return 'wrong';
   return 'unscorable';
@@ -204,6 +208,7 @@ export function buildPyqSessionSummary(
   let notSubmitted = 0;
   let bonus = 0;
   let unscorable = 0;
+  let notEvaluated = 0;
   let notVisited = 0;
   let markedForReview = 0;
   const confidence: Record<PyqExamConfidence | 'unset', number> = {
@@ -224,6 +229,7 @@ export function buildPyqSessionSummary(
     else if (question.outcome === 'wrong') wrong += 1;
     else if (question.outcome === 'bonus') bonus += 1;
     else if (question.outcome === 'skipped') skipped += 1;
+    else if (question.outcome === 'not-evaluated') notEvaluated += 1;
     else if (question.outcome === 'not-submitted') notSubmitted += 1;
     else unscorable += 1;
     if (!question.visited) notVisited += 1;
@@ -254,13 +260,14 @@ export function buildPyqSessionSummary(
     questions,
     totalQuestions: questions.length,
     rawReceiptCount: sessionAttempts.length,
-    answered: correct + wrong + bonus + unscorable,
+    answered: correct + wrong + bonus + unscorable + notEvaluated,
     correct,
     wrong,
     skipped,
     notSubmitted,
     bonus,
     unscorable,
+    notEvaluated,
     notVisited,
     markedForReview,
     confidence,

@@ -577,6 +577,11 @@ export default function PyqExamWorkspace({
                 />
                 <CardBody className="min-h-[280px] p-5 sm:min-h-[360px] sm:p-7 lg:p-8">
                   <PyqQuestionContent html={current.html} />
+                  {isFullPaper && current.linkedPrerequisiteUid ? (
+                    <p className="mt-3 text-sm text-text-muted">
+                      This answer is evaluated only if the first answer in the pair is correct.
+                    </p>
+                  ) : null}
                 </CardBody>
               </Card>
 

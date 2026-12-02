@@ -402,6 +402,7 @@ export interface PyqQuestionSnapshot {
   choices?: string[];
   tolerance: { abs?: number; ranges?: readonly (readonly [number, number])[] } | null;
   answer_alternatives?: readonly (readonly string[])[] | null;
+  linked_prerequisite_uid?: string;
   answer_status: PyqAttemptAnswerStatus;
   answer_source: unknown;
   html: string;
@@ -565,6 +566,8 @@ export interface PyqAttemptRow {
   score_thirds?: number | null;
   scoring_status?: PyqAttemptScoringStatus | null;
   scoring_version?: number | null;
+  /** Whether the first question unlocked grading in this full paper. */
+  linked_prerequisite_met?: boolean;
   /**
    * Explicit spaced-review origin. A review round may contain several
    * receipts (for example, skip then answer) without overwriting either.

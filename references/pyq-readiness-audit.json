@@ -1,6 +1,6 @@
 {
   "auditedOn": "2026-12-02",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v19-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v21-checked-practice",
   "counts": {
     "questions": 4334,
     "books": 11,
@@ -8,11 +8,11 @@
     "csePapers": 47,
     "missingCsePaperLabels": [],
     "locallyPresentImages": 706,
-    "availableObjectiveKeys": 4214,
-    "standardScorableQuestions": 3933,
+    "availableObjectiveKeys": 4208,
+    "standardScorableQuestions": 3927,
     "missingMarks": 261,
     "quarantinedRows": 4,
-    "officialKeysReviewedThisAudit": 1495
+    "officialKeysReviewedThisAudit": 1779
   },
   "errors": [],
   "papers": [
@@ -4658,7 +4658,7 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 65
     },
     {
       "book": "gate-cse",
@@ -4674,14 +4674,18 @@
       "coverage": "structure-complete",
       "missingSlots": [],
       "duplicateSlots": [],
-      "availableObjectiveKeys": 63,
-      "standardScorableQuestions": 63,
+      "availableObjectiveKeys": 59,
+      "standardScorableQuestions": 59,
       "unavailableObjectiveKeyIds": [
+        "go:2200",
         "go:473",
-        "go:47"
+        "go:35",
+        "go:786",
+        "go:1762",
+        "go:2156"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 65
     },
     {
       "book": "gate-cse",
@@ -4697,11 +4701,14 @@
       "coverage": "structure-complete",
       "missingSlots": [],
       "duplicateSlots": [],
-      "availableObjectiveKeys": 65,
-      "standardScorableQuestions": 65,
-      "unavailableObjectiveKeyIds": [],
+      "availableObjectiveKeys": 63,
+      "standardScorableQuestions": 63,
+      "unavailableObjectiveKeyIds": [
+        "go:80",
+        "go:60"
+      ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 65
     },
     {
       "book": "gate-cse",
@@ -5184,7 +5191,7 @@
         "es:gate-da:me9i2ebj"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 39
     },
     {
       "book": "gate-da-overlap",
@@ -5201,7 +5208,7 @@
       "standardScorableQuestions": 14,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 14
     },
     {
       "book": "gate-da-overlap",
@@ -5218,7 +5225,7 @@
       "standardScorableQuestions": 36,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 36
     },
     {
       "book": "gate-it",
@@ -5625,7 +5632,7 @@
   ],
   "limits": [
     "Structure-complete checks counts, slots and marks, not every word, option or diagram against the original paper.",
-    "Independent source-key reconciliation covers 1495 CSE questions.",
+    "Independent source-key reconciliation covers 1779 questions across CSE and reviewed supplemental collections.",
     "Older CSE and filtered supplemental collections must not be called complete official papers without original-paper reconciliation.",
     "Available objective keys and stored integrity labels do not certify independent answer correctness.",
     "Missing supplemental marks and quarantined conflicts are retained explicitly; no values were guessed."

@@ -1,30 +1,36 @@
 # PYQ practice reliability audit
 
-Audited 29 November–2 December 2026. Bank: `gate-and-cs-exams-1990-2026-v19-checked-practice`.
+Audited 29 November–2 December 2026. Bank: `gate-and-cs-exams-1990-2026-v21-checked-practice`.
 
 The bank has 4,334 distinct records across 11 books and 298 paper groups. All 47 expected GATE CSE year/set labels from 1990 through 2026 are present. Presence is separate from a complete original-paper transcription or a trustworthy answer key.
 
 ## Checked practice collection
 
-Fresh practice now uses 1,495 source-reviewed questions from all 23 GATE CSE papers in 2014–2026. There are 1,493 ordinary questions and two official marks-to-all questions. Each of the 23 full papers has 65 questions and 100 marks. The two bonus questions are available in full papers. The existing 2026 mock reserve remains protected.
+Fresh practice now uses 1,690 source-reviewed questions from 26 GATE CSE papers in 2011–2026. There are 1,680 ordinary questions and ten official marks-to-all questions. Each of the 26 full papers has 65 questions and 100 marks. The ten CSE bonus questions are available in full papers. The checked catalog also includes 89 CSE-overlap questions from GATE DA 2024–2026, including 88 graded questions and one official marks-to-all entry. Select **Question source** under **More settings** in Custom practice to study the DA questions. The existing 2026 mock reserve remains protected.
 
 Each checked prompt displays a lossless crop of the official paper, preserving formulae, diagrams, tables, options and page continuations. The review records the source PDF digest, page rectangles, image digest and exact question, key and mark fields. Crop boundaries were visually inspected and checked for cut text and omitted source lines. OCR helped locate labels on the scanned 2019 and 2021 papers. The prompts display original paper pixels.
 
-The primary topic pass checked the 1,265 technical questions against their prompts and the 230 aptitude entries against their paper section. It corrected 100 subject or topic assignments. Examples include IPv4 fragmentation under Network Layer, B+ trees under database indexing, and liveness analysis under compiler optimization. Similar-question selection uses the checked primary topic. Each current label is locked in the admission records.
+The primary topic pass checked the 1,430 technical questions against their prompts and the 260 aptitude entries against their paper section. It corrected 115 CSE subject or topic assignments and 12 in the DA overlap collection. Examples include IPv4 fragmentation under Network Layer, B+ trees under database indexing, and liveness analysis under compiler optimization. Similar-question selection uses the checked primary topic. Each current label is locked in the admission records.
 
 The local API filters subject lists, search, counts and recommendations to these approved records. Changed content, choices, keys, marks or missing/corrupt images fail admission. Direct submissions and recovery answers are also checked. Older paused sets with unchecked questions are withheld from the resume list; saved attempts and session membership are retained. Recovery loads the current checked prompt before accepting another response.
 
-The 2,839 other bundled records remain outside checked practice. This includes 30 test-series entries excluded from the review. Private test imports were excluded as well.
+The 2,555 bundled records remain outside checked practice. That includes 2,525 records awaiting source review and 30 test-series entries outside review scope. Private test imports were excluded as well.
 
 ## What was checked
 
 - All records: unique IDs, manifest counts, nonempty question text, valid recorded marks, local image availability, mathematical rendering, and selectable keyed options.
 - All 706 referenced images are present locally. Every question passes the math-rendering and option-accessibility audit. These tests cannot prove that an equation or diagram was transcribed faithfully.
 - The 34 CSE papers from 2003–2026 match expected question counts, question slots and total marks. The 13 older papers remain unverified for completeness.
-- All 1,495 question types, keys and marks from the 23 CSE papers in 2014–2026 were reconciled with official keys. The evidence fixture records PDF URLs, SHA-256 hashes, key pages, printed numbers, normalized slots and bank content hashes. The scanned 2019 and 2021 key tables were checked visually.
+- All 1,690 question types, keys and marks from the 26 CSE papers in 2011–2026 were reconciled with official keys. The evidence fixture records PDF URLs, SHA-256 hashes, key pages, printed numbers, normalized slots and bank content hashes. The scanned 2019 and 2021 key tables were checked visually.
 - All 4,043 GATE-derived records have marks. Older allocations include archive/rule evidence; this does not mean every allocation was checked against an original paper.
 
 ## Corrections in the checked collection
+
+The DA review covered the 89 bundled CSE-overlap records. All 89 mark allocations matched the original papers. It corrected 14 numerical tolerance fields and one MCQ that the official key lists as MSQ. Its 12 topic corrections include binary search, graph traversal and tuple relational calculus.
+
+The 2011–2013 review added 195 questions from booklet A for each year. It reconciled 14 grading records and corrected 15 primary topics. All 195 mark allocations matched the original booklets. The eight new marks-to-all entries use the key column for the booklet shown in Rebuild.
+
+Each of the three papers has two linked-answer pairs. In full-paper mode, a wrong or blank first answer leaves an attempted second answer unevaluated with zero marks. The second answer carries no penalty when graded. Mixed practice grades each question independently and preserves the second question's zero-penalty rule. The full-paper score denominator includes all 100 available marks.
 
 The 2014–2017 review added 650 questions from ten complete papers and reconciled 224 grading records. It changed 11 question types and 219 numerical tolerance fields. All 650 archived marks matched their official allocations. The 2015 annotated masters order questions differently from the archived listings, so each question was matched by content. The practice crops end before the key markers. The Set 2 partition question includes a clarification about the zero-based pivot index used by the code. Full-paper mode preserves the technical-first ordering in the two 2017 booklets.
 
@@ -46,8 +52,8 @@ The builder consumes the official overrides, so rebuilding from the archive will
 | Area | Status |
 | --- | --- |
 | CSE 1990–2002 | 13 paper groups; completeness and written portions need original-paper reconciliation |
-| CSE 2003–2013 | Structural checks pass. The 2012 and 2013 source booklets were located. Their linked questions require conditional grading rules before the full papers can be used. |
-| Question text and diagrams | Official paper crops checked for 2014–2026. The remaining archive is withheld from new practice. |
+| CSE 2003–2010 | Structural checks pass. The 2010 original booklet confirms 65 questions and 100 marks and uses the same linked-answer format. The official CSE key has yet to be located. An independent key would require solving and cross-checking the paper. |
+| Question text and diagrams | Official paper crops checked for CSE 2011–2026 and the bundled 2024–2026 DA overlap. The remaining archive is withheld from new practice. |
 | Supplemental marks | 261 missing: TIFR 65, CMI 122, ISRO 45, IIIT-H PGEE 8, UGC NET 21 |
 | Conflicting archive keys | Four rows across two duplicate pairs remain excluded from automatic grading |
 | Supplemental collections | Often filtered for CS/GATE overlap; do not treat them as complete original papers |
@@ -84,9 +90,9 @@ There are ten exact-content duplicate groups and 82 archive-number collision gro
 | GATE CSE 2008 | 85 | 150 | 84 | Pass | 0 |
 | GATE CSE 2009 | 60 | 100 | 60 | Pass | 0 |
 | GATE CSE 2010 | 65 | 100 | 65 | Pass | 0 |
-| GATE CSE 2011 | 65 | 100 | 65 | Pass | 0 |
-| GATE CSE 2012 | 65 | 100 | 63 | Pass | 0 |
-| GATE CSE 2013 | 65 | 100 | 65 | Pass | 0 |
+| GATE CSE 2011 | 65 | 100 | 65 | Pass | 65 |
+| GATE CSE 2012 | 65 | 100 | 59 | Pass | 65 |
+| GATE CSE 2013 | 65 | 100 | 63 | Pass | 65 |
 | GATE CSE 2014 Set 1 | 65 | 100 | 65 | Pass | 65 |
 | GATE CSE 2014 Set 2 | 65 | 100 | 65 | Pass | 65 |
 | GATE CSE 2014 Set 3 | 65 | 100 | 65 | Pass | 65 |
@@ -113,14 +119,14 @@ There are ten exact-content duplicate groups and 82 archive-number collision gro
 
 ## Reproducible checks
 
-- `npm run pyq:practice:audit`: checks all 1,495 admission records, source identities and image hashes. `scripts/audit-pyq-practice.py --pdf-dir <source-directory> --render-dir <scratch-directory>` reproduces the paper crops from recorded rectangles.
-- `backends/python/tests/test_pyq_verification.py`: rejects missing evidence, changed content/keys/marks and missing/corrupt images; checks all 23 paper totals and archive retention.
+- `npm run pyq:practice:audit`: checks all 1,779 admission records, source identities and image hashes. `scripts/audit-pyq-practice.py --pdf-dir <source-directory> --render-dir <scratch-directory>` reproduces the paper crops from recorded rectangles.
+- `backends/python/tests/test_pyq_verification.py`: rejects missing evidence, changed content/keys/marks and missing/corrupt images; checks all 26 paper totals and archive retention.
 
 - `npm run pyq:readiness`: complete per-paper inventory and local assets; `-- --write` refreshes `references/pyq-readiness-audit.json`.
 - `npm run pyq:keys:audit`: compares the bank to the independent official-key fixture, fails on identity drift or differing keys/types/marks.
 - `node scripts/audit-pyq-practice.mjs`: provenance mappings, duplicate keys and quarantine coverage.
 - `npm run pyq:marks:audit` and `npm run pyq:audit`: mark-evidence and taxonomy checks.
-- `src/__tests__/pyq-official-keys.test.ts` and `backends/python/tests/test_pyq_official_keys.py`: all 1,495 key rows, every MSQ selection, numerical boundaries and gaps, bonus marks and snapshot preservation.
+- `src/__tests__/pyq-official-keys.test.ts` and `backends/python/tests/test_pyq_official_keys.py`: all 1,779 key rows, every MSQ selection, numerical boundaries and gaps, bonus marks and snapshot preservation.
 - `src/__tests__/pyq-bank-render-audit.test.ts`: rendering and keyed-option access for all 4,334 records.
 - `tests/local-skills/pyq-official-grading.spec.ts`: real browser → disposable SQLite API → saved receipt checks. Never submits an answer in the learner’s workspace.
 
@@ -135,6 +141,15 @@ There are ten exact-content duplicate groups and 82 archive-number collision gro
 - [Historical mark-evidence ledger](../public/pyq/marks-audit.json)
 
 ## Official sources
+
+- GATE DA 2024 [paper](https://gate2024.iisc.ac.in/wp-content/uploads/2024/DA24S1.pdf) and [final key](https://gate2024.iisc.ac.in/wp-content/uploads/2024/DAFinalAnswerKey.pdf).
+- GATE DA 2025 [paper](https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf) and [key](https://gate2025.iitr.ac.in/doc/2025/2025_Key/DA_Keys.pdf).
+- GATE DA 2026 [paper](https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf) and [key](https://gate2026.iitg.ac.in/doc/download/2026/Keys/DA_Keys.pdf).
+- [GATE CSE 2010 original booklet](https://web.archive.org/web/20220818072321id_/https://gate.iitk.ac.in/doc/papers/2010/cs_2010.pdf).
+
+- GATE CSE 2011 [booklet A, IIT Kharagpur archive](https://web.archive.org/web/20220204093545id_/https%3A/gate.iitkgp.ac.in/documents/gatepapers/2011/cs_2011.pdf) and [official answer key, mirrored PDF](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005210140/Key2011.pdf).
+- GATE CSE 2012 [booklet A](https://web.archive.org/web/20220810084103id_/https://gate.iitk.ac.in/doc/papers/2012/cs_2012.pdf) and [official answer key](https://web.archive.org/web/20120417070549id_/http://gate.iitk.ac.in:80/gate2012/keys/keycs.pdf). For Q15, Rebuild scores against the published key and shows the SQL discrepancy after submission. [PostgreSQL SELECT documentation](https://www.postgresql.org/docs/15/sql-select.html).
+- GATE CSE 2013 [booklet A](https://web.archive.org/web/20220818084551id_/https://gate.iitk.ac.in/doc/papers/2013/cs_2013.pdf) and [official answer key](https://web.archive.org/web/20141021113945id_/http://gate.iitk.ac.in:80/GATE2015/docs/KEYS2013/CS.pdf).
 
 - [IISc GATE 2014 CSE papers and key tables](https://gate2024.iisc.ac.in/wp-content/uploads/2014/cs_2014.pdf).
 - [IIT Kanpur GATE 2015 CSE annotated master, Set 2](https://web.archive.org/web/20150411235410id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/CS_S06.pdf).

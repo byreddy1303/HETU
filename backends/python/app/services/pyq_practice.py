@@ -155,7 +155,11 @@ def evaluate_answer(question: CatalogQuestion, selected: Any) -> bool | None:
 
 
 def score_question(
-    question: CatalogQuestion, decision: str, correctness: bool | None
+    question: CatalogQuestion,
+    decision: str,
+    correctness: bool | None,
+    *,
+    linked_prerequisite_met: bool | None = None,
 ) -> dict[str, Any]:
     """Use integer thirds so repeated MCQ penalties have no float drift."""
     marks = question.marks
@@ -213,6 +217,15 @@ def score_question(
             "score_thirds": 0,
             "mark_correct": None,
         }
+    linked = getattr(question, "linked_prerequisite_uid", None) is not None
+    if linked and linked_prerequisite_met is False:
+        return {
+            **base,
+            "scoring_status": "scored",
+            "outcome": "not-evaluated",
+            "score_thirds": 0,
+            "mark_correct": None,
+        }
     if correctness is None:
         return unscorable("missing-correctness")
     if correctness:
@@ -223,7 +236,7 @@ def score_question(
             "score_thirds": marks * 3,
             "mark_correct": True,
         }
-    penalty = -marks if kind == "MCQ" else 0
+    penalty = -marks if kind == "MCQ" and not linked else 0
     return {
         **base,
         "scoring_status": "scored",
@@ -254,6 +267,7 @@ def question_snapshot(question: CatalogQuestion) -> dict[str, Any]:
         "choices": visible["choices"],
         "tolerance": visible["tolerance"],
         **({"answer_alternatives": visible["answerAlternatives"]} if visible.get("answerAlternatives") else {}),
+        **({"linked_prerequisite_uid": question.linked_prerequisite_uid} if question.linked_prerequisite_uid else {}),
         "answer_status": visible["answerStatus"],
         "answer_source": visible["answerSource"],
         "html": visible["html"],
@@ -279,9 +293,9 @@ async def validate_session_association(
     bank_version: str,
     question_uid: str,
     allow_paused_exam: bool = False,
-) -> None:
+) -> Record | None:
     if not session_id:
-        return
+        return None
     session = await db.scalar(
         select(Record).where(
             Record.collection == "pyq_sessions",
@@ -304,6 +318,7 @@ async def validate_session_association(
         or question_uid not in session.data.get("question_uids", [])
     ):
         raise HTTPException(422, "PYQ session is not active for this question and account")
+    return session
 
 
 async def validate_app_attempt(
@@ -311,7 +326,7 @@ async def validate_app_attempt(
     *,
     owner_id: str,
     row: dict[str, Any],
-    allow_paused_exam: bool = False,
+    exam_receipts: dict[str, dict[str, Any]] | None = None,
 ) -> None:
     """Validate the React receipt against the same catalog and scoring as MCP.
 
@@ -359,7 +374,29 @@ async def validate_app_attempt(
     correctness = (
         None if draft.decision == "SKIP" else evaluate_answer(question, draft.selected_answer)
     )
-    score = score_question(question, draft.decision, correctness)
+    session = await validate_session_association(
+        db,
+        owner_id=owner_id,
+        session_id=draft.session_id,
+        bank_version=bank.version,
+        question_uid=question.question_uid,
+        allow_paused_exam=exam_receipts is not None,
+    )
+    prerequisite_met = None
+    if question.linked_prerequisite_uid and session and session.data.get("config", {}).get("examKind") == "full-paper":
+        first = exam_receipts.get(question.linked_prerequisite_uid) if exam_receipts else None
+        if first is None:
+            raise HTTPException(422, "A linked question must be graded with its full paper")
+        prerequisite = bank.by_uid[question.linked_prerequisite_uid]
+        prerequisite_met = first.get("mark_decision") != "SKIP" and evaluate_answer(
+            prerequisite, first.get("selected_answer")
+        ) is True
+    if (
+        (prerequisite_met is None and "linked_prerequisite_met" in row)
+        or (prerequisite_met is not None and row.get("linked_prerequisite_met") is not prerequisite_met)
+    ):
+        raise HTTPException(409, "Linked answer eligibility differs from the exam responses")
+    score = score_question(question, draft.decision, correctness, linked_prerequisite_met=prerequisite_met)
     expected = {
         "answer_status": snapshot["answer_status"],
         "correct_answer": correct,
@@ -379,14 +416,6 @@ async def validate_app_attempt(
         or row.get("time_spent_sec") != max(1, math.ceil(draft.duration_ms / 1000))
     ):
         raise HTTPException(422, "Invalid PYQ attempt number or elapsed time")
-    await validate_session_association(
-        db,
-        owner_id=owner_id,
-        session_id=draft.session_id,
-        bank_version=bank.version,
-        question_uid=question.question_uid,
-        allow_paused_exam=allow_paused_exam,
-    )
 
 
 async def submit_pyq_attempt(
@@ -430,13 +459,15 @@ async def submit_pyq_attempt(
     question = bank.by_uid.get(draft.question_uid)
     if question is None:
         raise HTTPException(404, "Unknown PYQ question")
-    await validate_session_association(
+    session = await validate_session_association(
         db,
         owner_id=owner_id,
         session_id=draft.session_id,
         bank_version=bank.version,
         question_uid=question.question_uid,
     )
+    if question.linked_prerequisite_uid and session and session.data.get("config", {}).get("examKind") == "full-paper":
+        raise HTTPException(422, "A linked question must be graded with its full paper")
 
     if not question.practice_ready:
         raise HTTPException(422, "This question is awaiting source verification. Choose a checked practice question.")

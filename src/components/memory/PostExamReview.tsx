@@ -1,6 +1,7 @@
 import ExamStrategy from '@/components/practice/ExamStrategy';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
+import { formatPyqAttemptKey, pyqAttemptGradingNote } from '@/lib/pyq-session';
 import { useAuth } from '@/hooks/useAuth';
 import { useStudyMemoryDraft } from '@/hooks/useStudyMemoryDraft';
 import {
@@ -56,6 +57,8 @@ export default function PostExamReview({
   const reviewed = memoryStrings(draft.entry.data, 'reviewed_attempt_ids');
   const selectedId = localSelected || memoryString(draft.entry.data, 'current_attempt_id');
   const selected = queue.find((item) => item.attempt.id === selectedId) ?? queue[0];
+
+  const gradingNote = pyqAttemptGradingNote(selected?.attempt ?? null);
 
   useEffect(() => {
     if (!ready || !answersAlreadyVisible) return;
@@ -205,11 +208,12 @@ export default function PostExamReview({
                   Reveal recorded answer key
                 </Button>
                 {revealed.has(selected.attempt.id) && (
-                  <p className="mt-2 text-sm">
-                    Recorded key:{' '}
-                    <strong>{String(selected.attempt.correct_answer ?? 'Unavailable')}</strong>.
-                    This key alone does not establish the solution method.
-                  </p>
+                  <div className="mt-2 space-y-1 text-sm">
+                    <p>
+                      Recorded key: <strong>{formatPyqAttemptKey(selected.attempt)}</strong>
+                    </p>
+                    {gradingNote ? <p className="text-text-muted">{gradingNote}</p> : null}
+                  </div>
                 )}
               </div>
               <ThinkingReviewEditor

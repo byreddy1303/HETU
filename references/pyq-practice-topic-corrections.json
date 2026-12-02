@@ -357,7 +357,7 @@
   "go:39592": {
     "subjectSlug": "operating-systems",
     "topicSlug": "file-systems",
-    "reason": "Computes block access latency in the file system\u2019s in-memory cache."
+    "reason": "Computes block access latency in the file system’s in-memory cache."
   },
   "go:8030": {
     "subjectSlug": "general-aptitude",
@@ -498,5 +498,140 @@
     "subjectSlug": "algorithms",
     "topicSlug": "complexity-theory",
     "reason": "Infers class P membership from chains of polynomial reductions."
+  },
+  "go:2115": {
+    "subjectSlug": "digital-logic",
+    "topicSlug": "combinational-circuit",
+    "reason": "Identify equivalent gate-level implementations of XNOR."
+  },
+  "go:2138": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "code-optimization",
+    "reason": "Minimize register pressure when evaluating an expression tree."
+  },
+  "go:2154": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "function",
+    "reason": "Trace a recursive C function to determine the returned value."
+  },
+  "go:43324": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "function",
+    "reason": "Trace the same recursive C function with a different argument and base."
+  },
+  "go:36": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "complexity-theory",
+    "reason": "Compare P, NP, NP-complete and NP-hard under the stated assumption."
+  },
+  "go:2153": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "physical-layer",
+    "reason": "Compute transmission and propagation delay on successive links."
+  },
+  "go:1439": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "recursive-language",
+    "reason": "Check closure of Turing-recognizable and decidable languages."
+  },
+  "go:1440": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "complexity-theory",
+    "reason": "Distinguish P, NP and nondeterministic polynomial time."
+  },
+  "go:61": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "asymptotic-notation",
+    "reason": "Bound total work across a sequence of queue operations."
+  },
+  "go:1556": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "code-optimization",
+    "reason": "Use code motion and register allocation to minimize memory spills."
+  },
+  "go:43293": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "code-optimization",
+    "reason": "Determine minimum register demand without memory spills."
+  },
+  "go:1557": {
+    "subjectSlug": "other-optional",
+    "topicSlug": "software-engineering",
+    "reason": "Check which test cases expose a defect in a find-and-replace program."
+  },
+  "go:43291": {
+    "subjectSlug": "other-optional",
+    "topicSlug": "software-engineering",
+    "reason": "Identify tests that expose the defect for a fixed input."
+  },
+  "go:43294": {
+    "subjectSlug": "coa",
+    "topicSlug": "cache-memory",
+    "reason": "Compute page coloring required to prevent synonyms mapping to different cache sets."
+  },
+  "go:1558": {
+    "subjectSlug": "databases",
+    "topicSlug": "integrity-constraints",
+    "reason": "Derive the candidate keys from functional dependencies."
+  },
+  "es:gate-da:me9i1piz": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "graph-traversal",
+    "reason": "Classify an edge explored by depth-first search."
+  },
+  "es:gate-da:me9i234m": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "searching",
+    "reason": "Derive the maximum-comparison recurrence for binary search."
+  },
+  "es:gate-da:me9i38pd": {
+    "subjectSlug": "databases",
+    "topicSlug": "integrity-constraints",
+    "reason": "Infer functional dependencies using the given dependency set."
+  },
+  "es:gate-da:me9i3m5a": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "graph-traversal",
+    "reason": "Identify valid topological orders of a directed acyclic graph."
+  },
+  "es:gate-da:mdj6juz8": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "searching",
+    "reason": "Identify the input representation required for logarithmic binary search."
+  },
+  "es:gate-da:mdj6jatk": {
+    "subjectSlug": "databases",
+    "topicSlug": "integrity-constraints",
+    "reason": "Interpret primary keys, foreign keys, and column nullability."
+  },
+  "es:gate-da:mdj6jxg2": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "shortest-path",
+    "reason": "Use shortest-path lengths to rule out additional edges."
+  },
+  "es:gate-da:mdj6jxwa": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "graph-traversal",
+    "reason": "Trace the depth-first discovery order with specified adjacency lists."
+  },
+  "es:gate-da:msp62r6l": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "searching",
+    "reason": "Count comparisons made by recursive binary search."
+  },
+  "es:gate-da:msp62rf9": {
+    "subjectSlug": "data-structure",
+    "topicSlug": "stack",
+    "reason": "Count stack activations across calls to a recursive function."
+  },
+  "es:gate-da:msp62rgf": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "graph-traversal",
+    "reason": "Compare BFS and DFS reachability after reversing a directed graph."
+  },
+  "es:gate-da:msp62wq9": {
+    "subjectSlug": "databases",
+    "topicSlug": "tuple-calculus",
+    "reason": "Evaluate tuple relational calculus over the supplied relations."
   }
 }

@@ -7,16 +7,19 @@ from app.services.pyq_catalog import _read_bundled_bank
 from app.services.pyq_practice import evaluate_answer, score_question, question_snapshot
 
 
-def test_official_2014_2026_keys_and_range_boundaries():
+def test_official_2011_2026_keys_and_range_boundaries():
     root = Path(__file__).resolve().parents[3]
     evidence = json.loads((root / 'references/pyq-official-keys/reviewed.json').read_text())
     bank = _read_bundled_bank()
     checked = 0
     for paper in evidence['papers']:
-        assert len(paper['rows']) == 65
-        assert sum(key['marks'] for key in paper['rows']) == 100
+        if paper.get('bookSlug', 'gate-cse') == 'gate-cse':
+            assert len(paper['rows']) == 65
+            assert sum(key['marks'] for key in paper['rows']) == 100
+        assert len({key['number'] for key in paper['rows']}) == len(paper['rows'])
         for key in paper['rows']:
             q = bank.by_uid[key['id']]
+            assert q.book_slug == paper.get('bookSlug', 'gate-cse')
             bonus = key['key'] == 'MTA'
             assert q.question_type == ('MARKS_TO_ALL' if bonus else key['type']), key['id']
             assert q.marks == key['marks']
@@ -53,8 +56,16 @@ def test_official_2014_2026_keys_and_range_boundaries():
                 wrong = next((x for x in 'ABCD' if x not in correct), None)
                 wrong_answer = [wrong] if wrong else correct[:-1]
                 assert evaluate_answer(q, wrong_answer) is False
-                assert score_question(q, 'MARK', False)['score_thirds'] == (-key['marks'] if key['type'] == 'MCQ' else 0)
-    assert checked == 1495
+                linked = key.get('linkedPrerequisiteUid')
+                assert q.linked_prerequisite_uid == linked
+                assert score_question(q, 'MARK', False)['score_thirds'] == (
+                    -key['marks'] if key['type'] == 'MCQ' and not linked else 0
+                )
+                if linked:
+                    assert score_question(q, 'MARK', True, linked_prerequisite_met=True)['score_thirds'] == key['marks'] * 3
+                    blocked = score_question(q, 'MARK', True, linked_prerequisite_met=False)
+                    assert (blocked['outcome'], blocked['score_thirds'], blocked['mark_correct']) == ('not-evaluated', 0, None)
+    assert checked == 1779
 
 
 def test_official_alternatives_survive_backend_snapshot():

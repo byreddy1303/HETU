@@ -114,6 +114,7 @@ import {
 } from '@/lib/pyq';
 import {
   formatPyqAttemptKey,
+  pyqAttemptGradingNote,
   abandonPyqSession,
   advancePyqSessionProgress,
   completePyqSession,
@@ -715,8 +716,13 @@ function PracticeSetup({
   onStartTestSeries: (bookSlug: string) => void;
   onStart: () => void;
 }) {
-  const selectedBookSlug = 'gate-cse';
-  const selectedBook = manifest.books.find((book) => book.slug === selectedBookSlug);
+  const practiceBooks = manifest.practicePolicy
+    ? manifest.books.filter((book) => book.sourceClass === 'official-exam')
+    : [];
+  const selectedBook =
+    practiceBooks.find((book) => !isCoreOnly && book.slug === config.bookSlug) ??
+    manifest.books.find((book) => book.slug === 'gate-cse');
+  const selectedBookSlug = selectedBook?.slug ?? 'gate-cse';
   const catalogSubjects = selectedBook?.subjects ?? manifest.subjects;
   const catalogYears = selectedBook?.years ?? manifest.years;
   const catalogQuestionCount = selectedBook?.count ?? manifest.questionCount;
@@ -1087,6 +1093,33 @@ function PracticeSetup({
                   </fieldset>
                 )}
                 <div className="practice-builder__fields practice-builder__fields--advanced">
+                  {!isCoreOnly && practiceBooks.length > 1 && !usesRecommendedSet ? (
+                    <label>
+                      Question source
+                      <Select
+                        value={selectedBookSlug}
+                        onChange={(event) => {
+                          const book = practiceBooks.find(({ slug }) => slug === event.target.value);
+                          if (!book) return;
+                          setConfig({
+                            ...config,
+                            bookSlug: book.slug,
+                            subjectSlug: 'all',
+                            subjectSlugs: undefined,
+                            topicSlug: 'all',
+                            fromYear: book.firstYear,
+                            toYear: book.lastYear
+                          });
+                        }}
+                      >
+                        {practiceBooks.map((book) => (
+                          <option key={book.slug} value={book.slug}>
+                            {book.label}
+                          </option>
+                        ))}
+                      </Select>
+                    </label>
+                  ) : null}
                   <label>
                     From year
                     <Select
@@ -1475,6 +1508,7 @@ function ResultPanel({ question, attempt }: { question: PyqQuestion; attempt: Py
       ? formatPyqAttemptKey(attempt)
       : answerText(question).replace(/^Answer key:\s*/i, '');
   const score = pyqAttemptScorePresentation(attempt);
+  const gradingNote = pyqAttemptGradingNote(attempt);
   const effectiveConfidence =
     attempt.confidence_source === 'decision_inferred' ? null : attempt.confidence;
   return (
@@ -1514,6 +1548,7 @@ function ResultPanel({ question, attempt }: { question: PyqQuestion; attempt: Py
               <dd className="mt-0.5 font-mono font-semibold text-text">{capturedKey}</dd>
             </div>
           </dl>
+          {gradingNote ? <p className="mt-2 text-xs text-text-muted">{gradingNote}</p> : null}
           {question.type === 'NAT' &&
             question.tolerance?.abs != null &&
             question.tolerance.abs > 0 && (
@@ -3288,7 +3323,15 @@ export default function Pyq() {
               )
             : recommendedConfig;
       } else {
-        const selectedBook = manifest.books.find((book) => book.slug === 'gate-cse');
+        const selectedBook =
+          manifest.books.find(
+            (book) =>
+              manifest.practicePolicy &&
+              !coreSetupOnly &&
+              book.sourceClass === 'official-exam' &&
+              book.slug === config.bookSlug
+          ) ?? manifest.books.find((book) => book.slug === 'gate-cse');
+        const bookSlug = selectedBook?.slug ?? 'gate-cse';
         const catalogSubjects = selectedBook?.subjects ?? manifest.subjects;
         const restrictedSubjectSlugs =
           config.subjectSlug === 'all' && config.subjectSlugs?.length
@@ -3304,7 +3347,7 @@ export default function Pyq() {
         rows = (await loadPyqQuestions(subjects, manifest.bankVersion)).filter(
           (question) =>
             isPyqAutoGradable(question) &&
-            matchesPyqBookScope(question, { bookSlug: 'gate-cse' }) &&
+            matchesPyqBookScope(question, { bookSlug }) &&
             matchesPyqTopicScope(question, config) &&
             question.year >= low &&
             question.year <= high &&
@@ -3355,6 +3398,7 @@ export default function Pyq() {
             ? createPyqExamConfig(
                 {
                   ...config,
+                  bookSlug,
                   examKind: 'timed-set',
                   benchmarkPaperId: undefined,
                   practiceDraft: undefined,
@@ -3364,6 +3408,7 @@ export default function Pyq() {
               )
             : {
                 ...config,
+                bookSlug,
                 recommendationPreset: 'custom',
                 selectionSeed,
                 mode: 'practice',
@@ -3388,7 +3433,7 @@ export default function Pyq() {
         setIndex(0);
         setPyqSessionId(null);
       }
-      sessionConfig = { ...sessionConfig, bookSlug: testBook?.slug ?? 'gate-cse' };
+      sessionConfig = { ...sessionConfig, bookSlug: sessionConfig.bookSlug ?? 'gate-cse' };
       const linkedConfig = {
         ...sessionConfig,
         ...(memoryRepairId ? { memoryRepairId } : {}),

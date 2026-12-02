@@ -319,10 +319,10 @@ const ruleEvaluableBonus = bonusQuestions.filter(
   (question) =>
     (question.marks === 1 || question.marks === 2) && hasAnswerProvenance(question)
 );
-check(bonusQuestions.length === 4, `Expected four marks-to-all rows, found ${bonusQuestions.length}`);
+check(bonusQuestions.length === 11, `Expected eleven marks-to-all rows, found ${bonusQuestions.length}`);
 check(
-  ruleEvaluableBonus.length === 4,
-  `Expected four rule-evaluable marks-to-all rows, found ${ruleEvaluableBonus.length}`
+  ruleEvaluableBonus.length === 11,
+  `Expected eleven rule-evaluable marks-to-all rows, found ${ruleEvaluableBonus.length}`
 );
 
 const pdfAnswerKeyRows = questions.filter(

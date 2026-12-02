@@ -65,7 +65,7 @@ const PYQ_BOOKS = [
     slug: 'gate-cse',
     label: 'GATE CSE Core',
     shortLabel: 'GATE CSE',
-    description: 'CSE PYQs from 1990–2026. Older archives include partial coverage and written questions; 2020–2026 keys are reconciled with official PDFs.',
+    description: 'CSE PYQs from 1990–2026. Older archives include partial coverage and written questions; 2011–2026 keys are reconciled with official PDFs.',
     difficultyFloor: 'gate',
     sourceClass: 'official-exam',
     source: 'GATE CSE',
@@ -1091,20 +1091,21 @@ async function examSideDaQuestions() {
   for (const row of sourceRows) {
     const source = row.question;
     if (source.year < 2024 || source.year > 2026 || source.isOutOfSyllabus) continue;
-    const type = examSideQuestionType(source);
-    const answer = examSideAnswer(source, type);
-    const numericKey = type === 'NAT' ? numericExamSideKey(source.question?.en?.answer) : null;
+    const id = `es:${source.exam}:${source.question_id}`;
+    const official = OFFICIAL_ANSWER_OVERRIDES[id];
+    const type = official?.type ?? examSideQuestionType(source);
+    const answer = official ? official.answer : examSideAnswer(source, type);
+    const numericKey = !official && type === 'NAT' ? numericExamSideKey(source.question?.en?.answer) : null;
     const hasAnswer = answer != null && (!Array.isArray(answer) || answer.length > 0);
-    const answerState = type === 'MARKS_TO_ALL'
-      ? 'marks-to-all'
-      : answerStatus(type, hasAnswer, !hasAnswer);
+    const answerState = official?.answerStatus ??
+      (type === 'MARKS_TO_ALL' ? 'marks-to-all' : answerStatus(type, hasAnswer, !hasAnswer));
     const numberMatch = String(row.detailTitle ?? '').match(/\bQuestion\s+([\d.]+)/i);
     const setMatch = String(source.paperTitle ?? '').match(/\bSet\s*(\d+)/i);
     const [subjectSlug, topicSlug] = examSideDaClassification(row);
     const subject = PYQ_TAXONOMY.find((candidate) => candidate.slug === subjectSlug)?.label;
     if (!subject) throw new Error(`Unknown GATE DA subject scope: ${subjectSlug}`);
     questions.push({
-      id: `es:${source.exam}:${source.question_id}`,
+      id,
       bookSlug: 'gate-da-overlap',
       year: source.year,
       set: setMatch ? Number(setMatch[1]) : null,
@@ -1114,14 +1115,15 @@ async function examSideDaQuestions() {
       subjectSlug,
       classificationHint: { subjectSlug, topicSlug },
       subtopics: [row.chapterPath, source.chapter].filter(Boolean),
-      marks: sourceArchiveMark(source.marks, row.sourceUrl),
+      marks: official?.source.marks ?? sourceArchiveMark(source.marks, row.sourceUrl),
       type,
       answer,
-      tolerance: numericKey?.tolerance ?? null,
+      tolerance: official?.tolerance ?? numericKey?.tolerance ?? null,
+      ...(official?.answerAlternatives ? { answerAlternatives: official.answerAlternatives } : {}),
       answerStatus: answerState,
       html: examSideQuestionHtml(source),
       sourceUrl: row.sourceUrl,
-      answerSource: { kind: 'examside-key', url: row.sourceUrl }
+      answerSource: official?.source ?? { kind: 'examside-key', url: row.sourceUrl }
     });
   }
   if (questions.length !== PYQ_BOOK_BY_SLUG.get('gate-da-overlap').expectedCount) {
@@ -1530,7 +1532,8 @@ async function main() {
     }
   }
 
-  await rm(OUTPUT, { recursive: true, force: true });
+  // Source review records and the official crops live beside generated shards.
+  await rm(path.join(OUTPUT, 'subjects'), { recursive: true, force: true });
   await mkdir(OUTPUT, { recursive: true });
   const imageMap = await downloadImages(remoteImages);
   await Promise.all(

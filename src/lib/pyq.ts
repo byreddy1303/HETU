@@ -80,6 +80,7 @@ type PyqManifestPayload = Omit<
 
 export interface PyqQuestion {
   paperOrder?: number;
+  linkedPrerequisiteUid?: string;
   id: string;
   /** Catalog identity. Legacy banks omit this and are inferred from paperLabel. */
   bookSlug?: string;

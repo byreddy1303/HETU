@@ -33,6 +33,8 @@ export interface GateOutcomeScoreInput {
    * legacy or defective questions are never silently counted as wrong.
    */
   correctness: boolean | null;
+  linkedQuestion?: boolean;
+  linkedPrerequisiteMet?: boolean;
 }
 
 export interface GateAnswerScoreInput extends Omit<GateOutcomeScoreInput, 'correctness'> {
@@ -51,7 +53,7 @@ interface GateScoreBase {
 
 export interface GateScoredResult extends GateScoreBase {
   status: 'scored';
-  outcome: 'correct' | 'wrong' | 'skipped';
+  outcome: 'correct' | 'wrong' | 'skipped' | 'not-evaluated';
   scoreThirds: number;
   maxThirds: 3 | 6;
   correctness: boolean | null;
@@ -200,6 +202,18 @@ export function scoreGateOutcome(input: GateOutcomeScoreInput): GateScoreResult 
     };
   }
 
+  if (input.linkedQuestion && input.linkedPrerequisiteMet === false) {
+    return {
+      ...base,
+      status: 'scored',
+      outcome: 'not-evaluated',
+      scoreThirds: 0,
+      maxThirds,
+      correctness: null,
+      negativeApplied: false
+    };
+  }
+
   if (input.correctness == null) return unscorable(input, 'missing-correctness', marks);
 
   if (input.correctness) {
@@ -214,7 +228,7 @@ export function scoreGateOutcome(input: GateOutcomeScoreInput): GateScoreResult 
     };
   }
 
-  const negativeThirds = type === 'MCQ' ? -marks : 0;
+  const negativeThirds = type === 'MCQ' && !input.linkedQuestion ? -marks : 0;
   return {
     ...base,
     status: 'scored',
@@ -332,6 +346,8 @@ export function scoreGateAnswer(input: GateAnswerScoreInput): GateScoreResult {
     marks: input.marks,
     answerStatus: input.answerStatus,
     decision: input.decision,
+    linkedQuestion: input.linkedQuestion,
+    linkedPrerequisiteMet: input.linkedPrerequisiteMet,
     correctness: evaluateGateAnswer(input)
   });
 }
@@ -368,13 +384,13 @@ export function validatedStoredGateScore(
     return null;
   }
   if (input.correctness !== null && typeof input.correctness !== 'boolean') return null;
-  const expected = scoreGateOutcome({
-    questionType: input.questionType,
-    marks: input.marks,
-    answerStatus: input.answerStatus,
-    decision: input.decision,
-    correctness: input.correctness ?? null
-  });
+  if (
+    input.linkedPrerequisiteMet !== undefined &&
+    (!input.linkedQuestion || typeof input.linkedPrerequisiteMet !== 'boolean')
+  ) {
+    return null;
+  }
+  const expected = scoreGateOutcome({ ...input, correctness: input.correctness ?? null });
   if (expected.status === 'unscorable') return null;
   if (
     input.scoringStatus !== expected.status ||

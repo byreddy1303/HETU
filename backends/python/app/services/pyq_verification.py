@@ -18,6 +18,8 @@ REVIEW_FIELDS = (
 def reviewed_practice_content(question: dict, review: dict | None, static_dir: Path | None) -> str | None:
     if not isinstance(review, dict) or review.get("status") != "source-verified":
         return None
+    if question.get("bookSlug", "gate-cse") != review.get("bookSlug", "gate-cse"):
+        return None
     if not isinstance(review.get("question"), dict) or not isinstance(question.get("html"), str):
         return None
     if any(question.get(key) != review["question"].get(key) for key in REVIEW_FIELDS):
@@ -39,6 +41,13 @@ def reviewed_practice_content(question: dict, review: dict | None, static_dir: P
     for key in ("printedNumber", "paperOrder"):
         if key in review and (type(review[key]) is not int or not 1 <= review[key] <= 65):
             return None
+    prerequisite = review.get("linkedPrerequisiteUid")
+    if prerequisite is not None and (
+        question["type"] != "MCQ" or question["answerStatus"] != "available"
+        or not isinstance(prerequisite, str) or not prerequisite or prerequisite == question["id"]
+        or "paperOrder" not in review
+    ):
+        return None
     clarification = review.get("clarification")
     if clarification is not None and (not isinstance(clarification, str) or not clarification.strip()):
         return None

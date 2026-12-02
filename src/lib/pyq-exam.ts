@@ -11,6 +11,7 @@ import type {
   PyqSessionRow
 } from '@/types';
 import type { PyqQuestion } from '@/lib/pyq';
+import { evaluateGateAnswer } from '@/lib/gate-scoring';
 import { completePyqSession, createPyqAttemptRow } from '@/lib/pyq-session';
 
 export const PYQ_EXAM_SECONDS_PER_QUESTION = 3 * 60;
@@ -583,6 +584,7 @@ export function finalizePyqExam(args: {
   }
   const checkpointed = checkpointPyqExamSession(args.session, null, nowMs);
   const state = requireExamState(checkpointed);
+  const questionsByUid = new Map(args.questions.map((question) => [question.id, question]));
   const attempts = args.questions.map((question, index) => {
     if (args.session.question_uids[index] !== question.id) {
       throw new Error('The exam question order changed before submission.');
@@ -599,6 +601,23 @@ export function finalizePyqExam(args: {
     const confidence = confidenceRecordForSession(checkpointed, state.confidence_by_question)[
       question.id
     ];
+    let linkedPrerequisiteMet: boolean | undefined;
+    if (checkpointed.config.examKind === 'full-paper' && question.linkedPrerequisiteUid) {
+      const prerequisite = questionsByUid.get(question.linkedPrerequisiteUid);
+      if (!prerequisite) throw new Error('The first question in a linked pair is missing.');
+      const prerequisiteAnswer = state.responses[prerequisite.id];
+      linkedPrerequisiteMet =
+        evaluateGateAnswer({
+          questionType: prerequisite.type,
+          marks: prerequisite.marks,
+          answerStatus: prerequisite.answerStatus,
+          decision: isPyqExamAnswerPresent(prerequisite, prerequisiteAnswer) ? 'MARK' : 'SKIP',
+          selectedAnswer: prerequisiteAnswer ?? null,
+          correctAnswer: prerequisite.answer,
+          tolerance: prerequisite.tolerance,
+          answerAlternatives: prerequisite.answerAlternatives
+        }) === true;
+    }
     return createPyqAttemptRow({
       userId: args.userId,
       session: syntheticCurrentSession,
@@ -613,7 +632,8 @@ export function finalizePyqExam(args: {
       bankVersion: args.bankVersion,
       questionStartedAtMs: nowMs - timeSpentMs,
       committedAtMs: nowMs,
-      screenshotUrl: null
+      screenshotUrl: null,
+      linkedPrerequisiteMet
     });
   });
   const validity = finalizedPyqExamValidity({

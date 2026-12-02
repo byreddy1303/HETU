@@ -1,21 +1,129 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v19-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v21-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
   "subjectCount": 14,
   "topicCount": 100,
   "classificationBasis": {
-    "audited-source-scope": 1255,
+    "audited-source-scope": 1243,
     "broad-topic-tag": 11,
     "content-rule": 92,
-    "manual-content-audit": 253,
-    "ordered-topic-tag": 2145,
+    "manual-content-audit": 280,
+    "ordered-topic-tag": 2132,
     "subject-rule": 267,
-    "topic-rule": 311
+    "topic-rule": 309
   },
-  "manualCorrectionCount": 253,
+  "manualCorrectionCount": 280,
   "manualCorrections": [
+    {
+      "id": "es:gate-da:mdj6jatk",
+      "year": 2025,
+      "set": null,
+      "number": "3",
+      "subjectSlug": "databases",
+      "topicSlug": "integrity-constraints",
+      "reason": "Interpret primary keys, foreign keys, and column nullability."
+    },
+    {
+      "id": "es:gate-da:mdj6juz8",
+      "year": 2025,
+      "set": null,
+      "number": "4",
+      "subjectSlug": "algorithms",
+      "topicSlug": "searching",
+      "reason": "Identify the input representation required for logarithmic binary search."
+    },
+    {
+      "id": "es:gate-da:mdj6jxg2",
+      "year": 2025,
+      "set": null,
+      "number": "1",
+      "subjectSlug": "algorithms",
+      "topicSlug": "shortest-path",
+      "reason": "Use shortest-path lengths to rule out additional edges."
+    },
+    {
+      "id": "es:gate-da:mdj6jxwa",
+      "year": 2025,
+      "set": null,
+      "number": "1",
+      "subjectSlug": "algorithms",
+      "topicSlug": "graph-traversal",
+      "reason": "Trace the depth-first discovery order with specified adjacency lists."
+    },
+    {
+      "id": "es:gate-da:me9i1piz",
+      "year": 2024,
+      "set": null,
+      "number": "6",
+      "subjectSlug": "algorithms",
+      "topicSlug": "graph-traversal",
+      "reason": "Classify an edge explored by depth-first search."
+    },
+    {
+      "id": "es:gate-da:me9i234m",
+      "year": 2024,
+      "set": null,
+      "number": "8",
+      "subjectSlug": "algorithms",
+      "topicSlug": "searching",
+      "reason": "Derive the maximum-comparison recurrence for binary search."
+    },
+    {
+      "id": "es:gate-da:me9i38pd",
+      "year": 2024,
+      "set": null,
+      "number": "5",
+      "subjectSlug": "databases",
+      "topicSlug": "integrity-constraints",
+      "reason": "Infer functional dependencies using the given dependency set."
+    },
+    {
+      "id": "es:gate-da:me9i3m5a",
+      "year": 2024,
+      "set": null,
+      "number": "10",
+      "subjectSlug": "algorithms",
+      "topicSlug": "graph-traversal",
+      "reason": "Identify valid topological orders of a directed acyclic graph."
+    },
+    {
+      "id": "es:gate-da:msp62r6l",
+      "year": 2026,
+      "set": null,
+      "number": "1",
+      "subjectSlug": "algorithms",
+      "topicSlug": "searching",
+      "reason": "Count comparisons made by recursive binary search."
+    },
+    {
+      "id": "es:gate-da:msp62rf9",
+      "year": 2026,
+      "set": null,
+      "number": "2",
+      "subjectSlug": "data-structure",
+      "topicSlug": "stack",
+      "reason": "Count stack activations across calls to a recursive function."
+    },
+    {
+      "id": "es:gate-da:msp62rgf",
+      "year": 2026,
+      "set": null,
+      "number": "2",
+      "subjectSlug": "algorithms",
+      "topicSlug": "graph-traversal",
+      "reason": "Compare BFS and DFS reachability after reversing a directed graph."
+    },
+    {
+      "id": "es:gate-da:msp62wq9",
+      "year": 2026,
+      "set": null,
+      "number": "2",
+      "subjectSlug": "databases",
+      "topicSlug": "tuple-calculus",
+      "reason": "Evaluate tuple relational calculus over the supplied relations."
+    },
     {
       "id": "go:1003",
       "year": 2004,
@@ -440,6 +548,24 @@
       "reason": "Matches software architecture domains to integration technologies."
     },
     {
+      "id": "go:1439",
+      "year": 2013,
+      "set": null,
+      "number": "17",
+      "subjectSlug": "theory-of-computation",
+      "topicSlug": "recursive-language",
+      "reason": "Check closure of Turing-recognizable and decidable languages."
+    },
+    {
+      "id": "go:1440",
+      "year": 2013,
+      "set": null,
+      "number": "18",
+      "subjectSlug": "algorithms",
+      "topicSlug": "complexity-theory",
+      "reason": "Distinguish P, NP and nondeterministic polynomial time."
+    },
+    {
       "id": "go:1537",
       "year": 2013,
       "set": null,
@@ -474,6 +600,33 @@
       "subjectSlug": "coa",
       "topicSlug": "memory-chip-design",
       "reason": "Builds a larger RAM from chips and address decoders."
+    },
+    {
+      "id": "go:1556",
+      "year": 2013,
+      "set": null,
+      "number": "48",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "code-optimization",
+      "reason": "Use code motion and register allocation to minimize memory spills."
+    },
+    {
+      "id": "go:1557",
+      "year": 2013,
+      "set": null,
+      "number": "50",
+      "subjectSlug": "other-optional",
+      "topicSlug": "software-engineering",
+      "reason": "Check which test cases expose a defect in a find-and-replace program."
+    },
+    {
+      "id": "go:1558",
+      "year": 2013,
+      "set": null,
+      "number": "54",
+      "subjectSlug": "databases",
+      "topicSlug": "integrity-constraints",
+      "reason": "Derive the candidate keys from functional dependencies."
     },
     {
       "id": "go:1754",
@@ -800,6 +953,15 @@
       "reason": "Ranks hardware interrupt sources by service priority."
     },
     {
+      "id": "go:2115",
+      "year": 2011,
+      "set": null,
+      "number": "13",
+      "subjectSlug": "digital-logic",
+      "topicSlug": "combinational-circuit",
+      "reason": "Identify equivalent gate-level implementations of XNOR."
+    },
+    {
       "id": "go:2128",
       "year": 2011,
       "set": null,
@@ -807,6 +969,15 @@
       "subjectSlug": "theory-of-computation",
       "topicSlug": "context-free-language",
       "reason": "Compares regular, context-free, and non-context-free languages."
+    },
+    {
+      "id": "go:2138",
+      "year": 2011,
+      "set": null,
+      "number": "36",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "code-optimization",
+      "reason": "Minimize register pressure when evaluating an expression tree."
     },
     {
       "id": "go:2146",
@@ -825,6 +996,24 @@
       "subjectSlug": "operating-systems",
       "topicSlug": "file-systems",
       "reason": "Computes maximum file size from direct and indirect block pointers."
+    },
+    {
+      "id": "go:2153",
+      "year": 2012,
+      "set": null,
+      "number": "44",
+      "subjectSlug": "computer-networks",
+      "topicSlug": "physical-layer",
+      "reason": "Compute transmission and propagation delay on successive links."
+    },
+    {
+      "id": "go:2154",
+      "year": 2011,
+      "set": null,
+      "number": "48",
+      "subjectSlug": "c-programming",
+      "topicSlug": "function",
+      "reason": "Trace a recursive C function to determine the returned value."
     },
     {
       "id": "go:2157",
@@ -1178,6 +1367,15 @@
       "reason": "Identifies the compiler phase that detects a C error."
     },
     {
+      "id": "go:36",
+      "year": 2012,
+      "set": null,
+      "number": "4",
+      "subjectSlug": "algorithms",
+      "topicSlug": "complexity-theory",
+      "reason": "Compare P, NP, NP-complete and NP-hard under the stated assumption."
+    },
+    {
       "id": "go:371887",
       "year": 2022,
       "set": null,
@@ -1520,6 +1718,33 @@
       "reason": "Matches compiler phases to their outputs or operations."
     },
     {
+      "id": "go:43291",
+      "year": 2013,
+      "set": null,
+      "number": "51",
+      "subjectSlug": "other-optional",
+      "topicSlug": "software-engineering",
+      "reason": "Identify tests that expose the defect for a fixed input."
+    },
+    {
+      "id": "go:43293",
+      "year": 2013,
+      "set": null,
+      "number": "49",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "code-optimization",
+      "reason": "Determine minimum register demand without memory spills."
+    },
+    {
+      "id": "go:43294",
+      "year": 2013,
+      "set": null,
+      "number": "53",
+      "subjectSlug": "coa",
+      "topicSlug": "cache-memory",
+      "reason": "Compute page coloring required to prevent synonyms mapping to different cache sets."
+    },
+    {
       "id": "go:43314",
       "year": 2012,
       "set": null,
@@ -1536,6 +1761,15 @@
       "subjectSlug": "digital-logic",
       "topicSlug": "sequential-circuit",
       "reason": "Counts states generated by a D flip-flop counter."
+    },
+    {
+      "id": "go:43324",
+      "year": 2011,
+      "set": null,
+      "number": "49",
+      "subjectSlug": "c-programming",
+      "topicSlug": "function",
+      "reason": "Trace the same recursive C function with a different argument and base."
     },
     {
       "id": "go:43477",
@@ -1878,6 +2112,15 @@
       "subjectSlug": "data-structure",
       "topicSlug": "binary-tree",
       "reason": "Matches inorder, preorder, and postorder traversals of a binary tree."
+    },
+    {
+      "id": "go:61",
+      "year": 2013,
+      "set": null,
+      "number": "44",
+      "subjectSlug": "algorithms",
+      "topicSlug": "asymptotic-notation",
+      "reason": "Bound total work across a sequence of queue operations."
     },
     {
       "id": "go:8030",
@@ -2308,7 +2551,7 @@
     },
     {
       "slug": "discrete-mathematics",
-      "count": 402,
+      "count": 401,
       "topics": [
         {
           "slug": "propositional-logic",
@@ -2348,7 +2591,7 @@
         {
           "slug": "graph-theory",
           "label": "Graph Theory",
-          "count": 90
+          "count": 89
         },
         {
           "slug": "planar-graph",
@@ -2400,12 +2643,12 @@
         {
           "slug": "boolean-algebra",
           "label": "Boolean Algebra",
-          "count": 175
+          "count": 174
         },
         {
           "slug": "combinational-circuit",
           "label": "Combinational Circuit",
-          "count": 115
+          "count": 116
         },
         {
           "slug": "sequential-circuit",
@@ -2416,7 +2659,7 @@
     },
     {
       "slug": "coa",
-      "count": 282,
+      "count": 283,
       "topics": [
         {
           "slug": "machine-instruction",
@@ -2451,7 +2694,7 @@
         {
           "slug": "cache-memory",
           "label": "Cache Memory",
-          "count": 73
+          "count": 74
         },
         {
           "slug": "secondary-storage",
@@ -2467,7 +2710,7 @@
     },
     {
       "slug": "c-programming",
-      "count": 158,
+      "count": 160,
       "topics": [
         {
           "slug": "arithmetic-operation",
@@ -2492,18 +2735,18 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 66
+          "count": 68
         }
       ]
     },
     {
       "slug": "data-structure",
-      "count": 234,
+      "count": 232,
       "topics": [
         {
           "slug": "array",
           "label": "Array",
-          "count": 10
+          "count": 8
         },
         {
           "slug": "linked-list",
@@ -2513,12 +2756,12 @@
         {
           "slug": "stack",
           "label": "Stack",
-          "count": 27
+          "count": 28
         },
         {
           "slug": "queue",
           "label": "Queue",
-          "count": 13
+          "count": 12
         },
         {
           "slug": "binary-tree",
@@ -2559,17 +2802,17 @@
     },
     {
       "slug": "algorithms",
-      "count": 369,
+      "count": 370,
       "topics": [
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 101
+          "count": 102
         },
         {
           "slug": "recurrence-relation",
           "label": "Recurrence Relation",
-          "count": 54
+          "count": 52
         },
         {
           "slug": "algorithm-design",
@@ -2579,27 +2822,27 @@
         {
           "slug": "complexity-theory",
           "label": "Complexity Classes and Reductions",
-          "count": 4
+          "count": 6
         },
         {
           "slug": "divide-and-conquer",
           "label": "Divide and Conquer",
-          "count": 7
+          "count": 6
         },
         {
           "slug": "searching",
           "label": "Searching",
-          "count": 6
+          "count": 9
         },
         {
           "slug": "sorting",
           "label": "Sorting",
-          "count": 54
+          "count": 48
         },
         {
           "slug": "greedy-technique",
           "label": "Greedy Technique",
-          "count": 15
+          "count": 14
         },
         {
           "slug": "minimum-spanning-tree",
@@ -2609,12 +2852,12 @@
         {
           "slug": "shortest-path",
           "label": "Shortest Path",
-          "count": 24
+          "count": 25
         },
         {
           "slug": "graph-traversal",
           "label": "Graph Traversal",
-          "count": 35
+          "count": 39
         },
         {
           "slug": "dynamic-programming",
@@ -2625,7 +2868,7 @@
     },
     {
       "slug": "theory-of-computation",
-      "count": 307,
+      "count": 305,
       "topics": [
         {
           "slug": "regular-expression",
@@ -2640,7 +2883,7 @@
         {
           "slug": "regular-language",
           "label": "Regular Language",
-          "count": 61
+          "count": 60
         },
         {
           "slug": "finite-automata",
@@ -2665,7 +2908,7 @@
         {
           "slug": "recursive-language",
           "label": "Recursive Language",
-          "count": 28
+          "count": 29
         },
         {
           "slug": "turing-machine",
@@ -2675,7 +2918,7 @@
         {
           "slug": "undecidability",
           "label": "Undecidability",
-          "count": 28
+          "count": 26
         }
       ]
     },
@@ -2716,18 +2959,18 @@
         {
           "slug": "code-optimization",
           "label": "Code Optimization and Data Flow",
-          "count": 12
+          "count": 15
         },
         {
           "slug": "matching",
           "label": "Matching",
-          "count": 12
+          "count": 9
         }
       ]
     },
     {
       "slug": "operating-systems",
-      "count": 325,
+      "count": 324,
       "topics": [
         {
           "slug": "process",
@@ -2752,7 +2995,7 @@
         {
           "slug": "memory-management",
           "label": "Memory Management",
-          "count": 97
+          "count": 96
         },
         {
           "slug": "file-systems",
@@ -2793,12 +3036,12 @@
         {
           "slug": "relational-algebra",
           "label": "Relational Algebra",
-          "count": 33
+          "count": 32
         },
         {
           "slug": "normal-form",
           "label": "Normal Form",
-          "count": 57
+          "count": 54
         },
         {
           "slug": "transactions",
@@ -2808,7 +3051,7 @@
         {
           "slug": "integrity-constraints",
           "label": "Integrity Constraints",
-          "count": 9
+          "count": 12
         },
         {
           "slug": "sql",
@@ -2818,7 +3061,7 @@
         {
           "slug": "tuple-calculus",
           "label": "Tuple Calculus",
-          "count": 12
+          "count": 13
         },
         {
           "slug": "file-system",
@@ -2834,12 +3077,12 @@
         {
           "slug": "osi-layer",
           "label": "OSI Layer",
-          "count": 22
+          "count": 21
         },
         {
           "slug": "physical-layer",
           "label": "Physical Layer",
-          "count": 6
+          "count": 7
         },
         {
           "slug": "data-link-layer",
@@ -2870,12 +3113,12 @@
     },
     {
       "slug": "other-optional",
-      "count": 33,
+      "count": 35,
       "topics": [
         {
           "slug": "software-engineering",
           "label": "Software Engineering",
-          "count": 33
+          "count": 35
         }
       ]
     }

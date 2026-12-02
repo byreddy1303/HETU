@@ -24,16 +24,20 @@ const byId = new Map(payloads.flatMap(({ data }) => data.questions.map((q) => [q
 const changes = [];
 const fields = ['type', 'answer', 'tolerance', 'marks', 'answerStatus', 'answerAlternatives'];
 for (const paper of OFFICIAL_KEY_REVIEW.papers) {
+  const bookSlug = paper.bookSlug ?? 'gate-cse';
   if (
-    paper.rows.length !== 65 ||
-    new Set(paper.rows.map((r) => r.number)).size !== 65 ||
-    paper.rows.reduce((sum, r) => sum + r.marks, 0) !== 100
+    !paper.rows.length ||
+    new Set(paper.rows.map((r) => r.number)).size !== paper.rows.length ||
+    paper.rows.some((r) => !Number.isInteger(r.number) || r.number < 1 || r.number > 65) ||
+    (bookSlug === 'gate-cse' &&
+      (paper.rows.length !== 65 || paper.rows.reduce((sum, r) => sum + r.marks, 0) !== 100))
   )
     throw new Error(`Invalid evidence coverage: ${paper.year}/${paper.set}`);
   for (const row of paper.rows) {
     const q = byId.get(row.id);
     if (
       !q ||
+      q.bookSlug !== bookSlug ||
       q.year !== paper.year ||
       q.set !== paper.set ||
       q.number !== row.archiveNumber ||
@@ -80,7 +84,9 @@ if (process.argv.includes('--write')) {
     twoMarkCount: OFFICIAL_KEY_COUNTS.twoMark
   };
   // The archive is useful, but older partial/descriptive papers are not certified complete.
-  const verifiedYears = OFFICIAL_KEY_REVIEW.papers.map((paper) => paper.year);
+  const verifiedYears = OFFICIAL_KEY_REVIEW.papers
+    .filter((paper) => (paper.bookSlug ?? 'gate-cse') === 'gate-cse')
+    .map((paper) => paper.year);
   manifest.books.find((b) => b.slug === 'gate-cse').description =
     `CSE PYQs from 1990–2026. Older archives include partial coverage and written questions. Keys for ${Math.min(...verifiedYears)}–${Math.max(...verifiedYears)} were reconciled with official PDFs.`;
   const countStatuses = (rows) =>

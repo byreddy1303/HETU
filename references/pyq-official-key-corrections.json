@@ -1,7 +1,7 @@
 {
   "reviewedOn": "2026-12-02",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v19-checked-practice",
-  "checked": 1495,
+  "bankVersion": "gate-and-cs-exams-1990-2026-v21-checked-practice",
+  "checked": 1779,
   "changes": [
     {
       "id": "go:333229",
@@ -8895,6 +8895,525 @@
         "tolerance": {
           "abs": 0
         }
+      }
+    },
+    {
+      "id": "go:2135",
+      "paper": "GATE CSE 2011",
+      "masterNumber": 43,
+      "fields": [
+        "answer"
+      ],
+      "before": {
+        "answer": "C"
+      },
+      "after": {
+        "answer": "D"
+      }
+    },
+    {
+      "id": "go:2140",
+      "paper": "GATE CSE 2011",
+      "masterNumber": 48,
+      "fields": [
+        "type",
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "type": "NAT",
+        "answer": 1500,
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "type": "MCQ",
+        "answer": "C",
+        "tolerance": null
+      }
+    },
+    {
+      "id": "go:2162",
+      "paper": "GATE CSE 2011",
+      "masterNumber": 64,
+      "fields": [
+        "answer"
+      ],
+      "before": {
+        "answer": "C"
+      },
+      "after": {
+        "answer": "B"
+      }
+    },
+    {
+      "id": "go:2200",
+      "paper": "GATE CSE 2012",
+      "masterNumber": 5,
+      "fields": [
+        "type",
+        "answer",
+        "answerStatus"
+      ],
+      "before": {
+        "type": "MCQ",
+        "answer": "A",
+        "answerStatus": "available"
+      },
+      "after": {
+        "type": "MARKS_TO_ALL",
+        "answer": null,
+        "answerStatus": "marks-to-all"
+      }
+    },
+    {
+      "id": "go:35",
+      "paper": "GATE CSE 2012",
+      "masterNumber": 13,
+      "fields": [
+        "type",
+        "answer",
+        "answerStatus"
+      ],
+      "before": {
+        "type": "MCQ",
+        "answer": "C",
+        "answerStatus": "available"
+      },
+      "after": {
+        "type": "MARKS_TO_ALL",
+        "answer": null,
+        "answerStatus": "marks-to-all"
+      }
+    },
+    {
+      "id": "go:47",
+      "paper": "GATE CSE 2012",
+      "masterNumber": 25,
+      "fields": [
+        "type",
+        "answer",
+        "answerStatus"
+      ],
+      "before": {
+        "type": "AMBIGUOUS",
+        "answer": null,
+        "answerStatus": "ambiguous"
+      },
+      "after": {
+        "type": "MCQ",
+        "answer": "C",
+        "answerStatus": "available"
+      }
+    },
+    {
+      "id": "go:48",
+      "paper": "GATE CSE 2012",
+      "masterNumber": 26,
+      "fields": [
+        "answer"
+      ],
+      "before": {
+        "answer": "A"
+      },
+      "after": {
+        "answer": "D"
+      }
+    },
+    {
+      "id": "go:1577",
+      "paper": "GATE CSE 2012",
+      "masterNumber": 31,
+      "fields": [
+        "type",
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "type": "NAT",
+        "answer": 0.75,
+        "tolerance": {
+          "abs": 0.01
+        }
+      },
+      "after": {
+        "type": "MCQ",
+        "answer": "C",
+        "tolerance": null
+      }
+    },
+    {
+      "id": "go:786",
+      "paper": "GATE CSE 2012",
+      "masterNumber": 39,
+      "fields": [
+        "type",
+        "answer",
+        "tolerance",
+        "answerStatus"
+      ],
+      "before": {
+        "type": "NAT",
+        "answer": 6,
+        "tolerance": {
+          "abs": 0.01
+        },
+        "answerStatus": "available"
+      },
+      "after": {
+        "type": "MARKS_TO_ALL",
+        "answer": null,
+        "tolerance": null,
+        "answerStatus": "marks-to-all"
+      }
+    },
+    {
+      "id": "go:1762",
+      "paper": "GATE CSE 2012",
+      "masterNumber": 49,
+      "fields": [
+        "type",
+        "answer",
+        "answerStatus"
+      ],
+      "before": {
+        "type": "MCQ",
+        "answer": "B",
+        "answerStatus": "available"
+      },
+      "after": {
+        "type": "MARKS_TO_ALL",
+        "answer": null,
+        "answerStatus": "marks-to-all"
+      }
+    },
+    {
+      "id": "go:2156",
+      "paper": "GATE CSE 2012",
+      "masterNumber": 55,
+      "fields": [
+        "type",
+        "answer",
+        "answerStatus"
+      ],
+      "before": {
+        "type": "MCQ",
+        "answer": "C",
+        "answerStatus": "available"
+      },
+      "after": {
+        "type": "MARKS_TO_ALL",
+        "answer": null,
+        "answerStatus": "marks-to-all"
+      }
+    },
+    {
+      "id": "go:1541",
+      "paper": "GATE CSE 2013",
+      "masterNumber": 40,
+      "fields": [
+        "answer"
+      ],
+      "before": {
+        "answer": "B"
+      },
+      "after": {
+        "answer": "C"
+      }
+    },
+    {
+      "id": "go:60",
+      "paper": "GATE CSE 2013",
+      "masterNumber": 52,
+      "fields": [
+        "type",
+        "answer",
+        "tolerance",
+        "answerStatus"
+      ],
+      "before": {
+        "type": "NAT",
+        "answer": 6561,
+        "tolerance": {
+          "abs": 0.01
+        },
+        "answerStatus": "available"
+      },
+      "after": {
+        "type": "MARKS_TO_ALL",
+        "answer": null,
+        "tolerance": null,
+        "answerStatus": "marks-to-all"
+      }
+    },
+    {
+      "id": "go:80",
+      "paper": "GATE CSE 2013",
+      "masterNumber": 57,
+      "fields": [
+        "type",
+        "answer",
+        "answerStatus"
+      ],
+      "before": {
+        "type": "MSQ",
+        "answer": [
+          "A",
+          "D"
+        ],
+        "answerStatus": "available"
+      },
+      "after": {
+        "type": "MARKS_TO_ALL",
+        "answer": null,
+        "answerStatus": "marks-to-all"
+      }
+    },
+    {
+      "id": "es:gate-da:me9i2po3",
+      "paper": "GATE AI 2024",
+      "masterNumber": 30,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-da:me9i30oz",
+      "paper": "GATE AI 2024",
+      "masterNumber": 31,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-da:me9i3bsx",
+      "paper": "GATE AI 2024",
+      "masterNumber": 32,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-da:me9i38l1",
+      "paper": "GATE AI 2024",
+      "masterNumber": 33,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-da:me9i3995",
+      "paper": "GATE AI 2024",
+      "masterNumber": 34,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-da:me9i3hll",
+      "paper": "GATE AI 2024",
+      "masterNumber": 35,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-da:me9i3mcd",
+      "paper": "GATE AI 2024",
+      "masterNumber": 56,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-da:me9i1wc5",
+      "paper": "GATE AI 2024",
+      "masterNumber": 57,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-da:me9i30qk",
+      "paper": "GATE AI 2024",
+      "masterNumber": 58,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-da:me9i1wct",
+      "paper": "GATE AI 2024",
+      "masterNumber": 60,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-da:me9i2ynv",
+      "paper": "GATE AI 2024",
+      "masterNumber": 65,
+      "fields": [
+        "answer",
+        "tolerance"
+      ],
+      "before": {
+        "answer": 0.063,
+        "tolerance": null
+      },
+      "after": {
+        "answer": 0.0625,
+        "tolerance": {
+          "abs": 0.0005
+        }
+      }
+    },
+    {
+      "id": "es:gate-da:mdj6jvqb",
+      "paper": "GATE AI 2025",
+      "masterNumber": 33,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-da:mdj6jt42",
+      "paper": "GATE AI 2025",
+      "masterNumber": 62,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-da:mdj6jxwa",
+      "paper": "GATE AI 2025",
+      "masterNumber": 65,
+      "fields": [
+        "tolerance"
+      ],
+      "before": {
+        "tolerance": null
+      },
+      "after": {
+        "tolerance": {
+          "abs": 0
+        }
+      }
+    },
+    {
+      "id": "es:gate-da:msp62wrl",
+      "paper": "GATE AI 2026",
+      "masterNumber": 51,
+      "fields": [
+        "type",
+        "answer"
+      ],
+      "before": {
+        "type": "MCQ",
+        "answer": "A"
+      },
+      "after": {
+        "type": "MSQ",
+        "answer": [
+          "A"
+        ]
       }
     }
   ]

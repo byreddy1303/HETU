@@ -16,16 +16,20 @@ const rows: PyqQuestion[] = manifest.subjects.flatMap(
 );
 const byId = new Map(rows.map((q) => [q.id, q]));
 
-describe('independently extracted official 2014–2026 master keys', () => {
+describe('independently extracted official CSE and DA master keys', () => {
   for (const paper of evidence.papers) {
-    it(`matches all 65 types, marks and answers for ${paper.year} CS${paper.set ?? ''}`, () => {
-      expect(paper.rows).toHaveLength(65);
-      expect(new Set(paper.rows.map((r) => r.number)).size).toBe(65);
-      expect(paper.rows.reduce((sum, r) => sum + r.marks, 0)).toBe(100);
+    it(`matches reviewed types, marks and answers for ${paper.year} ${paper.bookSlug === 'gate-da-overlap' ? 'DA' : `CS${paper.set ?? ''}`}`, () => {
+      const bookSlug = paper.bookSlug ?? 'gate-cse';
+      if (bookSlug === 'gate-cse') {
+        expect(paper.rows).toHaveLength(65);
+        expect(paper.rows.reduce((sum, r) => sum + r.marks, 0)).toBe(100);
+      }
+      expect(new Set(paper.rows.map((r) => r.number)).size).toBe(paper.rows.length);
       for (const key of paper.rows) {
         const q = byId.get(key.id)!;
         const bonus = key.key === 'MTA';
         expect(q, key.id).toMatchObject({
+          bookSlug,
           year: paper.year,
           set: paper.set,
           number: key.archiveNumber,
@@ -39,7 +43,8 @@ describe('independently extracted official 2014–2026 master keys', () => {
           decision: 'MARK' as const,
           correctAnswer: q.answer,
           tolerance: q.tolerance,
-          answerAlternatives: q.answerAlternatives
+          answerAlternatives: q.answerAlternatives,
+          linkedQuestion: 'linkedPrerequisiteUid' in key && !!key.linkedPrerequisiteUid
         };
         if (bonus) {
           expect(q.answerStatus).toBe('marks-to-all');
@@ -54,7 +59,10 @@ describe('independently extracted official 2014–2026 master keys', () => {
           const ranges =
             'rangeAlternatives' in key && key.rangeAlternatives
               ? key.rangeAlternatives
-              : [[key.minimum!, key.maximum!]];
+              : 'minimum' in key && 'maximum' in key
+                ? [[key.minimum!, key.maximum!]]
+                : [];
+          expect(ranges.length, key.id).toBeGreaterThan(0);
           for (const [low, high] of ranges) {
             for (const answer of [low, high, (low + high) / 2]) {
               expect(evaluatePyqAnswer(q, answer, 'MARK'), `${key.id}: ${answer}`).toBe(true);
@@ -114,7 +122,7 @@ describe('independently extracted official 2014–2026 master keys', () => {
           const wrong = ['A', 'B', 'C', 'D'].find((v) => !correct.includes(v));
           const wrongAnswer = wrong ? [wrong] : correct.slice(0, -1);
           expect(scoreGateAnswer({ ...input, selectedAnswer: wrongAnswer }), key.id).toMatchObject({
-            scoreThirds: key.type === 'MCQ' ? -key.marks : 0,
+            scoreThirds: key.type === 'MCQ' && !input.linkedQuestion ? -key.marks : 0,
             correctness: false
           });
         }

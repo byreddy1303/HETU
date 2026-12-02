@@ -9,8 +9,8 @@ export const OFFICIAL_KEY_REVIEW = JSON.parse(
 export const OFFICIAL_ANSWER_OVERRIDES = Object.fromEntries(
   OFFICIAL_KEY_REVIEW.papers.flatMap((paper) =>
     paper.rows.map((row) => {
-      const numeric = row.type === 'NAT';
       const bonus = row.key === 'MTA';
+      const numeric = row.type === 'NAT' && !bonus;
       const ranges = row.rangeAlternatives;
       const sets = numeric
         ? []
@@ -66,6 +66,7 @@ export const OFFICIAL_ANSWER_OVERRIDES = Object.fromEntries(
             pdf_sha256: paper.answerKeySha256,
             key_page: row.keyPage,
             official_key: row.key,
+            ...(row.gradingNote ? { grading_note: row.gradingNote } : {}),
             question_paper_url: paper.questionPaperUrl,
             ...(row.id === 'go:460798' ? { question_paper_page: 36 } : {}),
             reviewed_on: paper.retrievedOn ?? OFFICIAL_KEY_REVIEW.retrievedOn,

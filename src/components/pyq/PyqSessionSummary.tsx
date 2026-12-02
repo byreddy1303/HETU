@@ -1,4 +1,4 @@
-import { formatPyqAttemptKey } from '@/lib/pyq-session';
+import { formatPyqAttemptKey, pyqAttemptGradingNote } from '@/lib/pyq-session';
 import { useId, useMemo, useState, type ReactNode } from 'react';
 import {
   Bookmark,
@@ -83,6 +83,13 @@ const OUTCOME_META: Record<
     tone: 'guess',
     barClass: 'bg-guess',
     icon: CircleHelp
+  },
+  'not-evaluated': {
+    label: 'Linked answer not evaluated',
+    shortLabel: 'Not evaluated',
+    tone: 'neutral',
+    barClass: 'bg-text-faint',
+    icon: CircleDashed
   },
   'not-submitted': {
     label: 'Not submitted',
@@ -581,6 +588,7 @@ function ResponseCard({
   const { attempt, savedDraft } = question;
   const snapshot =
     attempt && attempt.capture_version >= 2 ? (attempt.question_snapshot ?? null) : null;
+  const gradingNote = pyqAttemptGradingNote(attempt);
   const outcome = OUTCOME_META[question.outcome];
   const OutcomeIcon = outcome.icon;
   const scoreLabel =
@@ -698,6 +706,7 @@ function ResponseCard({
             </div>
           </dl>
 
+          {gradingNote ? <p className="mt-2 text-xs text-text-muted">{gradingNote}</p> : null}
           {savedDraft ? (
             <div className="mt-3 rounded border border-accent/30 bg-accent-faint p-3">
               <dl>
@@ -828,6 +837,11 @@ export default function PyqSessionSummary({ session, attempts }: PyqSessionSumma
     { label: 'Incorrect', count: summary.wrong, className: 'bg-danger' },
     { label: 'Bonus', count: summary.bonus, className: 'bg-accent' },
     { label: 'Unscored', count: summary.unscorable, className: 'bg-guess' },
+    {
+      label: 'Linked answer not evaluated',
+      count: summary.notEvaluated,
+      className: 'bg-text-faint'
+    },
     { label: 'Skipped', count: summary.skipped, className: 'bg-text-faint' },
     { label: 'Not submitted', count: summary.notSubmitted, className: 'bg-border' }
   ].filter((segment) => segment.count > 0);
@@ -912,7 +926,7 @@ export default function PyqSessionSummary({ session, attempts }: PyqSessionSumma
             <div
               className="flex h-2 overflow-hidden rounded-full bg-bg-overlay"
               role="img"
-              aria-label={`${summary.correct} correct, ${summary.wrong} incorrect, ${summary.skipped} skipped, ${summary.notSubmitted} not submitted, ${summary.bonus} bonus, ${summary.unscorable} unscored`}
+              aria-label={`${summary.correct} correct, ${summary.wrong} incorrect, ${summary.skipped} skipped, ${summary.notSubmitted} not submitted, ${summary.bonus} bonus, ${summary.unscorable} unscored, ${summary.notEvaluated} linked answers not evaluated`}
             >
               {responseSegments.map((segment) => (
                 <span

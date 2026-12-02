@@ -3,6 +3,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { OFFICIAL_KEY_REVIEW } from './pyq-answer-overrides.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (file) => JSON.parse(readFileSync(path.join(root, file), 'utf8'));
@@ -37,6 +38,9 @@ const conflicts = duplicates.filter(
   (rows) =>
     new Set(rows.map((row) => JSON.stringify([row.type, row.answer, row.tolerance]))).size > 1
 );
+const officialRows = new Map(
+  OFFICIAL_KEY_REVIEW.papers.flatMap((paper) => paper.rows.map((row) => [row.id, { paper, row }]))
+);
 const mismatches = [];
 let pdfMappingsChecked = 0;
 let uidMappingsChecked = 0;
@@ -56,14 +60,21 @@ for (const question of questions) {
   }
   if (source?.kind === 'pdf_answer_key') {
     pdfMappingsChecked++;
-    const ga = question.subjectSlug === 'general-aptitude';
-    const paperNumber = Number(question.number.replace(/^GA[-_\s]*/i, '')) + (ga || source.numbering === 'section-relative' ? 0 : 10);
+    const evidence = officialRows.get(question.id);
     if (
+      !evidence ||
+      (evidence.paper.bookSlug ?? 'gate-cse') !== question.bookSlug ||
       source.year !== question.year ||
-      (Object.hasOwn(source, 'set') ? source.set : source.session) !== question.set ||
-      source.question_no !== paperNumber ||
+      evidence.paper.year !== question.year ||
+      source.set !== question.set ||
+      evidence.paper.set !== question.set ||
+      evidence.row.archiveNumber !== question.number ||
+      source.question_no !== (evidence.row.printedNumber ?? evidence.row.number) ||
       source.marks !== question.marks ||
-      source.section !== (ga ? 'GA' : question.year < 2024 ? 'CS' : `CS-${question.set}`)
+      evidence.row.marks !== question.marks ||
+      source.section !== evidence.row.section ||
+      source.key_page !== evidence.row.keyPage ||
+      source.pdf_sha256 !== evidence.paper.answerKeySha256
     ) {
       mismatches.push({ id: question.id, reason: 'pdf-paper-slot-or-marks' });
     }

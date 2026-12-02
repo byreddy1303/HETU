@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v14-official-2020-2026",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v21-checked-practice",
   "questionCount": 4334,
   "uniqueIdCount": 4334,
   "missingMarksByBook": {
@@ -10,15 +10,15 @@
     "ugc-net-cs-overlap": 21
   },
   "unavailableAutomaticKeysByType": {
-    "MARKS_TO_ALL/marks-to-all": 4,
+    "MARKS_TO_ALL/marks-to-all": 11,
     "UNSUPPORTED/unsupported": 90,
     "SUBJECTIVE/available": 20,
-    "AMBIGUOUS/ambiguous": 3
+    "AMBIGUOUS/ambiguous": 1
   },
   "provenance": {
-    "pdfMappingsChecked": 715,
-    "uidMappingsChecked": 143,
-    "archiveUrlMappingsChecked": 963,
+    "pdfMappingsChecked": 1779,
+    "uidMappingsChecked": 46,
+    "archiveUrlMappingsChecked": 875,
     "mismatches": []
   },
   "duplicateContentGroups": [

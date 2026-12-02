@@ -11,7 +11,12 @@ import type {
   SessionRow
 } from '@/types';
 import type { PyqQuestion } from '@/lib/pyq';
-import { formatPyqAnswer, inferPyqBookSlug, pyqAnswerValueForLog, pyqBookSlugForQuestion } from '@/lib/pyq';
+import {
+  formatPyqAnswer,
+  inferPyqBookSlug,
+  pyqAnswerValueForLog,
+  pyqBookSlugForQuestion
+} from '@/lib/pyq';
 import {
   aggregateGateScores,
   evaluateGateAnswer,
@@ -21,6 +26,12 @@ import {
 } from '@/lib/gate-scoring';
 import { normalizeSubjectIdentity } from '@/lib/subjects';
 import { calendarDateInTimeZone, nowISO, uuid, uuidFromString } from '@/lib/utils';
+
+export function pyqAttemptGradingNote(attempt: PyqAttemptRow | null): string | null {
+  const source = attempt?.question_snapshot?.answer_source;
+  if (!source || typeof source !== 'object' || !('grading_note' in source)) return null;
+  return typeof source.grading_note === 'string' ? source.grading_note : null;
+}
 
 /** Render the captured key, including alternative accepted sets and numerical intervals. */
 export function formatPyqAttemptKey(attempt: PyqAttemptRow): string {
@@ -300,6 +311,7 @@ export function pyqQuestionFromAttempt(attempt: PyqAttemptRow): PyqQuestion | nu
     type: snapshot.type as PyqQuestion['type'],
     ...(choices ? { choices } : {}),
     answer: attempt.correct_answer as PyqQuestion['answer'],
+    linkedPrerequisiteUid: snapshot.linked_prerequisite_uid,
     ...(snapshot.answer_alternatives
       ? { answerAlternatives: snapshot.answer_alternatives.map((set) => [...set]) }
       : {}),
@@ -378,6 +390,8 @@ export type PyqAttemptScoreReceipt = Pick<
   | 'score_thirds'
   | 'scoring_status'
   | 'scoring_version'
+  | 'linked_prerequisite_met'
+  | 'question_snapshot'
 >;
 
 /** Return a covered v1 result only when every frozen scoring fact agrees. */
@@ -392,7 +406,9 @@ export function validatedPyqAttemptScore(
     correctness: attempt.mark_correct,
     scoreThirds: attempt.score_thirds,
     scoringStatus: attempt.scoring_status,
-    scoringVersion: attempt.scoring_version
+    scoringVersion: attempt.scoring_version,
+    linkedQuestion: !!attempt.question_snapshot?.linked_prerequisite_uid,
+    linkedPrerequisiteMet: attempt.linked_prerequisite_met
   });
 }
 
@@ -435,7 +451,9 @@ export function pyqAttemptScorePresentation(
     detail:
       score.status === 'bonus'
         ? 'Exact GATE-rule score from stored metadata · marks awarded to all.'
-        : 'Exact GATE-rule score using the stored question type and marks.'
+        : score.outcome === 'not-evaluated'
+          ? 'The first question in the linked pair was incorrect or left blank.'
+          : 'Exact GATE-rule score using the stored question type and marks.'
   };
 }
 
@@ -842,6 +860,9 @@ export function pyqQuestionSnapshot(question: PyqQuestion): PyqQuestionSnapshot 
     marks: question.marks,
     type: question.type,
     ...(choices ? { choices } : {}),
+    ...(question.linkedPrerequisiteUid
+      ? { linked_prerequisite_uid: question.linkedPrerequisiteUid }
+      : {}),
     ...(question.answerAlternatives
       ? { answer_alternatives: question.answerAlternatives.map((set) => [...set]) }
       : {}),
@@ -884,6 +905,7 @@ export function createPyqAttemptRow(args: {
   screenshotUrl: string | null;
   attemptNumber?: number;
   retryingSkippedAttempt?: boolean;
+  linkedPrerequisiteMet?: boolean;
 }): PyqAttemptRow {
   if (args.session.status !== 'active') {
     throw new Error('Cannot submit an answer to a closed PYQ set.');
@@ -948,7 +970,9 @@ export function createPyqAttemptRow(args: {
     marks: args.question.marks,
     answerStatus: args.question.answerStatus,
     decision: args.decision,
-    correctness: markCorrect
+    correctness: markCorrect,
+    linkedQuestion: !!args.question.linkedPrerequisiteUid,
+    linkedPrerequisiteMet: args.linkedPrerequisiteMet
   });
 
   return {
@@ -967,7 +991,10 @@ export function createPyqAttemptRow(args: {
     answer_status: args.question.answerStatus,
     screenshot_url: args.screenshotUrl,
     mark_decision: args.decision,
-    mark_correct: markCorrect,
+    mark_correct: args.linkedPrerequisiteMet === false ? null : markCorrect,
+    ...(args.linkedPrerequisiteMet === undefined
+      ? {}
+      : { linked_prerequisite_met: args.linkedPrerequisiteMet }),
     confidence: args.confidence ?? null,
     confidence_source: args.confidence ? 'reported' : 'unknown',
     question_started_at: questionStartedAt,

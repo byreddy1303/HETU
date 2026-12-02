@@ -38,7 +38,7 @@ def main():
     by_id = {q['id']: q for q in layouts['records']}
     topic_corrections = json.loads((ROOT / 'references/pyq-practice-topic-corrections.json').read_text())
     assert len(reviews) == len({r['id'] for r in reviews}) == len(keys) == len(by_id)
-    assert len(keys) == len(evidence['papers']) * 65 == len(layouts['records'])
+    assert len(keys) == sum(len(p['rows']) for p in evidence['papers']) == len(layouts['records'])
     assert len({r['image'] for r in reviews}) == len(reviews)
     paper_orders = defaultdict(list)
     documents = {}
@@ -48,18 +48,26 @@ def main():
     ) if args.render_dir else reviews
     for review in render_order:
         uid = review['id']; q = questions[uid]; layout = by_id[uid]; paper, key = keys[uid]
-        assert q['bookSlug'] == 'gate-cse', uid
+        book_slug = paper.get('bookSlug', 'gate-cse')
+        assert all(row.get('bookSlug', 'gate-cse') == book_slug for row in (q, layout, review)), uid
         assert reviewed_practice_content(q, review, ROOT / 'public'), f'Unverified content: {uid}'
         assert review['archiveContentSha256'] == key['contentSha256'], uid
         assert q['marks'] == key['marks'] and review['masterNumber'] == key['number'], uid
         assert layout['paperUrl'] == paper['questionPaperUrl'], uid
         assert all(review[k] == layout[k] for k in ('image', 'imageSha256', 'width', 'height', 'paperSha256')), uid
-        for field in ('printedNumber', 'paperOrder', 'clarification'):
+        for field in ('printedNumber', 'paperOrder', 'clarification', 'linkedPrerequisiteUid'):
             assert review.get(field) == layout.get(field), (uid, field)
         if 'printedNumber' in review:
             assert review['printedNumber'] == key['printedNumber'], uid
         assert review.get('clarification') == key.get('clarification'), uid
-        paper_orders[(paper['year'], paper['set'])].append(review.get('paperOrder', key['number']))
+        assert review.get('linkedPrerequisiteUid') == key.get('linkedPrerequisiteUid'), uid
+        if prerequisite := key.get('linkedPrerequisiteUid'):
+            first_paper, first_key = keys[prerequisite]
+            first_layout = by_id[prerequisite]
+            assert first_paper is paper and first_layout['paperOrder'] + 1 == layout['paperOrder'], uid
+            assert first_key['type'] == key['type'] == 'MCQ' and first_key['key'] != 'MTA', uid
+            assert not first_key.get('linkedPrerequisiteUid'), uid
+        paper_orders[(book_slug, paper['year'], paper['set'])].append(review.get('paperOrder', key['number']))
         assert review['question'] == {f: q.get(f) for f in REVIEW_FIELDS}, uid
         if correction := topic_corrections.get(uid):
             assert q['subjectSlug'] == correction['subjectSlug'], uid
@@ -103,8 +111,11 @@ def main():
                 combined.save(target, 'WEBP', lossless=True)
                 assert digest(target) == review['imageSha256'], f'Render differs: {uid}'
     for paper, order in paper_orders.items():
-        assert sorted(order) == list(range(1, 66)), f'Invalid question order: {paper}'
-    print(json.dumps({'verifiedQuestions': len(reviews), 'officialPapers': len(evidence['papers']),
+        assert len(order) == len(set(order)) and all(1 <= n <= 65 for n in order), paper
+        if paper[0] == 'gate-cse':
+            assert sorted(order) == list(range(1, 66)), f'Invalid question order: {paper}'
+    print(json.dumps({'verifiedQuestions': len(reviews), 'officialCsePapers': sum(p[0] == 'gate-cse' for p in paper_orders),
+                      'reviewedSupplementalQuestions': sum(len(order) for p, order in paper_orders.items() if p[0] != 'gate-cse'),
                       'ordinaryQuestions': sum(r['question']['answerStatus'] == 'available' for r in reviews),
                       'officialBonusQuestions': sum(r['question']['answerStatus'] == 'marks-to-all' for r in reviews),
                       'topicCorrections': len(topic_corrections),

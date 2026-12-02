@@ -193,7 +193,7 @@ export async function exportMemory(input: Omit<ListMemoryEntriesInput, 'limit' |
   }
 }
 
-export type ExamReviewCategory = 'high-confidence-wrong' | 'wrong' | 'skipped' | 'guessed' | 'slow' | 'secure';
+export type ExamReviewCategory = 'high-confidence-wrong' | 'wrong' | 'skipped' | 'not-evaluated' | 'guessed' | 'slow' | 'secure';
 export interface ExamReviewQueueItem {
   attempt: PyqAttemptRow;
   questionUid: string;
@@ -214,6 +214,15 @@ export function buildExamReviewQueue(attempts: readonly PyqAttemptRow[]): ExamRe
       return { attempt, questionUid: attempt.question_uid, category: 'wrong', priority: 1, reasons: ['Incorrect recorded answer; the cause has not been assessed.'] };
     }
     if (skipped) return { attempt, questionUid: attempt.question_uid, category: 'skipped', priority: 2, reasons: ['Skipped or unanswered; review whether and why progress stopped.'] };
+    if (attempt.linked_prerequisite_met === false) {
+      return {
+        attempt,
+        questionUid: attempt.question_uid,
+        category: 'not-evaluated',
+        priority: 2,
+        reasons: ['The first question in the linked pair was incorrect or left blank. This answer earned zero marks.']
+      };
+    }
     if (attempt.mark_correct === true && (attempt.mark_decision === 'FIFTY_FIFTY' || attempt.confidence === 'low' || attempt.confidence === 'medium')) {
       return { attempt, questionUid: attempt.question_uid, category: 'guessed', priority: 3, reasons: ['Correct answer with reported uncertainty; independent understanding is unverified.'] };
     }

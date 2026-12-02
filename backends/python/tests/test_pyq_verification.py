@@ -57,9 +57,9 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     monkeypatch.setattr('app.services.pyq_catalog.local_test_bank_path', lambda: None)
     bank = _read_bundled_bank()
     manifest = practice_manifest(bank)
-    assert manifest['questionCount'] == 1495
-    assert len(manifest['practiceQuestionUids']) == 1495
-    assert manifest['firstYear'] == 2014
+    assert manifest['questionCount'] == 1779
+    assert len(manifest['practiceQuestionUids']) == 1779
+    assert manifest['firstYear'] == 2011
     assert manifest['lastYear'] == 2026
     papers = {}
     for q in bank.questions:
@@ -67,9 +67,13 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
             assert '/pyq/images/official/' in question_payload(q)['html']
             if q.year >= 2022:
                 assert f'Official question {question_payload(q)["number"]}' in question_payload(q)['html']
-            papers.setdefault((q.year, q.set_number), []).append(q)
-    assert len(papers) == 23
+            if q.book_slug == 'gate-cse':
+                papers.setdefault((q.year, q.set_number), []).append(q)
+    assert len(papers) == 26
+    overlap = next(b for b in manifest['books'] if b['slug'] == 'gate-da-overlap')
+    assert overlap['count'] == 89
+    assert overlap['answerStatuses'] == {'available': 88, 'marks-to-all': 1}
     for questions in papers.values():
         assert len(questions) == 65
         assert sum(q.marks for q in questions) == 100
-    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 1493
+    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 1768

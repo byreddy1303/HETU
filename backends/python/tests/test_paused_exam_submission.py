@@ -221,6 +221,6 @@ async def test_paused_sessions_still_reject_ordinary_attempt_writes(db, monkeypa
                 db,
                 owner_id="learner-a",
                 row=draft.attempts[0],
-                allow_paused_exam=True,
+                exam_receipts={},
             )
         assert paused_practice.value.status_code == 422

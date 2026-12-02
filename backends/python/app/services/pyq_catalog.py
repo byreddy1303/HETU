@@ -16,7 +16,7 @@ from __future__ import annotations
 import hashlib
 import json
 from collections import Counter
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 from typing import Any
 
@@ -148,6 +148,7 @@ class CatalogQuestion:
     practice_number: str | None = None
     practice_paper_order: int | None = None
     practice_source_url: str | None = None
+    linked_prerequisite_uid: str | None = None
     ordinal: int = 0
 
 
@@ -199,9 +200,26 @@ def build_catalog(
             practice_number=str(display_number) if display_number is not None else None,
             practice_paper_order=review.get("paperOrder") if content else None,
             practice_source_url=review.get("paperUrl") if content else None,
+            linked_prerequisite_uid=review.get("linkedPrerequisiteUid") if content else None,
         ))
+    by_uid = {question.question_uid: question for question in catalog_rows}
+    # An eligible follow-up requires a verified, independent preceding question.
+    for index, question in enumerate(catalog_rows):
+        if question.linked_prerequisite_uid is None:
+            continue
+        first = by_uid.get(question.linked_prerequisite_uid)
+        if (
+            first is None or not first.practice_ready or first.linked_prerequisite_uid is not None
+            or first.answer_status != "available" or first.question_type != "MCQ"
+            or (first.book_slug, first.year, first.set_number) != (question.book_slug, question.year, question.set_number)
+            or first.practice_paper_order != question.practice_paper_order - 1
+        ):
+            catalog_rows[index] = replace(
+                question, practice_ready=False, practice_html=None, practice_number=None,
+                practice_paper_order=None, practice_source_url=None, linked_prerequisite_uid=None,
+            )
+            by_uid[question.question_uid] = catalog_rows[index]
     catalog = tuple(catalog_rows)
-    by_uid = {question.question_uid: question for question in catalog}
     if len(by_uid) != len(catalog):
         raise ValueError("Duplicate PYQ id in bundled bank")
     by_subject: dict[str, list[CatalogQuestion]] = {}
@@ -281,6 +299,7 @@ def question_payload(question: CatalogQuestion) -> dict[str, Any]:
         "set": question.set_number,
         "number": question.practice_number or question.number,
         **({"paperOrder": question.practice_paper_order} if question.practice_paper_order is not None else {}),
+        **({"linkedPrerequisiteUid": question.linked_prerequisite_uid} if question.linked_prerequisite_uid else {}),
         "paperLabel": question.paper_label,
         "subject": question.subject,
         "subjectSlug": question.subject_slug,

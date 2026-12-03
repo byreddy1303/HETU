@@ -318,9 +318,9 @@ describe('bundled PYQ bank integrity', () => {
     expect(new Set(repairedQuestions.map((row) => row.topicSlug)).size).toBe(88);
     expect(statuses).toEqual(manifest.answerStatuses);
     expect(statuses).toEqual({
-      available: 4232,
+      available: 4231,
       ambiguous: 1,
-      'marks-to-all': 11,
+      'marks-to-all': 12,
       unsupported: 90
     });
     const taxonomyAudit = JSON.parse(
@@ -335,9 +335,9 @@ describe('bundled PYQ bank integrity', () => {
       unclassifiedCount: 0,
       subjectCount: 14,
       topicCount: 100,
-      manualCorrectionCount: 284
+      manualCorrectionCount: 289
     });
-    expect(taxonomyAudit.classificationBasis['manual-content-audit']).toBe(284);
+    expect(taxonomyAudit.classificationBasis['manual-content-audit']).toBe(289);
 
     for (const book of manifest.books) {
       const rows = [...questionsById.values()].filter((row) => row.bookSlug === book.slug);
@@ -465,11 +465,15 @@ describe('bundled PYQ bank integrity', () => {
 
     const supplementalMath = allQuestions.filter((row) => row.bookSlug === 'gate-cross-math');
     expect(supplementalMath).toHaveLength(424);
-    expect(supplementalMath.every((row) => row.subjectSlug === 'engineering-mathematics')).toBe(
-      true
-    );
+    expect(supplementalMath.filter((row) => row.subjectSlug !== 'engineering-mathematics')).toEqual([
+      expect.objectContaining({
+        id: 'es:gate-ece:MSaWJBVOZp8acxEp',
+        subjectSlug: 'discrete-mathematics',
+        topicSlug: 'set-theory'
+      })
+    ]);
     expect(new Set(supplementalMath.map((row) => row.topicSlug))).toEqual(
-      new Set(['linear-algebra', 'probability-statistics'])
+      new Set(['linear-algebra', 'probability-statistics', 'set-theory'])
     );
     for (const excludedId of [
       'es:gate-ece:mh0zaha8',

@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v24-checked-practice",
-  "generatedAt": "2026-12-02T16:45:10.539Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v25-checked-practice",
+  "generatedAt": "2026-12-03T04:12:55.039Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -9,9 +9,9 @@
   "questionCount": 4334,
   "imageCount": 706,
   "answerStatuses": {
-    "available": 4232,
+    "available": 4231,
     "ambiguous": 1,
-    "marks-to-all": 11,
+    "marks-to-all": 12,
     "unsupported": 90
   },
   "years": [
@@ -181,7 +181,7 @@
     {
       "slug": "discrete-mathematics",
       "label": "Discrete Mathematics",
-      "count": 401,
+      "count": 402,
       "file": "/pyq/subjects/discrete-mathematics.json",
       "topics": [
         {
@@ -192,7 +192,7 @@
         {
           "slug": "set-theory",
           "label": "Set Theory",
-          "count": 35
+          "count": 36
         },
         {
           "slug": "relation",
@@ -244,7 +244,7 @@
     {
       "slug": "engineering-mathematics",
       "label": "Engineering Mathematics",
-      "count": 754,
+      "count": 753,
       "file": "/pyq/subjects/engineering-mathematics.json",
       "topics": [
         {
@@ -260,7 +260,7 @@
         {
           "slug": "probability-statistics",
           "label": "Probability & Statistics",
-          "count": 301
+          "count": 300
         }
       ]
     },
@@ -278,12 +278,12 @@
         {
           "slug": "boolean-algebra",
           "label": "Boolean Algebra",
-          "count": 174
+          "count": 170
         },
         {
           "slug": "combinational-circuit",
           "label": "Combinational Circuit",
-          "count": 117
+          "count": 121
         },
         {
           "slug": "sequential-circuit",
@@ -2254,9 +2254,9 @@
       "firstYear": 1990,
       "lastYear": 2026,
       "answerStatuses": {
-        "available": 229,
+        "available": 228,
         "ambiguous": 0,
-        "marks-to-all": 0,
+        "marks-to-all": 1,
         "unsupported": 30
       },
       "years": [
@@ -2420,12 +2420,12 @@
             {
               "slug": "boolean-algebra",
               "label": "Boolean Algebra",
-              "count": 87
+              "count": 83
             },
             {
               "slug": "combinational-circuit",
               "label": "Combinational Circuit",
-              "count": 59
+              "count": 63
             },
             {
               "slug": "sequential-circuit",
@@ -2586,9 +2586,22 @@
       ],
       "subjects": [
         {
+          "slug": "discrete-mathematics",
+          "label": "Discrete Mathematics",
+          "count": 1,
+          "file": "/pyq/subjects/discrete-mathematics.json",
+          "topics": [
+            {
+              "slug": "set-theory",
+              "label": "Set Theory",
+              "count": 1
+            }
+          ]
+        },
+        {
           "slug": "engineering-mathematics",
           "label": "Engineering Mathematics",
-          "count": 424,
+          "count": 423,
           "file": "/pyq/subjects/engineering-mathematics.json",
           "topics": [
             {
@@ -2599,7 +2612,7 @@
             {
               "slug": "probability-statistics",
               "label": "Probability & Statistics",
-              "count": 172
+              "count": 171
             }
           ]
         }
@@ -3714,9 +3727,9 @@
   "verifiedPdfMarkMetadata": {
     "policyVersion": "pdf-answer-key-marks-v1",
     "authoritativeSourceKind": "pdf_answer_key",
-    "questionCount": 2163,
-    "oneMarkCount": 965,
-    "twoMarkCount": 1076,
+    "questionCount": 2313,
+    "oneMarkCount": 1042,
+    "twoMarkCount": 1149,
     "correctedQuestionIds": [
       "go:523026",
       "go:523027",
@@ -3923,7 +3936,7 @@
     "assignedCount": 4043,
     "missingCount": 0,
     "newlyAssignedCount": 2722,
-    "correctedExistingCount": 119,
+    "correctedExistingCount": 131,
     "distribution": {
       "1": 1717,
       "2": 2255,

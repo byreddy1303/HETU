@@ -1506,7 +1506,8 @@ async function main() {
         answerAlternatives: official.answerAlternatives,
         answerStatus: official.answerStatus,
         marks: official.source.marks,
-        answerSource: official.source
+        answerSource: official.source,
+        ...official.paperIdentity
       });
     }
     const classification = classifyPyqQuestion(question);

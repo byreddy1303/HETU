@@ -62004,6 +62004,4056 @@
       "height": 145,
       "wrongAnswerPenaltyThirds": 0,
       "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ce:7Z5NtPPeSOUJxnR9",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 13,
+      "printedNumber": 13,
+      "paperUrl": "https://web.archive.org/web/20150714112049id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/CE_S07.pdf",
+      "paperSha256": "ff03a5c32901f5f611cf15085b12bfa3ca91624e1e33db1bcf07f0e1c097b71e",
+      "paperFile": "cross-legacy/archived/2015-ce-answer-key-CE_S07.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            10.0,
+            492.01995849609375,
+            585.0,
+            633.2899780273438
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ce-1-13.webp",
+      "imageSha256": "8edb2747a109f5aaa434aebb73a702af07c36cb6a69fd07ef482232fe846cf91",
+      "width": 988,
+      "height": 288,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:2LvhOF8ze5rAcruh",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 11,
+      "printedNumber": 11,
+      "paperUrl": "https://web.archive.org/web/20150714112049id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/CE_S07.pdf",
+      "paperSha256": "ff03a5c32901f5f611cf15085b12bfa3ca91624e1e33db1bcf07f0e1c097b71e",
+      "paperFile": "cross-legacy/archived/2015-ce-answer-key-CE_S07.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            10.0,
+            24.000015258789062,
+            585.0,
+            112.58001708984375
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ce-1-11.webp",
+      "imageSha256": "9c7903096081cbefd2d5afe1855c96eeb8578ed4f107b741dcccf4a6aeaba253",
+      "width": 884,
+      "height": 173,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:5EkAb0aqWLSwSOVv",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 36,
+      "printedNumber": 36,
+      "paperUrl": "https://web.archive.org/web/20150714112049id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/CE_S07.pdf",
+      "paperSha256": "ff03a5c32901f5f611cf15085b12bfa3ca91624e1e33db1bcf07f0e1c097b71e",
+      "paperFile": "cross-legacy/archived/2015-ce-answer-key-CE_S07.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            10.0,
+            475.989990234375,
+            585.0,
+            598.1699829101562
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ce-1-36.webp",
+      "imageSha256": "9de87ca7fca2d9ce8513087e4ec9a34b85dce9e4dc017c1508c8fc9e1f58791a",
+      "width": 1060,
+      "height": 257,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:MbkiMhCEEJlU1GbZ",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 36,
+      "printedNumber": 36,
+      "paperUrl": "https://web.archive.org/web/20150404024951id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/CE_S08.pdf",
+      "paperSha256": "165b111d5d991bfe373d93e4c37199179bd73e46144a453b4db59d37fa9e97cb",
+      "paperFile": "cross-legacy/archived/2015-ce-answer-key-CE_S08.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            10.0,
+            10.000022888183594,
+            585.0,
+            119.96002197265625
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ce-2-36.webp",
+      "imageSha256": "3408b30370c1cab36e5d40772290478202a8e0c29a08881acd2ccecb9ed73a65",
+      "width": 682,
+      "height": 206,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:gvMPDG9FFWGzZe0F",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 5,
+      "printedNumber": 5,
+      "paperUrl": "https://web.archive.org/web/20150404024951id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/CE_S08.pdf",
+      "paperSha256": "165b111d5d991bfe373d93e4c37199179bd73e46144a453b4db59d37fa9e97cb",
+      "paperFile": "cross-legacy/archived/2015-ce-answer-key-CE_S08.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            10.0,
+            424.8299865722656,
+            585.0,
+            498.8999938964844
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ce-2-05.webp",
+      "imageSha256": "5a2f66a03753690b44e985b2acbdf6898f4a1c4364dacd00661e6f4e8cb25b7d",
+      "width": 1119,
+      "height": 133,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:aBnZ5aP2s3ASF6XM",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 38,
+      "printedNumber": 38,
+      "paperUrl": "https://web.archive.org/web/20150404024951id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/CE_S08.pdf",
+      "paperSha256": "165b111d5d991bfe373d93e4c37199179bd73e46144a453b4db59d37fa9e97cb",
+      "paperFile": "cross-legacy/archived/2015-ce-answer-key-CE_S08.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            10.0,
+            457.9199523925781,
+            585.0,
+            544.2099609375
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ce-2-38.webp",
+      "imageSha256": "a2187fd3eefd4822b93ba47a16f242bf40bd86107d8375fa9fcc1990d1e2b1c8",
+      "width": 1127,
+      "height": 166,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:2F8N3mlLboOTWmC4",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 15,
+      "printedNumber": 15,
+      "paperUrl": "https://web.archive.org/web/20150404024951id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/CE_S08.pdf",
+      "paperSha256": "165b111d5d991bfe373d93e4c37199179bd73e46144a453b4db59d37fa9e97cb",
+      "paperFile": "cross-legacy/archived/2015-ce-answer-key-CE_S08.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            10.0,
+            511.08001708984375,
+            585.0,
+            577.510009765625
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ce-2-15.webp",
+      "imageSha256": "5726c5d343666f5290774712abcb77385dd911a0fe20550769d61f680ba43898",
+      "width": 892,
+      "height": 115,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ece:NvfDWk6z86zXIOIO",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 48,
+      "printedNumber": 48,
+      "paperUrl": "https://cdn1.byjus.com/wp-content/uploads/2021/08/GATE-Electronics-and-Communication-Engineering-Session-1-Previous-Year-Paper-2015-with-solutions.pdf",
+      "paperSha256": "3035306523b8b003fd0c1c48b7948b0d99cd482a0010076a4b008d5e2fce00a2",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S01.pdf",
+      "parts": [
+        {
+          "page": 18,
+          "box": [
+            10.0,
+            39.99998474121094,
+            585.0,
+            133.91998291015625
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-1-48.webp",
+      "imageSha256": "edd30db58add4582b5c5fa18011e39334fb49d5bb068953cae73e866fe1344a8",
+      "width": 1185,
+      "height": 205,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:xndvNehbpiSnUi6q",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 47,
+      "printedNumber": 47,
+      "paperUrl": "https://cdn1.byjus.com/wp-content/uploads/2021/08/GATE-Electronics-and-Communication-Engineering-Session-1-Previous-Year-Paper-2015-with-solutions.pdf",
+      "paperSha256": "3035306523b8b003fd0c1c48b7948b0d99cd482a0010076a4b008d5e2fce00a2",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S01.pdf",
+      "parts": [
+        {
+          "page": 17,
+          "box": [
+            10.0,
+            621.050048828125,
+            585.0,
+            746.280029296875
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-1-47.webp",
+      "imageSha256": "00016a89f8145d3c6557754f71ee8e9641695eb5259ef0e91a7a82ad3010d16e",
+      "width": 1185,
+      "height": 269,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:csASygTTdGt2d1Oo",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 46,
+      "printedNumber": 46,
+      "paperUrl": "https://cdn1.byjus.com/wp-content/uploads/2021/08/GATE-Electronics-and-Communication-Engineering-Session-1-Previous-Year-Paper-2015-with-solutions.pdf",
+      "paperSha256": "3035306523b8b003fd0c1c48b7948b0d99cd482a0010076a4b008d5e2fce00a2",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S01.pdf",
+      "parts": [
+        {
+          "page": 17,
+          "box": [
+            10.0,
+            391.47998046875,
+            585.0,
+            500.67999267578125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-1-46.webp",
+      "imageSha256": "1486fd3cca49aec92b43c53ef0e46e1b3ab0b04775d12f58d8c3826072b15565",
+      "width": 1160,
+      "height": 232,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:arJuNLAVb6ZTuRNx",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 59,
+      "printedNumber": 59,
+      "paperUrl": "https://cdn1.byjus.com/wp-content/uploads/2021/08/GATE-Electronics-and-Communication-Engineering-Session-1-Previous-Year-Paper-2015-with-solutions.pdf",
+      "paperSha256": "3035306523b8b003fd0c1c48b7948b0d99cd482a0010076a4b008d5e2fce00a2",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S01.pdf",
+      "parts": [
+        {
+          "page": 23,
+          "box": [
+            10.0,
+            10.000030517578125,
+            585.0,
+            200.9000244140625
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-1-59.webp",
+      "imageSha256": "311407cb0ae70c973e03d2b4fd29c90710a792378b4d11e785e90deb78e1b4df",
+      "width": 1208,
+      "height": 400,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:VQzppNGCOD0k1ISH",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 13,
+      "printedNumber": 13,
+      "paperUrl": "https://cdn1.byjus.com/wp-content/uploads/2021/08/GATE-Electronics-and-Communication-Engineering-Session-1-Previous-Year-Paper-2015-with-solutions.pdf",
+      "paperSha256": "3035306523b8b003fd0c1c48b7948b0d99cd482a0010076a4b008d5e2fce00a2",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S01.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            10.0,
+            234.2100067138672,
+            585.0,
+            321.260009765625
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-1-13.webp",
+      "imageSha256": "9959831eb400229752eada3cc5ec5727587f27380da391e6ad5b64b29fc2691a",
+      "width": 1175,
+      "height": 196,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:SLHfRV54MIzUr0Gx",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 15,
+      "printedNumber": 15,
+      "paperUrl": "https://cdn1.byjus.com/wp-content/uploads/2021/08/GATE-Electronics-and-Communication-Engineering-Session-1-Previous-Year-Paper-2015-with-solutions.pdf",
+      "paperSha256": "3035306523b8b003fd0c1c48b7948b0d99cd482a0010076a4b008d5e2fce00a2",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S01.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            10.0,
+            10.0,
+            585.0,
+            90.94000244140625
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-1-15.webp",
+      "imageSha256": "f0aae8bbe3e29eb3e04c6be9b2e278f84e223c3722044e40ec2d7f15ac8f1486",
+      "width": 1100,
+      "height": 149,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:NvXMVrAWdfvnxEpt",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 11,
+      "printedNumber": 11,
+      "paperUrl": "https://cdn1.byjus.com/wp-content/uploads/2021/08/GATE-Electronics-and-Communication-Engineering-Session-1-Previous-Year-Paper-2015-with-solutions.pdf",
+      "paperSha256": "3035306523b8b003fd0c1c48b7948b0d99cd482a0010076a4b008d5e2fce00a2",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S01.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            10.0,
+            575.010009765625,
+            585.0,
+            683.4400024414062
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-1-11.webp",
+      "imageSha256": "83dfc17150bd65cbc53e0bced24c0c466b15c4a975bdd24a06649e67e4c728e9",
+      "width": 942,
+      "height": 216,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:mmGB8KqFi0uaOVVL",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 24,
+      "printedNumber": 24,
+      "paperUrl": "https://web.archive.org/web/20150411235416id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EC_S02.pdf",
+      "paperSha256": "d4d387617662a02c97203456fd68d54e2af107123d510a687236b0a18a851db1",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S02.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            10.0,
+            10.0,
+            585.0,
+            216.94000244140625
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-2-24.webp",
+      "imageSha256": "ce84431eb7bd97027088d06e1831c2f43c0fe286bef35a6902639d213ead513b",
+      "width": 1175,
+      "height": 458,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:f6UIu4Ey5iUClFf4",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 48,
+      "printedNumber": 48,
+      "paperUrl": "https://web.archive.org/web/20150411235416id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EC_S02.pdf",
+      "paperSha256": "d4d387617662a02c97203456fd68d54e2af107123d510a687236b0a18a851db1",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S02.pdf",
+      "parts": [
+        {
+          "page": 18,
+          "box": [
+            10.0,
+            350.27996826171875,
+            585.0,
+            659.5399780273438
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-2-48.webp",
+      "imageSha256": "52d5591772d1260d4cc47f933086f48ea2d30bc607b60cefaf9f75727073e1e0",
+      "width": 1210,
+      "height": 688,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:gYnWstSkg75tIBww",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 47,
+      "printedNumber": 47,
+      "paperUrl": "https://web.archive.org/web/20150411235416id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EC_S02.pdf",
+      "paperSha256": "d4d387617662a02c97203456fd68d54e2af107123d510a687236b0a18a851db1",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S02.pdf",
+      "parts": [
+        {
+          "page": 18,
+          "box": [
+            10.0,
+            9.999984741210938,
+            585.0,
+            229.91998291015625
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-2-47.webp",
+      "imageSha256": "e6917f5be7eeff19dfd74504f27a74be6619f60c01289a1ff1e8e9f124938dd6",
+      "width": 1169,
+      "height": 471,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:9H0UcghnL5NtQ0Z9",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 26,
+      "printedNumber": 26,
+      "paperUrl": "https://web.archive.org/web/20150411235416id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EC_S02.pdf",
+      "paperSha256": "d4d387617662a02c97203456fd68d54e2af107123d510a687236b0a18a851db1",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S02.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            10.0,
+            534.780029296875,
+            585.0,
+            695.1400146484375
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-2-26.webp",
+      "imageSha256": "e5cb6d6964b30ae0b1a8617c4ee86394c6856cb60a5e4f3d577abeb2ed2df3d5",
+      "width": 1209,
+      "height": 350,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:mJl99uvnISkxPTsS",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 46,
+      "printedNumber": 46,
+      "paperUrl": "https://web.archive.org/web/20150411235416id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EC_S02.pdf",
+      "paperSha256": "d4d387617662a02c97203456fd68d54e2af107123d510a687236b0a18a851db1",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S02.pdf",
+      "parts": [
+        {
+          "page": 17,
+          "box": [
+            10.0,
+            448.77996826171875,
+            585.0,
+            659.5399780273438
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-2-46.webp",
+      "imageSha256": "ab7eea673a383373678b575c54188f6897e69df34f3f4f86a47ee0dc32297645",
+      "width": 1026,
+      "height": 433,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:Ig4vtMlJfnv6M0Y2",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 5,
+      "printedNumber": 5,
+      "paperUrl": "https://web.archive.org/web/20150411235416id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EC_S02.pdf",
+      "paperSha256": "d4d387617662a02c97203456fd68d54e2af107123d510a687236b0a18a851db1",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S02.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            10.0,
+            545.47998046875,
+            585.0,
+            678.3499755859375
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-2-05.webp",
+      "imageSha256": "f4710160f26de3fa47244f2e586d624ff2b45007afa999557e85f9465948bc81",
+      "width": 1099,
+      "height": 294,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:1da5GD9IYGH7mHA8",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 62,
+      "printedNumber": 62,
+      "paperUrl": "https://web.archive.org/web/20150411235416id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EC_S02.pdf",
+      "paperSha256": "d4d387617662a02c97203456fd68d54e2af107123d510a687236b0a18a851db1",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S02.pdf",
+      "parts": [
+        {
+          "page": 25,
+          "box": [
+            10.0,
+            509.11004638671875,
+            585.0,
+            609.9100341796875
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-2-62.webp",
+      "imageSha256": "991c5ce4ee77c6b0e1d60197e626ad1d5d7fcf98800c1d1b044fc5d4561a531d",
+      "width": 1116,
+      "height": 197,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:DVATiXecAOlQje6E",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 39,
+      "printedNumber": 39,
+      "paperUrl": "https://web.archive.org/web/20150411235416id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EC_S02.pdf",
+      "paperSha256": "d4d387617662a02c97203456fd68d54e2af107123d510a687236b0a18a851db1",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S02.pdf",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            10.0,
+            110.00001525878906,
+            585.0,
+            170.33001708984375
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-2-39.webp",
+      "imageSha256": "8d72211a53685492950545083db99c36ee25a8a9162775625ca5d4d3eda7a535",
+      "width": 1140,
+      "height": 95,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:EYGv1vFXMW4rDLmF",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 12,
+      "printedNumber": 12,
+      "paperUrl": "https://web.archive.org/web/20150411235416id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EC_S02.pdf",
+      "paperSha256": "d4d387617662a02c97203456fd68d54e2af107123d510a687236b0a18a851db1",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S02.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            10.0,
+            116.37002563476562,
+            585.0,
+            237.780029296875
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-2-12.webp",
+      "imageSha256": "e49830e0bd90e727c66dbf2e708eb9687a79c9603f9d4666f6f164b634a5f371",
+      "width": 1015,
+      "height": 239,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:p1ylhAFYs7QZcFPW",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 3,
+      "masterNumber": 48,
+      "printedNumber": 48,
+      "paperUrl": "https://web.archive.org/web/20150412011154id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EC_S03.pdf",
+      "paperSha256": "17833ba3848b189d32f94892746812989224bb66adde8b422e72027ac6518622",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S03.pdf",
+      "parts": [
+        {
+          "page": 17,
+          "box": [
+            10.0,
+            360.2099914550781,
+            585.0,
+            639.6900024414062
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-3-48.webp",
+      "imageSha256": "472a098413e400af2d4ea7893ffe25eff808b58d1a20b39af533ce4870b93050",
+      "width": 1208,
+      "height": 624,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:hGGeB5OzHk9MGdTT",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 3,
+      "masterNumber": 46,
+      "printedNumber": 46,
+      "paperUrl": "https://web.archive.org/web/20150412011154id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EC_S03.pdf",
+      "paperSha256": "17833ba3848b189d32f94892746812989224bb66adde8b422e72027ac6518622",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S03.pdf",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            10.0,
+            407.51995849609375,
+            585.0,
+            657.219970703125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-3-46.webp",
+      "imageSha256": "bf8a384f5bddf6134a8d42df483bd2d911fcba66eb8410df7075a435f0150baa",
+      "width": 1046,
+      "height": 543,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:QjLMRbfZArXRvri3",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 3,
+      "masterNumber": 24,
+      "printedNumber": 24,
+      "paperUrl": "https://web.archive.org/web/20150412011154id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EC_S03.pdf",
+      "paperSha256": "17833ba3848b189d32f94892746812989224bb66adde8b422e72027ac6518622",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S03.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            10.0,
+            452.58001708984375,
+            585.0,
+            711.4400024414062
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-3-24.webp",
+      "imageSha256": "6e01f8d27565746055c299ab86bd59ae8739db7b52b278c64ed0bb0b821f0e1d",
+      "width": 1201,
+      "height": 577,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:UMkXvPjrPIzP3Nmq",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 3,
+      "masterNumber": 47,
+      "printedNumber": 47,
+      "paperUrl": "https://web.archive.org/web/20150412011154id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EC_S03.pdf",
+      "paperSha256": "17833ba3848b189d32f94892746812989224bb66adde8b422e72027ac6518622",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S03.pdf",
+      "parts": [
+        {
+          "page": 17,
+          "box": [
+            10.0,
+            9.999969482421875,
+            585.0,
+            239.8499755859375
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-3-47.webp",
+      "imageSha256": "4d6c91d398ba7b701b2676bd4188b8b9bbe21e1bc55417b1f45e8b81ce330e0c",
+      "width": 1156,
+      "height": 510,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:6phOn2RSIEmTU44N",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 3,
+      "masterNumber": 25,
+      "printedNumber": 25,
+      "paperUrl": "https://web.archive.org/web/20150412011154id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EC_S03.pdf",
+      "paperSha256": "17833ba3848b189d32f94892746812989224bb66adde8b422e72027ac6518622",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S03.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            10.0,
+            10.0,
+            585.0,
+            336.8299865722656
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-3-25.webp",
+      "imageSha256": "16564b231a0d9d9a43af2da20bf046573728f1fad4db2b894d0c13acd582166e",
+      "width": 1166,
+      "height": 742,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:gcdBFTKCo7FMPlVC",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 3,
+      "masterNumber": 60,
+      "printedNumber": 60,
+      "paperUrl": "https://web.archive.org/web/20150412011154id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EC_S03.pdf",
+      "paperSha256": "17833ba3848b189d32f94892746812989224bb66adde8b422e72027ac6518622",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S03.pdf",
+      "parts": [
+        {
+          "page": 22,
+          "box": [
+            10.0,
+            299.8600158691406,
+            585.0,
+            366.2900085449219
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-3-60.webp",
+      "imageSha256": "d581fdb8fdf71316430e53df09050fffd847a1f41ba393494f910f0dac456b50",
+      "width": 1117,
+      "height": 136,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:lolw2yU9o7DzhIVG",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 3,
+      "masterNumber": 37,
+      "printedNumber": 37,
+      "paperUrl": "https://web.archive.org/web/20150412011154id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EC_S03.pdf",
+      "paperSha256": "17833ba3848b189d32f94892746812989224bb66adde8b422e72027ac6518622",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S03.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            10.0,
+            188.39999389648438,
+            585.0,
+            235.739990234375
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-3-37.webp",
+      "imageSha256": "e3e7c7c37bd8ccae45717cfe1a1401b18965c75fc60301182dacfd580fca6617",
+      "width": 1194,
+      "height": 89,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:I8yb0JNtEZf0U71U",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 3,
+      "masterNumber": 11,
+      "printedNumber": 11,
+      "paperUrl": "https://web.archive.org/web/20150412011154id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EC_S03.pdf",
+      "paperSha256": "17833ba3848b189d32f94892746812989224bb66adde8b422e72027ac6518622",
+      "paperFile": "cross-legacy/archived/2015-ec-answer-key-EC_S03.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            10.0,
+            395.8500061035156,
+            585.0,
+            489.010009765625
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ec-3-11.webp",
+      "imageSha256": "7b2e18ed33ea2ad2ca7fcd31e688d99bf83d09edcc2c5515a99c4f890e7869b9",
+      "width": 952,
+      "height": 177,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ee:js933uYnQUuKCEZE",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 25,
+      "printedNumber": 25,
+      "paperUrl": "https://web.archive.org/web/20160327221713id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EE_S05.pdf",
+      "paperSha256": "78b6d9d859dc21d029bad4d9c3704edb52cb1a81c85b419148b31ea303a3d27c",
+      "paperFile": "cross-legacy/archived/2015-ee-answer-key-EE_S05.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            10.0,
+            343.9200134277344,
+            585.0,
+            598.2000122070312
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ee-1-25.webp",
+      "imageSha256": "8e5201aa9aac9e97b16eba2157449130444fe7704baa925d392de74f82a0573f",
+      "width": 1152,
+      "height": 550,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:MmjMOzqE1a3GoaBX",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 48,
+      "printedNumber": 48,
+      "paperUrl": "https://web.archive.org/web/20160327221713id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EE_S05.pdf",
+      "paperSha256": "78b6d9d859dc21d029bad4d9c3704edb52cb1a81c85b419148b31ea303a3d27c",
+      "paperFile": "cross-legacy/archived/2015-ee-answer-key-EE_S05.pdf",
+      "parts": [
+        {
+          "page": 20,
+          "box": [
+            10.0,
+            604.02001953125,
+            585.0,
+            738.4200439453125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ee-1-48.webp",
+      "imageSha256": "e7836392b27c888dd4fcd1b8cd7561cfeea36c631ae74b6421d056e3ed34b8a2",
+      "width": 1127,
+      "height": 284,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:qATjHWIabbSQ7t1Q",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 47,
+      "printedNumber": 47,
+      "paperUrl": "https://web.archive.org/web/20160327221713id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EE_S05.pdf",
+      "paperSha256": "78b6d9d859dc21d029bad4d9c3704edb52cb1a81c85b419148b31ea303a3d27c",
+      "paperFile": "cross-legacy/archived/2015-ee-answer-key-EE_S05.pdf",
+      "parts": [
+        {
+          "page": 20,
+          "box": [
+            10.0,
+            288.44000244140625,
+            585.0,
+            490.0299987792969
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ee-1-47.webp",
+      "imageSha256": "666cb28edbb7009223011ddbfbf45289b7c80d1a88bae2e3a42fe4b587798942",
+      "width": 1194,
+      "height": 442,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:UNEdm4dcxW3FfWgw",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 9,
+      "printedNumber": 9,
+      "paperUrl": "https://web.archive.org/web/20160327221713id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EE_S05.pdf",
+      "paperSha256": "78b6d9d859dc21d029bad4d9c3704edb52cb1a81c85b419148b31ea303a3d27c",
+      "paperFile": "cross-legacy/archived/2015-ee-answer-key-EE_S05.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            10.0,
+            448.530029296875,
+            585.0,
+            654.7100219726562
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ee-1-09.webp",
+      "imageSha256": "4a6e4ec0d4c8d2f205c72c90c5ac47443ad6a3978b074f8305dc346079303265",
+      "width": 1135,
+      "height": 455,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:DH6BQTK0R0U8do2C",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 5,
+      "printedNumber": 5,
+      "paperUrl": "https://web.archive.org/web/20160327221713id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EE_S05.pdf",
+      "paperSha256": "78b6d9d859dc21d029bad4d9c3704edb52cb1a81c85b419148b31ea303a3d27c",
+      "paperFile": "cross-legacy/archived/2015-ee-answer-key-EE_S05.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            10.0,
+            546.239990234375,
+            585.0,
+            624.1300048828125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ee-1-05.webp",
+      "imageSha256": "000ca5f2c86f3b5cd9d1266183f0f7ee6130401dda68ebd292531b41567c6a8a",
+      "width": 1099,
+      "height": 163,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:LmCrW1qRqxkJwni3",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 11,
+      "printedNumber": 11,
+      "paperUrl": "https://web.archive.org/web/20160327221713id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EE_S05.pdf",
+      "paperSha256": "78b6d9d859dc21d029bad4d9c3704edb52cb1a81c85b419148b31ea303a3d27c",
+      "paperFile": "cross-legacy/archived/2015-ee-answer-key-EE_S05.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            9.999998092651367,
+            488.2400207519531,
+            584.9998779296875,
+            608.1300048828125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ee-1-11.webp",
+      "imageSha256": "ddff091e4318577296c2674d49c2debfff63a6e77f28aa789fd7e3e3aface878",
+      "width": 913,
+      "height": 235,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:ZJjUNS4hv6i7waZN",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 39,
+      "printedNumber": 39,
+      "paperUrl": "https://web.archive.org/web/20160327221713id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EE_S05.pdf",
+      "paperSha256": "78b6d9d859dc21d029bad4d9c3704edb52cb1a81c85b419148b31ea303a3d27c",
+      "paperFile": "cross-legacy/archived/2015-ee-answer-key-EE_S05.pdf",
+      "parts": [
+        {
+          "page": 17,
+          "box": [
+            10.0,
+            360.42999267578125,
+            585.0,
+            430.67999267578125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ee-1-39.webp",
+      "imageSha256": "1d8e6b558869d4ed0244bd23a3544f85950d89b6dd45f067f9feaaa22559c4d1",
+      "width": 1144,
+      "height": 141,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:gwgLRRByFHzRGA8e",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 36,
+      "printedNumber": 36,
+      "paperUrl": "https://web.archive.org/web/20160327221713id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EE_S05.pdf",
+      "paperSha256": "78b6d9d859dc21d029bad4d9c3704edb52cb1a81c85b419148b31ea303a3d27c",
+      "paperFile": "cross-legacy/archived/2015-ee-answer-key-EE_S05.pdf",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            10.0,
+            474.21002197265625,
+            585.0,
+            604.02001953125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ee-1-36.webp",
+      "imageSha256": "41fbcee410b15a91dd11d8b835f8af25a70c3abcb93ecb8bb09acac9c670db0c",
+      "width": 1182,
+      "height": 262,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:pM74DOpNksJa8qAv",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 13,
+      "printedNumber": 13,
+      "paperUrl": "https://web.archive.org/web/20160327221713id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EE_S05.pdf",
+      "paperSha256": "78b6d9d859dc21d029bad4d9c3704edb52cb1a81c85b419148b31ea303a3d27c",
+      "paperFile": "cross-legacy/archived/2015-ee-answer-key-EE_S05.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            10.0,
+            245.67001342773438,
+            585.0,
+            296.83001708984375
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ee-1-13.webp",
+      "imageSha256": "e1510b206a416f087845884655887e8b819105bfa73ae7e39171609e0df3ddff",
+      "width": 1174,
+      "height": 87,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:iSV5aumZEDESSPTI",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 48,
+      "printedNumber": 48,
+      "paperUrl": "https://web.archive.org/web/20161130180118id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EE_S06.pdf",
+      "paperSha256": "c4e5e45fa3a98ef4ca67746a75d133ac96e6e2508462ccdbc8c914dcd57ab95d",
+      "paperFile": "cross-legacy/archived/2015-ee-answer-key-EE_S06.pdf",
+      "parts": [
+        {
+          "page": 20,
+          "box": [
+            10.0,
+            10.0,
+            585.0,
+            325.3699951171875
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ee-2-48.webp",
+      "imageSha256": "a265101f1e93b3fcbfa7909c0904142703b65337244db74542e370654fa253a2",
+      "width": 1209,
+      "height": 712,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:V1mYMp3NpxMarnri",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 23,
+      "printedNumber": 23,
+      "paperUrl": "https://web.archive.org/web/20161130180118id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EE_S06.pdf",
+      "paperSha256": "c4e5e45fa3a98ef4ca67746a75d133ac96e6e2508462ccdbc8c914dcd57ab95d",
+      "paperFile": "cross-legacy/archived/2015-ee-answer-key-EE_S06.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            10.0,
+            343.1600036621094,
+            585.0,
+            502.75
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ee-2-23.webp",
+      "imageSha256": "9d2d00cf35302a27da859490dd2e3be21ef6ad7fe7f1bebd9477a45d604c193c",
+      "width": 675,
+      "height": 353,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:sa4h2tHvX9kz1lUS",
+      "bookSlug": "gate-cross-digital",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 47,
+      "printedNumber": 47,
+      "paperUrl": "https://web.archive.org/web/20161130180118id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EE_S06.pdf",
+      "paperSha256": "c4e5e45fa3a98ef4ca67746a75d133ac96e6e2508462ccdbc8c914dcd57ab95d",
+      "paperFile": "cross-legacy/archived/2015-ee-answer-key-EE_S06.pdf",
+      "parts": [
+        {
+          "page": 19,
+          "box": [
+            10.0,
+            433.72998046875,
+            585.0,
+            650.5999755859375
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ee-2-47.webp",
+      "imageSha256": "4dd1d091e8c5779f975b7719ff4574b65d35deb0ba3a991fa224213b24c41011",
+      "width": 1141,
+      "height": 489,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:7SiXQ6GR6RIQGWlq",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 37,
+      "printedNumber": 37,
+      "paperUrl": "https://web.archive.org/web/20161130180118id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EE_S06.pdf",
+      "paperSha256": "c4e5e45fa3a98ef4ca67746a75d133ac96e6e2508462ccdbc8c914dcd57ab95d",
+      "paperFile": "cross-legacy/archived/2015-ee-answer-key-EE_S06.pdf",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            10.0,
+            9.999969482421875,
+            585.0,
+            131.40997314453125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ee-2-37.webp",
+      "imageSha256": "1742aab3062608a4d49bf788bb23038527637ae506d1d757dee027c89d25a11a",
+      "width": 1178,
+      "height": 279,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:01zNldSqfT8SGbS1",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 12,
+      "printedNumber": 12,
+      "paperUrl": "https://web.archive.org/web/20161130180118id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/EE_S06.pdf",
+      "paperSha256": "c4e5e45fa3a98ef4ca67746a75d133ac96e6e2508462ccdbc8c914dcd57ab95d",
+      "paperFile": "cross-legacy/archived/2015-ee-answer-key-EE_S06.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            10.0,
+            24.0,
+            585.0,
+            241.19000244140625
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-ee-2-12.webp",
+      "imageSha256": "6f75148f2e804c4eb712d7e248dbbffe7446af838141dfc7ea81eaa8aefae700",
+      "width": 1311,
+      "height": 497,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-in:MwjTt240z5cSd2c8",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": null,
+      "masterNumber": 36,
+      "printedNumber": 36,
+      "paperUrl": "https://web.archive.org/web/20161213073439id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/IN_S04.pdf",
+      "paperSha256": "483330e19c09dd359bed5c205d14ccd0cffe2f4382ab0e77f6a1554ddeb10dc6",
+      "paperFile": "cross-legacy/archived/2015-in-answer-key-IN_S04.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            10.0,
+            158.3599853515625,
+            585.0,
+            239.29998779296875
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-in-1-36.webp",
+      "imageSha256": "a44a6073ac7c4543791c8156451c94ecae35251411fe52054d0e9b53092ae1c0",
+      "width": 1208,
+      "height": 140,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-in:FtPPWgEXQknD13df",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": null,
+      "masterNumber": 37,
+      "printedNumber": 37,
+      "paperUrl": "https://web.archive.org/web/20161213073439id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/IN_S04.pdf",
+      "paperSha256": "483330e19c09dd359bed5c205d14ccd0cffe2f4382ab0e77f6a1554ddeb10dc6",
+      "paperFile": "cross-legacy/archived/2015-in-answer-key-IN_S04.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            10.0,
+            359.6600036621094,
+            585.0,
+            418.4599914550781
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-in-1-37.webp",
+      "imageSha256": "f5683b87635f0c7912f5ef5e74885f0b28c334d85ab9e01559207dfa7cba7f79",
+      "width": 1208,
+      "height": 93,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-in:RVu9fwA3Gv1Oe755",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 11,
+      "paperUrl": "https://web.archive.org/web/20161213073439id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/IN_S04.pdf",
+      "paperSha256": "483330e19c09dd359bed5c205d14ccd0cffe2f4382ab0e77f6a1554ddeb10dc6",
+      "paperFile": "cross-legacy/archived/2015-in-answer-key-IN_S04.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            10.0,
+            617.2200317382812,
+            585.0,
+            697.4000244140625
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-in-1-11.webp",
+      "imageSha256": "361c8ba8906bbcdd45bb29b1d58b8cdd8a2933140a82decdb4b6c1083cf59bf2",
+      "width": 1207,
+      "height": 141,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-in:yhrmxinsXtPKQRSx",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": null,
+      "masterNumber": 10,
+      "printedNumber": 10,
+      "paperUrl": "https://web.archive.org/web/20161213073439id_/http://gate.iitk.ac.in:80/GATE2015/AnsKey2015/IN_S04.pdf",
+      "paperSha256": "483330e19c09dd359bed5c205d14ccd0cffe2f4382ab0e77f6a1554ddeb10dc6",
+      "paperFile": "cross-legacy/archived/2015-in-answer-key-IN_S04.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            10.0,
+            269.55999755859375,
+            585.0,
+            367.29998779296875
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-in-1-10.webp",
+      "imageSha256": "0815e4f1c9db730aca380bac3f0aa2df3b3007c2c4fcfd61bc39a5697e4295b3",
+      "width": 1142,
+      "height": 202,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-me:oLpCqqwBdDeiijld",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 39,
+      "printedNumber": 39,
+      "paperUrl": "https://cdn1.byjus.com/wp-content/uploads/2021/08/GATE-Mechanical-Engineering-Session-1-Previous-Year-Paper-2015-with-solutions.pdf",
+      "paperSha256": "cf0299878d1dfa63490f2875294e15f2f93b4e788534828ffe67c94a073a9b0e",
+      "paperFile": "cross-legacy/archived/2015-me-answer-key-ME_S02.pdf",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            10.0,
+            436.7900085449219,
+            585.0,
+            515.4400024414062
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-me-1-39.webp",
+      "imageSha256": "9af2051ab17704a4e52b0eb81a452a66eb9c7db60e132471510c11aef269df32",
+      "width": 1033,
+      "height": 105,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:U9fEtnrP6Dir4mLh",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 5,
+      "printedNumber": 5,
+      "paperUrl": "https://cdn1.byjus.com/wp-content/uploads/2021/08/GATE-Mechanical-Engineering-Session-1-Previous-Year-Paper-2015-with-solutions.pdf",
+      "paperSha256": "cf0299878d1dfa63490f2875294e15f2f93b4e788534828ffe67c94a073a9b0e",
+      "paperFile": "cross-legacy/archived/2015-me-answer-key-ME_S02.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            10.0,
+            545.47998046875,
+            585.0,
+            678.3499755859375
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-me-1-05.webp",
+      "imageSha256": "f4710160f26de3fa47244f2e586d624ff2b45007afa999557e85f9465948bc81",
+      "width": 1099,
+      "height": 294,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:4RFg82TiJ0hUyzMi",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 11,
+      "printedNumber": 11,
+      "paperUrl": "https://cdn1.byjus.com/wp-content/uploads/2021/08/GATE-Mechanical-Engineering-Session-1-Previous-Year-Paper-2015-with-solutions.pdf",
+      "paperSha256": "cf0299878d1dfa63490f2875294e15f2f93b4e788534828ffe67c94a073a9b0e",
+      "paperFile": "cross-legacy/archived/2015-me-answer-key-ME_S02.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            10.0,
+            10.000030517578125,
+            585.0,
+            155.09002685546875
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-me-1-11.webp",
+      "imageSha256": "677cb1d7fbaa208999a17304542e0493e23ec9bc733b0a1f7d87cdc779ac9f68",
+      "width": 1169,
+      "height": 305,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:LQt8iZGHwpRM9sRm",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 1,
+      "masterNumber": 12,
+      "printedNumber": 12,
+      "paperUrl": "https://cdn1.byjus.com/wp-content/uploads/2021/08/GATE-Mechanical-Engineering-Session-1-Previous-Year-Paper-2015-with-solutions.pdf",
+      "paperSha256": "cf0299878d1dfa63490f2875294e15f2f93b4e788534828ffe67c94a073a9b0e",
+      "paperFile": "cross-legacy/archived/2015-me-answer-key-ME_S02.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            10.0,
+            275.4499816894531,
+            585.0,
+            641.219970703125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-me-1-12.webp",
+      "imageSha256": "7428b49f1f69103a3fcf8ade2f049457a3806d4599617fafe5458b6e8a6e5ef8",
+      "width": 1201,
+      "height": 821,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:MIGiCD4G2xVFnze8",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 36,
+      "printedNumber": 36,
+      "paperUrl": "https://cdn1.byjus.com/wp-content/uploads/2021/08/GATE-Mechanical-Engineering-Session-2-Previous-Year-Paper-2015-with-solutions.pdf",
+      "paperSha256": "aa29075a61baade651d62e2e046f2efc6c68b8514b24b54147dceba73445e8ca",
+      "paperFile": "cross-legacy/archived/2015-me-answer-key-ME_S03.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            10.0,
+            440.6099548339844,
+            585.0,
+            544.4599609375
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-me-2-36.webp",
+      "imageSha256": "247cbeba86d2f458ff7c8018e8c5873a898cc0dce02f1c223b2d3c3cb8107e09",
+      "width": 1209,
+      "height": 205,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:J0veqmkBPNavgceC",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 2,
+      "masterNumber": 11,
+      "printedNumber": 11,
+      "paperUrl": "https://cdn1.byjus.com/wp-content/uploads/2021/08/GATE-Mechanical-Engineering-Session-2-Previous-Year-Paper-2015-with-solutions.pdf",
+      "paperSha256": "aa29075a61baade651d62e2e046f2efc6c68b8514b24b54147dceba73445e8ca",
+      "paperFile": "cross-legacy/archived/2015-me-answer-key-ME_S03.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            10.0,
+            395.8500061035156,
+            585.0,
+            465.3399963378906
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-me-2-11.webp",
+      "imageSha256": "04fa26549d605029ff93cbe3cdbbb7e2eb1ae9963dc762d701080fe30f2d0c4e",
+      "width": 1057,
+      "height": 118,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:36ECsbfbg6xMAoNW",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 3,
+      "masterNumber": 24,
+      "printedNumber": 24,
+      "paperUrl": "https://cdn1.byjus.com/wp-content/uploads/2021/08/GATE-Mechanical-Engineering-Session-3-Previous-Year-Paper-2015-with-solutions.pdf",
+      "paperSha256": "ccfc6a57a608bcf40d1ce862bb8f3c931d788508e2c28ccfd764d76d0cb4b7f0",
+      "paperFile": "cross-legacy/archived/2015-me-answer-key-ME_S04.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            10.0,
+            546.2099609375,
+            585.0,
+            631.72998046875
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-me-3-24.webp",
+      "imageSha256": "e190cb554e800cb14cee5edc2dfc08604f23212d1f56c5f38eea923eb19792c4",
+      "width": 957,
+      "height": 127,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:qZPV1mw6XD7PrdOZ",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 3,
+      "masterNumber": 10,
+      "printedNumber": 10,
+      "paperUrl": "https://cdn1.byjus.com/wp-content/uploads/2021/08/GATE-Mechanical-Engineering-Session-3-Previous-Year-Paper-2015-with-solutions.pdf",
+      "paperSha256": "ccfc6a57a608bcf40d1ce862bb8f3c931d788508e2c28ccfd764d76d0cb4b7f0",
+      "paperFile": "cross-legacy/archived/2015-me-answer-key-ME_S04.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            10.0,
+            269.55999755859375,
+            585.0,
+            367.29998779296875
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-me-3-10.webp",
+      "imageSha256": "0815e4f1c9db730aca380bac3f0aa2df3b3007c2c4fcfd61bc39a5697e4295b3",
+      "width": 1142,
+      "height": 202,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:xooCrlEzQJ0AgAvi",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 3,
+      "masterNumber": 52,
+      "printedNumber": 52,
+      "paperUrl": "https://cdn1.byjus.com/wp-content/uploads/2021/08/GATE-Mechanical-Engineering-Session-3-Previous-Year-Paper-2015-with-solutions.pdf",
+      "paperSha256": "ccfc6a57a608bcf40d1ce862bb8f3c931d788508e2c28ccfd764d76d0cb4b7f0",
+      "paperFile": "cross-legacy/archived/2015-me-answer-key-ME_S04.pdf",
+      "parts": [
+        {
+          "page": 20,
+          "box": [
+            10.0,
+            124.0,
+            585.0,
+            274.42999267578125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-me-3-52.webp",
+      "imageSha256": "b47026ca181a036c111942755c21827ee52e4a9c50eb6ea74a517036ec7b68be",
+      "width": 1006,
+      "height": 272,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:OBxJpRj93C6Ui7QP",
+      "bookSlug": "gate-cross-math",
+      "year": 2015,
+      "set": 3,
+      "masterNumber": 25,
+      "printedNumber": 25,
+      "paperUrl": "https://cdn1.byjus.com/wp-content/uploads/2021/08/GATE-Mechanical-Engineering-Session-3-Previous-Year-Paper-2015-with-solutions.pdf",
+      "paperSha256": "ccfc6a57a608bcf40d1ce862bb8f3c931d788508e2c28ccfd764d76d0cb4b7f0",
+      "paperFile": "cross-legacy/archived/2015-me-answer-key-ME_S04.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            10.0,
+            752.0900268554688,
+            585.0,
+            804.02001953125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2015-me-3-25.webp",
+      "imageSha256": "15155a64d4dbadb0acba7ba64b81900757851f522809891c16a2623b54d1ba71",
+      "width": 756,
+      "height": 79,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-ce:AADrfDeokN3ADael",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 1,
+      "masterNumber": 14,
+      "printedNumber": 4,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/CivilEngineering(CE)/CE1_2016.pdf",
+      "paperSha256": "c81ce68ced022ba9752ec712add4c53fc42d7a09ae9ac6622ea5c882511a4c7c",
+      "paperFile": "cross-legacy/mirror/wisdom-ce-2016.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            33,
+            283.0,
+            565.4400024414062,
+            378.76
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ce-1-14.webp",
+      "imageSha256": "b503aecf5fcf6e3e6e6a0b0a9114941cdd09958f8bbbfd0401616c9b70b3a9a1",
+      "width": 872,
+      "height": 181,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:9eGl6sCompn07CL8",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 1,
+      "masterNumber": 13,
+      "printedNumber": 3,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/CivilEngineering(CE)/CE1_2016.pdf",
+      "paperSha256": "c81ce68ced022ba9752ec712add4c53fc42d7a09ae9ac6622ea5c882511a4c7c",
+      "paperFile": "cross-legacy/mirror/wisdom-ce-2016.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            33,
+            230.44,
+            565.4400024414062,
+            283.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ce-1-13.webp",
+      "imageSha256": "a3c0993b1ef205f7e63fd917c683bdfa93dad21737e221cd9e3c25923c422339",
+      "width": 1009,
+      "height": 93,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:YR6gX1tngGCHz5uU",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 2,
+      "masterNumber": 14,
+      "printedNumber": 4,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/CivilEngineering(CE)/CE1_2016.pdf",
+      "paperSha256": "c81ce68ced022ba9752ec712add4c53fc42d7a09ae9ac6622ea5c882511a4c7c",
+      "paperFile": "cross-legacy/mirror/wisdom-ce-2016.pdf",
+      "parts": [
+        {
+          "page": 25,
+          "box": [
+            33,
+            477.28,
+            565.4400024414062,
+            544.3
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ce-2-14.webp",
+      "imageSha256": "aafbd9d26eb87227e8b9eabe6d65848f02e7ff4f0bab50344a662bfc7cebb9d5",
+      "width": 1116,
+      "height": 147,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:PVkMMU1ysQZCzixM",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 2,
+      "masterNumber": 37,
+      "printedNumber": 27,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/CivilEngineering(CE)/CE1_2016.pdf",
+      "paperSha256": "c81ce68ced022ba9752ec712add4c53fc42d7a09ae9ac6622ea5c882511a4c7c",
+      "paperFile": "cross-legacy/mirror/wisdom-ce-2016.pdf",
+      "parts": [
+        {
+          "page": 30,
+          "box": [
+            33,
+            464.32,
+            565.4400024414062,
+            718.24
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ce-2-37.webp",
+      "imageSha256": "ee2573c1d84e75420e297b8be79c32f9d589d6aa67e8da7b694d9f5d0bef24ae",
+      "width": 935,
+      "height": 515,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:z0Mc966hr4dqCwLd",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 2,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/CivilEngineering(CE)/CE1_2016.pdf",
+      "paperSha256": "c81ce68ced022ba9752ec712add4c53fc42d7a09ae9ac6622ea5c882511a4c7c",
+      "paperFile": "cross-legacy/mirror/wisdom-ce-2016.pdf",
+      "parts": [
+        {
+          "page": 25,
+          "box": [
+            33,
+            92.74,
+            565.4400024414062,
+            163.18
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ce-2-11.webp",
+      "imageSha256": "8b09842db3f4b22aaa39ea114bf197de59c67b7527aa84c18ba7cd7e4f1dd437",
+      "width": 1115,
+      "height": 107,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:VLtTupwqwgjoQucS",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 2,
+      "masterNumber": 36,
+      "printedNumber": 26,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/CivilEngineering(CE)/CE1_2016.pdf",
+      "paperSha256": "c81ce68ced022ba9752ec712add4c53fc42d7a09ae9ac6622ea5c882511a4c7c",
+      "paperFile": "cross-legacy/mirror/wisdom-ce-2016.pdf",
+      "parts": [
+        {
+          "page": 30,
+          "box": [
+            33,
+            329.38,
+            565.4400024414062,
+            464.32
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ce-2-36.webp",
+      "imageSha256": "9b0f8df66202e5c780393b1c7dcba06dfd47e25a0731d3473307fadbeed6c901",
+      "width": 1044,
+      "height": 299,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ece:EYHR2c32538kF6ly",
+      "bookSlug": "gate-cross-digital",
+      "year": 2016,
+      "set": 1,
+      "masterNumber": 53,
+      "printedNumber": 43,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2016.pdf",
+      "paperSha256": "0a86b08a0204da89a950c370ab72c51ceb1333776b9de4db2588b4942e2b9ec7",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2016.pdf",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            33,
+            337.96,
+            565.4400024414062,
+            793.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ec-1-53.webp",
+      "imageSha256": "0ff1edc9aa585b6292af49214d0cb78c703441ad2a9116901a50f176e3072ad9",
+      "width": 817,
+      "height": 614,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:TD38yq2T8hG9vOOZ",
+      "bookSlug": "gate-cross-digital",
+      "year": 2016,
+      "set": 1,
+      "masterNumber": 52,
+      "printedNumber": 42,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2016.pdf",
+      "paperSha256": "0a86b08a0204da89a950c370ab72c51ceb1333776b9de4db2588b4942e2b9ec7",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2016.pdf",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            33,
+            54.64,
+            565.4400024414062,
+            337.96
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ec-1-52.webp",
+      "imageSha256": "1c58d8d129fc349f1d1a36c30094435013f70d80f1e16d255fae574d4edae282",
+      "width": 952,
+      "height": 598,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:L9TzVxq0cfcl1Q3M",
+      "bookSlug": "gate-cross-digital",
+      "year": 2016,
+      "set": 1,
+      "masterNumber": 27,
+      "printedNumber": 17,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2016.pdf",
+      "paperSha256": "0a86b08a0204da89a950c370ab72c51ceb1333776b9de4db2588b4942e2b9ec7",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2016.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            33,
+            476.08,
+            565.4400024414062,
+            793.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ec-1-27.webp",
+      "imageSha256": "751e92bb14fcfc32fd9514fa6bcbafb737844dac86f7ebf59c24b7ceebb1d3d7",
+      "width": 965,
+      "height": 355,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:kBlAs0IAgUlVfrfL",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 1,
+      "masterNumber": 12,
+      "printedNumber": 2,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2016.pdf",
+      "paperSha256": "0a86b08a0204da89a950c370ab72c51ceb1333776b9de4db2588b4942e2b9ec7",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2016.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            33,
+            159.16,
+            565.4400024414062,
+            217.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ec-1-12.webp",
+      "imageSha256": "b57053c39d681502a246dedede9fbeab9bbfbf956cef8aa4f34046eda0dfb210",
+      "width": 1117,
+      "height": 75,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:KvRcc66AEcn7JSDP",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 1,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2016.pdf",
+      "paperSha256": "0a86b08a0204da89a950c370ab72c51ceb1333776b9de4db2588b4942e2b9ec7",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2016.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            33,
+            87.52,
+            565.4400024414062,
+            159.16
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ec-1-11.webp",
+      "imageSha256": "d5ac16669c2952384560f774bc469fa58761dc13bdc8a38a4167da96be59a357",
+      "width": 1116,
+      "height": 128,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:XCEeIevxzQSuF4W6",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 1,
+      "masterNumber": 37,
+      "printedNumber": 27,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2016.pdf",
+      "paperSha256": "0a86b08a0204da89a950c370ab72c51ceb1333776b9de4db2588b4942e2b9ec7",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2016.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            33,
+            532.6,
+            565.4400024414062,
+            641.32
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ec-1-37.webp",
+      "imageSha256": "43b7c2da63ca95772b033d49fa9d46e2052a42eee061fc044f59eb533280a040",
+      "width": 1080,
+      "height": 192,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:si3H5dz5YMc307J3",
+      "bookSlug": "gate-cross-digital",
+      "year": 2016,
+      "set": 2,
+      "masterNumber": 28,
+      "printedNumber": 18,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2016.pdf",
+      "paperSha256": "0a86b08a0204da89a950c370ab72c51ceb1333776b9de4db2588b4942e2b9ec7",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2016.pdf",
+      "parts": [
+        {
+          "page": 31,
+          "box": [
+            33,
+            59.56,
+            565.4400024414062,
+            312.52
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ec-2-28.webp",
+      "imageSha256": "d51724a1275a75c39ec001c71f5892cd3f4213dc698f01461b0096f6f6ad3d3a",
+      "width": 1097,
+      "height": 538,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:FrPDKnNomzUGEc9J",
+      "bookSlug": "gate-cross-digital",
+      "year": 2016,
+      "set": 2,
+      "masterNumber": 54,
+      "printedNumber": 44,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2016.pdf",
+      "paperSha256": "0a86b08a0204da89a950c370ab72c51ceb1333776b9de4db2588b4942e2b9ec7",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2016.pdf",
+      "parts": [
+        {
+          "page": 37,
+          "box": [
+            33,
+            425.08,
+            565.4400024414062,
+            793.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ec-2-54.webp",
+      "imageSha256": "bb5cfcf0985c2749a2602346ba10f9271f4bf689af64b982d6b896f880caec0c",
+      "width": 1096,
+      "height": 648,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:cKN1uU4B6opQIi4x",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 2,
+      "masterNumber": 38,
+      "printedNumber": 28,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2016.pdf",
+      "paperSha256": "0a86b08a0204da89a950c370ab72c51ceb1333776b9de4db2588b4942e2b9ec7",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2016.pdf",
+      "parts": [
+        {
+          "page": 32,
+          "box": [
+            33,
+            593.08,
+            565.4400024414062,
+            793.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ec-2-38.webp",
+      "imageSha256": "f78ba46fb714267016d3712f099be125befa6a4af62c15437d957f8a1849afd2",
+      "width": 874,
+      "height": 194,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:sFZovafQ8ACPPpG4",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 2,
+      "masterNumber": 39,
+      "printedNumber": 29,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2016.pdf",
+      "paperSha256": "0a86b08a0204da89a950c370ab72c51ceb1333776b9de4db2588b4942e2b9ec7",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2016.pdf",
+      "parts": [
+        {
+          "page": 33,
+          "box": [
+            33,
+            59.56,
+            565.4400024414062,
+            189.64
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ec-2-39.webp",
+      "imageSha256": "f43b2ca270b5959777ec4cd1aabdea009f17ea4f0911717969e9834b9284e81d",
+      "width": 822,
+      "height": 244,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:q2Fp440oyvT58oGp",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 2,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2016.pdf",
+      "paperSha256": "0a86b08a0204da89a950c370ab72c51ceb1333776b9de4db2588b4942e2b9ec7",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2016.pdf",
+      "parts": [
+        {
+          "page": 27,
+          "box": [
+            33,
+            79.96,
+            565.4400024414062,
+            172.84
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ec-2-11.webp",
+      "imageSha256": "c8a285fe3cee2fb68eb37339492d76ce4531f6fa840c05b396967735f6fbec04",
+      "width": 738,
+      "height": 158,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:SZVZSJsCm7nsO36K",
+      "bookSlug": "gate-cross-digital",
+      "year": 2016,
+      "set": 3,
+      "masterNumber": 54,
+      "printedNumber": 44,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2016.pdf",
+      "paperSha256": "0a86b08a0204da89a950c370ab72c51ceb1333776b9de4db2588b4942e2b9ec7",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2016.pdf",
+      "parts": [
+        {
+          "page": 62,
+          "box": [
+            33,
+            415.72,
+            565.4400024414062,
+            793.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ec-3-54.webp",
+      "imageSha256": "b082411969eb6715eb28d5cda9afca7d0addd7c5026b0617773990a400790e38",
+      "width": 1115,
+      "height": 575,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:bINSB3B1SUH6j0Zz",
+      "bookSlug": "gate-cross-digital",
+      "year": 2016,
+      "set": 3,
+      "masterNumber": 55,
+      "printedNumber": 45,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2016.pdf",
+      "paperSha256": "0a86b08a0204da89a950c370ab72c51ceb1333776b9de4db2588b4942e2b9ec7",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2016.pdf",
+      "parts": [
+        {
+          "page": 63,
+          "box": [
+            33,
+            59.56,
+            565.4400024414062,
+            358.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ec-3-55.webp",
+      "imageSha256": "b6204b03a89d1ed4bf1bec889b460a99680e9e845e017531e41bd3b3479c8dae",
+      "width": 1116,
+      "height": 646,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:0SlKQ8FxViRVsT89",
+      "bookSlug": "gate-cross-digital",
+      "year": 2016,
+      "set": 3,
+      "masterNumber": 53,
+      "printedNumber": 43,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2016.pdf",
+      "paperSha256": "0a86b08a0204da89a950c370ab72c51ceb1333776b9de4db2588b4942e2b9ec7",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2016.pdf",
+      "parts": [
+        {
+          "page": 62,
+          "box": [
+            33,
+            59.56,
+            565.4400024414062,
+            415.72
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ec-3-53.webp",
+      "imageSha256": "4b3e2049f4382d2aef3a8f72e90581f92acfef87028b58d7567dcd9a7e4b5e19",
+      "width": 1117,
+      "height": 767,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:RB9Il3d4uR67zIlX",
+      "bookSlug": "gate-cross-digital",
+      "year": 2016,
+      "set": 3,
+      "masterNumber": 28,
+      "printedNumber": 18,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2016.pdf",
+      "paperSha256": "0a86b08a0204da89a950c370ab72c51ceb1333776b9de4db2588b4942e2b9ec7",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2016.pdf",
+      "parts": [
+        {
+          "page": 52,
+          "box": [
+            33,
+            641.56,
+            565.4400024414062,
+            793.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ec-3-28.webp",
+      "imageSha256": "a704d216867e940ea4a7d397ed3585a707a0626abaed60552695c4f10c00f23f",
+      "width": 1034,
+      "height": 121,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:TeQM8HYis0OvdZdx",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 3,
+      "masterNumber": 13,
+      "printedNumber": 3,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2016.pdf",
+      "paperSha256": "0a86b08a0204da89a950c370ab72c51ceb1333776b9de4db2588b4942e2b9ec7",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2016.pdf",
+      "parts": [
+        {
+          "page": 48,
+          "box": [
+            33,
+            303.16,
+            565.4400024414062,
+            392.8
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ec-3-13.webp",
+      "imageSha256": "b3cc5f50f3c6b4eee8ca43555ce36a263477428422d3a7fa4953e0ba2309c52b",
+      "width": 1116,
+      "height": 104,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:XNj9uZZPhieGvNYh",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 3,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2016.pdf",
+      "paperSha256": "0a86b08a0204da89a950c370ab72c51ceb1333776b9de4db2588b4942e2b9ec7",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2016.pdf",
+      "parts": [
+        {
+          "page": 48,
+          "box": [
+            33,
+            79.96,
+            565.4400024414062,
+            223.36
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ec-3-11.webp",
+      "imageSha256": "6ba2709b4230f3a0b8710602d43984ef8fad045d6381700c9c9cd0b88d8ed0a1",
+      "width": 1115,
+      "height": 285,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:lGDK4Epm0WVGm57Y",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 3,
+      "masterNumber": 37,
+      "printedNumber": 27,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2016.pdf",
+      "paperSha256": "0a86b08a0204da89a950c370ab72c51ceb1333776b9de4db2588b4942e2b9ec7",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2016.pdf",
+      "parts": [
+        {
+          "page": 55,
+          "box": [
+            33,
+            269.2,
+            565.4400024414062,
+            414.04
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ec-3-37.webp",
+      "imageSha256": "cfdb2bd0d608cf9d203ce9695e671a881814a769cd6d54c37ef0f621595eb4d5",
+      "width": 1115,
+      "height": 283,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ee:jVRGRkpsUwSgGcIe",
+      "bookSlug": "gate-cross-digital",
+      "year": 2016,
+      "set": 1,
+      "masterNumber": 21,
+      "printedNumber": 11,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2016.pdf",
+      "paperSha256": "07aed03bdf97275bbc416d1834d1030bad83e3bcdf603d090c75223e428eb7e1",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2016.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            33,
+            384.76,
+            582.0,
+            744.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ee-1-21.webp",
+      "imageSha256": "3de24cb6f347cea35fe9dd271ae4f7f137f2a50e9340e5bff6d86b42917f18e5",
+      "width": 1050,
+      "height": 398,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:Q7ptt3DbBgIWGkoe",
+      "bookSlug": "gate-cross-digital",
+      "year": 2016,
+      "set": 1,
+      "masterNumber": 46,
+      "printedNumber": 36,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2016.pdf",
+      "paperSha256": "07aed03bdf97275bbc416d1834d1030bad83e3bcdf603d090c75223e428eb7e1",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2016.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            33,
+            547.96,
+            582.0,
+            744.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ee-1-46.webp",
+      "imageSha256": "d6dabcb5c6adb70e7819d4b042ce062fc210976fe07757822d229ddb0e6df627",
+      "width": 1043,
+      "height": 441,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:fMqc7ZgibsgW3X9A",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 1,
+      "masterNumber": 36,
+      "printedNumber": 26,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2016.pdf",
+      "paperSha256": "07aed03bdf97275bbc416d1834d1030bad83e3bcdf603d090c75223e428eb7e1",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2016.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            33,
+            320.92,
+            582.0,
+            392.44
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ee-1-36.webp",
+      "imageSha256": "b8f3f4c22de53831bcd41fa5442a78cb8c369a14a03aa7b6ce3313691ca1cf1c",
+      "width": 1050,
+      "height": 103,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:vFNH7OJppFpXPq42",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 1,
+      "masterNumber": 39,
+      "printedNumber": 29,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2016.pdf",
+      "paperSha256": "07aed03bdf97275bbc416d1834d1030bad83e3bcdf603d090c75223e428eb7e1",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2016.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            33,
+            595.96,
+            582.0,
+            744.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ee-1-39.webp",
+      "imageSha256": "df643f2ee44b3fc1ffb1d8f7dcb588add3e3462d5a4219f8128eb5743f47b0de",
+      "width": 950,
+      "height": 178,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:cUL29qGq2QvSmBAI",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 1,
+      "masterNumber": 12,
+      "printedNumber": 2,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2016.pdf",
+      "paperSha256": "07aed03bdf97275bbc416d1834d1030bad83e3bcdf603d090c75223e428eb7e1",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2016.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            33,
+            137.08,
+            582.0,
+            187.72
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ee-1-12.webp",
+      "imageSha256": "d05926ccfa4c345b5c7e079be0a9959e8922262092a5b5109e3642788f0997eb",
+      "width": 1037,
+      "height": 48,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:GWduZ6gyB3kSLqhY",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 1,
+      "masterNumber": 38,
+      "printedNumber": 28,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2016.pdf",
+      "paperSha256": "07aed03bdf97275bbc416d1834d1030bad83e3bcdf603d090c75223e428eb7e1",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2016.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            33,
+            491.08,
+            582.0,
+            595.96
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ee-1-38.webp",
+      "imageSha256": "52bbf0f1af6afb0073de261c92ab07ad9b18395042ec03450a055bf85e8ed62f",
+      "width": 1050,
+      "height": 146,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:IcdhbBQNcFmUboVk",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 2,
+      "masterNumber": 43,
+      "printedNumber": 33,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2016.pdf",
+      "paperSha256": "07aed03bdf97275bbc416d1834d1030bad83e3bcdf603d090c75223e428eb7e1",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2016.pdf",
+      "parts": [
+        {
+          "page": 32,
+          "box": [
+            33,
+            366.76,
+            582.0,
+            498.28
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ee-2-43.webp",
+      "imageSha256": "ea8118110a6f9447bf63b91fa4a896288396803bd630fcb8f03efd9c32c07bba",
+      "width": 861,
+      "height": 211,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:l6fdU0zMJgpMaTE4",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 2,
+      "masterNumber": 17,
+      "printedNumber": 7,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2016.pdf",
+      "paperSha256": "07aed03bdf97275bbc416d1834d1030bad83e3bcdf603d090c75223e428eb7e1",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2016.pdf",
+      "parts": [
+        {
+          "page": 27,
+          "box": [
+            33,
+            223.72,
+            582.0,
+            315.16
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ee-2-17.webp",
+      "imageSha256": "e609bb574ea6e0651410595d62289b70abb45b90a092a020260aa2b7eca1ad0d",
+      "width": 757,
+      "height": 175,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:uLnNqqpZb4B8w3t5",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 2,
+      "masterNumber": 42,
+      "printedNumber": 32,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2016.pdf",
+      "paperSha256": "07aed03bdf97275bbc416d1834d1030bad83e3bcdf603d090c75223e428eb7e1",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2016.pdf",
+      "parts": [
+        {
+          "page": 32,
+          "box": [
+            33,
+            230.2,
+            582.0,
+            366.76
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-ee-2-42.webp",
+      "imageSha256": "949cbbf4d6815cb6b0ef828c96a1ef08036e98148148c29603492e8bf315b1ec",
+      "width": 1048,
+      "height": 282,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-in:fc4jeZEdg7kkSI74",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": null,
+      "masterNumber": 37,
+      "printedNumber": 27,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/InstrumentationEngineering(IN)/IN_2016.pdf",
+      "paperSha256": "b24345705ac4690a38b290c254276467e16e8b0c3efa265fb0b54d5b0088f9a4",
+      "paperFile": "cross-legacy/mirror/wisdom-in-2016.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            33,
+            316.12,
+            565.4400024414062,
+            424
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-in-1-37.webp",
+      "imageSha256": "eef8c27ac294ed18d754f6debebfd845f4f3ab39219c80bcc2e895bfe7f2cf37",
+      "width": 1117,
+      "height": 224,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-in:kW6m9Dr3hFPkF2iX",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": null,
+      "masterNumber": 38,
+      "printedNumber": 28,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/InstrumentationEngineering(IN)/IN_2016.pdf",
+      "paperSha256": "b24345705ac4690a38b290c254276467e16e8b0c3efa265fb0b54d5b0088f9a4",
+      "paperFile": "cross-legacy/mirror/wisdom-in-2016.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            33,
+            424,
+            565.4400024414062,
+            518.2
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-in-1-38.webp",
+      "imageSha256": "4c2c06a17e5c5ad8a295b338d72b8509b5df46086cde6705069eec8e2715d5b7",
+      "width": 1117,
+      "height": 190,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-me:ufyF136TffTgQuXG",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 1,
+      "masterNumber": 14,
+      "printedNumber": 4,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/MechanicalEngineering(ME)/ME2_2016.pdf",
+      "paperSha256": "1dfa984eefbc22456ed39be137f4994021124dadcd610c6997d6c6e7867955db",
+      "paperFile": "cross-legacy/mirror/wisdom-me-2016.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            33,
+            352.65,
+            565.4400024414062,
+            423.57
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-me-1-14.webp",
+      "imageSha256": "4076032559a98cd29b27c738190c577ecfeaf8098bffebab93101524bfa59e24",
+      "width": 1115,
+      "height": 124,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:JMoGLkTXEjIk1ADW",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 1,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/MechanicalEngineering(ME)/ME2_2016.pdf",
+      "paperSha256": "1dfa984eefbc22456ed39be137f4994021124dadcd610c6997d6c6e7867955db",
+      "paperFile": "cross-legacy/mirror/wisdom-me-2016.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            33,
+            79.98,
+            565.4400024414062,
+            172.86
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-me-1-11.webp",
+      "imageSha256": "dd0a58da68fdfffa2bcb81f5baa2166a6c67c56fba477e22a0ff281aa6090da0",
+      "width": 931,
+      "height": 173,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:UZ5Fepxn32knuMlQ",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 2,
+      "masterNumber": 38,
+      "printedNumber": 28,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/MechanicalEngineering(ME)/ME2_2016.pdf",
+      "paperSha256": "1dfa984eefbc22456ed39be137f4994021124dadcd610c6997d6c6e7867955db",
+      "paperFile": "cross-legacy/mirror/wisdom-me-2016.pdf",
+      "parts": [
+        {
+          "page": 25,
+          "box": [
+            33,
+            657.98,
+            565.4400024414062,
+            793.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-me-2-38.webp",
+      "imageSha256": "4596c914c2744781794d33115334a582f726fa0be0b94dfa391c06ea28439847",
+      "width": 1115,
+      "height": 134,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:dakC40V0D3h3UKG8",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 2,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/MechanicalEngineering(ME)/ME2_2016.pdf",
+      "paperSha256": "1dfa984eefbc22456ed39be137f4994021124dadcd610c6997d6c6e7867955db",
+      "paperFile": "cross-legacy/mirror/wisdom-me-2016.pdf",
+      "parts": [
+        {
+          "page": 21,
+          "box": [
+            33,
+            79.98,
+            565.4400024414062,
+            185.34
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-me-2-11.webp",
+      "imageSha256": "faa70c16d9ec3be24f3da7bb3cfc2c0f7218f246c81bfdf9c42efcb7774905c3",
+      "width": 988,
+      "height": 203,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:WPqAWaP0PCta2kf9",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 3,
+      "masterNumber": 39,
+      "printedNumber": 29,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/MechanicalEngineering(ME)/ME2_2016.pdf",
+      "paperSha256": "1dfa984eefbc22456ed39be137f4994021124dadcd610c6997d6c6e7867955db",
+      "paperFile": "cross-legacy/mirror/wisdom-me-2016.pdf",
+      "parts": [
+        {
+          "page": 48,
+          "box": [
+            33,
+            119.82,
+            565.4400024414062,
+            203.22
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-me-3-39.webp",
+      "imageSha256": "21fc6cc5d2d9a491d9c357dd76f15eaff86b4edea2f87a13f3bc21e4d556c2f9",
+      "width": 1115,
+      "height": 149,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:5H72Dia5HF6qNaUl",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 3,
+      "masterNumber": 14,
+      "printedNumber": 4,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/MechanicalEngineering(ME)/ME2_2016.pdf",
+      "paperSha256": "1dfa984eefbc22456ed39be137f4994021124dadcd610c6997d6c6e7867955db",
+      "paperFile": "cross-legacy/mirror/wisdom-me-2016.pdf",
+      "parts": [
+        {
+          "page": 42,
+          "box": [
+            33,
+            375.21,
+            565.4400024414062,
+            440.61
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-me-3-14.webp",
+      "imageSha256": "382e578237f0d247526b861ad88983617155268aea0ea914f711079d3ac46ad7",
+      "width": 1116,
+      "height": 77,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:6CeiORHBeSoTd2qQ",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 3,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/MechanicalEngineering(ME)/ME2_2016.pdf",
+      "paperSha256": "1dfa984eefbc22456ed39be137f4994021124dadcd610c6997d6c6e7867955db",
+      "paperFile": "cross-legacy/mirror/wisdom-me-2016.pdf",
+      "parts": [
+        {
+          "page": 42,
+          "box": [
+            33,
+            79.98,
+            565.4400024414062,
+            187.98
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-me-3-11.webp",
+      "imageSha256": "fa61746f1c2b6f5c3352763577cae1902db05b5a1ea7b0b1071ffc553c3a9f4f",
+      "width": 619,
+      "height": 186,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:uZ987wwnulrXkpVV",
+      "bookSlug": "gate-cross-math",
+      "year": 2016,
+      "set": 3,
+      "masterNumber": 36,
+      "printedNumber": 26,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/MechanicalEngineering(ME)/ME2_2016.pdf",
+      "paperSha256": "1dfa984eefbc22456ed39be137f4994021124dadcd610c6997d6c6e7867955db",
+      "paperFile": "cross-legacy/mirror/wisdom-me-2016.pdf",
+      "parts": [
+        {
+          "page": 47,
+          "box": [
+            33,
+            536.63,
+            565.4400024414062,
+            612.83
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2016-me-3-36.webp",
+      "imageSha256": "0765013ad81597cb7c93f2f6fe7df313990a041b67450e0b618b9de674c7ad01",
+      "width": 1013,
+      "height": 114,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-ce:yE8l8esZlb8j9Blo",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 1,
+      "masterNumber": 12,
+      "printedNumber": 2,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/CivilEngineering(CE)/CE1_2017.pdf",
+      "paperSha256": "42952812544351bdd41d78be6b58697d909ba8b036a6b8d719af097146424c40",
+      "paperFile": "cross-legacy/mirror/wisdom-ce-2017.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            6,
+            277.974,
+            589.0,
+            409.374
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ce-1-12.webp",
+      "imageSha256": "985182b32b26ff60432bcc9252afd22f033b3f01405d528a1722375cf9df537e",
+      "width": 1322,
+      "height": 311,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:dgcm18zxt6dCmbKL",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 1,
+      "masterNumber": 36,
+      "printedNumber": 26,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/CivilEngineering(CE)/CE1_2017.pdf",
+      "paperSha256": "42952812544351bdd41d78be6b58697d909ba8b036a6b8d719af097146424c40",
+      "paperFile": "cross-legacy/mirror/wisdom-ce-2017.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            6,
+            542.814,
+            589.0,
+            829.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ce-1-36.webp",
+      "imageSha256": "6d3c04ca0dd18a52d9dc3e8b1c5b164d9f6b7b43f08db83d669a4715be4fa163",
+      "width": 1325,
+      "height": 317,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:iubEvwhOT20EctBT",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 1,
+      "masterNumber": 38,
+      "printedNumber": 28,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/CivilEngineering(CE)/CE1_2017.pdf",
+      "paperSha256": "42952812544351bdd41d78be6b58697d909ba8b036a6b8d719af097146424c40",
+      "paperFile": "cross-legacy/mirror/wisdom-ce-2017.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            6,
+            364.854,
+            589.0,
+            829.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ce-1-38.webp",
+      "imageSha256": "d2de7c857c77441156859cd02387c8e3994f448ae59853123b2ffbd3325694aa",
+      "width": 1316,
+      "height": 480,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:9pXy4uUdlVhLiSj9",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 1,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/CivilEngineering(CE)/CE1_2017.pdf",
+      "paperSha256": "42952812544351bdd41d78be6b58697d909ba8b036a6b8d719af097146424c40",
+      "paperFile": "cross-legacy/mirror/wisdom-ce-2017.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            6,
+            63.089,
+            589.0,
+            250.974
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ce-1-11.webp",
+      "imageSha256": "629fa360c3b284f1571933e88cd5b58581c77b84d51fcdbf0562c799cf68a7e8",
+      "width": 1319,
+      "height": 355,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:ANh39714XLtPXE4B",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 30,
+      "printedNumber": 20,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/CivilEngineering(CE)/CE1_2017.pdf",
+      "paperSha256": "42952812544351bdd41d78be6b58697d909ba8b036a6b8d719af097146424c40",
+      "paperFile": "cross-legacy/mirror/wisdom-ce-2017.pdf",
+      "parts": [
+        {
+          "page": 34,
+          "box": [
+            6,
+            177.334,
+            589.0,
+            326.084
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ce-2-30.webp",
+      "imageSha256": "59de865b93e843d5b6ff41916394f8592c7ee918589b3bbb0c5a52407f4020b8",
+      "width": 1324,
+      "height": 291,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:M3EKOXzMPvH5tgGV",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 38,
+      "printedNumber": 28,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/CivilEngineering(CE)/CE1_2017.pdf",
+      "paperSha256": "42952812544351bdd41d78be6b58697d909ba8b036a6b8d719af097146424c40",
+      "paperFile": "cross-legacy/mirror/wisdom-ce-2017.pdf",
+      "parts": [
+        {
+          "page": 36,
+          "box": [
+            6,
+            355.974,
+            589.0,
+            589.884
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ce-2-38.webp",
+      "imageSha256": "0c93973deef56aa3ff9924873ea51154efd2463ca65ed77f819771321bf98b8a",
+      "width": 943,
+      "height": 501,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:shzse2h4gNCAWjBR",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/CivilEngineering(CE)/CE1_2017.pdf",
+      "paperSha256": "42952812544351bdd41d78be6b58697d909ba8b036a6b8d719af097146424c40",
+      "paperFile": "cross-legacy/mirror/wisdom-ce-2017.pdf",
+      "parts": [
+        {
+          "page": 28,
+          "box": [
+            6,
+            60.801,
+            589.0,
+            285.874
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ce-2-11.webp",
+      "imageSha256": "0f6c3c3148cc408d372a91f27ea78a63a4c2a57f5763a9a7851fdd7be4e21cff",
+      "width": 1206,
+      "height": 452,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ece:0qfok7pxzv6vjgyF",
+      "bookSlug": "gate-cross-digital",
+      "year": 2017,
+      "set": 1,
+      "masterNumber": 27,
+      "printedNumber": 17,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2017.pdf",
+      "paperSha256": "cc4b47243cc6a6bcec3aca5066e3be2e21e9964c8e9af0c246f0ed1ed4e11ed9",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2017.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            6,
+            204.024,
+            589.0,
+            485.774
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ec-1-27.webp",
+      "imageSha256": "af26df1203ccb29bfa6a0731f80abc70b4580ae2e40b313fb48294968e09b50a",
+      "width": 1312,
+      "height": 597,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:fTmzEG5YCcBxdkvh",
+      "bookSlug": "gate-cross-digital",
+      "year": 2017,
+      "set": 1,
+      "masterNumber": 56,
+      "printedNumber": 46,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2017.pdf",
+      "paperSha256": "cc4b47243cc6a6bcec3aca5066e3be2e21e9964c8e9af0c246f0ed1ed4e11ed9",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2017.pdf",
+      "parts": [
+        {
+          "page": 17,
+          "box": [
+            6,
+            378.524,
+            589.0,
+            829.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ec-1-56.webp",
+      "imageSha256": "5ae9c72c073eb53502525902ac00afc71faa85620ba7a18615aad1a221dfd1ae",
+      "width": 1321,
+      "height": 874,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:Wo0xHjgwJMLBBwmn",
+      "bookSlug": "gate-cross-digital",
+      "year": 2017,
+      "set": 1,
+      "masterNumber": 54,
+      "printedNumber": 44,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2017.pdf",
+      "paperSha256": "cc4b47243cc6a6bcec3aca5066e3be2e21e9964c8e9af0c246f0ed1ed4e11ed9",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2017.pdf",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            6,
+            611.364,
+            589.0,
+            829.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ec-1-54.webp",
+      "imageSha256": "ef59f98d291a7ab9674eb9b13b02b520cfdae86935943f868c1796fec5f5bbcf",
+      "width": 1321,
+      "height": 429,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:jbDxrgm3T4StACAE",
+      "bookSlug": "gate-cross-digital",
+      "year": 2017,
+      "set": 1,
+      "masterNumber": 25,
+      "printedNumber": 15,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2017.pdf",
+      "paperSha256": "cc4b47243cc6a6bcec3aca5066e3be2e21e9964c8e9af0c246f0ed1ed4e11ed9",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2017.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            6,
+            430.794,
+            589.0,
+            829.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ec-1-25.webp",
+      "imageSha256": "9ff0b38b61111c1df4462239b0ddf96d63ea69e3da02a0aebc11d350af55ab70",
+      "width": 1324,
+      "height": 781,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:GTH08474RaWi8uk2",
+      "bookSlug": "gate-cross-digital",
+      "year": 2017,
+      "set": 1,
+      "masterNumber": 53,
+      "printedNumber": 43,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2017.pdf",
+      "paperSha256": "cc4b47243cc6a6bcec3aca5066e3be2e21e9964c8e9af0c246f0ed1ed4e11ed9",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2017.pdf",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            6,
+            396.574,
+            589.0,
+            584.364
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ec-1-53.webp",
+      "imageSha256": "47763f90742e45761e6f1ac0a1da31046697ff2125f89a9bf930bc83642e53a6",
+      "width": 1323,
+      "height": 407,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:nYebxEdpKAJTN8nb",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 1,
+      "masterNumber": 14,
+      "printedNumber": 4,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2017.pdf",
+      "paperSha256": "cc4b47243cc6a6bcec3aca5066e3be2e21e9964c8e9af0c246f0ed1ed4e11ed9",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2017.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            6,
+            81.42,
+            589.0,
+            178.994
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ec-1-14.webp",
+      "imageSha256": "a9b0d7f0ff91e35f6c83df6652d4d1948d14c7c437d2f14d8ad398467189322e",
+      "width": 1317,
+      "height": 97,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:2UrG7BvOpZ7hlGh0",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 1,
+      "masterNumber": 12,
+      "printedNumber": 2,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2017.pdf",
+      "paperSha256": "cc4b47243cc6a6bcec3aca5066e3be2e21e9964c8e9af0c246f0ed1ed4e11ed9",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2017.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            6,
+            291.994,
+            589.0,
+            477.754
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ec-1-12.webp",
+      "imageSha256": "8f3d9d2f308d3d26f8dd5b1248c802862bbfc265ec94149572cb8d1ccd9c7aab",
+      "width": 1188,
+      "height": 452,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:5BiHo0IiMeWUEDlc",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 1,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2017.pdf",
+      "paperSha256": "cc4b47243cc6a6bcec3aca5066e3be2e21e9964c8e9af0c246f0ed1ed4e11ed9",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2017.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            6,
+            40.479,
+            589.0,
+            264.994
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ec-1-11.webp",
+      "imageSha256": "5f3f6edc9a48d4712f5a2e37d6d5890ce9d4fc6d3f8928bb14278a68133af223",
+      "width": 1205,
+      "height": 462,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:lNesEMpLYp9iOnIi",
+      "bookSlug": "gate-cross-digital",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 54,
+      "printedNumber": 44,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2017.pdf",
+      "paperSha256": "cc4b47243cc6a6bcec3aca5066e3be2e21e9964c8e9af0c246f0ed1ed4e11ed9",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2017.pdf",
+      "parts": [
+        {
+          "page": 47,
+          "box": [
+            6,
+            102.414,
+            589.0,
+            829.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ec-2-54.webp",
+      "imageSha256": "4464343d093cc1b681ededfc955cca52648df83edb9f31f63fd039cb4c9a04e0",
+      "width": 1325,
+      "height": 1200,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:o285NgOFrLIjwtQv",
+      "bookSlug": "gate-cross-digital",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 55,
+      "printedNumber": 45,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2017.pdf",
+      "paperSha256": "cc4b47243cc6a6bcec3aca5066e3be2e21e9964c8e9af0c246f0ed1ed4e11ed9",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2017.pdf",
+      "parts": [
+        {
+          "page": 48,
+          "box": [
+            6,
+            69.705,
+            589.0,
+            829.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ec-2-55.webp",
+      "imageSha256": "05be9673c4d17e4b6f9bd1f8989c9408dd7408d5db8420f9857ae81504e4bd2c",
+      "width": 1173,
+      "height": 1347,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:3JEpgXTKFgs05DXW",
+      "bookSlug": "gate-cross-digital",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 26,
+      "printedNumber": 16,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2017.pdf",
+      "paperSha256": "cc4b47243cc6a6bcec3aca5066e3be2e21e9964c8e9af0c246f0ed1ed4e11ed9",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2017.pdf",
+      "parts": [
+        {
+          "page": 34,
+          "box": [
+            6,
+            48.823,
+            589.0,
+            538.464
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ec-2-26.webp",
+      "imageSha256": "39565228778d655b0acee055cfa9117979605ca93f27764de330baefe7ab2f79",
+      "width": 1130,
+      "height": 1055,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:Ky9WZqsfIlg2PeNF",
+      "bookSlug": "gate-cross-digital",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 53,
+      "printedNumber": 43,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2017.pdf",
+      "paperSha256": "cc4b47243cc6a6bcec3aca5066e3be2e21e9964c8e9af0c246f0ed1ed4e11ed9",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2017.pdf",
+      "parts": [
+        {
+          "page": 46,
+          "box": [
+            6,
+            78.659,
+            589.0,
+            829.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ec-2-53.webp",
+      "imageSha256": "ba718ca9e69e1e915cff458cfc39d607b9f175ca3921179f66b5cca783938b42",
+      "width": 1315,
+      "height": 1047,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:ZdTKvOjG2AlvKboh",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 39,
+      "printedNumber": 29,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2017.pdf",
+      "paperSha256": "cc4b47243cc6a6bcec3aca5066e3be2e21e9964c8e9af0c246f0ed1ed4e11ed9",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2017.pdf",
+      "parts": [
+        {
+          "page": 39,
+          "box": [
+            6,
+            553.164,
+            589.0,
+            697.254
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ec-2-39.webp",
+      "imageSha256": "ecf14c2e0a24bc6228cf37c05a767a7571771bc54f63f53cae2348f23ae265c6",
+      "width": 1317,
+      "height": 239,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:MSaWJBVOZp8acxEp",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 5,
+      "printedNumber": 60,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2017.pdf",
+      "paperSha256": "cc4b47243cc6a6bcec3aca5066e3be2e21e9964c8e9af0c246f0ed1ed4e11ed9",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2017.pdf",
+      "parts": [
+        {
+          "page": 54,
+          "box": [
+            6,
+            60.6,
+            589.0,
+            213.018
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ec-2-05.webp",
+      "imageSha256": "61e43600f9889c4ae0291409cb99d1cec750db0c3aa39ab054ce8c39d128991c",
+      "width": 1306,
+      "height": 238,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:QTpuVu7h0pR9Xjj9",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectronicsandCommunicationEngineering(EC)/EC_2017.pdf",
+      "paperSha256": "cc4b47243cc6a6bcec3aca5066e3be2e21e9964c8e9af0c246f0ed1ed4e11ed9",
+      "paperFile": "cross-legacy/mirror/wisdom-ec-2017.pdf",
+      "parts": [
+        {
+          "page": 27,
+          "box": [
+            6,
+            56.019,
+            589.0,
+            324.454
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ec-2-11.webp",
+      "imageSha256": "19908f6fa177c3eb8e4c72ff1e2174e77f76c7aa650f3a6eb766b06201d92c69",
+      "width": 978,
+      "height": 522,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ee:yg9OqrNWKtfhxsCM",
+      "bookSlug": "gate-cross-digital",
+      "year": 2017,
+      "set": 1,
+      "masterNumber": 46,
+      "printedNumber": 36,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2017.pdf",
+      "paperSha256": "4f47fa80de43cc85a9d4ddf87123aee11fb5f5f4e507ca116dd503f4fb009bb5",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2017.pdf",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            6,
+            70.429,
+            589.0,
+            413.565
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ee-1-46.webp",
+      "imageSha256": "915250a24e40c1f2efd7dcb5b2981758ac09f8eb983526e82d7e80b2c78ff527",
+      "width": 1005,
+      "height": 732,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:WgDpfeFnoEytpAg5",
+      "bookSlug": "gate-cross-digital",
+      "year": 2017,
+      "set": 1,
+      "masterNumber": 47,
+      "printedNumber": 37,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2017.pdf",
+      "paperSha256": "4f47fa80de43cc85a9d4ddf87123aee11fb5f5f4e507ca116dd503f4fb009bb5",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2017.pdf",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            6,
+            440.565,
+            589.0,
+            829.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ee-1-47.webp",
+      "imageSha256": "080fc1dc37a0d4ca1b70e7051f69eee8dfcb8786c33ac5e2b40659fccb9f983f",
+      "width": 1328,
+      "height": 745,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:bx8bUwNpNLGdUR4C",
+      "bookSlug": "gate-cross-digital",
+      "year": 2017,
+      "set": 1,
+      "masterNumber": 23,
+      "printedNumber": 13,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2017.pdf",
+      "paperSha256": "4f47fa80de43cc85a9d4ddf87123aee11fb5f5f4e507ca116dd503f4fb009bb5",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2017.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            6,
+            322.614,
+            589.0,
+            423.594
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ee-1-23.webp",
+      "imageSha256": "7ae7497c74aa5c8de2cc1836604edd4c65711975413cb10a970a0f9f42ff4ec8",
+      "width": 1006,
+      "height": 257,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:bVcMuqx4EBfjzva9",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 1,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2017.pdf",
+      "paperSha256": "4f47fa80de43cc85a9d4ddf87123aee11fb5f5f4e507ca116dd503f4fb009bb5",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2017.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            6,
+            65.422,
+            589.0,
+            312.641
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ee-1-11.webp",
+      "imageSha256": "f3feba93bfee91c2cd9f967e7746e51fe628fb1e8b8f507aaa6cc2a48d7446b5",
+      "width": 1310,
+      "height": 492,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:OB4MTy0T3aZj4hqh",
+      "bookSlug": "gate-cross-digital",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 20,
+      "printedNumber": 10,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2017.pdf",
+      "paperSha256": "4f47fa80de43cc85a9d4ddf87123aee11fb5f5f4e507ca116dd503f4fb009bb5",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2017.pdf",
+      "parts": [
+        {
+          "page": 32,
+          "box": [
+            6,
+            47.397,
+            589.0,
+            340.954
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ee-2-20.webp",
+      "imageSha256": "0fc46e33f1e89f2f5900278e7f1f9efdfdc27a7cb64184eb67914c1b20ed69f0",
+      "width": 1118,
+      "height": 685,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:ZS9R5Id4eA1EsfL4",
+      "bookSlug": "gate-cross-digital",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 59,
+      "printedNumber": 49,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2017.pdf",
+      "paperSha256": "4f47fa80de43cc85a9d4ddf87123aee11fb5f5f4e507ca116dd503f4fb009bb5",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2017.pdf",
+      "parts": [
+        {
+          "page": 46,
+          "box": [
+            6,
+            63.584,
+            589.0,
+            829.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ee-2-59.webp",
+      "imageSha256": "b465cc3cc4f575629e6895e664ba031a7c18c6446fd18dc0fb17554ae144e147",
+      "width": 1322,
+      "height": 1083,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:3D52cYxXwpu9gPxT",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 50,
+      "printedNumber": 40,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2017.pdf",
+      "paperSha256": "4f47fa80de43cc85a9d4ddf87123aee11fb5f5f4e507ca116dd503f4fb009bb5",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2017.pdf",
+      "parts": [
+        {
+          "page": 43,
+          "box": [
+            6,
+            562.944,
+            589.0,
+            829.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ee-2-50.webp",
+      "imageSha256": "e975c4c4ebc3834a4b46b58b1ee8a16007ebaafdb8612325fd489bf466043003",
+      "width": 1319,
+      "height": 334,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:Qam22qKGjb4VV8yn",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2017.pdf",
+      "paperSha256": "4f47fa80de43cc85a9d4ddf87123aee11fb5f5f4e507ca116dd503f4fb009bb5",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2017.pdf",
+      "parts": [
+        {
+          "page": 29,
+          "box": [
+            6,
+            66.107,
+            589.0,
+            238.376
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ee-2-11.webp",
+      "imageSha256": "4460606669921d65f4cc98beb24483fe8422c022f64f9acbd9bcdaf3edcc9fce",
+      "width": 1320,
+      "height": 198,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:hyRoNpYLMwWiUXPw",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 38,
+      "printedNumber": 28,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2017.pdf",
+      "paperSha256": "4f47fa80de43cc85a9d4ddf87123aee11fb5f5f4e507ca116dd503f4fb009bb5",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2017.pdf",
+      "parts": [
+        {
+          "page": 38,
+          "box": [
+            6,
+            67.884,
+            589.0,
+            310.534
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ee-2-38.webp",
+      "imageSha256": "e92ddeb97d77d5e3ac871e492a14c136d5be1ef918e04be0d22cc549308b897d",
+      "width": 1280,
+      "height": 517,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:T34pzSnSfylZlv7N",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 27,
+      "printedNumber": 17,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/ElectricalEngineering(EE)/EE_2017.pdf",
+      "paperSha256": "4f47fa80de43cc85a9d4ddf87123aee11fb5f5f4e507ca116dd503f4fb009bb5",
+      "paperFile": "cross-legacy/mirror/wisdom-ee-2017.pdf",
+      "parts": [
+        {
+          "page": 34,
+          "box": [
+            6,
+            439.424,
+            589.0,
+            594.554
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-ee-2-27.webp",
+      "imageSha256": "088d4937d9c2d025596a6e63ae67c85e7acdc4ecc66661ff41f19eceefe958b7",
+      "width": 1324,
+      "height": 309,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-in:EETezmNiqlchkJJh",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": null,
+      "masterNumber": 36,
+      "printedNumber": 26,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/InstrumentationEngineering(IN)/IN_2017.pdf",
+      "paperSha256": "050efc8e9a2be8aa642fe91a6508da81f257a07a288c4a0ef7193a4dda298784",
+      "paperFile": "cross-legacy/mirror/wisdom-in-2017.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            6,
+            667.454,
+            589.0,
+            829.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-in-1-36.webp",
+      "imageSha256": "f585071a8253c1e22441aaff1af2a2150eb45db67483a2c63ea5c405998faa7f",
+      "width": 1321,
+      "height": 205,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-in:OrY2viIndmvKexA0",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/InstrumentationEngineering(IN)/IN_2017.pdf",
+      "paperSha256": "050efc8e9a2be8aa642fe91a6508da81f257a07a288c4a0ef7193a4dda298784",
+      "paperFile": "cross-legacy/mirror/wisdom-in-2017.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            6,
+            68.603,
+            589.0,
+            151.176
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-in-1-11.webp",
+      "imageSha256": "a089fa7b15ecfdfa6c9064f789771061085c1f05d918713fc96aaaf6630b7650",
+      "width": 1316,
+      "height": 66,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-in:EcALXu2XD1f5ckm7",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": null,
+      "masterNumber": 12,
+      "printedNumber": 2,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/InstrumentationEngineering(IN)/IN_2017.pdf",
+      "paperSha256": "050efc8e9a2be8aa642fe91a6508da81f257a07a288c4a0ef7193a4dda298784",
+      "paperFile": "cross-legacy/mirror/wisdom-in-2017.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            6,
+            178.176,
+            589.0,
+            647.771
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-in-1-12.webp",
+      "imageSha256": "3ae2560176cced4a28a6fea46e3d810861296188fe43fcf4640ae0ad7c242433",
+      "width": 1304,
+      "height": 981,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-in:TFrcuABP1OXOoYoS",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": null,
+      "masterNumber": 14,
+      "printedNumber": 4,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/InstrumentationEngineering(IN)/IN_2017.pdf",
+      "paperSha256": "050efc8e9a2be8aa642fe91a6508da81f257a07a288c4a0ef7193a4dda298784",
+      "paperFile": "cross-legacy/mirror/wisdom-in-2017.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            6,
+            47.398,
+            589.0,
+            281.623
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-in-1-14.webp",
+      "imageSha256": "deab18d72c279d411a967ae488fcf460d94bb3f61a463289444c9e0b90fd030c",
+      "width": 1296,
+      "height": 323,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-me:8Q9qhu01swxxD4de",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 1,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/MechanicalEngineering(ME)/ME2_2017.pdf",
+      "paperSha256": "ad08dab9f7cdb406c84a13166764916d6298ce19bb97885e553e2f6cb11b84f0",
+      "paperFile": "cross-legacy/mirror/wisdom-me-2017.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            6,
+            59.812,
+            589.0,
+            242.268
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-me-1-11.webp",
+      "imageSha256": "85b31b225b4005cde0f901947ec9c59c48281e675391320f3058e05b6473853e",
+      "width": 1207,
+      "height": 334,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:yUVmAFA5JLIX841K",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 1,
+      "masterNumber": 15,
+      "printedNumber": 5,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/MechanicalEngineering(ME)/ME2_2017.pdf",
+      "paperSha256": "ad08dab9f7cdb406c84a13166764916d6298ce19bb97885e553e2f6cb11b84f0",
+      "paperFile": "cross-legacy/mirror/wisdom-me-2017.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            6,
+            67.992,
+            589.0,
+            117.574
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-me-1-15.webp",
+      "imageSha256": "71cb10a3914149e80d618b10722098cb85666fbafece45855fb7d0ab534ccade",
+      "width": 1318,
+      "height": 59,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:8keiECgaNqkkGFi4",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 38,
+      "printedNumber": 28,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/MechanicalEngineering(ME)/ME2_2017.pdf",
+      "paperSha256": "ad08dab9f7cdb406c84a13166764916d6298ce19bb97885e553e2f6cb11b84f0",
+      "paperFile": "cross-legacy/mirror/wisdom-me-2017.pdf",
+      "parts": [
+        {
+          "page": 29,
+          "box": [
+            6,
+            176.784,
+            589.0,
+            354.364
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-me-2-38.webp",
+      "imageSha256": "cedd7997d3ac158165699f94a12b97fcae6cde7917bd6d9bd7baf9fdf2ff1293",
+      "width": 1312,
+      "height": 351,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:AzNet4rkwYkZ9wwq",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/MechanicalEngineering(ME)/ME2_2017.pdf",
+      "paperSha256": "ad08dab9f7cdb406c84a13166764916d6298ce19bb97885e553e2f6cb11b84f0",
+      "paperFile": "cross-legacy/mirror/wisdom-me-2017.pdf",
+      "parts": [
+        {
+          "page": 23,
+          "box": [
+            6,
+            93.357,
+            589.0,
+            197.995
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-me-2-11.webp",
+      "imageSha256": "db7903fc0fe7aabe20e4ad892ec1491be5c560e6394c3743d4ea00d0e0e36e2f",
+      "width": 1318,
+      "height": 94,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:O077R502e1bb3eVW",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 14,
+      "printedNumber": 4,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/MechanicalEngineering(ME)/ME2_2017.pdf",
+      "paperSha256": "ad08dab9f7cdb406c84a13166764916d6298ce19bb97885e553e2f6cb11b84f0",
+      "paperFile": "cross-legacy/mirror/wisdom-me-2017.pdf",
+      "parts": [
+        {
+          "page": 23,
+          "box": [
+            6,
+            472.072,
+            589.0,
+            602.59
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-me-2-14.webp",
+      "imageSha256": "b1452c510930c65ae8d280ad73bf6323d83432756065a347df192f11261de4b5",
+      "width": 1321,
+      "height": 234,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:zaduAuEaZSdVbbKN",
+      "bookSlug": "gate-cross-math",
+      "year": 2017,
+      "set": 2,
+      "masterNumber": 13,
+      "printedNumber": 3,
+      "paperUrl": "https://www.wisdommaterials.com/download/Education/Gate/MechanicalEngineering(ME)/ME2_2017.pdf",
+      "paperSha256": "ad08dab9f7cdb406c84a13166764916d6298ce19bb97885e553e2f6cb11b84f0",
+      "paperFile": "cross-legacy/mirror/wisdom-me-2017.pdf",
+      "parts": [
+        {
+          "page": 23,
+          "box": [
+            6,
+            321.984,
+            589.0,
+            445.072
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2017-me-2-13.webp",
+      "imageSha256": "be47eb01ceba14826995ea5215c40955e708af11ff51a9505fc2e90804e6965c",
+      "width": 1320,
+      "height": 308,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-ece:coyWMfHSQSUPqcdOxIjf7629jjz1mxbe1",
+      "bookSlug": "gate-cross-digital",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 19,
+      "printedNumber": 9,
+      "paperUrl": "https://entri.app/blog/wp-content/uploads/2021/09/GATE_2018_EC_QuestionPaper.pdf",
+      "paperSha256": "713b2935a3df911b4a9ac7b596ae49c2ea95a980650ef16c4cf87e291ab26f8a",
+      "paperFile": "cross-legacy/2018-ec-entri.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            34,
+            332.93,
+            563.4400024414062,
+            792.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-ec-1-19.webp",
+      "imageSha256": "827fcdbee2d647c1a65397e8f53fef00cd07752327cd3585ed42f5e9d252fc6a",
+      "width": 1115,
+      "height": 361,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:o0mcK01mMYorrNfG2cjf76dm0jz3zr1og",
+      "bookSlug": "gate-cross-digital",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 41,
+      "printedNumber": 31,
+      "paperUrl": "https://entri.app/blog/wp-content/uploads/2021/09/GATE_2018_EC_QuestionPaper.pdf",
+      "paperSha256": "713b2935a3df911b4a9ac7b596ae49c2ea95a980650ef16c4cf87e291ab26f8a",
+      "paperFile": "cross-legacy/2018-ec-entri.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            34,
+            405.55,
+            563.4400024414062,
+            792.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-ec-1-41.webp",
+      "imageSha256": "5b3121861c8b5a4f5091ba9b211793eb2e6f18f5513f39bb4c6053db5b27e36e",
+      "width": 1105,
+      "height": 787,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:BMOX3jbT1fi0v83uZyjf769xsjziq38f8",
+      "bookSlug": "gate-cross-digital",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 29,
+      "printedNumber": 19,
+      "paperUrl": "https://entri.app/blog/wp-content/uploads/2021/09/GATE_2018_EC_QuestionPaper.pdf",
+      "paperSha256": "713b2935a3df911b4a9ac7b596ae49c2ea95a980650ef16c4cf87e291ab26f8a",
+      "paperFile": "cross-legacy/2018-ec-entri.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            34,
+            46.92,
+            563.4400024414062,
+            159.86
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-ec-1-29.webp",
+      "imageSha256": "110a5550157cffc54a4ed69bb9a125917155c800e6f5143dde3a9754aafd6fe0",
+      "width": 1115,
+      "height": 176,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:EHMAxrhDIIvsmsgaoMjf76htyjzlgw4i1",
+      "bookSlug": "gate-cross-math",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 33,
+      "printedNumber": 23,
+      "paperUrl": "https://entri.app/blog/wp-content/uploads/2021/09/GATE_2018_EC_QuestionPaper.pdf",
+      "paperSha256": "713b2935a3df911b4a9ac7b596ae49c2ea95a980650ef16c4cf87e291ab26f8a",
+      "paperFile": "cross-legacy/2018-ec-entri.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            34,
+            391.27,
+            563.4400024414062,
+            454.27
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-ec-1-33.webp",
+      "imageSha256": "ca82b12b3eb3d61d7d76373846b354a28381a5c6ad078079a89082d48ece7be7",
+      "width": 1113,
+      "height": 97,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:dkVYpHNYd9Tojo7EtLjf76htyjzkjh866",
+      "bookSlug": "gate-cross-math",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 32,
+      "printedNumber": 22,
+      "paperUrl": "https://entri.app/blog/wp-content/uploads/2021/09/GATE_2018_EC_QuestionPaper.pdf",
+      "paperSha256": "713b2935a3df911b4a9ac7b596ae49c2ea95a980650ef16c4cf87e291ab26f8a",
+      "paperFile": "cross-legacy/2018-ec-entri.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            34,
+            312.41,
+            563.4400024414062,
+            391.27
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-ec-1-32.webp",
+      "imageSha256": "15cf9a830bda93b663c53986d0e7c3cdbb59763f7b1de0039f103a11153f5349",
+      "width": 1113,
+      "height": 138,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:HvuaugYrGHPNyDbtBtjf76htyjzkishmx",
+      "bookSlug": "gate-cross-math",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 21,
+      "printedNumber": 11,
+      "paperUrl": "https://entri.app/blog/wp-content/uploads/2021/09/GATE_2018_EC_QuestionPaper.pdf",
+      "paperSha256": "713b2935a3df911b4a9ac7b596ae49c2ea95a980650ef16c4cf87e291ab26f8a",
+      "paperFile": "cross-legacy/2018-ec-entri.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            34,
+            363.05,
+            563.4400024414062,
+            527.83
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2018-ec-1-21.webp",
+      "imageSha256": "ac8e339320580e778af16ef4698d768ed32b4555e985a9dc935802e83aa60d0d",
+      "width": 820,
+      "height": 320,
+      "sourcePaperCode": "EC"
     }
   ]
 }

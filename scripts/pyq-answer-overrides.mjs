@@ -49,6 +49,7 @@ export const OFFICIAL_ANSWER_OVERRIDES = Object.fromEntries(
                   ? options[0]
                   : options,
           ...(answerAlternatives ? { answerAlternatives } : {}),
+          ...(row.paperLabel ? { paperIdentity: { set: paper.set, paperLabel: row.paperLabel } } : {}),
           tolerance: ranges
             ? { ranges }
             : numeric

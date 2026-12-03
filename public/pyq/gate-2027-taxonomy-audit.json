@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v24-checked-practice",
-  "bankGeneratedAt": "2026-12-02T16:45:10.539Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v25-checked-practice",
+  "bankGeneratedAt": "2026-12-03T04:12:55.039Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -41,8 +41,8 @@
     "bankSubjectCount": 14,
     "bankTopicCount": 100,
     "canonicalSubjectQuestionCounts": {
-      "discrete-mathematics": 401,
-      "engineering-mathematics": 754,
+      "discrete-mathematics": 402,
+      "engineering-mathematics": 753,
       "digital-logic": 516,
       "coa": 283,
       "programming-data-structures": 392,
@@ -62,8 +62,8 @@
     },
     "questionTypes": {
       "AMBIGUOUS": 1,
-      "MARKS_TO_ALL": 11,
-      "MCQ": 3310,
+      "MARKS_TO_ALL": 12,
+      "MCQ": 3309,
       "MSQ": 245,
       "NAT": 657,
       "SUBJECTIVE": 20,
@@ -82,12 +82,12 @@
     },
     "answerStatuses": {
       "ambiguous": 1,
-      "available": 4232,
-      "marks-to-all": 11,
+      "available": 4231,
+      "marks-to-all": 12,
       "unsupported": 90
     },
     "answerProvenanceKinds": {
-      "examside-key": 674,
+      "examside-key": 524,
       "gateoverflow_top_answer": 46,
       "independent-audit": 8,
       "learner-provided-screenshot": 30,
@@ -97,7 +97,7 @@
       "official_key": 2,
       "official-answer-key": 5,
       "official-marked-solution": 65,
-      "pdf_answer_key": 2163
+      "pdf_answer_key": 2313
     },
     "books": [
       {
@@ -190,17 +190,17 @@
       }
     ],
     "scoringMetadata": {
-      "standardQuestionCount": 4212,
-      "answerAvailableStandardQuestionCount": 4212,
-      "standardRuleEvaluableQuestionCount": 4114,
+      "standardQuestionCount": 4211,
+      "answerAvailableStandardQuestionCount": 4211,
+      "standardRuleEvaluableQuestionCount": 4113,
       "standardRuleEvaluablePercentOfAnswerAvailableStandard": 97.7,
-      "marksToAllQuestionCount": 11,
-      "ruleEvaluableMarksToAllQuestionCount": 11,
+      "marksToAllQuestionCount": 12,
+      "ruleEvaluableMarksToAllQuestionCount": 12,
       "totalRuleEvaluableQuestionCount": 4125,
-      "officialKeyVerifiedExactQuestionCount": 2163,
-      "officialKeyVerifiedOneMarkCount": 965,
-      "officialKeyVerifiedTwoMarkCount": 1076,
-      "unverifiedMarkProvenanceRuleEvaluableCount": 1962,
+      "officialKeyVerifiedExactQuestionCount": 2313,
+      "officialKeyVerifiedOneMarkCount": 1042,
+      "officialKeyVerifiedTwoMarkCount": 1149,
+      "unverifiedMarkProvenanceRuleEvaluableCount": 1812,
       "pdfMarkConflicts": [],
       "policy": "Stored MCQ/MSQ/NAT rows with a valid answer, answer provenance, and a supported mark scheme are rule-evaluable rows. MARKS_TO_ALL rows are counted separately and require supported marks and provenance. Only matching structured PDF-answer-key marks are labelled official-key verified exact; tag-only marks are not promoted to verified provenance."
     }
@@ -826,7 +826,7 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "set-theory",
       "status": "current",
-      "questionCount": 35
+      "questionCount": 36
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -910,7 +910,7 @@
       "canonicalSubjectId": "engineering-mathematics",
       "topicSlug": "probability-statistics",
       "status": "current",
-      "questionCount": 301
+      "questionCount": 300
     },
     {
       "bankSubjectSlug": "digital-logic",
@@ -924,14 +924,14 @@
       "canonicalSubjectId": "digital-logic",
       "topicSlug": "boolean-algebra",
       "status": "current",
-      "questionCount": 174
+      "questionCount": 170
     },
     {
       "bankSubjectSlug": "digital-logic",
       "canonicalSubjectId": "digital-logic",
       "topicSlug": "combinational-circuit",
       "status": "current",
-      "questionCount": 117
+      "questionCount": 121
     },
     {
       "bankSubjectSlug": "digital-logic",
@@ -1520,7 +1520,7 @@
     "Historical and supporting questions remain available but are excluded from current-syllabus coverage evidence.",
     "Broad and review-required leaves are visible gaps, not claims of verified row-level coverage.",
     "Book sourceClass and difficultyFloor describe a source collection; row-level answer and mark authority remains explicit in answerSource.",
-    "4,114 standard rows and 11 marks-to-all rows are rule-evaluable from stored metadata; only 2,163 rows have official PDF-key-verified marks.",
+    "4,113 standard rows and 12 marks-to-all rows are rule-evaluable from stored metadata; only 2,313 rows have official PDF-key-verified marks.",
     "Structured PDF-answer-key marks are authoritative over contradictory archive tags; the 2026 split is locked at 60 one-mark and 70 two-mark questions."
   ]
 }

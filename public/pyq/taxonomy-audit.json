@@ -1,20 +1,20 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v24-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v25-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
   "subjectCount": 14,
   "topicCount": 100,
   "classificationBasis": {
-    "audited-source-scope": 1239,
+    "audited-source-scope": 1234,
     "broad-topic-tag": 11,
     "content-rule": 92,
-    "manual-content-audit": 284,
+    "manual-content-audit": 289,
     "ordered-topic-tag": 2132,
     "subject-rule": 267,
     "topic-rule": 309
   },
-  "manualCorrectionCount": 284,
+  "manualCorrectionCount": 289,
   "manualCorrections": [
     {
       "id": "es:gate-da:mdj6jatk",
@@ -125,6 +125,33 @@
       "reason": "Evaluate tuple relational calculus over the supplied relations."
     },
     {
+      "id": "es:gate-ece:L9TzVxq0cfcl1Q3M",
+      "year": 2016,
+      "set": 1,
+      "number": "6",
+      "subjectSlug": "digital-logic",
+      "topicSlug": "combinational-circuit",
+      "reason": "Evaluate the output of a drawn combinational circuit."
+    },
+    {
+      "id": "es:gate-ece:mmGB8KqFi0uaOVVL",
+      "year": 2015,
+      "set": 2,
+      "number": "10",
+      "subjectSlug": "digital-logic",
+      "topicSlug": "combinational-circuit",
+      "reason": "Identify the missing gates in a combinational circuit from its specified output."
+    },
+    {
+      "id": "es:gate-ece:MSaWJBVOZp8acxEp",
+      "year": 2017,
+      "set": 2,
+      "number": "13",
+      "subjectSlug": "discrete-mathematics",
+      "topicSlug": "set-theory",
+      "reason": "Use inclusion-exclusion on the three course enrollment sets."
+    },
+    {
       "id": "es:gate-ece:orMOGMkDDMxU4tXt",
       "year": 2014,
       "set": 3,
@@ -132,6 +159,24 @@
       "subjectSlug": "digital-logic",
       "topicSlug": "combinational-circuit",
       "reason": "Evaluate a combinational circuit built from two multiplexers."
+    },
+    {
+      "id": "es:gate-ece:xndvNehbpiSnUi6q",
+      "year": 2015,
+      "set": 1,
+      "number": "12",
+      "subjectSlug": "digital-logic",
+      "topicSlug": "combinational-circuit",
+      "reason": "Trace a combinational circuit with unequal logic paths and gate delay."
+    },
+    {
+      "id": "es:gate-ee:OB4MTy0T3aZj4hqh",
+      "year": 2017,
+      "set": 2,
+      "number": "4",
+      "subjectSlug": "digital-logic",
+      "topicSlug": "combinational-circuit",
+      "reason": "Trace the output of a three-input combinational circuit."
     },
     {
       "id": "go:1003",
@@ -2587,7 +2632,7 @@
     },
     {
       "slug": "discrete-mathematics",
-      "count": 401,
+      "count": 402,
       "topics": [
         {
           "slug": "propositional-logic",
@@ -2597,7 +2642,7 @@
         {
           "slug": "set-theory",
           "label": "Set Theory",
-          "count": 35
+          "count": 36
         },
         {
           "slug": "relation",
@@ -2648,7 +2693,7 @@
     },
     {
       "slug": "engineering-mathematics",
-      "count": 754,
+      "count": 753,
       "topics": [
         {
           "slug": "linear-algebra",
@@ -2663,7 +2708,7 @@
         {
           "slug": "probability-statistics",
           "label": "Probability & Statistics",
-          "count": 301
+          "count": 300
         }
       ]
     },
@@ -2679,12 +2724,12 @@
         {
           "slug": "boolean-algebra",
           "label": "Boolean Algebra",
-          "count": 174
+          "count": 170
         },
         {
           "slug": "combinational-circuit",
           "label": "Combinational Circuit",
-          "count": 117
+          "count": 121
         },
         {
           "slug": "sequential-circuit",

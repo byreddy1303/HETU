@@ -33,6 +33,7 @@ describe('independently extracted official keys', () => {
           year: paper.year,
           set: paper.set,
           number: key.archiveNumber,
+          ...('paperLabel' in key && { paperLabel: key.paperLabel }),
           marks: key.marks,
           type: bonus ? 'MARKS_TO_ALL' : key.type
         });

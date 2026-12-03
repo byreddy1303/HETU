@@ -7,6 +7,7 @@ approved image, key, or mark requires a new review, never automatic re-approval.
 from __future__ import annotations
 import argparse
 from collections import Counter, defaultdict
+from contextlib import nullcontext
 import hashlib
 import json
 from pathlib import Path
@@ -91,9 +92,12 @@ def main():
                 f'{year}-CS{set_number}-paper.pdf' if year >= 2024 else f'{year}-paper.pdf'
             )
             path = args.pdf_dir / name
+            # The 2017 branch PDFs reuse watermark images across pages. A fresh
+            # document per crop makes their rendering independent of page order.
+            reopen_for_crop = year == 2017 and bool(layout.get('sourcePaperCode'))
             if name not in documents:
                 assert digest(path) == layout['paperSha256'], f'Changed source PDF: {name}'
-                if args.render_dir:
+                if args.render_dir and not reopen_for_crop:
                     import pymupdf
                     documents[name] = pymupdf.open(path)
                     if year == 2017:
@@ -104,17 +108,20 @@ def main():
             if args.render_dir:
                 from PIL import Image, ImageOps
                 pieces = []
-                for part in layout['parts']:
-                    page = documents[name][part['page']-1]
-                    if year not in (2019, 2021):
-                        page.get_text('dict')  # Match font initialization used during source review.
-                    pix = page.get_pixmap(
-                        matrix=pymupdf.Matrix(layouts['renderScale'], layouts['renderScale']),
-                        clip=pymupdf.Rect(part['box']), alpha=False)
-                    im = Image.frombytes('RGB', (pix.width, pix.height), pix.samples)
-                    bbox = im.convert('L').point(lambda v: 255 if v < 240 else 0).getbbox()
-                    assert bbox is not None, uid
-                    pieces.append(ImageOps.expand(im.crop(bbox), border=12, fill='white'))
+                import pymupdf
+                source_document = pymupdf.open(path) if reopen_for_crop else nullcontext(documents[name])
+                with source_document as document:
+                    for part in layout['parts']:
+                        page = document[part['page']-1]
+                        if year not in (2019, 2021) or layout.get('sourcePaperCode'):
+                            page.get_text('dict')  # Match font initialization used during source review.
+                        pix = page.get_pixmap(
+                            matrix=pymupdf.Matrix(layouts['renderScale'], layouts['renderScale']),
+                            clip=pymupdf.Rect(part['box']), alpha=False)
+                        im = Image.frombytes('RGB', (pix.width, pix.height), pix.samples)
+                        bbox = im.convert('L').point(lambda v: 255 if v < 240 else 0).getbbox()
+                        assert bbox is not None, uid
+                        pieces.append(ImageOps.expand(im.crop(bbox), border=12, fill='white'))
                 combined = Image.new('RGB', (max(p.width for p in pieces), sum(p.height for p in pieces)+16*(len(pieces)-1)), 'white')
                 offset = 0
                 for im in pieces:

@@ -653,5 +653,30 @@
     "subjectSlug": "digital-logic",
     "topicSlug": "combinational-circuit",
     "reason": "Evaluate a combinational circuit built from two multiplexers."
+  },
+  "es:gate-ece:xndvNehbpiSnUi6q": {
+    "subjectSlug": "digital-logic",
+    "topicSlug": "combinational-circuit",
+    "reason": "Trace a combinational circuit with unequal logic paths and gate delay."
+  },
+  "es:gate-ece:mmGB8KqFi0uaOVVL": {
+    "subjectSlug": "digital-logic",
+    "topicSlug": "combinational-circuit",
+    "reason": "Identify the missing gates in a combinational circuit from its specified output."
+  },
+  "es:gate-ece:L9TzVxq0cfcl1Q3M": {
+    "subjectSlug": "digital-logic",
+    "topicSlug": "combinational-circuit",
+    "reason": "Evaluate the output of a drawn combinational circuit."
+  },
+  "es:gate-ee:OB4MTy0T3aZj4hqh": {
+    "subjectSlug": "digital-logic",
+    "topicSlug": "combinational-circuit",
+    "reason": "Trace the output of a three-input combinational circuit."
+  },
+  "es:gate-ece:MSaWJBVOZp8acxEp": {
+    "subjectSlug": "discrete-mathematics",
+    "topicSlug": "set-theory",
+    "reason": "Use inclusion-exclusion on the three course enrollment sets."
   }
 }

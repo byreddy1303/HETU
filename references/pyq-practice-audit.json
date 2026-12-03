@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v24-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v25-checked-practice",
   "questionCount": 4334,
   "uniqueIdCount": 4334,
   "missingMarksByBook": {
@@ -8,15 +8,15 @@
     "iiith-pgee": 8
   },
   "unavailableAutomaticKeysByType": {
-    "MARKS_TO_ALL/marks-to-all": 11,
+    "MARKS_TO_ALL/marks-to-all": 12,
     "UNSUPPORTED/unsupported": 90,
     "SUBJECTIVE/available": 20,
     "AMBIGUOUS/ambiguous": 1
   },
   "provenance": {
-    "pdfMappingsChecked": 2163,
+    "pdfMappingsChecked": 2313,
     "uidMappingsChecked": 46,
-    "archiveUrlMappingsChecked": 674,
+    "archiveUrlMappingsChecked": 524,
     "mismatches": []
   },
   "duplicateContentGroups": [
@@ -264,7 +264,7 @@
     ]
   ],
   "unquarantinedConflicts": [],
-  "archiveNumberCollisionGroups": 82,
+  "archiveNumberCollisionGroups": 81,
   "limitations": [
     "Mapping consistency is not independent proof of mathematical answer correctness.",
     "These PDF mappings check stored provenance; the separate official-key evidence fixture records the fresh source review.",

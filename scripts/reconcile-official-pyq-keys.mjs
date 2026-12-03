@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Read-only by default. --write applies only independently recorded key fields.
+// Read-only by default. --write applies reviewed key fields and paper identities.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
@@ -22,7 +22,6 @@ const payloads = manifest.subjects.map((s) => ({
 }));
 const byId = new Map(payloads.flatMap(({ data }) => data.questions.map((q) => [q.id, q])));
 const changes = [];
-const fields = ['type', 'answer', 'tolerance', 'marks', 'answerStatus', 'answerAlternatives'];
 for (const paper of OFFICIAL_KEY_REVIEW.papers) {
   const bookSlug = paper.bookSlug ?? 'gate-cse';
   const maxSlot = bookSlug === 'gate-cse' ? 65 : 100;
@@ -40,7 +39,7 @@ for (const paper of OFFICIAL_KEY_REVIEW.papers) {
       !q ||
       q.bookSlug !== bookSlug ||
       q.year !== paper.year ||
-      q.set !== paper.set ||
+      (q.set !== paper.set && !(row.paperLabel && q.set === row.archiveSet)) ||
       q.number !== row.archiveNumber ||
       createHash('sha256').update(q.html).digest('hex') !== row.contentSha256
     )
@@ -54,9 +53,10 @@ for (const paper of OFFICIAL_KEY_REVIEW.papers) {
       tolerance: override.tolerance,
       marks: row.marks,
       answerStatus: override.answerStatus,
-      answerAlternatives: override.answerAlternatives
+      answerAlternatives: override.answerAlternatives,
+      ...override.paperIdentity
     };
-    const changed = fields.filter(
+    const changed = Object.keys(expected).filter(
       (field) => JSON.stringify(q[field]) !== JSON.stringify(expected[field])
     );
     if (changed.length)

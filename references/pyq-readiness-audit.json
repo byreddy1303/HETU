@@ -1,6 +1,6 @@
 {
   "auditedOn": "2026-12-02",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v24-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v25-checked-practice",
   "counts": {
     "questions": 4334,
     "books": 11,
@@ -8,11 +8,11 @@
     "csePapers": 47,
     "missingCsePaperLabels": [],
     "locallyPresentImages": 706,
-    "availableObjectiveKeys": 4208,
-    "standardScorableQuestions": 4110,
+    "availableObjectiveKeys": 4207,
+    "standardScorableQuestions": 4109,
     "missingMarks": 78,
     "quarantinedRows": 4,
-    "officialKeysReviewedThisAudit": 2163
+    "officialKeysReviewedThisAudit": 2313
   },
   "errors": [],
   "papers": [
@@ -1141,7 +1141,7 @@
       "year": 2015,
       "set": 1,
       "questionCount": 3,
-      "marksRepresented": 4,
+      "marksRepresented": 5,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -1150,7 +1150,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-digital",
@@ -1167,7 +1167,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-digital",
@@ -1184,7 +1184,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-digital",
@@ -1201,7 +1201,7 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 5
     },
     {
       "book": "gate-cross-digital",
@@ -1218,7 +1218,7 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 5
     },
     {
       "book": "gate-cross-digital",
@@ -1235,7 +1235,7 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 2
     },
     {
       "book": "gate-cross-digital",
@@ -1248,45 +1248,47 @@
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
-      "availableObjectiveKeys": 3,
-      "standardScorableQuestions": 3,
-      "unavailableObjectiveKeyIds": [],
+      "availableObjectiveKeys": 2,
+      "standardScorableQuestions": 2,
+      "unavailableObjectiveKeyIds": [
+        "es:gate-ece:TD38yq2T8hG9vOOZ"
+      ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-digital",
       "paper": "GATE ECE 2016 Set 2",
       "year": 2016,
       "set": 2,
-      "questionCount": 3,
-      "marksRepresented": 5,
+      "questionCount": 2,
+      "marksRepresented": 3,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
-      "availableObjectiveKeys": 3,
-      "standardScorableQuestions": 3,
+      "availableObjectiveKeys": 2,
+      "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 2
     },
     {
       "book": "gate-cross-digital",
       "paper": "GATE ECE 2016 Set 3",
       "year": 2016,
       "set": 3,
-      "questionCount": 3,
-      "marksRepresented": 5,
+      "questionCount": 4,
+      "marksRepresented": 7,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
-      "availableObjectiveKeys": 3,
-      "standardScorableQuestions": 3,
+      "availableObjectiveKeys": 4,
+      "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-digital",
@@ -1303,7 +1305,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-digital",
@@ -1320,7 +1322,7 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 5
     },
     {
       "book": "gate-cross-digital",
@@ -1337,7 +1339,7 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 2
     },
     {
       "book": "gate-cross-digital",
@@ -1354,7 +1356,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-digital",
@@ -1371,7 +1373,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-digital",
@@ -3028,7 +3030,7 @@
       "year": 2015,
       "set": null,
       "questionCount": 4,
-      "marksRepresented": 6,
+      "marksRepresented": 7,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -3037,7 +3039,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-math",
@@ -3045,7 +3047,7 @@
       "year": 2015,
       "set": 1,
       "questionCount": 6,
-      "marksRepresented": 11,
+      "marksRepresented": 9,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -3054,7 +3056,7 @@
       "standardScorableQuestions": 6,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 6
     },
     {
       "book": "gate-cross-math",
@@ -3062,7 +3064,7 @@
       "year": 2015,
       "set": 1,
       "questionCount": 4,
-      "marksRepresented": 4,
+      "marksRepresented": 5,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -3071,7 +3073,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-math",
@@ -3079,7 +3081,7 @@
       "year": 2015,
       "set": 1,
       "questionCount": 3,
-      "marksRepresented": 5,
+      "marksRepresented": 4,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -3088,7 +3090,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -3105,7 +3107,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-math",
@@ -3113,7 +3115,7 @@
       "year": 2015,
       "set": 2,
       "questionCount": 2,
-      "marksRepresented": 2,
+      "marksRepresented": 3,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -3122,7 +3124,7 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 2
     },
     {
       "book": "gate-cross-math",
@@ -3139,7 +3141,7 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 2
     },
     {
       "book": "gate-cross-math",
@@ -3147,7 +3149,7 @@
       "year": 2015,
       "set": 2,
       "questionCount": 4,
-      "marksRepresented": 7,
+      "marksRepresented": 6,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -3156,7 +3158,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-math",
@@ -3164,7 +3166,7 @@
       "year": 2015,
       "set": 2,
       "questionCount": 4,
-      "marksRepresented": 5,
+      "marksRepresented": 6,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -3173,7 +3175,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-math",
@@ -3190,7 +3192,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-math",
@@ -3198,7 +3200,7 @@
       "year": 2015,
       "set": 3,
       "questionCount": 3,
-      "marksRepresented": 4,
+      "marksRepresented": 5,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -3207,7 +3209,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -3224,7 +3226,7 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 2
     },
     {
       "book": "gate-cross-math",
@@ -3241,7 +3243,7 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 2
     },
     {
       "book": "gate-cross-math",
@@ -3258,7 +3260,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-math",
@@ -3275,24 +3277,24 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 2
     },
     {
       "book": "gate-cross-math",
       "paper": "GATE ECE 2016 Set 1",
       "year": 2016,
       "set": 1,
-      "questionCount": 4,
-      "marksRepresented": 6,
+      "questionCount": 3,
+      "marksRepresented": 4,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
-      "availableObjectiveKeys": 4,
-      "standardScorableQuestions": 4,
+      "availableObjectiveKeys": 3,
+      "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -3309,7 +3311,7 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 2
     },
     {
       "book": "gate-cross-math",
@@ -3326,7 +3328,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -3343,24 +3345,24 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-math",
       "paper": "GATE ECE 2016 Set 2",
       "year": 2016,
       "set": 2,
-      "questionCount": 2,
-      "marksRepresented": 3,
+      "questionCount": 3,
+      "marksRepresented": 5,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
-      "availableObjectiveKeys": 2,
-      "standardScorableQuestions": 2,
+      "availableObjectiveKeys": 3,
+      "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -3377,7 +3379,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-math",
@@ -3385,7 +3387,7 @@
       "year": 2016,
       "set": 3,
       "questionCount": 3,
-      "marksRepresented": 5,
+      "marksRepresented": 4,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -3394,7 +3396,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -3411,7 +3413,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-math",
@@ -3428,7 +3430,7 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 2
     },
     {
       "book": "gate-cross-math",
@@ -3445,7 +3447,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-math",
@@ -3462,7 +3464,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -3479,7 +3481,24 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 1
+    },
+    {
+      "book": "gate-cross-math",
+      "paper": "GATE ECE 2017 Set 2",
+      "year": 2017,
+      "set": 2,
+      "questionCount": 3,
+      "marksRepresented": 4,
+      "expected": null,
+      "coverage": "supplemental-or-filtered",
+      "missingSlots": null,
+      "duplicateSlots": null,
+      "availableObjectiveKeys": 3,
+      "standardScorableQuestions": 3,
+      "unavailableObjectiveKeyIds": [],
+      "missingMarkIds": [],
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -3496,7 +3515,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-math",
@@ -3513,7 +3532,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-math",
@@ -3530,24 +3549,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
-    },
-    {
-      "book": "gate-cross-math",
-      "paper": "GATE ECE 2017 Set 2",
-      "year": 2017,
-      "set": 2,
-      "questionCount": 3,
-      "marksRepresented": 5,
-      "expected": null,
-      "coverage": "supplemental-or-filtered",
-      "missingSlots": null,
-      "duplicateSlots": null,
-      "availableObjectiveKeys": 3,
-      "standardScorableQuestions": 3,
-      "unavailableObjectiveKeyIds": [],
-      "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -3564,7 +3566,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -5435,7 +5437,7 @@
   ],
   "limits": [
     "Structure-complete checks counts, slots and marks, not every word, option or diagram against the original paper.",
-    "Independent source-key reconciliation covers 2163 questions across CSE and reviewed supplemental collections.",
+    "Independent source-key reconciliation covers 2313 questions across CSE and reviewed supplemental collections.",
     "Older CSE and filtered supplemental collections must not be called complete official papers without original-paper reconciliation.",
     "Available objective keys and stored integrity labels do not certify independent answer correctness.",
     "Missing supplemental marks and quarantined conflicts are retained explicitly; no values were guessed."

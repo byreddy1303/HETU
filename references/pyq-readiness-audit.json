@@ -1,6 +1,6 @@
 {
   "auditedOn": "2026-12-03",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v35-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v36-checked-practice",
   "counts": {
     "questions": 4334,
     "books": 11,
@@ -13,7 +13,7 @@
     "missingMarks": 7,
     "quarantinedRows": 4,
     "officialKeysReviewedThisAudit": 2435,
-    "independentlyWorkedKeys": 373
+    "independentlyWorkedKeys": 395
   },
   "errors": [],
   "papers": [
@@ -873,7 +873,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 1
     },
     {
       "book": "gate-cross-digital",
@@ -891,7 +891,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 3
     },
     {
       "book": "gate-cross-digital",
@@ -2412,8 +2412,26 @@
       "paper": "GATE IN 2008",
       "year": 2008,
       "set": null,
+      "questionCount": 2,
+      "marksRepresented": 4,
+      "expected": null,
+      "coverage": "supplemental-or-filtered",
+      "missingSlots": null,
+      "duplicateSlots": null,
+      "availableObjectiveKeys": 2,
+      "standardScorableQuestions": 2,
+      "unavailableObjectiveKeyIds": [],
+      "missingMarkIds": [],
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 2
+    },
+    {
+      "book": "gate-cross-math",
+      "paper": "GATE ECE 2008",
+      "year": 2008,
+      "set": null,
       "questionCount": 3,
-      "marksRepresented": 5,
+      "marksRepresented": 4,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -2423,7 +2441,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 3
     },
     {
       "book": "gate-cross-math",
@@ -2441,7 +2459,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 5
     },
     {
       "book": "gate-cross-math",
@@ -2449,7 +2467,7 @@
       "year": 2008,
       "set": null,
       "questionCount": 4,
-      "marksRepresented": 5,
+      "marksRepresented": 6,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -2459,7 +2477,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 4
     },
     {
       "book": "gate-cross-math",
@@ -2467,7 +2485,7 @@
       "year": 2008,
       "set": null,
       "questionCount": 4,
-      "marksRepresented": 4,
+      "marksRepresented": 7,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -2477,25 +2495,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
-    },
-    {
-      "book": "gate-cross-math",
-      "paper": "GATE ECE 2008",
-      "year": 2008,
-      "set": null,
-      "questionCount": 2,
-      "marksRepresented": 2,
-      "expected": null,
-      "coverage": "supplemental-or-filtered",
-      "missingSlots": null,
-      "duplicateSlots": null,
-      "availableObjectiveKeys": 2,
-      "standardScorableQuestions": 2,
-      "unavailableObjectiveKeyIds": [],
-      "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 4
     },
     {
       "book": "gate-cross-math",

@@ -9,7 +9,8 @@ import {
   marksFromGateQuestionNumber,
   normalizedSourceMark,
   sourceArchiveMark,
-  verifiedPdfAnswerKeyMark
+  verifiedPdfAnswerKeyMark,
+  verifiedIndependentPaperMark
 } from './pyq-marks.mjs';
 import { PYQ_BANK_VERSION } from './pyq-taxonomy.mjs';
 
@@ -31,6 +32,7 @@ const LEGACY_MIRROR_URL = 'https://www.gateexam.info/previous-papers/CS/';
 const PAPER_MANIFEST_PATH = 'references/gate-papers/manifest.json';
 const MARK_EVIDENCE_TYPES = new Set([
   'official-pdf-answer-key',
+  'original-question-paper',
   'archive-canonical-url',
   'archive-structured-metadata',
   'legacy-question-page-and-paper-section',
@@ -86,6 +88,8 @@ function resolveGateMark(question) {
   if (pdfMark != null) {
     return { marks: pdfMark, evidence: 'official-pdf-answer-key' };
   }
+  const paperEvidence = verifiedIndependentPaperMark(question.answerSource);
+  if (paperEvidence != null) return { marks: paperEvidence, evidence: 'original-question-paper' };
 
   if (String(question.id).startsWith('es:')) {
     const structuredMark = normalizedSourceMark(question.marks);

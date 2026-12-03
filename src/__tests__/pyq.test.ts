@@ -335,9 +335,9 @@ describe('bundled PYQ bank integrity', () => {
       unclassifiedCount: 0,
       subjectCount: 14,
       topicCount: 100,
-      manualCorrectionCount: 297
+      manualCorrectionCount: 301
     });
-    expect(taxonomyAudit.classificationBasis['manual-content-audit']).toBe(297);
+    expect(taxonomyAudit.classificationBasis['manual-content-audit']).toBe(301);
 
     for (const book of manifest.books) {
       const rows = [...questionsById.values()].filter((row) => row.bookSlug === book.slug);

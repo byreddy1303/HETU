@@ -30,7 +30,13 @@ import { calendarDateInTimeZone, nowISO, uuid, uuidFromString } from '@/lib/util
 export function pyqAttemptGradingNote(attempt: PyqAttemptRow | null): string | null {
   const source = attempt?.question_snapshot?.answer_source;
   if (!source || typeof source !== 'object' || !('grading_note' in source)) return null;
-  return typeof source.grading_note === 'string' ? source.grading_note : null;
+  if (typeof source.grading_note !== 'string') return null;
+  if ('kind' in source && source.kind === 'independent_paper_review') {
+    const practiceMarks = 'marks_basis' in source && source.marks_basis === 'practice-default';
+    const label = practiceMarks ? 'Independently worked answer. Practice marking.' : 'Independently worked answer.';
+    return `${label} ${source.grading_note}`;
+  }
+  return source.grading_note;
 }
 
 /** Render the captured key, including alternative accepted sets and numerical intervals. */

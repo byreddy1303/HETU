@@ -5,9 +5,10 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import {
-  OFFICIAL_ANSWER_OVERRIDES,
   OFFICIAL_KEY_REVIEW,
-  OFFICIAL_KEY_COUNTS
+  OFFICIAL_KEY_COUNTS,
+  INDEPENDENT_KEY_REVIEW,
+  REVIEWED_ANSWER_OVERRIDES
 } from './pyq-answer-overrides.mjs';
 import { PYQ_BANK_VERSION } from './pyq-taxonomy.mjs';
 
@@ -22,15 +23,17 @@ const payloads = manifest.subjects.map((s) => ({
 }));
 const byId = new Map(payloads.flatMap(({ data }) => data.questions.map((q) => [q.id, q])));
 const changes = [];
-for (const paper of OFFICIAL_KEY_REVIEW.papers) {
+const officialChanges = [];
+for (const paper of [...OFFICIAL_KEY_REVIEW.papers, ...INDEPENDENT_KEY_REVIEW.papers]) {
   const bookSlug = paper.bookSlug ?? 'gate-cse';
   const maxSlot = bookSlug === 'gate-cse' ? 65 : 100;
+  const coverage = [...paper.rows, ...(paper.withheld ?? [])];
   if (
     !paper.rows.length ||
-    new Set(paper.rows.map((r) => r.number)).size !== paper.rows.length ||
-    paper.rows.some((r) => !Number.isInteger(r.number) || r.number < 1 || r.number > maxSlot) ||
+    new Set(coverage.map((r) => r.number)).size !== coverage.length ||
+    coverage.some((r) => !Number.isInteger(r.number) || r.number < 1 || r.number > maxSlot) ||
     (bookSlug === 'gate-cse' &&
-      (paper.rows.length !== 65 || paper.rows.reduce((sum, r) => sum + r.marks, 0) !== 100))
+      (coverage.length !== 65 || coverage.reduce((sum, r) => sum + r.marks, 0) !== 100))
   )
     throw new Error(`Invalid evidence coverage: ${paper.year}/${paper.set}`);
   for (const row of paper.rows) {
@@ -48,7 +51,7 @@ for (const paper of OFFICIAL_KEY_REVIEW.papers) {
       throw new Error(
         `Source identity/content changed: ${row.id}; review the master-paper mapping`
       );
-    const override = OFFICIAL_ANSWER_OVERRIDES[row.id];
+    const override = REVIEWED_ANSWER_OVERRIDES[row.id];
     const expected = {
       type: override.type,
       answer: override.answer,
@@ -56,20 +59,24 @@ for (const paper of OFFICIAL_KEY_REVIEW.papers) {
       marks: row.marks,
       answerStatus: override.answerStatus,
       answerAlternatives: override.answerAlternatives,
+      ...(override.source.kind === 'independent_paper_review' && { answerSource: override.source }),
       ...override.paperIdentity
     };
     const changed = Object.keys(expected).filter(
       (field) => JSON.stringify(q[field]) !== JSON.stringify(expected[field])
     );
-    if (changed.length)
-      changes.push({
+    if (changed.length) {
+      const change = {
         id: q.id,
         paper: q.paperLabel,
         masterNumber: row.number,
         fields: changed,
         before: Object.fromEntries(changed.map((f) => [f, q[f]])),
         after: Object.fromEntries(changed.map((f) => [f, expected[f]]))
-      });
+      };
+      changes.push(change);
+      if (override.source.kind === 'pdf_answer_key') officialChanges.push(change);
+    }
     if (process.argv.includes('--write'))
       Object.assign(q, expected, { answerSource: override.source });
   }
@@ -110,8 +117,8 @@ if (process.argv.includes('--write')) {
   // Preserve the actual correction ledger on an idempotent second run.
   const ledgerFile = 'references/pyq-official-key-corrections.json';
   const prior = existsSync(path.join(root, ledgerFile)) ? read(ledgerFile).changes : [];
-  const combined = [...prior.filter((c) => !changes.some((n) => n.id === c.id)), ...changes];
-  if (changes.length)
+  const combined = [...prior.filter((c) => !officialChanges.some((n) => n.id === c.id)), ...officialChanges];
+  if (officialChanges.length)
     write(
       'references/pyq-official-key-corrections.json',
       {
@@ -127,6 +134,7 @@ console.log(
   JSON.stringify(
     {
       checked: OFFICIAL_KEY_COUNTS.total,
+      independentlyChecked: Object.keys(REVIEWED_ANSWER_OVERRIDES).length - OFFICIAL_KEY_COUNTS.total,
       changedQuestions: changes.length,
       typeChanges: changes.filter((r) => r.fields.includes('type')).length,
       numericRangeChanges: changes.filter((r) => r.fields.includes('tolerance')).length,

@@ -15,9 +15,17 @@ for (const example of [
   { id: 'cmi-cs:2013:5', selected: ['D'], key: 'B or D', thirds: 9 },
   { id: 'cmi-cs:2025:2', selected: ['B', 'D'], key: 'B, D', thirds: 9 },
   { id: 'tifr-gs-cs:2026:9', selected: ['B'], key: 'B', thirds: 12 },
-  { id: 'tifr-gs-cs:2026:1', selected: ['E'], key: 'E', thirds: 12 }
+  { id: 'tifr-gs-cs:2026:1', selected: ['E'], key: 'E', thirds: 12 },
+  { id: 'go:2355', selected: ['D'], key: 'D', thirds: 6, worked: true },
+  {
+    id: 'iiith-pgee:2018-sample:8',
+    selected: ['A', 'B', 'C', 'D'],
+    key: 'A, B, C, D',
+    thirds: 3,
+    worked: true
+  }
 ]) {
-  test(`official accepted answer saves and reveals correctly: ${example.id}`, async ({
+  test(`checked answer saves and reveals correctly: ${example.id}`, async ({
     page,
     request
   }, testInfo) => {
@@ -54,6 +62,9 @@ for (const example of [
       .filter({ hasText: /^Correct answer$/ })
       .locator('+ dd');
     await expect(shownKey).toHaveText(example.key);
+    if (example.worked) {
+      await expect(receipt.getByText(/Independently worked answer/)).toBeVisible();
+    }
     const response = await request.post('http://127.0.0.1:18766/v1/records/pyq_attempts/query', {
       data: { limit: 100 }
     });
@@ -63,6 +74,9 @@ for (const example of [
     );
     expect(saved.mark_correct).toBe(true);
     expect(saved.score_thirds).toBe(example.thirds);
+    if (example.worked) {
+      expect(saved.question_snapshot.answer_source.kind).toBe('independent_paper_review');
+    }
     if (example.id.startsWith('tifr-gs-cs:')) {
       expect(saved.question_snapshot).toMatchObject({ wrong_answer_penalty_thirds: 3 });
     }

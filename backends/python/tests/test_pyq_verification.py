@@ -57,9 +57,9 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     monkeypatch.setattr('app.services.pyq_catalog.local_test_bank_path', lambda: None)
     bank = _read_bundled_bank()
     manifest = practice_manifest(bank)
-    assert manifest['questionCount'] == 2435
-    assert len(manifest['practiceQuestionUids']) == 2435
-    assert manifest['firstYear'] == 2011
+    assert manifest['questionCount'] == 2507
+    assert len(manifest['practiceQuestionUids']) == 2507
+    assert manifest['firstYear'] == 2010
     assert manifest['lastYear'] == 2026
     papers = {}
     for q in bank.questions:
@@ -67,7 +67,7 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
             assert '/pyq/images/official/' in question_payload(q)['html']
             if q.year >= 2022:
                 assert f'Official question {question_payload(q)["number"]}' in question_payload(q)['html']
-            if q.book_slug == 'gate-cse':
+            if q.book_slug == 'gate-cse' and q.year >= 2011:
                 papers.setdefault((q.year, q.set_number), []).append(q)
     assert len(papers) == 26
     overlap = next(b for b in manifest['books'] if b['slug'] == 'gate-da-overlap')
@@ -77,10 +77,12 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     assert book_counts['cmi-cs-objective'] == 122
     assert book_counts['isro-cs-overlap'] == 40
     assert book_counts['tifr-gs-cs'] == 65
-    assert book_counts['gate-cross-math'] + book_counts['gate-cross-digital'] == 408
+    assert book_counts['iiith-pgee'] == 6
+    assert sum(q.practice_ready and q.year == 2010 and q.book_slug == 'gate-cse' for q in bank.questions) == 64
+    assert book_counts['gate-cross-math'] + book_counts['gate-cross-digital'] == 410
     for excluded in ('4', '12', '23', '28', '46'):
         assert not bank.by_uid[f'isro-cs:2023:{excluded}'].practice_ready
     for questions in papers.values():
         assert len(questions) == 65
         assert sum(q.marks for q in questions) == 100
-    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 2422
+    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 2494

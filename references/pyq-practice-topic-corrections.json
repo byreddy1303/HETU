@@ -718,5 +718,30 @@
     "subjectSlug": "discrete-mathematics",
     "topicSlug": "modular-arithmetic",
     "reason": "Bound the number of square roots modulo primes and composites."
+  },
+  "go:2186": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Identifier attributes belong to the compiler symbol table."
+  },
+  "go:2189": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "network-layer-protocol",
+    "reason": "Ping uses the ICMP echo exchange."
+  },
+  "go:2336": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "function",
+    "reason": "Trace the return value of a recursive C function on the array."
+  },
+  "go:2338": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "code-optimization",
+    "reason": "Find peak live-variable demand for register allocation."
+  },
+  "go:43328": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "shortest-path",
+    "reason": "Compare weighted paths subject to the printed three-edge bound."
   }
 }

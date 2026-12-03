@@ -1,6 +1,6 @@
 {
-  "auditedOn": "2026-12-02",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v28-checked-practice",
+  "auditedOn": "2026-12-03",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v29-checked-practice",
   "counts": {
     "questions": 4334,
     "books": 11,
@@ -9,10 +9,11 @@
     "missingCsePaperLabels": [],
     "locallyPresentImages": 706,
     "availableObjectiveKeys": 4206,
-    "standardScorableQuestions": 4173,
-    "missingMarks": 13,
+    "standardScorableQuestions": 4179,
+    "missingMarks": 7,
     "quarantinedRows": 4,
-    "officialKeysReviewedThisAudit": 2435
+    "officialKeysReviewedThisAudit": 2435,
+    "independentlyWorkedKeys": 72
   },
   "errors": [],
   "papers": [
@@ -31,7 +32,8 @@
       "standardScorableQuestions": 10,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 10
+      "officialKeysReviewedThisAudit": 10,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "cmi-cs-objective",
@@ -48,7 +50,8 @@
       "standardScorableQuestions": 8,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 8
+      "officialKeysReviewedThisAudit": 8,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "cmi-cs-objective",
@@ -65,7 +68,8 @@
       "standardScorableQuestions": 10,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 10
+      "officialKeysReviewedThisAudit": 10,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "cmi-cs-objective",
@@ -82,7 +86,8 @@
       "standardScorableQuestions": 10,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 10
+      "officialKeysReviewedThisAudit": 10,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "cmi-cs-objective",
@@ -99,7 +104,8 @@
       "standardScorableQuestions": 9,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 9
+      "officialKeysReviewedThisAudit": 9,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "cmi-cs-objective",
@@ -116,7 +122,8 @@
       "standardScorableQuestions": 10,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 10
+      "officialKeysReviewedThisAudit": 10,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "cmi-cs-objective",
@@ -133,7 +140,8 @@
       "standardScorableQuestions": 9,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 9
+      "officialKeysReviewedThisAudit": 9,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "cmi-cs-objective",
@@ -150,7 +158,8 @@
       "standardScorableQuestions": 10,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 10
+      "officialKeysReviewedThisAudit": 10,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "cmi-cs-objective",
@@ -167,7 +176,8 @@
       "standardScorableQuestions": 9,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 9
+      "officialKeysReviewedThisAudit": 9,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "cmi-cs-objective",
@@ -184,7 +194,8 @@
       "standardScorableQuestions": 10,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 10
+      "officialKeysReviewedThisAudit": 10,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "cmi-cs-objective",
@@ -201,7 +212,8 @@
       "standardScorableQuestions": 9,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 9
+      "officialKeysReviewedThisAudit": 9,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "cmi-cs-objective",
@@ -218,7 +230,8 @@
       "standardScorableQuestions": 9,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 9
+      "officialKeysReviewedThisAudit": 9,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "cmi-cs-objective",
@@ -235,7 +248,8 @@
       "standardScorableQuestions": 9,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 9
+      "officialKeysReviewedThisAudit": 9,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -252,7 +266,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -272,7 +287,8 @@
         "es:gate-ece:S1fB8kb0aOTyYAyz"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -292,7 +308,8 @@
         "es:gate-ece:vvo9ZQ8i9y9AWtMB"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -312,7 +329,8 @@
         "es:gate-ece:YabEEfvEYob3c8SL"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -332,7 +350,8 @@
         "es:gate-ece:ZMqsu2Z31AMwjGUE"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -349,7 +368,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -369,7 +389,8 @@
         "es:gate-ece:0i4aOXJ14TsF21rj"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -386,7 +407,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -408,7 +430,8 @@
         "es:gate-ece:Ua1IGhhoGs84pS9m"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -427,7 +450,8 @@
         "es:gate-ece:vJvqszhY05oovIuv"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -446,7 +470,8 @@
         "es:gate-ee:WfqrggSmc6Mqzz11"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -465,7 +490,8 @@
         "es:gate-ece:fwyYqZNiSCfRfZcI"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -486,7 +512,8 @@
         "es:gate-ee:uRXOwGfih7CGnCYo"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -505,7 +532,8 @@
         "es:gate-ee:tq9NrUCArC9eJOZU"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -525,7 +553,8 @@
         "es:gate-ece:bTUNUWjZBtCIxnnK"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -544,7 +573,8 @@
         "es:gate-ee:uiQTFRk1khH9b7bt"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -563,7 +593,8 @@
         "es:gate-ece:iWNbNnpPVIP7niYY"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -582,7 +613,8 @@
         "es:gate-ee:d06C2fJc4r4iogBj"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -601,7 +633,8 @@
         "es:gate-ece:10f6LKJzKQdepe8f"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -620,7 +653,8 @@
         "es:gate-ee:dh1UsI18bb9dw0F1"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -640,7 +674,8 @@
         "es:gate-ece:PaXbW2onqgOAWiMF"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -657,7 +692,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -674,7 +710,8 @@
       "standardScorableQuestions": 7,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -691,7 +728,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -708,7 +746,8 @@
       "standardScorableQuestions": 8,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -725,7 +764,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -742,7 +782,8 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -759,7 +800,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -776,7 +818,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -793,7 +836,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -810,7 +854,8 @@
       "standardScorableQuestions": 6,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -827,7 +872,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -844,7 +890,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -861,7 +908,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -878,7 +926,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -895,7 +944,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -912,7 +962,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -929,7 +980,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -946,7 +998,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -963,7 +1016,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -980,7 +1034,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -997,7 +1052,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1014,7 +1070,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 1
+      "officialKeysReviewedThisAudit": 1,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1031,7 +1088,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1048,7 +1106,8 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 5
+      "officialKeysReviewedThisAudit": 5,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1065,7 +1124,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1082,7 +1142,8 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 5
+      "officialKeysReviewedThisAudit": 5,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1099,7 +1160,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1116,7 +1178,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1133,7 +1196,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1150,7 +1214,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1167,7 +1232,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1184,7 +1250,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1201,7 +1268,8 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 5
+      "officialKeysReviewedThisAudit": 5,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1218,7 +1286,8 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 5
+      "officialKeysReviewedThisAudit": 5,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1235,7 +1304,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1254,7 +1324,8 @@
         "es:gate-ece:TD38yq2T8hG9vOOZ"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1271,7 +1342,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1288,7 +1360,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1305,7 +1378,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1322,7 +1396,8 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 5
+      "officialKeysReviewedThisAudit": 5,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1339,7 +1414,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1356,7 +1432,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1373,7 +1450,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1390,7 +1468,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1407,7 +1486,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1424,7 +1504,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1441,7 +1522,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1458,7 +1540,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1475,7 +1558,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 1
+      "officialKeysReviewedThisAudit": 1,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1492,7 +1576,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1509,7 +1594,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1526,7 +1612,8 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 5
+      "officialKeysReviewedThisAudit": 5,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1543,7 +1630,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1560,7 +1648,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 1
+      "officialKeysReviewedThisAudit": 1,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1577,7 +1666,8 @@
       "standardScorableQuestions": 6,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 6
+      "officialKeysReviewedThisAudit": 6,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-digital",
@@ -1594,7 +1684,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 1
+      "officialKeysReviewedThisAudit": 1,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1611,7 +1702,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1628,7 +1720,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1645,7 +1738,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1662,7 +1756,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1679,7 +1774,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1696,7 +1792,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1713,7 +1810,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1730,7 +1828,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1747,7 +1846,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1764,7 +1864,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1781,7 +1882,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1798,7 +1900,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1815,7 +1918,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1832,7 +1936,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1849,7 +1954,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1866,7 +1972,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1883,7 +1990,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1900,7 +2008,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1917,7 +2026,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1934,7 +2044,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1951,7 +2062,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1968,7 +2080,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -1985,7 +2098,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2002,7 +2116,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2019,7 +2134,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2036,7 +2152,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2053,7 +2170,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2070,7 +2188,8 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2087,7 +2206,8 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2104,7 +2224,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2121,7 +2242,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2138,7 +2260,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2155,7 +2278,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2172,7 +2296,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2189,7 +2314,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2206,7 +2332,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2223,7 +2350,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2240,7 +2368,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2257,7 +2386,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2274,7 +2404,8 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2291,7 +2422,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2308,7 +2440,8 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2325,7 +2458,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2342,7 +2476,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2359,7 +2494,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2376,7 +2512,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2393,7 +2530,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2410,7 +2548,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2427,7 +2566,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2444,7 +2584,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2461,7 +2602,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2478,7 +2620,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2495,7 +2638,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2512,7 +2656,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2529,7 +2674,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2546,7 +2692,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 2
     },
     {
       "book": "gate-cross-math",
@@ -2563,7 +2710,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2580,7 +2728,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 1
+      "officialKeysReviewedThisAudit": 1,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2597,7 +2746,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2614,7 +2764,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2631,7 +2782,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2648,7 +2800,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2665,7 +2818,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2682,7 +2836,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2699,7 +2854,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2718,7 +2874,8 @@
         "es:gate-in:sCBL9JgBn4Bj8oHm"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2735,7 +2892,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2752,7 +2910,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2769,7 +2928,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2786,7 +2946,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2803,7 +2964,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2820,7 +2982,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2837,7 +3000,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2854,7 +3018,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2871,7 +3036,8 @@
       "standardScorableQuestions": 6,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 6
+      "officialKeysReviewedThisAudit": 6,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2888,7 +3054,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2905,7 +3072,8 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 5
+      "officialKeysReviewedThisAudit": 5,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2922,7 +3090,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2939,7 +3108,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2956,7 +3126,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2973,7 +3144,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -2990,7 +3162,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3007,7 +3180,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3024,7 +3198,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3041,7 +3216,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3058,7 +3234,8 @@
       "standardScorableQuestions": 6,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 6
+      "officialKeysReviewedThisAudit": 6,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3075,7 +3252,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3092,7 +3270,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3109,7 +3288,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3126,7 +3306,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3143,7 +3324,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3160,7 +3342,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3177,7 +3360,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3194,7 +3378,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3211,7 +3396,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3228,7 +3414,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3245,7 +3432,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3262,7 +3450,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3279,7 +3468,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3296,7 +3486,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3313,7 +3504,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3330,7 +3522,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3347,7 +3540,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3364,7 +3558,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3381,7 +3576,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3398,7 +3594,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3415,7 +3612,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3432,7 +3630,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3449,7 +3648,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3466,7 +3666,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3483,7 +3684,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 1
+      "officialKeysReviewedThisAudit": 1,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3500,7 +3702,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3517,7 +3720,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3534,7 +3738,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3551,7 +3756,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3568,7 +3774,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3585,7 +3792,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3602,7 +3810,8 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 5
+      "officialKeysReviewedThisAudit": 5,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3619,7 +3828,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3636,7 +3846,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3653,7 +3864,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3670,7 +3882,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3687,7 +3900,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3704,7 +3918,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3721,7 +3936,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3738,7 +3954,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3755,7 +3972,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3772,7 +3990,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3789,7 +4008,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3806,7 +4026,8 @@
       "standardScorableQuestions": 5,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 5
+      "officialKeysReviewedThisAudit": 5,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3823,7 +4044,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3840,7 +4062,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3857,7 +4080,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3874,7 +4098,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3891,7 +4116,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3908,7 +4134,8 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 3
+      "officialKeysReviewedThisAudit": 3,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3925,7 +4152,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3942,7 +4170,8 @@
       "standardScorableQuestions": 6,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 6
+      "officialKeysReviewedThisAudit": 6,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3959,7 +4188,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3976,7 +4206,8 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 4
+      "officialKeysReviewedThisAudit": 4,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -3993,7 +4224,8 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 2
+      "officialKeysReviewedThisAudit": 2,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -4010,7 +4242,8 @@
       "standardScorableQuestions": 6,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 6
+      "officialKeysReviewedThisAudit": 6,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cross-math",
@@ -4027,7 +4260,8 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 1
+      "officialKeysReviewedThisAudit": 1,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4066,7 +4300,8 @@
         "es:gate-cse:ClBXSLSBRHMU01yG"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4096,7 +4331,8 @@
         "es:gate-cse:6iYYSZS26XolR1pV"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4123,7 +4359,8 @@
         "es:gate-cse:NWeDD6UkmCecdvs3"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4148,7 +4385,8 @@
         "go:2317"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4169,7 +4407,8 @@
         "go:2496"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4189,7 +4428,8 @@
         "go:2645"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4209,7 +4449,8 @@
         "go:2771"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4232,7 +4473,8 @@
         "go:2284"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4263,7 +4505,8 @@
         "es:gate-cse:zr3nCaHbPbvsFdvq"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4283,7 +4526,8 @@
         "go:1515"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4300,7 +4544,8 @@
       "standardScorableQuestions": 43,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4324,7 +4569,8 @@
         "es:gate-cse:a24nps6qmbR2uNub"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4341,7 +4587,8 @@
       "standardScorableQuestions": 47,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4363,7 +4610,8 @@
         "go:43575"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4383,7 +4631,8 @@
       "standardScorableQuestions": 90,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4405,7 +4654,8 @@
         "go:1376"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4425,7 +4675,8 @@
       "standardScorableQuestions": 85,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4445,7 +4696,8 @@
       "standardScorableQuestions": 85,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4467,7 +4719,8 @@
         "go:401"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4487,7 +4740,8 @@
       "standardScorableQuestions": 60,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4507,7 +4761,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 64
     },
     {
       "book": "gate-cse",
@@ -4527,7 +4782,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4554,7 +4810,8 @@
         "go:2156"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4577,7 +4834,8 @@
         "go:60"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4597,7 +4855,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4617,7 +4876,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4637,7 +4897,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4657,7 +4918,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4677,7 +4939,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4697,7 +4960,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4717,7 +4981,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4737,7 +5002,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4757,7 +5023,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4777,7 +5044,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4797,7 +5065,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4817,7 +5086,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4839,7 +5109,8 @@
         "go:333224"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4859,7 +5130,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4879,7 +5151,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4899,7 +5172,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4921,7 +5195,8 @@
         "go:399254"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4941,7 +5216,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4961,7 +5237,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -4981,7 +5258,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -5001,7 +5279,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -5021,7 +5300,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-cse",
@@ -5041,7 +5321,8 @@
       "standardScorableQuestions": 65,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 65
+      "officialKeysReviewedThisAudit": 65,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-da-overlap",
@@ -5060,7 +5341,8 @@
         "es:gate-da:me9i2ebj"
       ],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 39
+      "officialKeysReviewedThisAudit": 39,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-da-overlap",
@@ -5077,7 +5359,8 @@
       "standardScorableQuestions": 14,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 14
+      "officialKeysReviewedThisAudit": 14,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-da-overlap",
@@ -5094,7 +5377,8 @@
       "standardScorableQuestions": 36,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 36
+      "officialKeysReviewedThisAudit": 36,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-it",
@@ -5111,7 +5395,8 @@
       "standardScorableQuestions": 71,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-it",
@@ -5128,7 +5413,8 @@
       "standardScorableQuestions": 80,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-it",
@@ -5145,7 +5431,8 @@
       "standardScorableQuestions": 70,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-it",
@@ -5162,7 +5449,8 @@
       "standardScorableQuestions": 66,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "gate-it",
@@ -5179,7 +5467,8 @@
       "standardScorableQuestions": 73,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "go-classes-coa",
@@ -5196,7 +5485,8 @@
       "standardScorableQuestions": 15,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "go-classes-coa",
@@ -5213,7 +5503,8 @@
       "standardScorableQuestions": 15,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "iiith-pgee",
@@ -5221,25 +5512,20 @@
       "year": 2018,
       "set": null,
       "questionCount": 8,
-      "marksRepresented": 0,
+      "marksRepresented": 6,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
       "availableObjectiveKeys": 8,
-      "standardScorableQuestions": 0,
+      "standardScorableQuestions": 6,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [
         "iiith-pgee:2018-sample:3",
-        "iiith-pgee:2018-sample:4",
-        "iiith-pgee:2018-sample:7",
-        "iiith-pgee:2018-sample:8",
-        "iiith-pgee:2018-sample:1",
-        "iiith-pgee:2018-sample:2",
-        "iiith-pgee:2018-sample:6",
-        "iiith-pgee:2018-sample:11"
+        "iiith-pgee:2018-sample:6"
       ],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 0,
+      "independentlyWorkedKeys": 6
     },
     {
       "book": "isro-cs-overlap",
@@ -5262,7 +5548,8 @@
         "isro-cs:2023:28",
         "isro-cs:2023:12"
       ],
-      "officialKeysReviewedThisAudit": 40
+      "officialKeysReviewedThisAudit": 40,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "tifr-gs-cs",
@@ -5279,7 +5566,8 @@
       "standardScorableQuestions": 14,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 14
+      "officialKeysReviewedThisAudit": 14,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "tifr-gs-cs",
@@ -5296,7 +5584,8 @@
       "standardScorableQuestions": 15,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 15
+      "officialKeysReviewedThisAudit": 15,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "tifr-gs-cs",
@@ -5313,7 +5602,8 @@
       "standardScorableQuestions": 11,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 11
+      "officialKeysReviewedThisAudit": 11,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "tifr-gs-cs",
@@ -5330,7 +5620,8 @@
       "standardScorableQuestions": 14,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 14
+      "officialKeysReviewedThisAudit": 14,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "tifr-gs-cs",
@@ -5347,7 +5638,8 @@
       "standardScorableQuestions": 11,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 11
+      "officialKeysReviewedThisAudit": 11,
+      "independentlyWorkedKeys": 0
     },
     {
       "book": "ugc-net-cs-overlap",
@@ -5364,7 +5656,8 @@
       "standardScorableQuestions": 21,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 21
+      "officialKeysReviewedThisAudit": 21,
+      "independentlyWorkedKeys": 0
     }
   ],
   "limits": [

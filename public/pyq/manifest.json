@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v28-checked-practice",
-  "generatedAt": "2026-12-03T05:40:40.179Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v29-checked-practice",
+  "generatedAt": "2026-12-03T07:58:30.740Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -348,7 +348,7 @@
     {
       "slug": "c-programming",
       "label": "C Programming",
-      "count": 160,
+      "count": 161,
       "file": "/pyq/subjects/c-programming.json",
       "topics": [
         {
@@ -374,7 +374,7 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 68
+          "count": 69
         }
       ]
     },
@@ -444,7 +444,7 @@
     {
       "slug": "algorithms",
       "label": "Algorithms",
-      "count": 373,
+      "count": 372,
       "file": "/pyq/subjects/algorithms.json",
       "topics": [
         {
@@ -455,7 +455,7 @@
         {
           "slug": "recurrence-relation",
           "label": "Recurrence Relation",
-          "count": 52
+          "count": 51
         },
         {
           "slug": "algorithm-design",
@@ -490,12 +490,12 @@
         {
           "slug": "minimum-spanning-tree",
           "label": "Minimum Spanning Tree",
-          "count": 43
+          "count": 42
         },
         {
           "slug": "shortest-path",
           "label": "Shortest Path",
-          "count": 25
+          "count": 26
         },
         {
           "slug": "graph-traversal",
@@ -601,17 +601,17 @@
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 10
+          "count": 11
         },
         {
           "slug": "code-optimization",
           "label": "Code Optimization and Data Flow",
-          "count": 15
+          "count": 16
         },
         {
           "slug": "matching",
           "label": "Matching",
-          "count": 9
+          "count": 7
         }
       ]
     },
@@ -745,7 +745,7 @@
         {
           "slug": "network-layer-protocol",
           "label": "Network Layer Protocol",
-          "count": 77
+          "count": 78
         },
         {
           "slug": "transport-layer-protocol",
@@ -755,7 +755,7 @@
         {
           "slug": "application-layer-protocols",
           "label": "Application Layer Protocols",
-          "count": 31
+          "count": 30
         },
         {
           "slug": "network-security",
@@ -1131,7 +1131,7 @@
         {
           "slug": "c-programming",
           "label": "C Programming",
-          "count": 126,
+          "count": 127,
           "file": "/pyq/subjects/c-programming.json",
           "topics": [
             {
@@ -1157,7 +1157,7 @@
             {
               "slug": "function",
               "label": "Function",
-              "count": 57
+              "count": 58
             }
           ]
         },
@@ -1227,7 +1227,7 @@
         {
           "slug": "algorithms",
           "label": "Algorithms",
-          "count": 278,
+          "count": 277,
           "file": "/pyq/subjects/algorithms.json",
           "topics": [
             {
@@ -1238,7 +1238,7 @@
             {
               "slug": "recurrence-relation",
               "label": "Recurrence Relation",
-              "count": 39
+              "count": 38
             },
             {
               "slug": "algorithm-design",
@@ -1273,12 +1273,12 @@
             {
               "slug": "minimum-spanning-tree",
               "label": "Minimum Spanning Tree",
-              "count": 37
+              "count": 36
             },
             {
               "slug": "shortest-path",
               "label": "Shortest Path",
-              "count": 16
+              "count": 17
             },
             {
               "slug": "graph-traversal",
@@ -1384,17 +1384,17 @@
             {
               "slug": "compiler-phases",
               "label": "Compiler Phases and Symbol Tables",
-              "count": 10
+              "count": 11
             },
             {
               "slug": "code-optimization",
               "label": "Code Optimization and Data Flow",
-              "count": 15
+              "count": 16
             },
             {
               "slug": "matching",
               "label": "Matching",
-              "count": 9
+              "count": 7
             }
           ]
         },
@@ -1528,7 +1528,7 @@
             {
               "slug": "network-layer-protocol",
               "label": "Network Layer Protocol",
-              "count": 62
+              "count": 63
             },
             {
               "slug": "transport-layer-protocol",
@@ -1538,7 +1538,7 @@
             {
               "slug": "application-layer-protocols",
               "label": "Application Layer Protocols",
-              "count": 25
+              "count": 24
             },
             {
               "slug": "network-security",

@@ -7,8 +7,12 @@ import { hasVerifiedMarkScheme } from './pyq-marks.mjs';
 export const OFFICIAL_KEY_REVIEW = JSON.parse(
   readFileSync(new URL('../references/pyq-official-keys/reviewed.json', import.meta.url), 'utf8')
 );
-export const OFFICIAL_ANSWER_OVERRIDES = Object.fromEntries(
-  OFFICIAL_KEY_REVIEW.papers.flatMap((paper) =>
+export const INDEPENDENT_KEY_REVIEW = JSON.parse(
+  readFileSync(new URL('../references/pyq-independent-keys.json', import.meta.url), 'utf8')
+);
+
+function answerOverrides({ papers, retrievedOn }, independent = false) {
+  return Object.fromEntries(papers.flatMap((paper) =>
     paper.rows.map((row) => {
       const bonus = row.key === 'MTA';
       const numeric = row.type === 'NAT' && !bonus;
@@ -19,7 +23,10 @@ export const OFFICIAL_ANSWER_OVERRIDES = Object.fromEntries(
       const options = row.type === 'MCQ' ? sets.flat() : (sets[0] ?? []);
       const answerAlternatives = row.type === 'MSQ' && sets.length > 1 ? sets : undefined;
       if (!['MCQ', 'MSQ', 'NAT'].includes(row.type) || !hasVerifiedMarkScheme(row.marks, row.wrongAnswerPenaltyThirds))
-        throw new Error(`Invalid official type/marks: ${row.id}`);
+        throw new Error(`Invalid reviewed type/marks: ${row.id}`);
+      if (independent && (bonus || !row.gradingNote?.trim() || !Number.isInteger(row.questionPage) ||
+          !paper.questionPaperUrl.startsWith('https://') || !/^[0-9a-f]{64}$/.test(paper.questionPaperSha256)))
+        throw new Error(`Missing independent solution or source paper evidence: ${row.id}`);
       if (
         !numeric &&
         !bonus &&
@@ -56,7 +63,7 @@ export const OFFICIAL_ANSWER_OVERRIDES = Object.fromEntries(
               ? { abs: Number(((row.maximum - row.minimum) / 2).toFixed(12)) }
               : null,
           source: {
-            kind: 'pdf_answer_key',
+            kind: independent ? 'independent_paper_review' : 'pdf_answer_key',
             year: paper.year,
             set: paper.set,
             session: row.examSession,
@@ -67,14 +74,24 @@ export const OFFICIAL_ANSWER_OVERRIDES = Object.fromEntries(
             ...(row.wrongAnswerPenaltyThirds === undefined
               ? {}
               : { wrong_answer_penalty_thirds: row.wrongAnswerPenaltyThirds }),
-            pdf: paper.answerKeyUrl,
-            pdf_sha256: paper.answerKeySha256,
-            key_page: row.keyPage,
-            official_key: row.key,
+            ...(independent
+              ? {
+                  pdf: paper.questionPaperUrl,
+                  pdf_sha256: paper.questionPaperSha256,
+                  question_paper_page: row.questionPage,
+                  marks_basis: paper.marksBasis ?? 'source-paper',
+                  reviewed_key: row.key
+                }
+              : {
+                  pdf: paper.answerKeyUrl,
+                  pdf_sha256: paper.answerKeySha256,
+                  key_page: row.keyPage,
+                  official_key: row.key
+                }),
             ...(row.gradingNote ? { grading_note: row.gradingNote } : {}),
             question_paper_url: paper.questionPaperUrl,
             ...(row.id === 'go:460798' ? { question_paper_page: 36 } : {}),
-            reviewed_on: paper.retrievedOn ?? OFFICIAL_KEY_REVIEW.retrievedOn,
+            reviewed_on: paper.retrievedOn ?? retrievedOn,
             mapping:
               paper.numbering === 'section-relative'
                 ? 'GA 1-10 and CS 1-55 use their printed section numbers.'
@@ -89,8 +106,15 @@ export const OFFICIAL_ANSWER_OVERRIDES = Object.fromEntries(
         }
       ];
     })
-  )
-);
+  ));
+}
+
+export const OFFICIAL_ANSWER_OVERRIDES = answerOverrides(OFFICIAL_KEY_REVIEW);
+export const INDEPENDENT_ANSWER_OVERRIDES = answerOverrides(INDEPENDENT_KEY_REVIEW, true);
+export const REVIEWED_ANSWER_OVERRIDES = {
+  ...INDEPENDENT_ANSWER_OVERRIDES,
+  ...OFFICIAL_ANSWER_OVERRIDES
+};
 export const OFFICIAL_KEY_COUNTS = {
   total: Object.keys(OFFICIAL_ANSWER_OVERRIDES).length,
   oneMark: Object.values(OFFICIAL_ANSWER_OVERRIDES).filter((row) => row.source.marks === 1).length,

@@ -32,6 +32,10 @@ def reviewed_practice_content(question: dict, review: dict | None, static_dir: P
         return None
     if any(question.get(key) != review["question"].get(key) for key in REVIEW_FIELDS):
         return None
+    answer_source = question.get("answerSource")
+    independent = isinstance(answer_source, dict) and answer_source.get("kind") == "independent_paper_review"
+    if (independent or "answerSource" in review) and answer_source != review.get("answerSource"):
+        return None
     if hashlib.sha256(question["html"].encode()).hexdigest() != review.get("archiveContentSha256"):
         return None
     if question.get("answerStatus") not in ("available", "marks-to-all"):
@@ -122,7 +126,12 @@ def practice_manifest(bank) -> dict:
         book["years"] = [{"year": year, "count": count} for year, count in sorted(years.items())]
         book["answerStatuses"] = dict(Counter(q.answer_status for q in chosen))
         book["subjects"] = subjects(book["subjects"], chosen)
-        book["description"] = "Official paper questions with checked answer keys and marks."
+        book["description"] = (
+            "Source questions with checked grading, including independently worked answers."
+            if any(isinstance(q.answer_source, dict) and q.answer_source.get("kind") == "independent_paper_review"
+                   for q in chosen)
+            else "Official paper questions with checked answer keys and marks."
+        )
         books.append(book)
     manifest["books"] = books
     manifest["subjects"] = subjects(manifest["subjects"], ready)

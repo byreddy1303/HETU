@@ -77,14 +77,23 @@ export function hasVerifiedMarkScheme(marks, wrongAnswerPenaltyThirds) {
     wrongAnswerPenaltyThirds <= marks * 3;
 }
 
-export function verifiedPdfAnswerKeyMark(answerSource) {
+function verifiedSourceMark(answerSource, kind) {
   if (!answerSource || typeof answerSource !== 'object') return null;
-  if (answerSource.kind !== 'pdf_answer_key') return null;
+  if (answerSource.kind !== kind) return null;
   if (!hasVerifiedMarkScheme(answerSource.marks, answerSource.wrong_answer_penalty_thirds)) return null;
   if (!Number.isInteger(answerSource.year)) return null;
   if (!Number.isInteger(answerSource.question_no)) return null;
   if (typeof answerSource.pdf !== 'string' || !answerSource.pdf.trim()) return null;
   return answerSource.marks;
+}
+
+export function verifiedPdfAnswerKeyMark(answerSource) {
+  return verifiedSourceMark(answerSource, 'pdf_answer_key');
+}
+
+export function verifiedIndependentPaperMark(answerSource) {
+  if (answerSource?.marks_basis !== 'source-paper') return null;
+  return verifiedSourceMark(answerSource, 'independent_paper_review');
 }
 
 /** A verified PDF key outranks tag metadata; otherwise retain the safe parser. */
@@ -236,6 +245,7 @@ export function marksFromGateQuestionNumber(question) {
 export function marksFromQuestionContext(question, tags, answerSource) {
   return (
     verifiedPdfAnswerKeyMark(answerSource) ??
+    verifiedIndependentPaperMark(answerSource) ??
     marksFromGateQuestionNumber(question) ??
     marksFromTags(tags)
   );

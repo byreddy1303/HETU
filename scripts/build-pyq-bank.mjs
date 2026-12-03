@@ -6,7 +6,7 @@ import path from 'node:path';
 import process from 'node:process';
 import { fileURLToPath } from 'node:url';
 import { JSDOM } from 'jsdom';
-import { OFFICIAL_ANSWER_OVERRIDES, OFFICIAL_KEY_COUNTS } from './pyq-answer-overrides.mjs';
+import { REVIEWED_ANSWER_OVERRIDES, OFFICIAL_KEY_COUNTS } from './pyq-answer-overrides.mjs';
 import {
   classifyPyqQuestion,
   PYQ_BANK_QUESTION_COUNT,
@@ -1092,7 +1092,7 @@ async function examSideDaQuestions() {
     const source = row.question;
     if (source.year < 2024 || source.year > 2026 || source.isOutOfSyllabus) continue;
     const id = `es:${source.exam}:${source.question_id}`;
-    const official = OFFICIAL_ANSWER_OVERRIDES[id];
+    const official = REVIEWED_ANSWER_OVERRIDES[id];
     const type = official?.type ?? examSideQuestionType(source);
     const answer = official ? official.answer : examSideAnswer(source, type);
     const numericKey = !official && type === 'NAT' ? numericExamSideKey(source.question?.en?.answer) : null;
@@ -1411,7 +1411,7 @@ async function main() {
     const detail = shards.get(source.detailShardKey)?.recordsByQuestionUid?.[source.question_uid];
     if (!detail?.question)
       throw new Error(`Missing full question detail for ${source.question_uid}`);
-    const answerMeta = OFFICIAL_ANSWER_OVERRIDES[source.question_uid] ?? answers[source.question_uid] ?? null;
+    const answerMeta = REVIEWED_ANSWER_OVERRIDES[source.question_uid] ?? answers[source.question_uid] ?? null;
     const [subjectSlug, subject] = slugLabel(source.subjectLabel);
     const metadataTags = detail.tags ?? source.tags ?? [];
     const markMetadataTags = [...(detail.tags ?? []), ...(source.tags ?? [])];
@@ -1477,7 +1477,7 @@ async function main() {
     ...customQuestionPayloads.flatMap((payload) =>
       payload.questions.map((question) => {
         const row = customQuestionWithImage(question);
-        const official = OFFICIAL_ANSWER_OVERRIDES[row.id];
+        const official = REVIEWED_ANSWER_OVERRIDES[row.id];
         return {
           ...row,
           bookSlug: payload.bookSlug ?? 'go-classes-coa',
@@ -1497,7 +1497,7 @@ async function main() {
     )
   );
   for (const question of questions) {
-    const official = OFFICIAL_ANSWER_OVERRIDES[question.id];
+    const official = REVIEWED_ANSWER_OVERRIDES[question.id];
     if (official && ['gate-cross-digital', 'gate-cross-math'].includes(question.bookSlug)) {
       Object.assign(question, {
         type: official.type,

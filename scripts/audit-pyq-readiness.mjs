@@ -5,7 +5,7 @@ import { verifiedPdfAnswerKeyMark } from './pyq-marks.mjs';
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { OFFICIAL_KEY_REVIEW } from './pyq-answer-overrides.mjs';
+import { INDEPENDENT_ANSWER_OVERRIDES, OFFICIAL_KEY_REVIEW } from './pyq-answer-overrides.mjs';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = (p) => JSON.parse(readFileSync(path.join(root, p), 'utf8'));
 const manifest = read('public/pyq/manifest.json');
@@ -111,7 +111,8 @@ const papers = [...groups.values()]
       standardScorableQuestions: rows.filter(scoreable).length,
       unavailableObjectiveKeyIds: rows.filter((r) => !objective(r)).map((r) => r.id),
       missingMarkIds: rows.filter((r) => r.marks == null).map((r) => r.id),
-      officialKeysReviewedThisAudit: rows.filter((r) => reviewed.has(r.id)).length
+      officialKeysReviewedThisAudit: rows.filter((r) => reviewed.has(r.id)).length,
+      independentlyWorkedKeys: rows.filter((r) => Object.hasOwn(INDEPENDENT_ANSWER_OVERRIDES, r.id)).length
     };
   })
   .sort((a, b) => a.book.localeCompare(b.book) || a.year - b.year || (a.set ?? 0) - (b.set ?? 0));
@@ -126,7 +127,7 @@ const expectedCseLabels = Array.from({ length: 37 }, (_, i) => 1990 + i).flatMap
     : [`GATE CSE ${year}`];
 });
 const report = {
-  auditedOn: '2026-12-02',
+  auditedOn: '2026-12-03',
   bankVersion: manifest.bankVersion,
   counts: {
     questions: questions.length,
@@ -141,7 +142,8 @@ const report = {
     standardScorableQuestions: questions.filter(scoreable).length,
     missingMarks: questions.filter((q) => q.marks == null).length,
     quarantinedRows: quarantine.size,
-    officialKeysReviewedThisAudit: reviewed.size
+    officialKeysReviewedThisAudit: reviewed.size,
+    independentlyWorkedKeys: Object.keys(INDEPENDENT_ANSWER_OVERRIDES).length
   },
   errors,
   papers,

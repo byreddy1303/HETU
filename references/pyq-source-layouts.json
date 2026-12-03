@@ -69665,6 +69665,2036 @@
       "width": 1100,
       "height": 1236,
       "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "go:1147",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 1,
+      "printedNumber": 1,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            48,
+            83,
+            553,
+            168
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-01.webp",
+      "imageSha256": "ec8d8bbd7f81554e7314536fc78328347cb8f3c7512f91fb8361de591e8ea8d0",
+      "width": 1109,
+      "height": 169,
+      "paperOrder": 1
+    },
+    {
+      "id": "go:1148",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 2,
+      "printedNumber": 2,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            48,
+            168,
+            553,
+            224
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-02.webp",
+      "imageSha256": "ac611f663f295620b71c0e206ada20e44c89fb4172aa3ac93873f21350a58beb",
+      "width": 1109,
+      "height": 132,
+      "paperOrder": 2
+    },
+    {
+      "id": "go:1149",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 3,
+      "printedNumber": 3,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            48,
+            224,
+            553,
+            277
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-03.webp",
+      "imageSha256": "4039212edc0c3a5c46ccfc7f4721f22dcf944e8479147a5ae63cdbfa91626721",
+      "width": 913,
+      "height": 100,
+      "paperOrder": 3
+    },
+    {
+      "id": "go:1150",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 4,
+      "printedNumber": 4,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            48,
+            277,
+            553,
+            337
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-04.webp",
+      "imageSha256": "3a0eece09f696e9a0645da600c147b887ee89f1ca583c8695c44470fe41445c8",
+      "width": 1110,
+      "height": 130,
+      "paperOrder": 4
+    },
+    {
+      "id": "go:1151",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 5,
+      "printedNumber": 5,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            48,
+            337,
+            553,
+            406
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-05.webp",
+      "imageSha256": "956a274476dc07e1416a9f45a23384e04ab6c9d82feebe90d9ca2863191aab00",
+      "width": 888,
+      "height": 153,
+      "paperOrder": 5
+    },
+    {
+      "id": "go:2177",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 6,
+      "printedNumber": 6,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            48,
+            406,
+            553,
+            483
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-06.webp",
+      "imageSha256": "88d73e9fe55651ae86f018856fb5fa5d2c0d28a936df2544ac2b7ffac42045f9",
+      "width": 824,
+      "height": 155,
+      "paperOrder": 6
+    },
+    {
+      "id": "go:2178",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 7,
+      "printedNumber": 7,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            48,
+            483,
+            553,
+            579
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-07.webp",
+      "imageSha256": "77590c175cbca961c502a00e2af8b65cd827fbd292789140d0a356126d987248",
+      "width": 1110,
+      "height": 214,
+      "paperOrder": 7
+    },
+    {
+      "id": "go:2179",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 8,
+      "printedNumber": 8,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            48,
+            579,
+            553,
+            655
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-08.webp",
+      "imageSha256": "d67c80d0939557edb3d5cd319c4027eb639f15db2ab704c433da0fc77e9ca80f",
+      "width": 1112,
+      "height": 123,
+      "paperOrder": 8
+    },
+    {
+      "id": "go:2182",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 9,
+      "printedNumber": 9,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            48,
+            56,
+            553,
+            270
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-09.webp",
+      "imageSha256": "f00c8c346634fd6cf146e3231a722f0a2ba92458757ff7d9658ca816aea90422",
+      "width": 989,
+      "height": 497,
+      "paperOrder": 9
+    },
+    {
+      "id": "go:2183",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 10,
+      "printedNumber": 10,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            48,
+            270,
+            553,
+            337
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-10.webp",
+      "imageSha256": "91cef2b9c3705c7061618320853481820c77a6245d5abd20f02d87452a338b4a",
+      "width": 1111,
+      "height": 153,
+      "paperOrder": 10
+    },
+    {
+      "id": "go:2184",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 11,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            48,
+            337,
+            553,
+            518
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-11.webp",
+      "imageSha256": "466e20073febdb8cf260ac59957b2e4020508e39ba472c4550ce2baa9959b937",
+      "width": 915,
+      "height": 420,
+      "paperOrder": 11
+    },
+    {
+      "id": "go:2185",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 12,
+      "printedNumber": 12,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            48,
+            518,
+            553,
+            589
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-12.webp",
+      "imageSha256": "614806d4870db2cde45a20064840c63c192dccd5768cc77e1f4a0d20f652de61",
+      "width": 1112,
+      "height": 176,
+      "paperOrder": 12
+    },
+    {
+      "id": "go:2186",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 13,
+      "printedNumber": 13,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            48,
+            589,
+            553,
+            656
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-13.webp",
+      "imageSha256": "9b217cc5bbd7c2c279d9605244dd8182c8ee70cbc476149ca697a45c8955b88c",
+      "width": 1112,
+      "height": 157,
+      "paperOrder": 13
+    },
+    {
+      "id": "go:2187",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 14,
+      "printedNumber": 14,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            48,
+            656,
+            553,
+            733
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-14.webp",
+      "imageSha256": "a4f5463d73b7dd1820e94582257aebad9b5d97fb53e80c2492bcf4118fb7434f",
+      "width": 906,
+      "height": 181,
+      "paperOrder": 14
+    },
+    {
+      "id": "go:2188",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 15,
+      "printedNumber": 15,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            48,
+            55,
+            553,
+            154
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-15.webp",
+      "imageSha256": "70fc94e19f19caa24b131d68698af204a2e78e61d77a6949e9ac4ddba16af565",
+      "width": 1147,
+      "height": 230,
+      "paperOrder": 15
+    },
+    {
+      "id": "go:2189",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 16,
+      "printedNumber": 16,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            48,
+            154,
+            553,
+            213
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-16.webp",
+      "imageSha256": "96b4c086b562e0bec4e150643236dd679634e862ac885cae58a7e708bdd0eb56",
+      "width": 776,
+      "height": 127,
+      "paperOrder": 16
+    },
+    {
+      "id": "go:2190",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 17,
+      "printedNumber": 17,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            48,
+            213,
+            553,
+            312
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-17.webp",
+      "imageSha256": "0a566ace0dab4b672e1e98caf845cfe4e88c786ea65771e5a654931445df60d4",
+      "width": 1111,
+      "height": 218,
+      "paperOrder": 17
+    },
+    {
+      "id": "go:2191",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 18,
+      "printedNumber": 18,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            48,
+            312,
+            553,
+            370
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-18.webp",
+      "imageSha256": "745c3bb5e5f1280c2dd41e7875ccd7195fc6461d40f668d9cccc1f4ea24a94bb",
+      "width": 1111,
+      "height": 123,
+      "paperOrder": 18
+    },
+    {
+      "id": "go:2194",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 19,
+      "printedNumber": 19,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            48,
+            370,
+            553,
+            710
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-19.webp",
+      "imageSha256": "84acc5d91b7fb94386f5a3379121aba9e92c360908d99efc68333fac05f4419a",
+      "width": 1011,
+      "height": 769,
+      "paperOrder": 19
+    },
+    {
+      "id": "go:2196",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 20,
+      "printedNumber": 20,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            48,
+            54,
+            553,
+            141
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-20.webp",
+      "imageSha256": "66cff8d4b367f9b678c25e72a1c222d08f52b02e38de00ae4e1c2ab3e7e93efe",
+      "width": 1153,
+      "height": 209,
+      "paperOrder": 20
+    },
+    {
+      "id": "go:2199",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 21,
+      "printedNumber": 21,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            48,
+            141,
+            553,
+            346
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-21.webp",
+      "imageSha256": "92db487f6b238d9b3943e4756a6a97eb5813f6227a5bbe16a1cadde198620860",
+      "width": 1114,
+      "height": 470,
+      "paperOrder": 21
+    },
+    {
+      "id": "go:2201",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 22,
+      "printedNumber": 22,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            48,
+            346,
+            553,
+            465
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-22.webp",
+      "imageSha256": "aed65c3ba49ef5661ba053d0bd22ad9efa5ddadf6c0b3bb7c2a1a7a1e5672381",
+      "width": 1115,
+      "height": 269,
+      "paperOrder": 22
+    },
+    {
+      "id": "go:2202",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 23,
+      "printedNumber": 23,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            48,
+            465,
+            553,
+            668
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-23.webp",
+      "imageSha256": "dafa4f5045bc17e578e10f12e1d2d76641d3f31c1c76698bb2689c564103cd7d",
+      "width": 1115,
+      "height": 463,
+      "paperOrder": 23
+    },
+    {
+      "id": "go:2203",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 24,
+      "printedNumber": 24,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            48,
+            668,
+            553,
+            734
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-24.webp",
+      "imageSha256": "808cddd8eeed6cfb4c26c83ebf518d47c286a63ae55e036a14493d493a227f4c",
+      "width": 1115,
+      "height": 151,
+      "paperOrder": 24
+    },
+    {
+      "id": "go:2204",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 25,
+      "printedNumber": 25,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            48,
+            55,
+            553,
+            157
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-25.webp",
+      "imageSha256": "9b9d9d9678d30a5833f772f436a74eaa50283063e520211d57ce381d1cbe323f",
+      "width": 1134,
+      "height": 228,
+      "paperOrder": 25
+    },
+    {
+      "id": "go:1152",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 26,
+      "printedNumber": 26,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            48,
+            185,
+            553,
+            267
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-26.webp",
+      "imageSha256": "8dd845af8e944ab7ee890e027fdcc1403d35c4f3095547a2c657629ddee64975",
+      "width": 1114,
+      "height": 185,
+      "paperOrder": 26
+    },
+    {
+      "id": "go:1153",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 27,
+      "printedNumber": 27,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            48,
+            267,
+            553,
+            316
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-27.webp",
+      "imageSha256": "f0b254740039ca9f1e8ec2b668a5d4964f575c59c2bd5037ad966c9fbd811c01",
+      "width": 949,
+      "height": 102,
+      "paperOrder": 27
+    },
+    {
+      "id": "go:1154",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 28,
+      "printedNumber": 28,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            48,
+            316,
+            553,
+            436
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-28.webp",
+      "imageSha256": "8a99af41c77068f144769fa10becb995b8e0261f8fb24a008764132ce4a7e7dd",
+      "width": 1112,
+      "height": 272,
+      "paperOrder": 28
+    },
+    {
+      "id": "go:1155",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 29,
+      "printedNumber": 29,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            48,
+            436,
+            553,
+            530
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-29.webp",
+      "imageSha256": "6873a472a005675d1903b5245dafe431f82ee0bc646efafc0e25b500aebd60d4",
+      "width": 1019,
+      "height": 209,
+      "paperOrder": 29
+    },
+    {
+      "id": "go:1156",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 30,
+      "printedNumber": 30,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            48,
+            530,
+            553,
+            639
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-30.webp",
+      "imageSha256": "65b9ae5879061617abf5bca541ff2f44adfb5c9f4fc53ee984603645ccf77912",
+      "width": 1114,
+      "height": 249,
+      "paperOrder": 30
+    },
+    {
+      "id": "go:2205",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 31,
+      "printedNumber": 31,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            48,
+            60,
+            553,
+            388
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-31.webp",
+      "imageSha256": "f81085acbf659f840e4ee1c4ca3e9f3e051df0721bfc924be38a25187d56b676",
+      "width": 1111,
+      "height": 686,
+      "paperOrder": 31
+    },
+    {
+      "id": "go:2206",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 32,
+      "printedNumber": 32,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            48,
+            388,
+            553,
+            638
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-32.webp",
+      "imageSha256": "2cace13f7fce1deb437f2140d9fa269971c8f31a39da4d9d43ae628a8f7274c4",
+      "width": 1126,
+      "height": 538,
+      "paperOrder": 32
+    },
+    {
+      "id": "go:2207",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 33,
+      "printedNumber": 33,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            48,
+            60,
+            553,
+            295
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-33.webp",
+      "imageSha256": "91f25cc9fe09bf6a9ee1739631fec77fcafdd666d0db7e057537fe452ca52553",
+      "width": 1114,
+      "height": 531,
+      "paperOrder": 33
+    },
+    {
+      "id": "go:2208",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 34,
+      "printedNumber": 34,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            48,
+            295,
+            553,
+            414
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-34.webp",
+      "imageSha256": "5fd31366219b136356b988bbbf60715f8d075050c546a2a875da4bec6a8f5686",
+      "width": 1115,
+      "height": 257,
+      "paperOrder": 34
+    },
+    {
+      "id": "go:2336",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 35,
+      "printedNumber": 35,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            48,
+            414,
+            553,
+            678
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-35.webp",
+      "imageSha256": "0fedde0b30f6e5ab0a84e43e7891c5e3aeecfabfa8175cd88830f0cfc13f8905",
+      "width": 1107,
+      "height": 602,
+      "paperOrder": 35
+    },
+    {
+      "id": "go:2337",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 36,
+      "printedNumber": 36,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            48,
+            51,
+            553,
+            392
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-36.webp",
+      "imageSha256": "0f7672b767079e4b0ac06ec09676c5a3e75dadca6f2d2ecdd12dd8ac7cc3bb91",
+      "width": 1128,
+      "height": 787,
+      "paperOrder": 36
+    },
+    {
+      "id": "go:2338",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 37,
+      "printedNumber": 37,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            48,
+            392,
+            553,
+            608
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-37.webp",
+      "imageSha256": "832a4b6cb1e50238f825972205b0050abe356d54ceb3205144c1c6a50c87a704",
+      "width": 1090,
+      "height": 486,
+      "paperOrder": 37
+    },
+    {
+      "id": "go:2339",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 38,
+      "printedNumber": 38,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            48,
+            608,
+            553,
+            669
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-38.webp",
+      "imageSha256": "58cb7067c1fc2951485c374473a7601d7a7a542ce662483a49c27ad3b9a09fb0",
+      "width": 1011,
+      "height": 136,
+      "paperOrder": 38
+    },
+    {
+      "id": "go:2340",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 39,
+      "printedNumber": 39,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            48,
+            669,
+            553,
+            730
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-39.webp",
+      "imageSha256": "a9c5d21779b46e962a24d9d0581f53b8dd00d184651be10929f63e5daf054eb3",
+      "width": 1115,
+      "height": 128,
+      "paperOrder": 39
+    },
+    {
+      "id": "go:2341",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 40,
+      "printedNumber": 40,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            48,
+            54,
+            553,
+            172
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-40.webp",
+      "imageSha256": "a8a68f2b6bac1ea505618c12c87e35e5f7431df2216887cfeea45194e08a5e84",
+      "width": 1052,
+      "height": 260,
+      "paperOrder": 40
+    },
+    {
+      "id": "go:2342",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 41,
+      "printedNumber": 41,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            48,
+            172,
+            553,
+            250
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-41.webp",
+      "imageSha256": "291247770cb0e44a540e76fdcd13530ff4b9edc42d69904075797b8baf3852d9",
+      "width": 1110,
+      "height": 178,
+      "paperOrder": 41
+    },
+    {
+      "id": "go:2343",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 42,
+      "printedNumber": 42,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            48,
+            250,
+            553,
+            475
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-42.webp",
+      "imageSha256": "6821fd44a8c58712577e3a7f9693b2a4f5705a1ed84056e07913fd7b45accc29",
+      "width": 862,
+      "height": 509,
+      "paperOrder": 42
+    },
+    {
+      "id": "go:2344",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 43,
+      "printedNumber": 43,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            48,
+            475,
+            553,
+            577
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-43.webp",
+      "imageSha256": "32b8a60e735210bc05ad7173582c7a2c4ade4a3506a5632abc72ed258d4077ce",
+      "width": 1114,
+      "height": 209,
+      "paperOrder": 43
+    },
+    {
+      "id": "go:2345",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 44,
+      "printedNumber": 44,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            48,
+            53,
+            553,
+            310
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-44.webp",
+      "imageSha256": "81f8049b5531972247d29238cdf50737be91fc3b21e70e3121cb08b038a9d805",
+      "width": 1128,
+      "height": 566,
+      "paperOrder": 44
+    },
+    {
+      "id": "go:2347",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 45,
+      "printedNumber": 45,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            48,
+            310,
+            553,
+            479
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-45.webp",
+      "imageSha256": "3de3d8e1dc0db5c14b0b1ae528b60e863fd8d52b720a6083cea093b507b0c4c1",
+      "width": 1113,
+      "height": 380,
+      "paperOrder": 45
+    },
+    {
+      "id": "go:2348",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 46,
+      "printedNumber": 46,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            48,
+            479,
+            553,
+            652
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-46.webp",
+      "imageSha256": "1dd9f632ff223176932fb617ddf43bb721c1cf1437f2b3b9c0060c0a223885ff",
+      "width": 1113,
+      "height": 387,
+      "paperOrder": 46
+    },
+    {
+      "id": "go:2349",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 47,
+      "printedNumber": 47,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            48,
+            652,
+            553,
+            726
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-47.webp",
+      "imageSha256": "d026c38c98a63710af42f583b9947159acb6401b2c2ae9d912ac10c9f6a4fbba",
+      "width": 1115,
+      "height": 158,
+      "paperOrder": 47
+    },
+    {
+      "id": "go:2352",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 48,
+      "printedNumber": 48,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            48,
+            78,
+            553,
+            251
+          ]
+        },
+        {
+          "page": 12,
+          "box": [
+            48,
+            251,
+            553,
+            315
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-48.webp",
+      "imageSha256": "e50a89a092e733e7e08a7a6508dc21629a745130fd200b7c4da1928d64c4fe44",
+      "width": 1115,
+      "height": 497,
+      "paperOrder": 48
+    },
+    {
+      "id": "go:43329",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 49,
+      "printedNumber": 49,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            48,
+            78,
+            553,
+            251
+          ]
+        },
+        {
+          "page": 12,
+          "box": [
+            48,
+            315,
+            553,
+            398
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-49.webp",
+      "imageSha256": "8d6bd1807d26d9be69636ae1c2e61e509b8302a907180f9c65d3bbff3086321a",
+      "width": 1115,
+      "height": 545,
+      "paperOrder": 49
+    },
+    {
+      "id": "go:2355",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 50,
+      "printedNumber": 50,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            48,
+            402,
+            553,
+            547
+          ]
+        },
+        {
+          "page": 12,
+          "box": [
+            48,
+            547,
+            553,
+            612
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-50.webp",
+      "imageSha256": "e1649f7f82858344738c488a49fecc7b790036967b922c7240a0d9f785942edc",
+      "width": 1117,
+      "height": 491,
+      "paperOrder": 50
+    },
+    {
+      "id": "go:43328",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 51,
+      "printedNumber": 51,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            48,
+            402,
+            553,
+            547
+          ]
+        },
+        {
+          "page": 12,
+          "box": [
+            48,
+            612,
+            553,
+            669
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-51.webp",
+      "imageSha256": "8af9b439d490155c8accacf2309ca97197fc649ef44e11a18f28cda75e8d0b7a",
+      "width": 1117,
+      "height": 479,
+      "paperOrder": 51
+    },
+    {
+      "id": "go:2360",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 52,
+      "printedNumber": 52,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            48,
+            77,
+            553,
+            293
+          ]
+        },
+        {
+          "page": 13,
+          "box": [
+            48,
+            293,
+            553,
+            406
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-52.webp",
+      "imageSha256": "361767ad5acb52468666a3cc19f5301dcf9a2721fd603b5f94281e8d2d3ae5ae",
+      "width": 1114,
+      "height": 701,
+      "paperOrder": 52
+    },
+    {
+      "id": "go:43327",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 53,
+      "printedNumber": 53,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            48,
+            77,
+            553,
+            293
+          ]
+        },
+        {
+          "page": 13,
+          "box": [
+            48,
+            406,
+            553,
+            476
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-53.webp",
+      "imageSha256": "6556d6bcb91a1993b5c4da56627ef9590838543ad3a86cb2643ab7ca80e96b30",
+      "width": 1113,
+      "height": 629,
+      "paperOrder": 53,
+      "linkedPrerequisiteUid": "go:2360",
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "go:2362",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 54,
+      "printedNumber": 54,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 14,
+          "box": [
+            48,
+            50,
+            553,
+            244
+          ]
+        },
+        {
+          "page": 14,
+          "box": [
+            48,
+            244,
+            553,
+            333
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-54.webp",
+      "imageSha256": "9c6477f86e9789cc33d065f3620dca5df3f91abce11c300a5acae7071f6edd13",
+      "width": 1130,
+      "height": 561,
+      "paperOrder": 54
+    },
+    {
+      "id": "go:43326",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 55,
+      "printedNumber": 55,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 14,
+          "box": [
+            48,
+            50,
+            553,
+            244
+          ]
+        },
+        {
+          "page": 14,
+          "box": [
+            48,
+            333,
+            553,
+            405
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-55.webp",
+      "imageSha256": "697a54c28950641c4f5f97514b564115d540a7e8cbb08c5b5042df39058e672c",
+      "width": 1130,
+      "height": 533,
+      "paperOrder": 55,
+      "linkedPrerequisiteUid": "go:2362",
+      "wrongAnswerPenaltyThirds": 0
+    },
+    {
+      "id": "go:2364",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 56,
+      "printedNumber": 56,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            48,
+            104,
+            553,
+            213
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-56.webp",
+      "imageSha256": "f83f5b4dfa2039b935946e72013413553c8405fc6221604a8722d1c861359f5f",
+      "width": 1111,
+      "height": 247,
+      "paperOrder": 56
+    },
+    {
+      "id": "go:2365",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 57,
+      "printedNumber": 57,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            48,
+            213,
+            553,
+            307
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-57.webp",
+      "imageSha256": "beb6e706e93854bfce0329a0623fc3d07bb8dcde3ece0e7051f4169fa60f0fe6",
+      "width": 865,
+      "height": 215,
+      "paperOrder": 57
+    },
+    {
+      "id": "go:2366",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 58,
+      "printedNumber": 58,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            48,
+            307,
+            553,
+            429
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-58.webp",
+      "imageSha256": "540628eff001a2ae1069ebdad7cafb24490d18fe3175e9a7108411834bf09564",
+      "width": 1112,
+      "height": 274,
+      "paperOrder": 58
+    },
+    {
+      "id": "go:2367",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 59,
+      "printedNumber": 59,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            48,
+            429,
+            553,
+            484
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-59.webp",
+      "imageSha256": "50c5a8866b9b57bff278dcd7717d485fca7dd87b188ae3d01d4ffe72e929066e",
+      "width": 1112,
+      "height": 127,
+      "paperOrder": 59
+    },
+    {
+      "id": "go:2368",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 60,
+      "printedNumber": 60,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            48,
+            484,
+            553,
+            601
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-60.webp",
+      "imageSha256": "a7970637b042f242e48193d11fec1602a71af16be8abae8b416e25c5440f3160",
+      "width": 1114,
+      "height": 245,
+      "paperOrder": 60
+    },
+    {
+      "id": "go:2369",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 61,
+      "printedNumber": 61,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            48,
+            654,
+            553,
+            698
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-61.webp",
+      "imageSha256": "0d931cd9db8f29b75fa6fa328159438e8fc03e564aee6dd484b10ba6f43e5f9f",
+      "width": 929,
+      "height": 94,
+      "paperOrder": 61
+    },
+    {
+      "id": "go:2370",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 62,
+      "printedNumber": 62,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            48,
+            50,
+            553,
+            184
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-62.webp",
+      "imageSha256": "bca43142e70d78b7038dc5fc499bacb042c5899f505a05170ba1028164cd02a1",
+      "width": 1132,
+      "height": 315,
+      "paperOrder": 62
+    },
+    {
+      "id": "go:2372",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 64,
+      "printedNumber": 64,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            48,
+            332,
+            553,
+            401
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-64.webp",
+      "imageSha256": "2f60deaeebb13eb040f181b2b01b3952a587b2c7af866f24bf300d5c3d9d918c",
+      "width": 1114,
+      "height": 159,
+      "paperOrder": 64
+    },
+    {
+      "id": "go:2373",
+      "bookSlug": "gate-cse",
+      "year": 2010,
+      "set": null,
+      "masterNumber": 65,
+      "printedNumber": 65,
+      "paperUrl": "https://gate.iitk.ac.in/GATE2023/doc/papers/2010/cs_2010.pdf",
+      "paperSha256": "c9ae2341cdf2a91b997fa0092bae579cc185c4d84b54af64cee5c01d28958801",
+      "paperFile": "legacy/2010-official.pdf",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            48,
+            401,
+            553,
+            457
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2010-cs-65.webp",
+      "imageSha256": "628a90f551260552783d314f9101b86ed980f2029d74a26d7e4e7d55a061567d",
+      "width": 1114,
+      "height": 126,
+      "paperOrder": 65
+    },
+    {
+      "id": "es:gate-in:odAXMyvIh2GoiiIu",
+      "bookSlug": "gate-cross-math",
+      "year": 2011,
+      "set": null,
+      "masterNumber": 1,
+      "printedNumber": 1,
+      "paperUrl": "https://web.archive.org/web/20111216040919id_/http://gate.iitm.ac.in:80/gateqps/2011/in.pdf",
+      "paperSha256": "ee687a1a4a3aeb9a03cee04514ea05560f153b3fc7c42660349d4a8476afc275",
+      "paperFile": "cross-legacy/archives-2011-2013/2011-in-original.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            20,
+            84,
+            520,
+            195
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2011-in-01.webp",
+      "imageSha256": "bc2ca9fadb546c0019518fbf241b8fd9cadce14be9fc8f58af22ef5ec98ca306",
+      "width": 1092,
+      "height": 256,
+      "paperOrder": 1,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-in:hFCNpmaDFChzY2yd",
+      "bookSlug": "gate-cross-math",
+      "year": 2011,
+      "set": null,
+      "masterNumber": 28,
+      "printedNumber": 28,
+      "paperUrl": "https://web.archive.org/web/20111216040919id_/http://gate.iitm.ac.in:80/gateqps/2011/in.pdf",
+      "paperSha256": "ee687a1a4a3aeb9a03cee04514ea05560f153b3fc7c42660349d4a8476afc275",
+      "paperFile": "cross-legacy/archives-2011-2013/2011-in-original.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            20,
+            667,
+            520,
+            738
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2011-in-28.webp",
+      "imageSha256": "3d39e61824494f8d9e16c2f4eb209978dbdb8cf579ad565721d9ecb5f6e7aaba",
+      "width": 1116,
+      "height": 174,
+      "paperOrder": 28,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "iiith-pgee:2018-sample:1",
+      "bookSlug": "iiith-pgee",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 1,
+      "printedNumber": 1,
+      "paperUrl": "https://files.freshersnow.com/wp-content/uploads/2022/03/IIITH-PGEE-CSE-Sample-Question-Paper.pdf",
+      "paperSha256": "02f837a14844eb352036cc2d7cf4b31eb70b56c98f060776a8a4a46e91111163",
+      "paperFile": "iiith-sample.pdf",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            98.88800048828125,
+            127.644775390625,
+            415.9053039550781,
+            400.6529846191406
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/iiith-2018-sample-01.webp",
+      "imageSha256": "aea46ce175d437f0c87c32bc3300031f8498576e9ee47b15015522eb3cb6e915",
+      "width": 728,
+      "height": 626,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 1,
+      "clarification": "Read the print format as \"%d\". Q is an array with space for the five entries."
+    },
+    {
+      "id": "iiith-pgee:2018-sample:2",
+      "bookSlug": "iiith-pgee",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 2,
+      "printedNumber": 2,
+      "paperUrl": "https://files.freshersnow.com/wp-content/uploads/2022/03/IIITH-PGEE-CSE-Sample-Question-Paper.pdf",
+      "paperSha256": "02f837a14844eb352036cc2d7cf4b31eb70b56c98f060776a8a4a46e91111163",
+      "paperFile": "iiith-sample.pdf",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            98.88800048828125,
+            127.644775390625,
+            487.6350402832031,
+            429.5426330566406
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/iiith-2018-sample-02.webp",
+      "imageSha256": "08b76842d2f9c848ee52bdc23192b73c3709df52771e0f77b47d938169342e48",
+      "width": 894,
+      "height": 692,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 2,
+      "clarification": "Read the print format as \"%d\"."
+    },
+    {
+      "id": "iiith-pgee:2018-sample:4",
+      "bookSlug": "iiith-pgee",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 4,
+      "printedNumber": 4,
+      "paperUrl": "https://files.freshersnow.com/wp-content/uploads/2022/03/IIITH-PGEE-CSE-Sample-Question-Paper.pdf",
+      "paperSha256": "02f837a14844eb352036cc2d7cf4b31eb70b56c98f060776a8a4a46e91111163",
+      "paperFile": "iiith-sample.pdf",
+      "parts": [
+        {
+          "page": 18,
+          "box": [
+            98.88800048828125,
+            127.644775390625,
+            538.8847045898438,
+            382.7158203125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/iiith-2018-sample-04.webp",
+      "imageSha256": "62d377a224f1c5fb19f6758b71536a806500808bef9dd6c67094ab92c19cd739",
+      "width": 1017,
+      "height": 590,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 4
+    },
+    {
+      "id": "iiith-pgee:2018-sample:7",
+      "bookSlug": "iiith-pgee",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 7,
+      "printedNumber": 7,
+      "paperUrl": "https://files.freshersnow.com/wp-content/uploads/2022/03/IIITH-PGEE-CSE-Sample-Question-Paper.pdf",
+      "paperSha256": "02f837a14844eb352036cc2d7cf4b31eb70b56c98f060776a8a4a46e91111163",
+      "paperFile": "iiith-sample.pdf",
+      "parts": [
+        {
+          "page": 21,
+          "box": [
+            98.88800048828125,
+            127.644775390625,
+            538.88134765625,
+            350.8381652832031
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/iiith-2018-sample-07.webp",
+      "imageSha256": "7bddcf4173b0563a25f3e263ca3bc5006ad42e2e3492d60545b86137a683611e",
+      "width": 1016,
+      "height": 514,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 7
+    },
+    {
+      "id": "iiith-pgee:2018-sample:8",
+      "bookSlug": "iiith-pgee",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 8,
+      "printedNumber": 8,
+      "paperUrl": "https://files.freshersnow.com/wp-content/uploads/2022/03/IIITH-PGEE-CSE-Sample-Question-Paper.pdf",
+      "paperSha256": "02f837a14844eb352036cc2d7cf4b31eb70b56c98f060776a8a4a46e91111163",
+      "paperFile": "iiith-sample.pdf",
+      "parts": [
+        {
+          "page": 22,
+          "box": [
+            98.88800048828125,
+            127.644775390625,
+            538.885498046875,
+            350.8381652832031
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/iiith-2018-sample-08.webp",
+      "imageSha256": "6b7c0bdd8cfb6a1338718466d4b95ee82ab227ad35dd6876e8579a41d18cfdc7",
+      "width": 1017,
+      "height": 511,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 8
+    },
+    {
+      "id": "iiith-pgee:2018-sample:11",
+      "bookSlug": "iiith-pgee",
+      "year": 2018,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 11,
+      "paperUrl": "https://files.freshersnow.com/wp-content/uploads/2022/03/IIITH-PGEE-CSE-Sample-Question-Paper.pdf",
+      "paperSha256": "02f837a14844eb352036cc2d7cf4b31eb70b56c98f060776a8a4a46e91111163",
+      "paperFile": "iiith-sample.pdf",
+      "parts": [
+        {
+          "page": 25,
+          "box": [
+            98.88800048828125,
+            127.644775390625,
+            556.8346557617188,
+            365.2828063964844
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/iiith-2018-sample-11.webp",
+      "imageSha256": "ad313d86dd75083bcc755afd8da3dc17ac371e4a13a135cc14a9360e95743f15",
+      "width": 1057,
+      "height": 545,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 11
     }
   ]
 }

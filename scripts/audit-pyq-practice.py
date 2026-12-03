@@ -33,13 +33,17 @@ def main():
     questions = {q['id']: q for s in manifest['subjects']
                  for q in json.loads((ROOT / 'public' / s['file'].lstrip('/')).read_text())['questions']}
     evidence = json.loads((ROOT / 'references/pyq-official-keys/reviewed.json').read_text())
-    keys = {r['id']: (p, r) for p in evidence['papers'] for r in p['rows']}
+    independent = json.loads((ROOT / 'references/pyq-independent-keys.json').read_text())
+    papers = evidence['papers'] + independent['papers']
+    independent_keys = {r['id'] for p in independent['papers'] for r in p['rows']}
+    withheld = {r['id']: (p, r) for p in independent['papers'] for r in p.get('withheld', [])}
+    keys = {r['id']: (p, r) for p in papers for r in p['rows']}
     reviews = json.loads((ROOT / 'public/pyq/practice-verification.json').read_text())['questions']
     layouts = json.loads((ROOT / 'references/pyq-source-layouts.json').read_text())
     by_id = {q['id']: q for q in layouts['records']}
     topic_corrections = json.loads((ROOT / 'references/pyq-practice-topic-corrections.json').read_text())
     assert len(reviews) == len({r['id'] for r in reviews}) == len(keys) == len(by_id)
-    assert len(keys) == sum(len(p['rows']) for p in evidence['papers']) == len(layouts['records'])
+    assert len(keys) == sum(len(p['rows']) for p in papers) == len(layouts['records'])
     assert len({r['image'] for r in reviews}) == len(reviews)
     excluded_rows = evidence.get('excludedQuestions', [])
     excluded = {row['id'] for row in excluded_rows}
@@ -52,6 +56,11 @@ def main():
     test_series = {uid for uid, q in questions.items() if q['bookSlug'] == 'go-classes-coa'}
     assert not test_series.intersection(keys)
     pending = set(questions) - keys.keys() - excluded - test_series
+    assert withheld.keys() <= pending
+    for uid, (paper, row) in withheld.items():
+        question = questions[uid]
+        assert row.get('reason') and row.get('questionPage'), uid
+        assert question['year'] == paper['year'] and question['bookSlug'] == paper['bookSlug'], uid
     paper_orders = defaultdict(list)
     documents = {}
     # Reproduce embedded source images in the original render order.
@@ -66,6 +75,14 @@ def main():
         assert review['archiveContentSha256'] == key['contentSha256'], uid
         assert q['marks'] == key['marks'] and review['masterNumber'] == key['number'], uid
         assert layout['paperUrl'] == paper['questionPaperUrl'], uid
+        if uid in independent_keys:
+            source = q['answerSource']
+            assert source == review['answerSource'], uid
+            assert source['kind'] == 'independent_paper_review' and source['reviewed_key'] == key['key'], uid
+            assert source['marks'] == key['marks'] and source['question_paper_page'] == key['questionPage'], uid
+            assert (source['pdf_sha256'] == paper['questionPaperSha256'] == layout['paperSha256']
+                    and source['pdf'] == paper['questionPaperUrl']), uid
+            assert source['grading_note'] == key['gradingNote'], uid
         assert all(review[k] == layout[k] for k in ('image', 'imageSha256', 'width', 'height', 'paperSha256')), uid
         for field in ('printedNumber', 'paperOrder', 'clarification', 'linkedPrerequisiteUid', 'wrongAnswerPenaltyThirds'):
             assert review.get(field) == layout.get(field), (uid, field)
@@ -141,13 +158,18 @@ def main():
                 target = args.render_dir / Path(layout['image']).name
                 combined.save(target, 'WEBP', lossless=True)
                 assert digest(target) == review['imageSha256'], f'Render differs: {uid}'
+    for paper, row in withheld.values():
+        paper_orders[(paper['bookSlug'], paper['year'], paper['set'], paper.get('sourcePaperCode'))].append(row['number'])
     for paper, order in paper_orders.items():
         max_slot = 65 if paper[0] == 'gate-cse' else 100
         assert len(order) == len(set(order)) and all(1 <= n <= max_slot for n in order), paper
         if paper[0] == 'gate-cse':
             assert sorted(order) == list(range(1, 66)), f'Invalid question order: {paper}'
-    print(json.dumps({'verifiedQuestions': len(reviews), 'officialCsePapers': sum(p[0] == 'gate-cse' for p in paper_orders),
-                      'reviewedSupplementalQuestions': sum(len(order) for p, order in paper_orders.items() if p[0] != 'gate-cse'),
+    print(json.dumps({'verifiedQuestions': len(reviews),
+                      'officialCsePapers': sum(p.get('bookSlug', 'gate-cse') == 'gate-cse' for p in evidence['papers']),
+                      'independentlyVerifiedQuestions': len(independent_keys),
+                      'reviewedSupplementalQuestions': sum(r.get('bookSlug', 'gate-cse') != 'gate-cse' for r in reviews),
+                      'withheldAfterSourceReview': len(withheld),
                       'ordinaryQuestions': sum(r['question']['answerStatus'] == 'available' for r in reviews),
                       'officialBonusQuestions': sum(r['question']['answerStatus'] == 'marks-to-all' for r in reviews),
                       'topicCorrections': len(topic_corrections),

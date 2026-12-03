@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v28-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v29-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -9,12 +9,12 @@
     "audited-source-scope": 1226,
     "broad-topic-tag": 11,
     "content-rule": 92,
-    "manual-content-audit": 297,
-    "ordered-topic-tag": 2132,
+    "manual-content-audit": 301,
+    "ordered-topic-tag": 2129,
     "subject-rule": 267,
-    "topic-rule": 309
+    "topic-rule": 308
   },
-  "manualCorrectionCount": 297,
+  "manualCorrectionCount": 301,
   "manualCorrections": [
     {
       "id": "es:gate-da:mdj6jatk",
@@ -1102,8 +1102,17 @@
       "set": null,
       "number": "13",
       "subjectSlug": "compiler-design",
-      "topicSlug": "matching",
-      "reason": "Asks for the symbol-table data structure, not lexical recognition."
+      "topicSlug": "compiler-phases",
+      "reason": "Identifier attributes belong to the compiler symbol table."
+    },
+    {
+      "id": "go:2189",
+      "year": 2010,
+      "set": null,
+      "number": "16",
+      "subjectSlug": "computer-networks",
+      "topicSlug": "network-layer-protocol",
+      "reason": "Ping uses the ICMP echo exchange."
     },
     {
       "id": "go:2206",
@@ -1113,6 +1122,24 @@
       "subjectSlug": "digital-logic",
       "topicSlug": "sequential-circuit",
       "reason": "Asks for the state sequence of a sequential circuit."
+    },
+    {
+      "id": "go:2336",
+      "year": 2010,
+      "set": null,
+      "number": "35",
+      "subjectSlug": "c-programming",
+      "topicSlug": "function",
+      "reason": "Trace the return value of a recursive C function on the array."
+    },
+    {
+      "id": "go:2338",
+      "year": 2010,
+      "set": null,
+      "number": "37",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "code-optimization",
+      "reason": "Find peak live-variable demand for register allocation."
     },
     {
       "id": "go:264",
@@ -1824,6 +1851,15 @@
       "subjectSlug": "c-programming",
       "topicSlug": "function",
       "reason": "Trace the same recursive C function with a different argument and base."
+    },
+    {
+      "id": "go:43328",
+      "year": 2010,
+      "set": null,
+      "number": "51",
+      "subjectSlug": "algorithms",
+      "topicSlug": "shortest-path",
+      "reason": "Compare weighted paths subject to the printed three-edge bound."
     },
     {
       "id": "go:43477",
@@ -2863,7 +2899,7 @@
     },
     {
       "slug": "c-programming",
-      "count": 160,
+      "count": 161,
       "topics": [
         {
           "slug": "arithmetic-operation",
@@ -2888,7 +2924,7 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 68
+          "count": 69
         }
       ]
     },
@@ -2955,7 +2991,7 @@
     },
     {
       "slug": "algorithms",
-      "count": 373,
+      "count": 372,
       "topics": [
         {
           "slug": "asymptotic-notation",
@@ -2965,7 +3001,7 @@
         {
           "slug": "recurrence-relation",
           "label": "Recurrence Relation",
-          "count": 52
+          "count": 51
         },
         {
           "slug": "algorithm-design",
@@ -3000,12 +3036,12 @@
         {
           "slug": "minimum-spanning-tree",
           "label": "Minimum Spanning Tree",
-          "count": 43
+          "count": 42
         },
         {
           "slug": "shortest-path",
           "label": "Shortest Path",
-          "count": 25
+          "count": 26
         },
         {
           "slug": "graph-traversal",
@@ -3107,17 +3143,17 @@
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 10
+          "count": 11
         },
         {
           "slug": "code-optimization",
           "label": "Code Optimization and Data Flow",
-          "count": 15
+          "count": 16
         },
         {
           "slug": "matching",
           "label": "Matching",
-          "count": 9
+          "count": 7
         }
       ]
     },
@@ -3245,7 +3281,7 @@
         {
           "slug": "network-layer-protocol",
           "label": "Network Layer Protocol",
-          "count": 77
+          "count": 78
         },
         {
           "slug": "transport-layer-protocol",
@@ -3255,7 +3291,7 @@
         {
           "slug": "application-layer-protocols",
           "label": "Application Layer Protocols",
-          "count": 31
+          "count": 30
         },
         {
           "slug": "network-security",

@@ -783,5 +783,35 @@
     "subjectSlug": "algorithms",
     "topicSlug": "searching",
     "reason": "Trace binary search and identify a range that fails to shrink."
+  },
+  "go:3285": {
+    "subjectSlug": "discrete-mathematics",
+    "topicSlug": "modular-arithmetic",
+    "reason": "Counts divisibility by powers of 11 in a factorial."
+  },
+  "go:3348": {
+    "subjectSlug": "coa",
+    "topicSlug": "addressing-modes",
+    "reason": "Traces stack operations using pre- and postdecrement addressing."
+  },
+  "go:3352": {
+    "subjectSlug": "digital-logic",
+    "topicSlug": "number-system",
+    "reason": "Counts arithmetic operations in signed binary Booth multiplication."
+  },
+  "go:3382": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "transport-layer-protocol",
+    "reason": "Distinguishes TCP congestion control, flow control and loss recovery."
+  },
+  "go:3392": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "context-free-grammar",
+    "reason": "Determines which string the given grammar generates."
+  },
+  "go:3393": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "context-free-grammar",
+    "reason": "Counts productions and parse trees for a given grammar."
   }
 }

@@ -57,6 +57,7 @@ def main():
     assert not test_series.intersection(keys)
     pending = set(questions) - keys.keys() - excluded - test_series
     assert withheld.keys() <= pending
+    awaiting_review = pending - withheld.keys()
     for uid, (paper, row) in withheld.items():
         question = questions[uid]
         assert row.get('reason') and row.get('questionPage'), uid
@@ -182,6 +183,7 @@ def main():
                       'independentlyVerifiedQuestions': len(independent_keys),
                       'reviewedSupplementalQuestions': sum(r.get('bookSlug', 'gate-cse') != 'gate-cse' for r in reviews),
                       'withheldAfterSourceReview': len(withheld),
+                      'awaitingSourceReview': len(awaiting_review),
                       'ordinaryQuestions': sum(r['question']['answerStatus'] == 'available' for r in reviews),
                       'officialBonusQuestions': sum(r['question']['answerStatus'] == 'marks-to-all' for r in reviews),
                       'topicCorrections': len(topic_corrections),

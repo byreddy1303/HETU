@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v31-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v32-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -7,14 +7,14 @@
   "topicCount": 100,
   "classificationBasis": {
     "audited-source-scope": 1226,
-    "broad-topic-tag": 11,
+    "broad-topic-tag": 10,
     "content-rule": 92,
-    "manual-content-audit": 309,
-    "ordered-topic-tag": 2123,
+    "manual-content-audit": 315,
+    "ordered-topic-tag": 2120,
     "subject-rule": 267,
-    "topic-rule": 306
+    "topic-rule": 304
   },
-  "manualCorrectionCount": 309,
+  "manualCorrectionCount": 315,
   "manualCorrections": [
     {
       "id": "es:gate-da:mdj6jatk",
@@ -1295,6 +1295,15 @@
       "reason": "Computes effective access time for paging, TLB misses, and page faults."
     },
     {
+      "id": "go:3285",
+      "year": 2008,
+      "set": null,
+      "number": "24",
+      "subjectSlug": "discrete-mathematics",
+      "topicSlug": "modular-arithmetic",
+      "reason": "Counts divisibility by powers of 11 in a factorial."
+    },
+    {
       "id": "go:333177",
       "year": 2020,
       "set": null,
@@ -1320,6 +1329,51 @@
       "subjectSlug": "theory-of-computation",
       "topicSlug": "context-free-language",
       "reason": "Classifies a language as deterministic context-free."
+    },
+    {
+      "id": "go:3348",
+      "year": 2008,
+      "set": null,
+      "number": "38",
+      "subjectSlug": "coa",
+      "topicSlug": "addressing-modes",
+      "reason": "Traces stack operations using pre- and postdecrement addressing."
+    },
+    {
+      "id": "go:3352",
+      "year": 2008,
+      "set": null,
+      "number": "42",
+      "subjectSlug": "digital-logic",
+      "topicSlug": "number-system",
+      "reason": "Counts arithmetic operations in signed binary Booth multiplication."
+    },
+    {
+      "id": "go:3382",
+      "year": 2008,
+      "set": null,
+      "number": "68",
+      "subjectSlug": "computer-networks",
+      "topicSlug": "transport-layer-protocol",
+      "reason": "Distinguishes TCP congestion control, flow control and loss recovery."
+    },
+    {
+      "id": "go:3392",
+      "year": 2008,
+      "set": null,
+      "number": "78",
+      "subjectSlug": "theory-of-computation",
+      "topicSlug": "context-free-grammar",
+      "reason": "Determines which string the given grammar generates."
+    },
+    {
+      "id": "go:3393",
+      "year": 2008,
+      "set": null,
+      "number": "79",
+      "subjectSlug": "theory-of-computation",
+      "topicSlug": "context-free-grammar",
+      "reason": "Counts productions and parse trees for a given grammar."
     },
     {
       "id": "go:355",
@@ -2822,7 +2876,7 @@
         {
           "slug": "set-theory",
           "label": "Set Theory",
-          "count": 36
+          "count": 35
         },
         {
           "slug": "relation",
@@ -2847,7 +2901,7 @@
         {
           "slug": "modular-arithmetic",
           "label": "Modular Arithmetic",
-          "count": 4
+          "count": 5
         },
         {
           "slug": "graph-theory",
@@ -2899,12 +2953,12 @@
         {
           "slug": "number-system",
           "label": "Number System",
-          "count": 89
+          "count": 90
         },
         {
           "slug": "boolean-algebra",
           "label": "Boolean Algebra",
-          "count": 170
+          "count": 169
         },
         {
           "slug": "combinational-circuit",
@@ -2925,12 +2979,12 @@
         {
           "slug": "machine-instruction",
           "label": "Machine Instruction",
-          "count": 65
+          "count": 64
         },
         {
           "slug": "addressing-modes",
           "label": "Addressing Modes",
-          "count": 16
+          "count": 17
         },
         {
           "slug": "alu-data-path-and-control-unit",
@@ -3129,7 +3183,7 @@
     },
     {
       "slug": "theory-of-computation",
-      "count": 303,
+      "count": 305,
       "topics": [
         {
           "slug": "regular-expression",
@@ -3154,7 +3208,7 @@
         {
           "slug": "context-free-grammar",
           "label": "Context Free Grammar",
-          "count": 13
+          "count": 15
         },
         {
           "slug": "context-free-language",
@@ -3185,7 +3239,7 @@
     },
     {
       "slug": "compiler-design",
-      "count": 181,
+      "count": 179,
       "topics": [
         {
           "slug": "lexical-analysis",
@@ -3195,7 +3249,7 @@
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 90
+          "count": 88
         },
         {
           "slug": "syntax-directed-translation",
@@ -3338,7 +3392,7 @@
         {
           "slug": "osi-layer",
           "label": "OSI Layer",
-          "count": 23
+          "count": 22
         },
         {
           "slug": "physical-layer",
@@ -3358,7 +3412,7 @@
         {
           "slug": "transport-layer-protocol",
           "label": "Transport Layer Protocol",
-          "count": 39
+          "count": 40
         },
         {
           "slug": "application-layer-protocols",

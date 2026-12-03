@@ -24,7 +24,7 @@ describe('official question type correction', () => {
           pdf: 'https://gate2025.iitr.ac.in/doc/2025/2025_Key/CS2_Keys.pdf'
         }
       });
-      expect(bank.bankVersion).toContain('v31-checked-practice');
+      expect(bank.bankVersion).toContain('v32-checked-practice');
     }
   });
 });

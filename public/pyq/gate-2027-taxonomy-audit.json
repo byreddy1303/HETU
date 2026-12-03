@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v31-checked-practice",
-  "bankGeneratedAt": "2026-12-03T08:20:48.411Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v32-checked-practice",
+  "bankGeneratedAt": "2026-12-03T08:50:37.406Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -47,16 +47,16 @@
       "coa": 283,
       "programming-data-structures": 394,
       "algorithms": 372,
-      "theory-of-computation": 303,
-      "compiler-design": 181,
+      "theory-of-computation": 305,
+      "compiler-design": 179,
       "operating-systems": 324,
       "databases": 246,
       "computer-networks": 257,
       "general-aptitude": 270
     },
     "questionScopeCounts": {
-      "current": 4128,
-      "supporting": 113,
+      "current": 4127,
+      "supporting": 114,
       "historical": 46,
       "review-required": 47
     },
@@ -89,10 +89,10 @@
     "answerProvenanceKinds": {
       "examside-key": 465,
       "gateoverflow_top_answer": 35,
-      "independent_paper_review": 202,
+      "independent_paper_review": 262,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
-      "legacy-structured": 1153,
+      "legacy-structured": 1093,
       "manual-audit": 2,
       "missing": 3,
       "official_key": 2,
@@ -826,7 +826,7 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "set-theory",
       "status": "current",
-      "questionCount": 36
+      "questionCount": 35
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -861,7 +861,7 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "modular-arithmetic",
       "status": "supporting",
-      "questionCount": 4
+      "questionCount": 5
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -917,14 +917,14 @@
       "canonicalSubjectId": "digital-logic",
       "topicSlug": "number-system",
       "status": "current",
-      "questionCount": 89
+      "questionCount": 90
     },
     {
       "bankSubjectSlug": "digital-logic",
       "canonicalSubjectId": "digital-logic",
       "topicSlug": "boolean-algebra",
       "status": "current",
-      "questionCount": 170
+      "questionCount": 169
     },
     {
       "bankSubjectSlug": "digital-logic",
@@ -945,14 +945,14 @@
       "canonicalSubjectId": "coa",
       "topicSlug": "machine-instruction",
       "status": "current",
-      "questionCount": 65
+      "questionCount": 64
     },
     {
       "bankSubjectSlug": "coa",
       "canonicalSubjectId": "coa",
       "topicSlug": "addressing-modes",
       "status": "current",
-      "questionCount": 16
+      "questionCount": 17
     },
     {
       "bankSubjectSlug": "coa",
@@ -1232,7 +1232,7 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "context-free-grammar",
       "status": "current",
-      "questionCount": 13
+      "questionCount": 15
     },
     {
       "bankSubjectSlug": "theory-of-computation",
@@ -1281,7 +1281,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "parsing",
       "status": "current",
-      "questionCount": 90
+      "questionCount": 88
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1456,7 +1456,7 @@
       "canonicalSubjectId": "computer-networks",
       "topicSlug": "osi-layer",
       "status": "current",
-      "questionCount": 23
+      "questionCount": 22
     },
     {
       "bankSubjectSlug": "computer-networks",
@@ -1484,7 +1484,7 @@
       "canonicalSubjectId": "computer-networks",
       "topicSlug": "transport-layer-protocol",
       "status": "current",
-      "questionCount": 39
+      "questionCount": 40
     },
     {
       "bankSubjectSlug": "computer-networks",

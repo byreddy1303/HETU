@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v40-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v41-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -9,12 +9,12 @@
     "audited-source-scope": 1226,
     "broad-topic-tag": 9,
     "content-rule": 92,
-    "manual-content-audit": 340,
-    "ordered-topic-tag": 2102,
+    "manual-content-audit": 348,
+    "ordered-topic-tag": 2096,
     "subject-rule": 267,
-    "topic-rule": 298
+    "topic-rule": 296
   },
-  "manualCorrectionCount": 340,
+  "manualCorrectionCount": 348,
   "manualCorrections": [
     {
       "id": "es:gate-da:mdj6jatk",
@@ -1547,6 +1547,24 @@
       "reason": "Estimates the cardinality of a selection from a numeric distribution."
     },
     {
+      "id": "go:3545",
+      "year": 2006,
+      "set": null,
+      "number": "6",
+      "subjectSlug": "digital-logic",
+      "topicSlug": "boolean-algebra",
+      "reason": "Checks Boolean identities and Shannon expansion."
+    },
+    {
+      "id": "go:3547",
+      "year": 2006,
+      "set": null,
+      "number": "8",
+      "subjectSlug": "coa",
+      "topicSlug": "io-interface",
+      "reason": "Compares DMA transfer modes and interrupt handling for I/O throughput."
+    },
+    {
       "id": "go:355",
       "year": 2003,
       "set": null,
@@ -1556,6 +1574,15 @@
       "reason": "Combines the halting and non-halting languages."
     },
     {
+      "id": "go:3550",
+      "year": 2006,
+      "set": null,
+      "number": "11",
+      "subjectSlug": "algorithms",
+      "topicSlug": "minimum-spanning-tree",
+      "reason": "Uses removal of positive-cost cycle edges in spanning graphs."
+    },
+    {
       "id": "go:356",
       "year": 2003,
       "set": null,
@@ -1563,6 +1590,15 @@
       "subjectSlug": "theory-of-computation",
       "topicSlug": "undecidability",
       "reason": "Tests preservation of decidability under a computable bijection."
+    },
+    {
+      "id": "go:3571",
+      "year": 2006,
+      "set": null,
+      "number": "32",
+      "subjectSlug": "theory-of-computation",
+      "topicSlug": "context-free-language",
+      "reason": "Uses closure of CFLs under regular intersection."
     },
     {
       "id": "go:357401",
@@ -1700,6 +1736,33 @@
       "reason": "Identifies the compiler phase that detects a C error."
     },
     {
+      "id": "go:3576",
+      "year": 2006,
+      "set": null,
+      "number": "37",
+      "subjectSlug": "digital-logic",
+      "topicSlug": "sequential-circuit",
+      "reason": "Derives a next-state logic equation from a state diagram."
+    },
+    {
+      "id": "go:3577",
+      "year": 2006,
+      "set": null,
+      "number": "38",
+      "subjectSlug": "coa",
+      "topicSlug": "alu-data-path-and-control-unit",
+      "reason": "Finds the partial product under Booth signed-digit recoding."
+    },
+    {
+      "id": "go:3595",
+      "year": 2006,
+      "set": null,
+      "number": "52",
+      "subjectSlug": "algorithms",
+      "topicSlug": "recurrence-relation",
+      "reason": "Identifies boundary cases of the binomial recurrence."
+    },
+    {
       "id": "go:36",
       "year": 2012,
       "set": null,
@@ -1707,6 +1770,15 @@
       "subjectSlug": "algorithms",
       "topicSlug": "complexity-theory",
       "reason": "Compare P, NP, NP-complete and NP-hard under the stated assumption."
+    },
+    {
+      "id": "go:3605",
+      "year": 2006,
+      "set": null,
+      "number": "61",
+      "subjectSlug": "databases",
+      "topicSlug": "file-system",
+      "reason": "Derives the order of an internal index page from byte sizes."
     },
     {
       "id": "go:371887",
@@ -3091,7 +3163,7 @@
     },
     {
       "slug": "discrete-mathematics",
-      "count": 400,
+      "count": 398,
       "topics": [
         {
           "slug": "propositional-logic",
@@ -3111,7 +3183,7 @@
         {
           "slug": "functions",
           "label": "Functions",
-          "count": 27
+          "count": 26
         },
         {
           "slug": "lattice",
@@ -3131,7 +3203,7 @@
         {
           "slug": "graph-theory",
           "label": "Graph Theory",
-          "count": 88
+          "count": 87
         },
         {
           "slug": "planar-graph",
@@ -3173,7 +3245,7 @@
     },
     {
       "slug": "digital-logic",
-      "count": 516,
+      "count": 517,
       "topics": [
         {
           "slug": "number-system",
@@ -3193,13 +3265,13 @@
         {
           "slug": "sequential-circuit",
           "label": "Sequential Circuit",
-          "count": 137
+          "count": 138
         }
       ]
     },
     {
       "slug": "coa",
-      "count": 283,
+      "count": 285,
       "topics": [
         {
           "slug": "machine-instruction",
@@ -3214,12 +3286,12 @@
         {
           "slug": "alu-data-path-and-control-unit",
           "label": "ALU Data Path and Control Unit",
-          "count": 23
+          "count": 24
         },
         {
           "slug": "io-interface",
           "label": "IO Interface",
-          "count": 13
+          "count": 14
         },
         {
           "slug": "interrupt",
@@ -3281,7 +3353,7 @@
     },
     {
       "slug": "data-structure",
-      "count": 232,
+      "count": 231,
       "topics": [
         {
           "slug": "array",
@@ -3321,7 +3393,7 @@
         {
           "slug": "b-tree",
           "label": "B Tree",
-          "count": 16
+          "count": 15
         },
         {
           "slug": "heap-tree",
@@ -3342,17 +3414,17 @@
     },
     {
       "slug": "algorithms",
-      "count": 372,
+      "count": 373,
       "topics": [
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 95
+          "count": 94
         },
         {
           "slug": "recurrence-relation",
           "label": "Recurrence Relation",
-          "count": 49
+          "count": 50
         },
         {
           "slug": "algorithm-design",
@@ -3387,7 +3459,7 @@
         {
           "slug": "minimum-spanning-tree",
           "label": "Minimum Spanning Tree",
-          "count": 42
+          "count": 43
         },
         {
           "slug": "shortest-path",
@@ -3408,7 +3480,7 @@
     },
     {
       "slug": "theory-of-computation",
-      "count": 308,
+      "count": 307,
       "topics": [
         {
           "slug": "regular-expression",
@@ -3423,12 +3495,12 @@
         {
           "slug": "regular-language",
           "label": "Regular Language",
-          "count": 61
+          "count": 60
         },
         {
           "slug": "finite-automata",
           "label": "Finite Automata",
-          "count": 72
+          "count": 71
         },
         {
           "slug": "context-free-grammar",
@@ -3438,7 +3510,7 @@
         {
           "slug": "context-free-language",
           "label": "Context Free Language",
-          "count": 50
+          "count": 51
         },
         {
           "slug": "push-down-automata",
@@ -3510,12 +3582,12 @@
     },
     {
       "slug": "operating-systems",
-      "count": 324,
+      "count": 323,
       "topics": [
         {
           "slug": "process",
           "label": "Process",
-          "count": 38
+          "count": 37
         },
         {
           "slug": "cpu-scheduling",
@@ -3561,7 +3633,7 @@
     },
     {
       "slug": "databases",
-      "count": 246,
+      "count": 247,
       "topics": [
         {
           "slug": "er-model",
@@ -3606,7 +3678,7 @@
         {
           "slug": "file-system",
           "label": "File Organization and Indexing",
-          "count": 24
+          "count": 25
         }
       ]
     },

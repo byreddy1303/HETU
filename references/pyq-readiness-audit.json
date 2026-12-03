@@ -1,6 +1,6 @@
 {
   "auditedOn": "2026-12-03",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v40-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v41-checked-practice",
   "counts": {
     "questions": 4334,
     "books": 11,
@@ -13,7 +13,7 @@
     "missingMarks": 7,
     "quarantinedRows": 4,
     "officialKeysReviewedThisAudit": 2435,
-    "independentlyWorkedKeys": 563
+    "independentlyWorkedKeys": 626
   },
   "errors": [],
   "papers": [
@@ -5450,7 +5450,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 63
     },
     {
       "book": "gate-it",

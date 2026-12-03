@@ -938,5 +938,45 @@
     "subjectSlug": "databases",
     "topicSlug": "relational-algebra",
     "reason": "Estimates the cardinality of a selection from a numeric distribution."
+  },
+  "go:3545": {
+    "subjectSlug": "digital-logic",
+    "topicSlug": "boolean-algebra",
+    "reason": "Checks Boolean identities and Shannon expansion."
+  },
+  "go:3547": {
+    "subjectSlug": "coa",
+    "topicSlug": "io-interface",
+    "reason": "Compares DMA transfer modes and interrupt handling for I/O throughput."
+  },
+  "go:3550": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "minimum-spanning-tree",
+    "reason": "Uses removal of positive-cost cycle edges in spanning graphs."
+  },
+  "go:3571": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "context-free-language",
+    "reason": "Uses closure of CFLs under regular intersection."
+  },
+  "go:3576": {
+    "subjectSlug": "digital-logic",
+    "topicSlug": "sequential-circuit",
+    "reason": "Derives a next-state logic equation from a state diagram."
+  },
+  "go:3577": {
+    "subjectSlug": "coa",
+    "topicSlug": "alu-data-path-and-control-unit",
+    "reason": "Finds the partial product under Booth signed-digit recoding."
+  },
+  "go:3595": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "recurrence-relation",
+    "reason": "Identifies boundary cases of the binomial recurrence."
+  },
+  "go:3605": {
+    "subjectSlug": "databases",
+    "topicSlug": "file-system",
+    "reason": "Derives the order of an internal index page from byte sizes."
   }
 }

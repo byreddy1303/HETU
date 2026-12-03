@@ -57,8 +57,8 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     monkeypatch.setattr('app.services.pyq_catalog.local_test_bank_path', lambda: None)
     bank = _read_bundled_bank()
     manifest = practice_manifest(bank)
-    assert manifest['questionCount'] == 2998
-    assert len(manifest['practiceQuestionUids']) == 2998
+    assert manifest['questionCount'] == 3061
+    assert len(manifest['practiceQuestionUids']) == 3061
     assert manifest['firstYear'] == 2006
     assert manifest['lastYear'] == 2026
     papers = {}
@@ -78,7 +78,7 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     assert book_counts['isro-cs-overlap'] == 40
     assert book_counts['tifr-gs-cs'] == 65
     assert book_counts['iiith-pgee'] == 6
-    assert book_counts['gate-it'] == 118
+    assert book_counts['gate-it'] == 181
     it_recurrence = question_payload(bank.by_uid['go:3354'])
     assert it_recurrence['answer'] == 'A'
     assert it_recurrence['wrongAnswerPenaltyThirds'] == 1.5
@@ -91,6 +91,13 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     assert (triangle_bound['number'], triangle_bound['answer'], triangle_bound['marks']) == ('3', 'D', 1)
     assert question_payload(bank.by_uid['go:3491'])['answer'] == 'C'
     assert not bank.by_uid['go:3499'].practice_ready
+    assert sum(q.practice_ready and q.year == 2006 and q.book_slug == 'gate-it' for q in bank.questions) == 63
+    numerical_methods = bank.by_uid['go:3566']
+    assert question_payload(numerical_methods)['answer'] == ['B', 'D']
+    assert evaluate_answer(numerical_methods, 'B') and evaluate_answer(numerical_methods, 'D')
+    assert not evaluate_answer(numerical_methods, ['B', 'D'])
+    assert question_payload(bank.by_uid['go:3581'])['answer'] == 'C'
+    assert not bank.by_uid['go:3572'].practice_ready
     slope_successor = question_payload(bank.by_uid['go:3533'])
     assert slope_successor['linkedPrerequisiteUid'] == 'go:3532'
     assert slope_successor['wrongAnswerPenaltyThirds'] == 0
@@ -143,4 +150,4 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     for questions in papers.values():
         assert len(questions) == 65
         assert sum(q.marks for q in questions) == 100
-    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 2985
+    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 3048

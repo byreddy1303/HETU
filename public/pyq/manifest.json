@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v40-checked-practice",
-  "generatedAt": "2026-12-03T16:02:33.646Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v41-checked-practice",
+  "generatedAt": "2026-12-03T16:29:48.080Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -181,7 +181,7 @@
     {
       "slug": "discrete-mathematics",
       "label": "Discrete Mathematics",
-      "count": 400,
+      "count": 398,
       "file": "/pyq/subjects/discrete-mathematics.json",
       "topics": [
         {
@@ -202,7 +202,7 @@
         {
           "slug": "functions",
           "label": "Functions",
-          "count": 27
+          "count": 26
         },
         {
           "slug": "lattice",
@@ -222,7 +222,7 @@
         {
           "slug": "graph-theory",
           "label": "Graph Theory",
-          "count": 88
+          "count": 87
         },
         {
           "slug": "planar-graph",
@@ -267,7 +267,7 @@
     {
       "slug": "digital-logic",
       "label": "Digital Logic",
-      "count": 516,
+      "count": 517,
       "file": "/pyq/subjects/digital-logic.json",
       "topics": [
         {
@@ -288,14 +288,14 @@
         {
           "slug": "sequential-circuit",
           "label": "Sequential Circuit",
-          "count": 137
+          "count": 138
         }
       ]
     },
     {
       "slug": "coa",
       "label": "Computer Organization",
-      "count": 283,
+      "count": 285,
       "file": "/pyq/subjects/coa.json",
       "topics": [
         {
@@ -311,12 +311,12 @@
         {
           "slug": "alu-data-path-and-control-unit",
           "label": "ALU Data Path and Control Unit",
-          "count": 23
+          "count": 24
         },
         {
           "slug": "io-interface",
           "label": "IO Interface",
-          "count": 13
+          "count": 14
         },
         {
           "slug": "interrupt",
@@ -381,7 +381,7 @@
     {
       "slug": "data-structure",
       "label": "Data Structure",
-      "count": 232,
+      "count": 231,
       "file": "/pyq/subjects/data-structure.json",
       "topics": [
         {
@@ -422,7 +422,7 @@
         {
           "slug": "b-tree",
           "label": "B Tree",
-          "count": 16
+          "count": 15
         },
         {
           "slug": "heap-tree",
@@ -444,18 +444,18 @@
     {
       "slug": "algorithms",
       "label": "Algorithms",
-      "count": 372,
+      "count": 373,
       "file": "/pyq/subjects/algorithms.json",
       "topics": [
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 95
+          "count": 94
         },
         {
           "slug": "recurrence-relation",
           "label": "Recurrence Relation",
-          "count": 49
+          "count": 50
         },
         {
           "slug": "algorithm-design",
@@ -490,7 +490,7 @@
         {
           "slug": "minimum-spanning-tree",
           "label": "Minimum Spanning Tree",
-          "count": 42
+          "count": 43
         },
         {
           "slug": "shortest-path",
@@ -512,7 +512,7 @@
     {
       "slug": "theory-of-computation",
       "label": "Theory of Computation",
-      "count": 308,
+      "count": 307,
       "file": "/pyq/subjects/theory-of-computation.json",
       "topics": [
         {
@@ -528,12 +528,12 @@
         {
           "slug": "regular-language",
           "label": "Regular Language",
-          "count": 61
+          "count": 60
         },
         {
           "slug": "finite-automata",
           "label": "Finite Automata",
-          "count": 72
+          "count": 71
         },
         {
           "slug": "context-free-grammar",
@@ -543,7 +543,7 @@
         {
           "slug": "context-free-language",
           "label": "Context Free Language",
-          "count": 50
+          "count": 51
         },
         {
           "slug": "push-down-automata",
@@ -618,13 +618,13 @@
     {
       "slug": "operating-systems",
       "label": "Operating Systems",
-      "count": 324,
+      "count": 323,
       "file": "/pyq/subjects/operating-systems.json",
       "topics": [
         {
           "slug": "process",
           "label": "Process",
-          "count": 38
+          "count": 37
         },
         {
           "slug": "cpu-scheduling",
@@ -671,7 +671,7 @@
     {
       "slug": "databases",
       "label": "Database Management System",
-      "count": 246,
+      "count": 247,
       "file": "/pyq/subjects/databases.json",
       "topics": [
         {
@@ -717,7 +717,7 @@
         {
           "slug": "file-system",
           "label": "File Organization and Indexing",
-          "count": 24
+          "count": 25
         }
       ]
     },
@@ -1606,7 +1606,7 @@
         {
           "slug": "discrete-mathematics",
           "label": "Discrete Mathematics",
-          "count": 33,
+          "count": 31,
           "file": "/pyq/subjects/discrete-mathematics.json",
           "topics": [
             {
@@ -1627,7 +1627,7 @@
             {
               "slug": "functions",
               "label": "Functions",
-              "count": 2
+              "count": 1
             },
             {
               "slug": "lattice",
@@ -1647,7 +1647,7 @@
             {
               "slug": "graph-theory",
               "label": "Graph Theory",
-              "count": 9
+              "count": 8
             },
             {
               "slug": "combination",
@@ -1687,7 +1687,7 @@
         {
           "slug": "digital-logic",
           "label": "Digital Logic",
-          "count": 31,
+          "count": 32,
           "file": "/pyq/subjects/digital-logic.json",
           "topics": [
             {
@@ -1708,14 +1708,14 @@
             {
               "slug": "sequential-circuit",
               "label": "Sequential Circuit",
-              "count": 4
+              "count": 5
             }
           ]
         },
         {
           "slug": "coa",
           "label": "Computer Organization",
-          "count": 28,
+          "count": 30,
           "file": "/pyq/subjects/coa.json",
           "topics": [
             {
@@ -1731,12 +1731,12 @@
             {
               "slug": "alu-data-path-and-control-unit",
               "label": "ALU Data Path and Control Unit",
-              "count": 5
+              "count": 6
             },
             {
               "slug": "io-interface",
               "label": "IO Interface",
-              "count": 1
+              "count": 2
             },
             {
               "slug": "pipeline-processor",
@@ -1786,7 +1786,7 @@
         {
           "slug": "data-structure",
           "label": "Data Structure",
-          "count": 34,
+          "count": 33,
           "file": "/pyq/subjects/data-structure.json",
           "topics": [
             {
@@ -1822,7 +1822,7 @@
             {
               "slug": "b-tree",
               "label": "B Tree",
-              "count": 5
+              "count": 4
             },
             {
               "slug": "heap-tree",
@@ -1839,18 +1839,18 @@
         {
           "slug": "algorithms",
           "label": "Algorithms",
-          "count": 28,
+          "count": 29,
           "file": "/pyq/subjects/algorithms.json",
           "topics": [
             {
               "slug": "asymptotic-notation",
               "label": "Asymptotic Notation",
-              "count": 6
+              "count": 5
             },
             {
               "slug": "recurrence-relation",
               "label": "Recurrence Relation",
-              "count": 6
+              "count": 7
             },
             {
               "slug": "divide-and-conquer",
@@ -1870,7 +1870,7 @@
             {
               "slug": "minimum-spanning-tree",
               "label": "Minimum Spanning Tree",
-              "count": 3
+              "count": 4
             },
             {
               "slug": "shortest-path",
@@ -1887,7 +1887,7 @@
         {
           "slug": "theory-of-computation",
           "label": "Theory of Computation",
-          "count": 40,
+          "count": 39,
           "file": "/pyq/subjects/theory-of-computation.json",
           "topics": [
             {
@@ -1903,12 +1903,12 @@
             {
               "slug": "regular-language",
               "label": "Regular Language",
-              "count": 11
+              "count": 10
             },
             {
               "slug": "finite-automata",
               "label": "Finite Automata",
-              "count": 12
+              "count": 11
             },
             {
               "slug": "context-free-grammar",
@@ -1918,7 +1918,7 @@
             {
               "slug": "context-free-language",
               "label": "Context Free Language",
-              "count": 5
+              "count": 6
             },
             {
               "slug": "push-down-automata",
@@ -1948,13 +1948,13 @@
         {
           "slug": "operating-systems",
           "label": "Operating Systems",
-          "count": 38,
+          "count": 37,
           "file": "/pyq/subjects/operating-systems.json",
           "topics": [
             {
               "slug": "process",
               "label": "Process",
-              "count": 8
+              "count": 7
             },
             {
               "slug": "cpu-scheduling",
@@ -2001,7 +2001,7 @@
         {
           "slug": "databases",
           "label": "Database Management System",
-          "count": 30,
+          "count": 31,
           "file": "/pyq/subjects/databases.json",
           "topics": [
             {
@@ -2032,6 +2032,11 @@
             {
               "slug": "tuple-calculus",
               "label": "Tuple Calculus",
+              "count": 1
+            },
+            {
+              "slug": "file-system",
+              "label": "File Organization and Indexing",
               "count": 1
             }
           ]

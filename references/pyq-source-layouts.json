@@ -86686,6 +86686,1994 @@
       "wrongAnswerPenaltyThirds": 1.5,
       "paperOrder": 84,
       "clarification": "Use the B+ tree shown. Split a leaf on overflow without redistribution and copy its right-child separator up."
+    },
+    {
+      "id": "go:3538",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 1,
+      "printedNumber": 1,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            52,
+            129,
+            279,
+            324
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-01.webp",
+      "imageSha256": "e926dd14561520da093ca582c2edf5cf64bb7a6a3342a21cc6b516f4ed0af86b",
+      "width": 531,
+      "height": 466,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 1
+    },
+    {
+      "id": "go:3542",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 3,
+      "printedNumber": 3,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            52,
+            522,
+            279,
+            701
+          ]
+        },
+        {
+          "page": 1,
+          "box": [
+            297,
+            98,
+            524,
+            245
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-03.webp",
+      "imageSha256": "d505ac1943b433a09f8b9b06fb60fa2792d486a7f08f00918546f67d5db7408b",
+      "width": 529,
+      "height": 771,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 3
+    },
+    {
+      "id": "go:3543",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 4,
+      "printedNumber": 4,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            297,
+            245,
+            524,
+            389
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-04.webp",
+      "imageSha256": "343a7408b60040b517450d7cfe4a6cd13274b36b7605ba4b6797d1d945dc3941",
+      "width": 532,
+      "height": 356,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 4
+    },
+    {
+      "id": "go:3544",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 5,
+      "printedNumber": 5,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            297,
+            389,
+            524,
+            540
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-05.webp",
+      "imageSha256": "da185d3e1720d8e26317a1c21eebee8e0a32764e0d833d6afc47152a1f9ad65a",
+      "width": 534,
+      "height": 372,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 5
+    },
+    {
+      "id": "go:3545",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 6,
+      "printedNumber": 6,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            297,
+            540,
+            524,
+            705
+          ]
+        },
+        {
+          "page": 2,
+          "box": [
+            52,
+            42,
+            279,
+            78
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-06.webp",
+      "imageSha256": "a7f9f5988907f4119d697940e7c49d644fe9861979fae1499879b55d16a70572",
+      "width": 533,
+      "height": 498,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 6
+    },
+    {
+      "id": "go:3546",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 7,
+      "printedNumber": 7,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            52,
+            78,
+            279,
+            163
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-07.webp",
+      "imageSha256": "8f8fccb1a7c8af7276eeb70c5ffd30e201a13b076bd2c869b81e6a3b7934bcbb",
+      "width": 535,
+      "height": 220,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 7
+    },
+    {
+      "id": "go:3547",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 8,
+      "printedNumber": 8,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            52,
+            163,
+            279,
+            269
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-08.webp",
+      "imageSha256": "a95ae4dc400c366f30c95b2dc2472394180949d542f1b0f7982562445a7150cd",
+      "width": 534,
+      "height": 269,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 8,
+      "clarification": "Compare the standard DMA modes and interrupt-dispatch paths with the same hardware timings."
+    },
+    {
+      "id": "go:3548",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 9,
+      "printedNumber": 9,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            52,
+            269,
+            279,
+            373
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-09.webp",
+      "imageSha256": "a286bd18188e5c395388439cfb6fa7ca01435072b75f60f083ca3b9a7061a5aa",
+      "width": 537,
+      "height": 264,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 9
+    },
+    {
+      "id": "go:3550",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 11,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            52,
+            494,
+            279,
+            600
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-11.webp",
+      "imageSha256": "c6d1e2a1c5c2574d0c355314a57330abd0bd2464f95a739fcc3da86ed1607cbc",
+      "width": 534,
+      "height": 268,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 11
+    },
+    {
+      "id": "go:3551",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 12,
+      "printedNumber": 12,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            52,
+            600,
+            279,
+            704
+          ]
+        },
+        {
+          "page": 2,
+          "box": [
+            297,
+            41,
+            524,
+            127
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-12.webp",
+      "imageSha256": "9f5569b132409d801490b7206e6128e6623c06f317452bd013f9f4767a63f0b4",
+      "width": 538,
+      "height": 480,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 12
+    },
+    {
+      "id": "go:3552",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 13,
+      "printedNumber": 13,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            297,
+            127,
+            524,
+            353
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-13.webp",
+      "imageSha256": "7f6a1e2ff252f160bdd6329fafeed96be1eca711f585ca0fb487f2d7f5194608",
+      "width": 534,
+      "height": 544,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 13
+    },
+    {
+      "id": "go:3553",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 14,
+      "printedNumber": 14,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            297,
+            353,
+            524,
+            485
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-14.webp",
+      "imageSha256": "9678fb7f8746ce446153c8dd9afb9263f587932982b845b7b2d09b7e8d6cd25b",
+      "width": 527,
+      "height": 329,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 14
+    },
+    {
+      "id": "go:3554",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 15,
+      "printedNumber": 15,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            297,
+            485,
+            524,
+            641
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-15.webp",
+      "imageSha256": "174cd4c8b9a1add105d2b8e1c6dc145ce04d1698b4f3e33510bd69273a921ceb",
+      "width": 530,
+      "height": 384,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 15
+    },
+    {
+      "id": "go:3557",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 18,
+      "printedNumber": 18,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            52,
+            437,
+            279,
+            518
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-18.webp",
+      "imageSha256": "42ba6875514335fc47aa7962c972621673d63709c722c2319aa508f2af86fc44",
+      "width": 532,
+      "height": 211,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 18
+    },
+    {
+      "id": "go:3558",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 19,
+      "printedNumber": 19,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            52,
+            518,
+            279,
+            673
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-19.webp",
+      "imageSha256": "25da993a4168c857431a1db0d9719d7bfe723205f36c47b1e0a60f053e8ca2b9",
+      "width": 530,
+      "height": 381,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 19,
+      "clarification": "Here IP refers to IPv4."
+    },
+    {
+      "id": "go:3559",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 20,
+      "printedNumber": 20,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            52,
+            673,
+            279,
+            707
+          ]
+        },
+        {
+          "page": 3,
+          "box": [
+            297,
+            42,
+            524,
+            207
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-20.webp",
+      "imageSha256": "05ba3062b8c6a91414ae72fff39827ac8817775615cb58dfc192d0bc16a5d423",
+      "width": 534,
+      "height": 493,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 20
+    },
+    {
+      "id": "go:3560",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 21,
+      "printedNumber": 21,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            297,
+            248,
+            524,
+            388
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-21.webp",
+      "imageSha256": "7be54f503141998bcd99070974f2bdab3c6bffb06d6d5148d87e9cebbb0001ef",
+      "width": 529,
+      "height": 345,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 21
+    },
+    {
+      "id": "go:3561",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 22,
+      "printedNumber": 22,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            297,
+            388,
+            524,
+            534
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-22.webp",
+      "imageSha256": "ed515befb6c6537bc4a9b03dca75c7c6d1861714b170611c8f53392e16f0c76a",
+      "width": 535,
+      "height": 361,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 22
+    },
+    {
+      "id": "go:3562",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 23,
+      "printedNumber": 23,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            297,
+            534,
+            524,
+            696
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-23.webp",
+      "imageSha256": "f348082915b61cb1a981068f965c0100c2b2aaec0a864fb69a862e02afc069d2",
+      "width": 532,
+      "height": 397,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 23
+    },
+    {
+      "id": "go:3563",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 24,
+      "printedNumber": 24,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            52,
+            42,
+            279,
+            152
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-24.webp",
+      "imageSha256": "44abcb878960dab4fdc097b6d810719d67f4c53601cd61807a71b903d52d1292",
+      "width": 535,
+      "height": 277,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 24
+    },
+    {
+      "id": "go:3564",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 25,
+      "printedNumber": 25,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            52,
+            152,
+            279,
+            317
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-25.webp",
+      "imageSha256": "d7be9e47c5b903f58a8c21282bac94a321451eb7c315f9d69dbab13ec8dc9807",
+      "width": 535,
+      "height": 405,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 25
+    },
+    {
+      "id": "go:3565",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 26,
+      "printedNumber": 26,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            52,
+            317,
+            279,
+            463
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-26.webp",
+      "imageSha256": "c5efb5324f9eda1d4a4db421096d1a88c2af96285cf1038bbf7151b6167e3fc9",
+      "width": 533,
+      "height": 360,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 26
+    },
+    {
+      "id": "go:3566",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 27,
+      "printedNumber": 27,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            52,
+            464,
+            279,
+            715
+          ]
+        },
+        {
+          "page": 4,
+          "box": [
+            297,
+            42,
+            524,
+            60
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-27.webp",
+      "imageSha256": "c8bc0fdbfe2b81b3c91a090acbbdcea9fc48c4ef63342ff91c646697148d2e5c",
+      "width": 529,
+      "height": 678,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 27
+    },
+    {
+      "id": "go:3568",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 29,
+      "printedNumber": 29,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            297,
+            171,
+            524,
+            396
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-29.webp",
+      "imageSha256": "c475ede868b6ddc320b102def84831ee7bbf29c85ca36d431e05ca28968fd564",
+      "width": 531,
+      "height": 539,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 29
+    },
+    {
+      "id": "go:3569",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 30,
+      "printedNumber": 30,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            297,
+            396,
+            524,
+            503
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-30.webp",
+      "imageSha256": "903cc4c2f3dfc90e45f1c6a08feb4961a79bd0a3adc6d77de429dba26a59897f",
+      "width": 535,
+      "height": 270,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 30
+    },
+    {
+      "id": "go:3570",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 31,
+      "printedNumber": 31,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            297,
+            503,
+            524,
+            641
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-31.webp",
+      "imageSha256": "643e4cdaab1c1266c485ef03f4a93b891531cd618489efd59c988549fa3d32de",
+      "width": 527,
+      "height": 343,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 31,
+      "clarification": "In choices A and B, use the usual nonnegative exponents."
+    },
+    {
+      "id": "go:3571",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 32,
+      "printedNumber": 32,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            297,
+            641,
+            524,
+            714
+          ]
+        },
+        {
+          "page": 5,
+          "box": [
+            52,
+            42,
+            279,
+            85
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-32.webp",
+      "imageSha256": "04f9342f0931e2a98a2fc498e3ec3d713bd9745fa97a1df158624f0e6abd1336",
+      "width": 535,
+      "height": 318,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 32
+    },
+    {
+      "id": "go:3574",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 35,
+      "printedNumber": 35,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            52,
+            646,
+            279,
+            704
+          ]
+        },
+        {
+          "page": 5,
+          "box": [
+            297,
+            42,
+            524,
+            258
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-35.webp",
+      "imageSha256": "5a1574ee36686db6920d162765c1083eacf0c42ef1a98ac8137b8a7dabd33d7c",
+      "width": 530,
+      "height": 664,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 35
+    },
+    {
+      "id": "go:3575",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 36,
+      "printedNumber": 36,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            297,
+            258,
+            524,
+            497
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-36.webp",
+      "imageSha256": "003fb5fc516da6d6c1abb6af9ea1e76600be4c27b5916e25a67ac6034d07c49d",
+      "width": 538,
+      "height": 575,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 36,
+      "clarification": "The multiplexer selects P when x=1 and Q when x=0. The gate inputs are y and z."
+    },
+    {
+      "id": "go:3576",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 37,
+      "printedNumber": 37,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            297,
+            497,
+            524,
+            704
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-37.webp",
+      "imageSha256": "7da51f58cfc232e3d2a697cff283ecb6abdda26b22f12c9f82222ec5b79a98fa",
+      "width": 529,
+      "height": 485,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 37
+    },
+    {
+      "id": "go:3577",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 38,
+      "printedNumber": 38,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            52,
+            42,
+            279,
+            315
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-38.webp",
+      "imageSha256": "cb917d169547488401ec2c01d3e01bcc73ef178fb4ef53074015dec7b54a743e",
+      "width": 531,
+      "height": 651,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 38
+    },
+    {
+      "id": "go:3578",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 39,
+      "printedNumber": 39,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            52,
+            315,
+            279,
+            420
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-39.webp",
+      "imageSha256": "efe208f8a4e155921e0ceff1e26e7f9ffdb549f57ad7f2f9f01b9a766a2865ea",
+      "width": 534,
+      "height": 261,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 39,
+      "clarification": "Use register-relative addressing with a base register and a displacement."
+    },
+    {
+      "id": "go:3581",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 40,
+      "printedNumber": 40,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            52,
+            420,
+            279,
+            598
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-40.webp",
+      "imageSha256": "1b14b0d4ec2f780ee4919f874cab4677ece07643b94a77d0958c3b19d8fe23f1",
+      "width": 536,
+      "height": 434,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 40,
+      "clarification": "Read the move as Rs ← 1 and 1000(Rs) as a base-plus-displacement address."
+    },
+    {
+      "id": "go:3584",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 41,
+      "printedNumber": 41,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            52,
+            598,
+            279,
+            707
+          ]
+        },
+        {
+          "page": 6,
+          "box": [
+            297,
+            42,
+            524,
+            370
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-41.webp",
+      "imageSha256": "1d68570e26691be70ac6590cc45d4bc3d237075cf6846c9a5e564a9b5574d0ba",
+      "width": 533,
+      "height": 1032,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 41,
+      "clarification": "Choose the shortest counting sequence. The END microinstruction latches the result."
+    },
+    {
+      "id": "go:3585",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 42,
+      "printedNumber": 42,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            297,
+            370,
+            524,
+            476
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-42.webp",
+      "imageSha256": "e11e1d1117bc8669e02ebe9645f96f7930dde1eb8d1847baed1f3554bc5af66d",
+      "width": 537,
+      "height": 268,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 42
+    },
+    {
+      "id": "go:3586",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 43,
+      "printedNumber": 43,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            297,
+            476,
+            524,
+            702
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-43.webp",
+      "imageSha256": "c447d16b6c0c7f3e4997600bd04b943772a064f4e412958886d453f5a9e8559b",
+      "width": 535,
+      "height": 518,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 43
+    },
+    {
+      "id": "go:3587",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 44,
+      "printedNumber": 44,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            52,
+            42,
+            279,
+            127
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-44.webp",
+      "imageSha256": "b40487712c979f29758225bd711a878d978f94cdadaf7a421d64c1adf26d22e4",
+      "width": 532,
+      "height": 220,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 44
+    },
+    {
+      "id": "go:3588",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 45,
+      "printedNumber": 45,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            52,
+            127,
+            279,
+            246
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-45.webp",
+      "imageSha256": "22484450a4789664bc98a0af2b9c0058653ec40fccab4bd07faebddb9f522047",
+      "width": 536,
+      "height": 298,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 45
+    },
+    {
+      "id": "go:3589",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 46,
+      "printedNumber": 46,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            52,
+            246,
+            279,
+            467
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-46.webp",
+      "imageSha256": "69dd76a332093c5f077f42b63bd5184375331507c185f0577b2f96bcb8bce9df",
+      "width": 541,
+      "height": 534,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 46
+    },
+    {
+      "id": "go:3590",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 47,
+      "printedNumber": 47,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            52,
+            467,
+            279,
+            706
+          ]
+        },
+        {
+          "page": 7,
+          "box": [
+            297,
+            42,
+            524,
+            68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-47.webp",
+      "imageSha256": "603383179539e42af8c2797ab15068e5be4636935ad415664783d2f74889ec1d",
+      "width": 533,
+      "height": 670,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 47
+    },
+    {
+      "id": "go:3592",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 49,
+      "printedNumber": 49,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            297,
+            243,
+            524,
+            489
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-49.webp",
+      "imageSha256": "f19a8d063380a99c42a92d704a125832071e78f620dbf5864cf28b03885ebe8f",
+      "width": 534,
+      "height": 591,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 49,
+      "clarification": "The data are an array of structs. Starting at st[0], the operations are p += 1, ++p->c, print p++->c, print *++p->c, then print p[0].i and p->c."
+    },
+    {
+      "id": "go:3593",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 50,
+      "printedNumber": 50,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            297,
+            489,
+            524,
+            713
+          ]
+        },
+        {
+          "page": 8,
+          "box": [
+            52,
+            42,
+            279,
+            269
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-50.webp",
+      "imageSha256": "cce2f958a58b89ae8aefecf662f6616643d1470e129a9c45c0c6feb40b7f7e39",
+      "width": 535,
+      "height": 1012,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 50
+    },
+    {
+      "id": "go:3594",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 51,
+      "printedNumber": 51,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            52,
+            270,
+            279,
+            540
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-51.webp",
+      "imageSha256": "786aa8afc0a2455f6d82336084c1d02c4755a8a516964920ad3558737e534287",
+      "width": 531,
+      "height": 645,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 51,
+      "clarification": "Read the parameters as an array of pointers. The ordered expressions are a[0][2], *a[2], *++a[0], *(++a)[0] and a[-1][+1]."
+    },
+    {
+      "id": "go:3595",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 52,
+      "printedNumber": 52,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            52,
+            540,
+            279,
+            711
+          ]
+        },
+        {
+          "page": 8,
+          "box": [
+            297,
+            42,
+            524,
+            79
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-52.webp",
+      "imageSha256": "534706872557eb849b28d1e77dbaa2fdc2225fa2a0f78d00ed23b0c22be42387",
+      "width": 541,
+      "height": 530,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 52
+    },
+    {
+      "id": "go:3597",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 54,
+      "printedNumber": 54,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            297,
+            464,
+            524,
+            710
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-54.webp",
+      "imageSha256": "ccfa7ddeb8c4714fdf6115de76044d1d9642ab98d8219a0f58e56832d6664c5e",
+      "width": 537,
+      "height": 587,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 54
+    },
+    {
+      "id": "go:3598",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 55,
+      "printedNumber": 55,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            52,
+            42,
+            279,
+            368
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-55.webp",
+      "imageSha256": "0ba3a7b28598e00d2c2b9741fe78aa4481329ac2c516fe2e50925ce5756f2434",
+      "width": 538,
+      "height": 775,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 55
+    },
+    {
+      "id": "go:3601",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 57,
+      "printedNumber": 57,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            297,
+            55,
+            524,
+            628
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-57.webp",
+      "imageSha256": "55befe9164c2c9e9d1ecd8d1db26b5eae60373a951ca4b80884e0c6283e3967f",
+      "width": 534,
+      "height": 1343,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 57
+    },
+    {
+      "id": "go:3604",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 60,
+      "printedNumber": 60,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            52,
+            491,
+            279,
+            560
+          ]
+        },
+        {
+          "page": 10,
+          "box": [
+            297,
+            40,
+            524,
+            53
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-60.webp",
+      "imageSha256": "4b25de6fb2500eb5cde22e2586d4bdf18ea3cdcf85660e7c6d7ce15d0b78c0d6",
+      "width": 533,
+      "height": 253,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 60
+    },
+    {
+      "id": "go:3605",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 61,
+      "printedNumber": 61,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            297,
+            53,
+            524,
+            165
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-61.webp",
+      "imageSha256": "140cca4c9082d960364a8a587d006db40b66e2aa651ce2d641b237e5f1e72026",
+      "width": 534,
+      "height": 283,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 61
+    },
+    {
+      "id": "go:3607",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 63,
+      "printedNumber": 63,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            297,
+            384,
+            524,
+            562
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-63.webp",
+      "imageSha256": "6272c5150e5a7bdde8a5844da63e9741da6e4ef6d46164b042c69448e1172135",
+      "width": 534,
+      "height": 425,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 63
+    },
+    {
+      "id": "go:3608",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 64,
+      "printedNumber": 64,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            52,
+            42,
+            279,
+            260
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-64.webp",
+      "imageSha256": "064c8066271f9e04875f22a76271721f71f2c6b58e50ad68dd252a197ba4291c",
+      "width": 537,
+      "height": 523,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 64,
+      "clarification": "Measure goodput from received acknowledgements. The first packet is acknowledged at time N+1."
+    },
+    {
+      "id": "go:3610",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 66,
+      "printedNumber": 66,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            52,
+            389,
+            279,
+            544
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-66.webp",
+      "imageSha256": "3c62934d3add1657b3d29e8448739a35a2aa3f544f4353f12171d5e89b57bda7",
+      "width": 536,
+      "height": 382,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 66,
+      "clarification": "Assume shared per-packet forwarding work and full-rate traffic on both ingress interfaces."
+    },
+    {
+      "id": "go:3612",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 68,
+      "printedNumber": 68,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            297,
+            148,
+            524,
+            302
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-68.webp",
+      "imageSha256": "a318b50184efabc07fd5734dd40d35a974230ffd7a121887b634eae9b7af4773",
+      "width": 535,
+      "height": 379,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 68
+    },
+    {
+      "id": "go:3613",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 69,
+      "printedNumber": 69,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            297,
+            302,
+            524,
+            445
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-69.webp",
+      "imageSha256": "ac7a212a7c7112bd815bb7269e375356b926825ecb72faef5eb8c98df514909e",
+      "width": 536,
+      "height": 354,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 69,
+      "clarification": "Assume ordinary closed-port handling without filtering or rate limiting."
+    },
+    {
+      "id": "go:3614",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 70,
+      "printedNumber": 70,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            297,
+            445,
+            524,
+            561
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-70.webp",
+      "imageSha256": "4d247147196e085905fb660e6cfcd2f6a39678517beacef878dcf37c94e2b40d",
+      "width": 529,
+      "height": 283,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 70
+    },
+    {
+      "id": "go:3615",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 71,
+      "printedNumber": 71,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            297,
+            564,
+            524,
+            639
+          ]
+        },
+        {
+          "page": 11,
+          "box": [
+            297,
+            639,
+            524,
+            708
+          ]
+        },
+        {
+          "page": 12,
+          "box": [
+            52,
+            42,
+            279,
+            78
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-71.webp",
+      "imageSha256": "71d88af6b7a21319460d7e7bb029f53129b1bf836b3e4d699df049720c04b441",
+      "width": 536,
+      "height": 502,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 71
+    },
+    {
+      "id": "go:3616",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 72,
+      "printedNumber": 72,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            297,
+            564,
+            524,
+            639
+          ]
+        },
+        {
+          "page": 12,
+          "box": [
+            52,
+            78,
+            279,
+            192
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-72.webp",
+      "imageSha256": "7ee324e84cffbca8e7c09f296cc58faebac4bcba01560cb0cd3d376bbb66fb40",
+      "width": 536,
+      "height": 499,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 72
+    },
+    {
+      "id": "go:3617",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 73,
+      "printedNumber": 73,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            297,
+            564,
+            524,
+            639
+          ]
+        },
+        {
+          "page": 12,
+          "box": [
+            52,
+            192,
+            279,
+            300
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-73.webp",
+      "imageSha256": "763c46e6a85c9dfae167c28c612ec8b0d00a60a97a67f60032d181e1ed071523",
+      "width": 536,
+      "height": 482,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 73
+    },
+    {
+      "id": "go:3622",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 78,
+      "printedNumber": 78,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            297,
+            235,
+            524,
+            491
+          ]
+        },
+        {
+          "page": 12,
+          "box": [
+            297,
+            497,
+            524,
+            615
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-78.webp",
+      "imageSha256": "90e4799ac76a32a66ff1a19c366b6df1ee56a20ea4e92b01a2dec30b0b0cfadb",
+      "width": 537,
+      "height": 912,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 78,
+      "clarification": "Count dependencies for reaching values and the next overwrite of each value."
+    },
+    {
+      "id": "go:3623",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 79,
+      "printedNumber": 79,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            297,
+            235,
+            524,
+            491
+          ]
+        },
+        {
+          "page": 12,
+          "box": [
+            297,
+            615,
+            524,
+            710
+          ]
+        },
+        {
+          "page": 13,
+          "box": [
+            52,
+            42,
+            279,
+            124
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-79.webp",
+      "imageSha256": "274d281b4bc76974208a7f087609bc58c5a54b908b949c67b3f712b486223ca1",
+      "width": 537,
+      "height": 1082,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 79,
+      "linkedPrerequisiteUid": "go:3622",
+      "clarification": "Use the stated EX-to-ID forwarding in the cycle when the producer finishes EX."
+    },
+    {
+      "id": "go:3624",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 80,
+      "printedNumber": 80,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            52,
+            125,
+            279,
+            275
+          ]
+        },
+        {
+          "page": 13,
+          "box": [
+            52,
+            275,
+            279,
+            357
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-80.webp",
+      "imageSha256": "64758fb5364dccfa6fe3a4f710a521b9c9a5d62883bdae1df3858cfed84899e0",
+      "width": 540,
+      "height": 600,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 80
+    },
+    {
+      "id": "go:3637",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 81,
+      "printedNumber": 81,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            52,
+            125,
+            279,
+            275
+          ]
+        },
+        {
+          "page": 13,
+          "box": [
+            52,
+            357,
+            279,
+            450
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-81.webp",
+      "imageSha256": "4057506e2a90ca42d2df36093a6186754293a9a8ab6cf703e4691edf4e5a5698",
+      "width": 540,
+      "height": 624,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 81,
+      "linkedPrerequisiteUid": "go:3624"
+    },
+    {
+      "id": "go:3640",
+      "bookSlug": "gate-it",
+      "year": 2006,
+      "set": null,
+      "masterNumber": 84,
+      "printedNumber": 84,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203144/GATE2006IT.pdf",
+      "paperSha256": "7abdc65e8c8ffee44cf9357d24c15417a2e4fa511ffb847b71a6dbe5c597dfaa",
+      "paperFile": "it-2006/drive.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            297,
+            236,
+            524,
+            643
+          ]
+        },
+        {
+          "page": 14,
+          "box": [
+            52,
+            41,
+            279,
+            117
+          ]
+        },
+        {
+          "page": 14,
+          "box": [
+            52,
+            117,
+            279,
+            295
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2006-it-84.webp",
+      "imageSha256": "d063bba732c66623c5767775b4f0311b326c61eb0a32a003aed0e3438c3ebdff",
+      "width": 540,
+      "height": 1624,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 84,
+      "clarification": "The three relation tables are the common data for Questions 84 and 85."
     }
   ]
 }

@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v27-checked-practice",
-  "bankGeneratedAt": "2026-12-03T05:31:14.618Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v28-checked-practice",
+  "bankGeneratedAt": "2026-12-03T05:40:40.179Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -41,13 +41,13 @@
     "bankSubjectCount": 14,
     "bankTopicCount": 100,
     "canonicalSubjectQuestionCounts": {
-      "discrete-mathematics": 402,
-      "engineering-mathematics": 753,
+      "discrete-mathematics": 399,
+      "engineering-mathematics": 754,
       "digital-logic": 516,
       "coa": 283,
       "programming-data-structures": 392,
-      "algorithms": 370,
-      "theory-of-computation": 305,
+      "algorithms": 373,
+      "theory-of-computation": 304,
       "compiler-design": 181,
       "operating-systems": 324,
       "databases": 246,
@@ -55,8 +55,8 @@
       "general-aptitude": 270
     },
     "questionScopeCounts": {
-      "current": 4134,
-      "supporting": 105,
+      "current": 4127,
+      "supporting": 112,
       "historical": 46,
       "review-required": 49
     },
@@ -73,12 +73,12 @@
       "1": 1762,
       "2": 2301,
       "3": 122,
-      "4": 1,
+      "4": 66,
       "5": 62,
       "6": 1,
       "8": 2,
       "10": 5,
-      "unknown": 78
+      "unknown": 13
     },
     "answerStatuses": {
       "ambiguous": 1,
@@ -96,8 +96,7 @@
       "missing": 3,
       "official_key": 2,
       "official-answer-key": 5,
-      "official-marked-solution": 65,
-      "pdf_answer_key": 2370
+      "pdf_answer_key": 2435
     },
     "books": [
       {
@@ -192,12 +191,12 @@
     "scoringMetadata": {
       "standardQuestionCount": 4210,
       "answerAvailableStandardQuestionCount": 4210,
-      "standardRuleEvaluableQuestionCount": 4112,
-      "standardRuleEvaluablePercentOfAnswerAvailableStandard": 97.7,
+      "standardRuleEvaluableQuestionCount": 4177,
+      "standardRuleEvaluablePercentOfAnswerAvailableStandard": 99.2,
       "marksToAllQuestionCount": 13,
       "ruleEvaluableMarksToAllQuestionCount": 13,
-      "totalRuleEvaluableQuestionCount": 4125,
-      "officialKeyVerifiedExactQuestionCount": 2370,
+      "totalRuleEvaluableQuestionCount": 4190,
+      "officialKeyVerifiedExactQuestionCount": 2435,
       "officialKeyVerifiedOneMarkCount": 1069,
       "officialKeyVerifiedTwoMarkCount": 1179,
       "unverifiedMarkProvenanceRuleEvaluableCount": 1755,
@@ -819,7 +818,7 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "propositional-logic",
       "status": "current",
-      "questionCount": 92
+      "questionCount": 91
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -840,7 +839,7 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "functions",
       "status": "current",
-      "questionCount": 28
+      "questionCount": 27
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -854,21 +853,21 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "group-theory",
       "status": "current",
-      "questionCount": 33
+      "questionCount": 32
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "modular-arithmetic",
       "status": "supporting",
-      "questionCount": 2
+      "questionCount": 4
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "graph-theory",
       "status": "current",
-      "questionCount": 89
+      "questionCount": 88
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -882,7 +881,7 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "combination",
       "status": "current",
-      "questionCount": 57
+      "questionCount": 56
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -910,7 +909,7 @@
       "canonicalSubjectId": "engineering-mathematics",
       "topicSlug": "probability-statistics",
       "status": "current",
-      "questionCount": 300
+      "questionCount": 301
     },
     {
       "bankSubjectSlug": "digital-logic",
@@ -1120,7 +1119,7 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "asymptotic-notation",
       "status": "current",
-      "questionCount": 102
+      "questionCount": 101
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1141,7 +1140,7 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "complexity-theory",
       "status": "supporting",
-      "questionCount": 6
+      "questionCount": 11
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1176,7 +1175,7 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "minimum-spanning-tree",
       "status": "current",
-      "questionCount": 44
+      "questionCount": 43
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1260,7 +1259,7 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "turing-machine",
       "status": "current",
-      "questionCount": 6
+      "questionCount": 5
     },
     {
       "bankSubjectSlug": "theory-of-computation",
@@ -1520,7 +1519,7 @@
     "Historical and supporting questions remain available but are excluded from current-syllabus coverage evidence.",
     "Broad and review-required leaves are visible gaps, not claims of verified row-level coverage.",
     "Book sourceClass and difficultyFloor describe a source collection; row-level answer and mark authority remains explicit in answerSource.",
-    "4,112 standard rows and 13 marks-to-all rows are rule-evaluable from stored metadata; only 2,370 rows have official PDF-key-verified marks.",
+    "4,177 standard rows and 13 marks-to-all rows are rule-evaluable from stored metadata; only 2,435 rows have official PDF-key-verified marks.",
     "Structured PDF-answer-key marks are authoritative over contradictory archive tags; the 2026 split is locked at 60 one-mark and 70 two-mark questions."
   ]
 }

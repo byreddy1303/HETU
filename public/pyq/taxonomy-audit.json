@@ -1,20 +1,20 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v27-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v28-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
   "subjectCount": 14,
   "topicCount": 100,
   "classificationBasis": {
-    "audited-source-scope": 1234,
+    "audited-source-scope": 1226,
     "broad-topic-tag": 11,
     "content-rule": 92,
-    "manual-content-audit": 289,
+    "manual-content-audit": 297,
     "ordered-topic-tag": 2132,
     "subject-rule": 267,
     "topic-rule": 309
   },
-  "manualCorrectionCount": 289,
+  "manualCorrectionCount": 297,
   "manualCorrections": [
     {
       "id": "es:gate-da:mdj6jatk",
@@ -2591,6 +2591,78 @@
       "reason": "Tests regularity of a language defined by modular constraints."
     },
     {
+      "id": "tifr-gs-cs:2022:10",
+      "year": 2022,
+      "set": null,
+      "number": "10",
+      "subjectSlug": "algorithms",
+      "topicSlug": "complexity-theory",
+      "reason": "Relate NP-completeness of a bounded shortest-path decision problem to P versus NP."
+    },
+    {
+      "id": "tifr-gs-cs:2023:11",
+      "year": 2023,
+      "set": null,
+      "number": "11",
+      "subjectSlug": "discrete-mathematics",
+      "topicSlug": "modular-arithmetic",
+      "reason": "Evaluate a power modulo a large prime."
+    },
+    {
+      "id": "tifr-gs-cs:2023:12",
+      "year": 2023,
+      "set": null,
+      "number": "12",
+      "subjectSlug": "algorithms",
+      "topicSlug": "complexity-theory",
+      "reason": "Determine which variants of graph colouring can be solved in polynomial time."
+    },
+    {
+      "id": "tifr-gs-cs:2023:14",
+      "year": 2023,
+      "set": null,
+      "number": "14",
+      "subjectSlug": "algorithms",
+      "topicSlug": "complexity-theory",
+      "reason": "Compare the complexity of finding satisfying and violating assignments for restricted DNF formulas."
+    },
+    {
+      "id": "tifr-gs-cs:2024:13",
+      "year": 2024,
+      "set": null,
+      "number": "13",
+      "subjectSlug": "algorithms",
+      "topicSlug": "complexity-theory",
+      "reason": "Classify four weighted-graph optimization problems by their polynomial-time solvability."
+    },
+    {
+      "id": "tifr-gs-cs:2024:8",
+      "year": 2024,
+      "set": null,
+      "number": "8",
+      "subjectSlug": "engineering-mathematics",
+      "topicSlug": "probability-statistics",
+      "reason": "Determine the distribution of permutations produced by independent uniform draws."
+    },
+    {
+      "id": "tifr-gs-cs:2025:15",
+      "year": 2025,
+      "set": null,
+      "number": "15",
+      "subjectSlug": "discrete-mathematics",
+      "topicSlug": "modular-arithmetic",
+      "reason": "Bound the number of square roots modulo primes and composites."
+    },
+    {
+      "id": "tifr-gs-cs:2025:6",
+      "year": 2025,
+      "set": null,
+      "number": "6",
+      "subjectSlug": "algorithms",
+      "topicSlug": "complexity-theory",
+      "reason": "Classify closure of NP and coNP under union and intersection."
+    },
+    {
       "id": "ugc-net-cs:2012-06:13",
       "year": 2012,
       "set": null,
@@ -2632,12 +2704,12 @@
     },
     {
       "slug": "discrete-mathematics",
-      "count": 402,
+      "count": 399,
       "topics": [
         {
           "slug": "propositional-logic",
           "label": "Propositional and Predicate Logic",
-          "count": 92
+          "count": 91
         },
         {
           "slug": "set-theory",
@@ -2652,7 +2724,7 @@
         {
           "slug": "functions",
           "label": "Functions",
-          "count": 28
+          "count": 27
         },
         {
           "slug": "lattice",
@@ -2662,17 +2734,17 @@
         {
           "slug": "group-theory",
           "label": "Group Theory",
-          "count": 33
+          "count": 32
         },
         {
           "slug": "modular-arithmetic",
           "label": "Modular Arithmetic",
-          "count": 2
+          "count": 4
         },
         {
           "slug": "graph-theory",
           "label": "Graph Theory",
-          "count": 89
+          "count": 88
         },
         {
           "slug": "planar-graph",
@@ -2682,7 +2754,7 @@
         {
           "slug": "combination",
           "label": "Combination",
-          "count": 57
+          "count": 56
         },
         {
           "slug": "recurrence",
@@ -2693,7 +2765,7 @@
     },
     {
       "slug": "engineering-mathematics",
-      "count": 753,
+      "count": 754,
       "topics": [
         {
           "slug": "linear-algebra",
@@ -2708,7 +2780,7 @@
         {
           "slug": "probability-statistics",
           "label": "Probability & Statistics",
-          "count": 300
+          "count": 301
         }
       ]
     },
@@ -2883,12 +2955,12 @@
     },
     {
       "slug": "algorithms",
-      "count": 370,
+      "count": 373,
       "topics": [
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 102
+          "count": 101
         },
         {
           "slug": "recurrence-relation",
@@ -2903,7 +2975,7 @@
         {
           "slug": "complexity-theory",
           "label": "Complexity Classes and Reductions",
-          "count": 6
+          "count": 11
         },
         {
           "slug": "divide-and-conquer",
@@ -2928,7 +3000,7 @@
         {
           "slug": "minimum-spanning-tree",
           "label": "Minimum Spanning Tree",
-          "count": 44
+          "count": 43
         },
         {
           "slug": "shortest-path",
@@ -2949,7 +3021,7 @@
     },
     {
       "slug": "theory-of-computation",
-      "count": 305,
+      "count": 304,
       "topics": [
         {
           "slug": "regular-expression",
@@ -2994,7 +3066,7 @@
         {
           "slug": "turing-machine",
           "label": "Turing Machine",
-          "count": 6
+          "count": 5
         },
         {
           "slug": "undecidability",

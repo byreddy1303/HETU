@@ -45,7 +45,8 @@ def test_official_2011_2026_keys_and_range_boundaries():
             else:
                 sets = [[v.strip() for v in re.split('[;,]', part)] for part in re.split(r'\s+or\s+', key['key'], flags=re.I)]
                 correct = [v for group in sets for v in group] if key['type'] == 'MCQ' else sets[0]
-                assert all(v in 'ABCD' and len(v) == 1 for group in sets for v in group)
+                choices = q.choices or list('ABCD')
+                assert all(v in choices for group in sets for v in group)
                 accepted = correct if key['type'] == 'MCQ' else sets
                 for selected in accepted:
                     assert evaluate_answer(q, selected) is True, (key['id'], selected)
@@ -55,7 +56,7 @@ def test_official_2011_2026_keys_and_range_boundaries():
                     for mask in range(1, 16):
                         selection = [v for i, v in enumerate('ABCD') if mask & (1 << i)]
                         assert evaluate_answer(q, selection) is (selection in [sorted(group) for group in sets]), (key['id'], selection)
-                wrong = next((x for x in 'ABCD' if x not in correct), None)
+                wrong = next((x for x in choices if x not in correct), None)
                 wrong_answer = [wrong] if wrong else correct[:-1]
                 assert evaluate_answer(q, wrong_answer) is False
                 linked = key.get('linkedPrerequisiteUid')
@@ -70,7 +71,7 @@ def test_official_2011_2026_keys_and_range_boundaries():
                     assert score_question(q, 'MARK', True, linked_prerequisite_met=True)['score_thirds'] == key['marks'] * 3
                     blocked = score_question(q, 'MARK', True, linked_prerequisite_met=False)
                     assert (blocked['outcome'], blocked['score_thirds'], blocked['mark_correct']) == ('not-evaluated', 0, None)
-    assert checked == 2370
+    assert checked == 2435
 
 
 def test_official_alternatives_survive_backend_snapshot():

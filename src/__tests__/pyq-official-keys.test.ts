@@ -96,7 +96,8 @@ describe('independently extracted official keys', () => {
             .split(/\s+or\s+/i)
             .map((part) => part.split(/[;,]/).map((value) => value.trim()));
           const correct = key.type === 'MCQ' ? sets.flat() : sets[0];
-          for (const set of sets) for (const option of set) expect(option).toMatch(/^[ABCD]$/);
+          const choices = q.choices ?? ['A', 'B', 'C', 'D'];
+          for (const set of sets) for (const option of set) expect(choices).toContain(option);
           const accepted = key.type === 'MCQ' ? correct : sets;
           for (const selectedAnswer of accepted) {
             expect(scoreGateAnswer({ ...input, selectedAnswer }), key.id).toMatchObject({
@@ -122,7 +123,7 @@ describe('independently extracted official keys', () => {
               );
             }
           }
-          const wrong = ['A', 'B', 'C', 'D'].find((v) => !correct.includes(v));
+          const wrong = choices.find((v) => !correct.includes(v));
           const wrongAnswer = wrong ? [wrong] : correct.slice(0, -1);
           const penalty = input.linkedQuestion
             ? 0

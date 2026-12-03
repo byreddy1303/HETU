@@ -1,7 +1,7 @@
 {
   "reviewedOn": "2026-12-02",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v27-checked-practice",
-  "checked": 2370,
+  "bankVersion": "gate-and-cs-exams-1990-2026-v28-checked-practice",
+  "checked": 2435,
   "changes": [
     {
       "id": "go:333229",
@@ -14559,6 +14559,919 @@
       },
       "after": {
         "marks": 2
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2022:1",
+      "paper": "TIFR GS 2022 · Computer Science",
+      "masterNumber": 1,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2022:3",
+      "paper": "TIFR GS 2022 · Computer Science",
+      "masterNumber": 3,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2022:4",
+      "paper": "TIFR GS 2022 · Computer Science",
+      "masterNumber": 4,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2022:5",
+      "paper": "TIFR GS 2022 · Computer Science",
+      "masterNumber": 5,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2022:6",
+      "paper": "TIFR GS 2022 · Computer Science",
+      "masterNumber": 6,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2022:7",
+      "paper": "TIFR GS 2022 · Computer Science",
+      "masterNumber": 7,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2022:8",
+      "paper": "TIFR GS 2022 · Computer Science",
+      "masterNumber": 8,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2022:9",
+      "paper": "TIFR GS 2022 · Computer Science",
+      "masterNumber": 9,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2022:10",
+      "paper": "TIFR GS 2022 · Computer Science",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2022:11",
+      "paper": "TIFR GS 2022 · Computer Science",
+      "masterNumber": 11,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2022:12",
+      "paper": "TIFR GS 2022 · Computer Science",
+      "masterNumber": 12,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2022:13",
+      "paper": "TIFR GS 2022 · Computer Science",
+      "masterNumber": 13,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2022:14",
+      "paper": "TIFR GS 2022 · Computer Science",
+      "masterNumber": 14,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2022:15",
+      "paper": "TIFR GS 2022 · Computer Science",
+      "masterNumber": 15,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2023:1",
+      "paper": "TIFR GS 2023 · Computer Science",
+      "masterNumber": 1,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2023:2",
+      "paper": "TIFR GS 2023 · Computer Science",
+      "masterNumber": 2,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2023:3",
+      "paper": "TIFR GS 2023 · Computer Science",
+      "masterNumber": 3,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2023:4",
+      "paper": "TIFR GS 2023 · Computer Science",
+      "masterNumber": 4,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2023:5",
+      "paper": "TIFR GS 2023 · Computer Science",
+      "masterNumber": 5,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2023:6",
+      "paper": "TIFR GS 2023 · Computer Science",
+      "masterNumber": 6,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2023:7",
+      "paper": "TIFR GS 2023 · Computer Science",
+      "masterNumber": 7,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2023:8",
+      "paper": "TIFR GS 2023 · Computer Science",
+      "masterNumber": 8,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2023:9",
+      "paper": "TIFR GS 2023 · Computer Science",
+      "masterNumber": 9,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2023:10",
+      "paper": "TIFR GS 2023 · Computer Science",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2023:11",
+      "paper": "TIFR GS 2023 · Computer Science",
+      "masterNumber": 11,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2023:12",
+      "paper": "TIFR GS 2023 · Computer Science",
+      "masterNumber": 12,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2023:13",
+      "paper": "TIFR GS 2023 · Computer Science",
+      "masterNumber": 13,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2023:14",
+      "paper": "TIFR GS 2023 · Computer Science",
+      "masterNumber": 14,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2023:15",
+      "paper": "TIFR GS 2023 · Computer Science",
+      "masterNumber": 15,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2024:1",
+      "paper": "TIFR GS 2024 · Computer Science",
+      "masterNumber": 1,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2024:2",
+      "paper": "TIFR GS 2024 · Computer Science",
+      "masterNumber": 2,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2024:4",
+      "paper": "TIFR GS 2024 · Computer Science",
+      "masterNumber": 4,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2024:5",
+      "paper": "TIFR GS 2024 · Computer Science",
+      "masterNumber": 5,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2024:6",
+      "paper": "TIFR GS 2024 · Computer Science",
+      "masterNumber": 6,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2024:7",
+      "paper": "TIFR GS 2024 · Computer Science",
+      "masterNumber": 7,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2024:8",
+      "paper": "TIFR GS 2024 · Computer Science",
+      "masterNumber": 8,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2024:9",
+      "paper": "TIFR GS 2024 · Computer Science",
+      "masterNumber": 9,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2024:10",
+      "paper": "TIFR GS 2024 · Computer Science",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2024:13",
+      "paper": "TIFR GS 2024 · Computer Science",
+      "masterNumber": 13,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2024:14",
+      "paper": "TIFR GS 2024 · Computer Science",
+      "masterNumber": 14,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2025:1",
+      "paper": "TIFR GS 2025 · Computer Science",
+      "masterNumber": 1,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2025:2",
+      "paper": "TIFR GS 2025 · Computer Science",
+      "masterNumber": 2,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2025:3",
+      "paper": "TIFR GS 2025 · Computer Science",
+      "masterNumber": 3,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2025:4",
+      "paper": "TIFR GS 2025 · Computer Science",
+      "masterNumber": 4,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2025:5",
+      "paper": "TIFR GS 2025 · Computer Science",
+      "masterNumber": 5,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2025:6",
+      "paper": "TIFR GS 2025 · Computer Science",
+      "masterNumber": 6,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2025:8",
+      "paper": "TIFR GS 2025 · Computer Science",
+      "masterNumber": 8,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2025:9",
+      "paper": "TIFR GS 2025 · Computer Science",
+      "masterNumber": 9,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2025:10",
+      "paper": "TIFR GS 2025 · Computer Science",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2025:11",
+      "paper": "TIFR GS 2025 · Computer Science",
+      "masterNumber": 11,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2025:12",
+      "paper": "TIFR GS 2025 · Computer Science",
+      "masterNumber": 12,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2025:13",
+      "paper": "TIFR GS 2025 · Computer Science",
+      "masterNumber": 13,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2025:14",
+      "paper": "TIFR GS 2025 · Computer Science",
+      "masterNumber": 14,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2025:15",
+      "paper": "TIFR GS 2025 · Computer Science",
+      "masterNumber": 15,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2026:1",
+      "paper": "TIFR GS 2026 · Computer Science",
+      "masterNumber": 1,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2026:2",
+      "paper": "TIFR GS 2026 · Computer Science",
+      "masterNumber": 2,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2026:4",
+      "paper": "TIFR GS 2026 · Computer Science",
+      "masterNumber": 4,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2026:5",
+      "paper": "TIFR GS 2026 · Computer Science",
+      "masterNumber": 5,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2026:7",
+      "paper": "TIFR GS 2026 · Computer Science",
+      "masterNumber": 7,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2026:8",
+      "paper": "TIFR GS 2026 · Computer Science",
+      "masterNumber": 8,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2026:9",
+      "paper": "TIFR GS 2026 · Computer Science",
+      "masterNumber": 9,
+      "fields": [
+        "answer",
+        "marks"
+      ],
+      "before": {
+        "answer": "A",
+        "marks": null
+      },
+      "after": {
+        "answer": "B",
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2026:10",
+      "paper": "TIFR GS 2026 · Computer Science",
+      "masterNumber": 10,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2026:11",
+      "paper": "TIFR GS 2026 · Computer Science",
+      "masterNumber": 11,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2026:12",
+      "paper": "TIFR GS 2026 · Computer Science",
+      "masterNumber": 12,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
+      }
+    },
+    {
+      "id": "tifr-gs-cs:2026:14",
+      "paper": "TIFR GS 2026 · Computer Science",
+      "masterNumber": 14,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": null
+      },
+      "after": {
+        "marks": 4
       }
     }
   ]

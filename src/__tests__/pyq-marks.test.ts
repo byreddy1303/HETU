@@ -129,10 +129,11 @@ describe('PYQ source mark tags', () => {
           (question.answerSource as { kind?: unknown } | null)?.kind === 'pdf_answer_key'
       );
 
-    expect(verified).toHaveLength(2370);
+    expect(verified).toHaveLength(2435);
     expect(verified.filter((question) => question.marks === 1)).toHaveLength(1069);
     expect(verified.filter((question) => question.marks === 2)).toHaveLength(1179);
     expect(verified.filter((question) => question.marks === 3)).toHaveLength(122);
+    expect(verified.filter((question) => question.marks === 4)).toHaveLength(65);
     const rows2026 = verified.filter(
       (question) => question.year === 2026 && question.bookSlug === 'gate-cse'
     );
@@ -147,7 +148,7 @@ describe('PYQ source mark tags', () => {
       )
     ).toBe(true);
     expect(manifest.verifiedPdfMarkMetadata).toMatchObject({
-      questionCount: 2370,
+      questionCount: 2435,
       oneMarkCount: 1069,
       twoMarkCount: 1179
     });

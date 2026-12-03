@@ -1,9 +1,8 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v27-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v28-checked-practice",
   "questionCount": 4334,
   "uniqueIdCount": 4334,
   "missingMarksByBook": {
-    "tifr-gs-cs": 65,
     "isro-cs-overlap": 5,
     "iiith-pgee": 8
   },
@@ -14,7 +13,7 @@
     "AMBIGUOUS/ambiguous": 1
   },
   "provenance": {
-    "pdfMappingsChecked": 2370,
+    "pdfMappingsChecked": 2435,
     "uidMappingsChecked": 46,
     "archiveUrlMappingsChecked": 467,
     "mismatches": []

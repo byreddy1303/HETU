@@ -678,5 +678,45 @@
     "subjectSlug": "discrete-mathematics",
     "topicSlug": "set-theory",
     "reason": "Use inclusion-exclusion on the three course enrollment sets."
+  },
+  "tifr-gs-cs:2022:10": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "complexity-theory",
+    "reason": "Relate NP-completeness of a bounded shortest-path decision problem to P versus NP."
+  },
+  "tifr-gs-cs:2023:11": {
+    "subjectSlug": "discrete-mathematics",
+    "topicSlug": "modular-arithmetic",
+    "reason": "Evaluate a power modulo a large prime."
+  },
+  "tifr-gs-cs:2023:12": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "complexity-theory",
+    "reason": "Determine which variants of graph colouring can be solved in polynomial time."
+  },
+  "tifr-gs-cs:2023:14": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "complexity-theory",
+    "reason": "Compare the complexity of finding satisfying and violating assignments for restricted DNF formulas."
+  },
+  "tifr-gs-cs:2024:8": {
+    "subjectSlug": "engineering-mathematics",
+    "topicSlug": "probability-statistics",
+    "reason": "Determine the distribution of permutations produced by independent uniform draws."
+  },
+  "tifr-gs-cs:2024:13": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "complexity-theory",
+    "reason": "Classify four weighted-graph optimization problems by their polynomial-time solvability."
+  },
+  "tifr-gs-cs:2025:6": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "complexity-theory",
+    "reason": "Classify closure of NP and coNP under union and intersection."
+  },
+  "tifr-gs-cs:2025:15": {
+    "subjectSlug": "discrete-mathematics",
+    "topicSlug": "modular-arithmetic",
+    "reason": "Bound the number of square roots modulo primes and composites."
   }
 }

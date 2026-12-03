@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v27-checked-practice",
-  "generatedAt": "2026-12-03T05:31:14.618Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v28-checked-practice",
+  "generatedAt": "2026-12-03T05:40:40.179Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -181,13 +181,13 @@
     {
       "slug": "discrete-mathematics",
       "label": "Discrete Mathematics",
-      "count": 402,
+      "count": 399,
       "file": "/pyq/subjects/discrete-mathematics.json",
       "topics": [
         {
           "slug": "propositional-logic",
           "label": "Propositional and Predicate Logic",
-          "count": 92
+          "count": 91
         },
         {
           "slug": "set-theory",
@@ -202,7 +202,7 @@
         {
           "slug": "functions",
           "label": "Functions",
-          "count": 28
+          "count": 27
         },
         {
           "slug": "lattice",
@@ -212,17 +212,17 @@
         {
           "slug": "group-theory",
           "label": "Group Theory",
-          "count": 33
+          "count": 32
         },
         {
           "slug": "modular-arithmetic",
           "label": "Modular Arithmetic",
-          "count": 2
+          "count": 4
         },
         {
           "slug": "graph-theory",
           "label": "Graph Theory",
-          "count": 89
+          "count": 88
         },
         {
           "slug": "planar-graph",
@@ -232,7 +232,7 @@
         {
           "slug": "combination",
           "label": "Combination",
-          "count": 57
+          "count": 56
         },
         {
           "slug": "recurrence",
@@ -244,7 +244,7 @@
     {
       "slug": "engineering-mathematics",
       "label": "Engineering Mathematics",
-      "count": 753,
+      "count": 754,
       "file": "/pyq/subjects/engineering-mathematics.json",
       "topics": [
         {
@@ -260,7 +260,7 @@
         {
           "slug": "probability-statistics",
           "label": "Probability & Statistics",
-          "count": 300
+          "count": 301
         }
       ]
     },
@@ -444,13 +444,13 @@
     {
       "slug": "algorithms",
       "label": "Algorithms",
-      "count": 370,
+      "count": 373,
       "file": "/pyq/subjects/algorithms.json",
       "topics": [
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 102
+          "count": 101
         },
         {
           "slug": "recurrence-relation",
@@ -465,7 +465,7 @@
         {
           "slug": "complexity-theory",
           "label": "Complexity Classes and Reductions",
-          "count": 6
+          "count": 11
         },
         {
           "slug": "divide-and-conquer",
@@ -490,7 +490,7 @@
         {
           "slug": "minimum-spanning-tree",
           "label": "Minimum Spanning Tree",
-          "count": 44
+          "count": 43
         },
         {
           "slug": "shortest-path",
@@ -512,7 +512,7 @@
     {
       "slug": "theory-of-computation",
       "label": "Theory of Computation",
-      "count": 305,
+      "count": 304,
       "file": "/pyq/subjects/theory-of-computation.json",
       "topics": [
         {
@@ -558,7 +558,7 @@
         {
           "slug": "turing-machine",
           "label": "Turing Machine",
-          "count": 6
+          "count": 5
         },
         {
           "slug": "undecidability",
@@ -3021,13 +3021,13 @@
         {
           "slug": "discrete-mathematics",
           "label": "Discrete Mathematics",
-          "count": 21,
+          "count": 18,
           "file": "/pyq/subjects/discrete-mathematics.json",
           "topics": [
             {
               "slug": "propositional-logic",
               "label": "Propositional and Predicate Logic",
-              "count": 3
+              "count": 2
             },
             {
               "slug": "set-theory",
@@ -3037,22 +3037,22 @@
             {
               "slug": "functions",
               "label": "Functions",
-              "count": 3
+              "count": 2
             },
             {
-              "slug": "group-theory",
-              "label": "Group Theory",
-              "count": 1
+              "slug": "modular-arithmetic",
+              "label": "Modular Arithmetic",
+              "count": 2
             },
             {
               "slug": "graph-theory",
               "label": "Graph Theory",
-              "count": 7
+              "count": 6
             },
             {
               "slug": "combination",
               "label": "Combination",
-              "count": 5
+              "count": 4
             },
             {
               "slug": "recurrence",
@@ -3064,7 +3064,7 @@
         {
           "slug": "engineering-mathematics",
           "label": "Engineering Mathematics",
-          "count": 7,
+          "count": 8,
           "file": "/pyq/subjects/engineering-mathematics.json",
           "topics": [
             {
@@ -3075,7 +3075,7 @@
             {
               "slug": "probability-statistics",
               "label": "Probability & Statistics",
-              "count": 1
+              "count": 2
             }
           ]
         },
@@ -3118,17 +3118,22 @@
         {
           "slug": "algorithms",
           "label": "Algorithms",
-          "count": 24,
+          "count": 27,
           "file": "/pyq/subjects/algorithms.json",
           "topics": [
             {
               "slug": "asymptotic-notation",
               "label": "Asymptotic Notation",
-              "count": 7
+              "count": 6
             },
             {
               "slug": "recurrence-relation",
               "label": "Recurrence Relation",
+              "count": 5
+            },
+            {
+              "slug": "complexity-theory",
+              "label": "Complexity Classes and Reductions",
               "count": 5
             },
             {
@@ -3149,7 +3154,7 @@
             {
               "slug": "minimum-spanning-tree",
               "label": "Minimum Spanning Tree",
-              "count": 3
+              "count": 2
             },
             {
               "slug": "shortest-path",
@@ -3171,7 +3176,7 @@
         {
           "slug": "theory-of-computation",
           "label": "Theory of Computation",
-          "count": 9,
+          "count": 8,
           "file": "/pyq/subjects/theory-of-computation.json",
           "topics": [
             {
@@ -3203,11 +3208,6 @@
               "slug": "recursive-language",
               "label": "Recursive Language",
               "count": 2
-            },
-            {
-              "slug": "turing-machine",
-              "label": "Turing Machine",
-              "count": 1
             }
           ]
         }
@@ -3727,7 +3727,7 @@
   "verifiedPdfMarkMetadata": {
     "policyVersion": "pdf-answer-key-marks-v1",
     "authoritativeSourceKind": "pdf_answer_key",
-    "questionCount": 2370,
+    "questionCount": 2435,
     "oneMarkCount": 1069,
     "twoMarkCount": 1179,
     "correctedQuestionIds": [

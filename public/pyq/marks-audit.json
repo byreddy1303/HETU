@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T05:31:14.798Z",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v27-checked-practice",
+  "generatedAt": "2026-12-03T05:41:33.184Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v28-checked-practice",
   "policyVersion": "gate-paper-allocation-marks-v2",
   "scope": "Every GATE-derived row shipped in the bank (CSE, IT, DA/AI overlap, ECE/EE Digital Logic, and cross-branch Engineering Mathematics). Non-GATE collections are reported but not modified.",
   "result": {
@@ -12,7 +12,7 @@
     "gateCorrectedExisting": 144,
     "gateAssignedAfter": 4043,
     "gateMissingAfter": 0,
-    "nonGateMissingUnchanged": 78
+    "nonGateMissingUnchanged": 13
   },
   "markDistributionAfter": {
     "1": 1712,
@@ -166,10 +166,10 @@
     {
       "bookSlug": "tifr-gs-cs",
       "questionCount": 65,
-      "assignedCount": 0,
-      "missingCount": 65,
+      "assignedCount": 65,
+      "missingCount": 0,
       "markDistribution": {
-        "null": 65
+        "4": 65
       }
     },
     {

@@ -67650,6 +67650,2021 @@
       "height": 165,
       "wrongAnswerPenaltyThirds": 2,
       "sourcePaperCode": "ME"
+    },
+    {
+      "id": "tifr-gs-cs:2022:1",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2022,
+      "set": null,
+      "masterNumber": 1,
+      "printedNumber": 1,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2022_QP_CSS.pdf",
+      "paperSha256": "06d04c441bb8ea4732798e5ef2c93253943e27c6a27ba69b5585f31dc98692ad",
+      "paperFile": "tifr/2022-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            54.0,
+            201.711,
+            540.276,
+            313.52
+          ],
+          "choiceTop": 217.34483
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2022-cs-01.webp",
+      "imageSha256": "b1f3f02017c79cd4b855611a0d38867e731fe4f560bd2d70af5b7cbeebb9e2a6",
+      "width": 1038,
+      "height": 258,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2022:3",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2022,
+      "set": null,
+      "masterNumber": 3,
+      "printedNumber": 3,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2022_QP_CSS.pdf",
+      "paperSha256": "06d04c441bb8ea4732798e5ef2c93253943e27c6a27ba69b5585f31dc98692ad",
+      "paperFile": "tifr/2022-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            54.0,
+            507.063,
+            540.276,
+            633.484
+          ],
+          "choiceTop": 542.15662
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2022-cs-03.webp",
+      "imageSha256": "d4569584416d28a0e19c9ed4097c5602ac24370a93976bf161eafad3c643fcf5",
+      "width": 1051,
+      "height": 293,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2022:4",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2022,
+      "set": null,
+      "masterNumber": 4,
+      "printedNumber": 4,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2022_QP_CSS.pdf",
+      "paperSha256": "06d04c441bb8ea4732798e5ef2c93253943e27c6a27ba69b5585f31dc98692ad",
+      "paperFile": "tifr/2022-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            54.0,
+            634.484,
+            540.276,
+            799.89
+          ]
+        },
+        {
+          "page": 7,
+          "box": [
+            54.0,
+            72.895,
+            540.276,
+            201.918
+          ],
+          "choiceTop": 103.41164
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2022-cs-04.webp",
+      "imageSha256": "a0a36e66e8e36276c207d14ea88d06078f946cf366f34df9515324969d6338cd",
+      "width": 1051,
+      "height": 582,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2022:5",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2022,
+      "set": null,
+      "masterNumber": 5,
+      "printedNumber": 5,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2022_QP_CSS.pdf",
+      "paperSha256": "06d04c441bb8ea4732798e5ef2c93253943e27c6a27ba69b5585f31dc98692ad",
+      "paperFile": "tifr/2022-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            54.0,
+            202.918,
+            540.276,
+            380.574
+          ],
+          "choiceTop": 282.0676
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2022-cs-05.webp",
+      "imageSha256": "64c6a20f097cba655131e085f9baf1750604c3c65cb6a74135e4fc6d983f1a55",
+      "width": 1051,
+      "height": 406,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2022:6",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2022,
+      "set": null,
+      "masterNumber": 6,
+      "printedNumber": 6,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2022_QP_CSS.pdf",
+      "paperSha256": "06d04c441bb8ea4732798e5ef2c93253943e27c6a27ba69b5585f31dc98692ad",
+      "paperFile": "tifr/2022-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            54.0,
+            381.574,
+            540.276,
+            603.087
+          ],
+          "choiceTop": 504.58334
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2022-cs-06.webp",
+      "imageSha256": "937f2b83926f78578e12d01a86cbe3ec93e6f4a1ea565534431975cdd730abfc",
+      "width": 1050,
+      "height": 507,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2022:7",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2022,
+      "set": null,
+      "masterNumber": 7,
+      "printedNumber": 7,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2022_QP_CSS.pdf",
+      "paperSha256": "06d04c441bb8ea4732798e5ef2c93253943e27c6a27ba69b5585f31dc98692ad",
+      "paperFile": "tifr/2022-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            54.0,
+            604.087,
+            540.276,
+            799.89
+          ],
+          "choiceTop": 741.16431
+        },
+        {
+          "page": 8,
+          "box": [
+            54.0,
+            72.895,
+            540.276,
+            163.52
+          ],
+          "choiceTop": 71.895
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2022-cs-07.webp",
+      "imageSha256": "40d91b1004e10c6a52befeb6d6e3dca34b7dadcac45af36ea8d461392ff8e75c",
+      "width": 1050,
+      "height": 565,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2022:8",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2022,
+      "set": null,
+      "masterNumber": 8,
+      "printedNumber": 8,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2022_QP_CSS.pdf",
+      "paperSha256": "06d04c441bb8ea4732798e5ef2c93253943e27c6a27ba69b5585f31dc98692ad",
+      "paperFile": "tifr/2022-paper.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            54.0,
+            164.52,
+            540.276,
+            377.218
+          ],
+          "choiceTop": 278.25565
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2022-cs-08.webp",
+      "imageSha256": "15f693499aec5bcdd313855627ed313a959005ae29cfe8612eec14f4cadba007",
+      "width": 1052,
+      "height": 486,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2022:9",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2022,
+      "set": null,
+      "masterNumber": 9,
+      "printedNumber": 9,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2022_QP_CSS.pdf",
+      "paperSha256": "06d04c441bb8ea4732798e5ef2c93253943e27c6a27ba69b5585f31dc98692ad",
+      "paperFile": "tifr/2022-paper.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            54.0,
+            378.218,
+            540.276,
+            500.104
+          ],
+          "choiceTop": 399.79962
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2022-cs-09.webp",
+      "imageSha256": "89f6d7b54c245a389e28aee06fbcc129042edabba5b88f36e6b502be37e54cb5",
+      "width": 906,
+      "height": 281,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2022:10",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2022,
+      "set": null,
+      "masterNumber": 10,
+      "printedNumber": 10,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2022_QP_CSS.pdf",
+      "paperSha256": "06d04c441bb8ea4732798e5ef2c93253943e27c6a27ba69b5585f31dc98692ad",
+      "paperFile": "tifr/2022-paper.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            54.0,
+            501.104,
+            540.276,
+            718.784
+          ],
+          "choiceTop": 614.65283
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2022-cs-10.webp",
+      "imageSha256": "0db4e14c7cb53d2d6bfa06a1fdcae2785a7449dfc7d1fc5649f5458d7c020bef",
+      "width": 1060,
+      "height": 497,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2022:11",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2022,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 11,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2022_QP_CSS.pdf",
+      "paperSha256": "06d04c441bb8ea4732798e5ef2c93253943e27c6a27ba69b5585f31dc98692ad",
+      "paperFile": "tifr/2022-paper.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            54.0,
+            719.784,
+            540.276,
+            799.89
+          ]
+        },
+        {
+          "page": 9,
+          "box": [
+            54.0,
+            72.895,
+            540.276,
+            473.015
+          ],
+          "choiceTop": 343.78198
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2022-cs-11.webp",
+      "imageSha256": "05aa3ad2a11fbfe6719ff9a93f3d9e6651f91e1f72d6e8ef277d731dba9f39f1",
+      "width": 1059,
+      "height": 951,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2022:12",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2022,
+      "set": null,
+      "masterNumber": 12,
+      "printedNumber": 12,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2022_QP_CSS.pdf",
+      "paperSha256": "06d04c441bb8ea4732798e5ef2c93253943e27c6a27ba69b5585f31dc98692ad",
+      "paperFile": "tifr/2022-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            54.0,
+            474.015,
+            540.276,
+            799.89
+          ],
+          "choiceTop": 734.42377
+        },
+        {
+          "page": 10,
+          "box": [
+            54.0,
+            72.895,
+            540.276,
+            177.966
+          ],
+          "choiceTop": 71.895
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2022-cs-12.webp",
+      "imageSha256": "5d5a0f9644b2114c349f7a16127708cb003fceba3e3bb814c9b9b324e5f6a730",
+      "width": 1062,
+      "height": 881,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2022:13",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2022,
+      "set": null,
+      "masterNumber": 13,
+      "printedNumber": 13,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2022_QP_CSS.pdf",
+      "paperSha256": "06d04c441bb8ea4732798e5ef2c93253943e27c6a27ba69b5585f31dc98692ad",
+      "paperFile": "tifr/2022-paper.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            54.0,
+            178.966,
+            540.276,
+            414.47
+          ],
+          "choiceTop": 310.50482
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2022-cs-13.webp",
+      "imageSha256": "e882a61f4055b4030a62a688059fe6f0d5cc68a07ddbc85fbe04fb77edb6ca08",
+      "width": 1061,
+      "height": 540,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2022:14",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2022,
+      "set": null,
+      "masterNumber": 14,
+      "printedNumber": 14,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2022_QP_CSS.pdf",
+      "paperSha256": "06d04c441bb8ea4732798e5ef2c93253943e27c6a27ba69b5585f31dc98692ad",
+      "paperFile": "tifr/2022-paper.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            54.0,
+            415.47,
+            540.276,
+            660.048
+          ],
+          "choiceTop": 563.38782
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2022-cs-14.webp",
+      "imageSha256": "b8fa5b9eec676660788e9b07329b0f5b3d0b4359a4fa9244b98eb09499b774c8",
+      "width": 1060,
+      "height": 566,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2022:15",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2022,
+      "set": null,
+      "masterNumber": 15,
+      "printedNumber": 15,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2022_QP_CSS.pdf",
+      "paperSha256": "06d04c441bb8ea4732798e5ef2c93253943e27c6a27ba69b5585f31dc98692ad",
+      "paperFile": "tifr/2022-paper.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            54.0,
+            661.048,
+            540.276,
+            799.89
+          ],
+          "choiceTop": 757.55579
+        },
+        {
+          "page": 11,
+          "box": [
+            54.0,
+            72.895,
+            540.276,
+            729.492
+          ],
+          "choiceTop": 71.895
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2022-cs-15.webp",
+      "imageSha256": "3c2c53db7ed8a3e7cb78d4dcde9b91f9fe5a3a15c5f1ac3ee1d537cbb55b8bbf",
+      "width": 950,
+      "height": 635,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2023:1",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2023,
+      "set": null,
+      "masterNumber": 1,
+      "printedNumber": 1,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2023_QP_CSS.pdf",
+      "paperSha256": "f4a83e63c887e3350cbf58e222426c67ef7451cc9923b3917d35c3e05f5eabef",
+      "paperFile": "tifr/2023-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            54.0,
+            133.739,
+            540.276,
+            351.419
+          ],
+          "choiceTop": 247.51976
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2023-cs-01.webp",
+      "imageSha256": "56ae27f9db17f00a58d948f9c84be677a328e8b820234852162dc748ca5f0ee2",
+      "width": 1051,
+      "height": 498,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2023:2",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2023,
+      "set": null,
+      "masterNumber": 2,
+      "printedNumber": 2,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2023_QP_CSS.pdf",
+      "paperSha256": "f4a83e63c887e3350cbf58e222426c67ef7451cc9923b3917d35c3e05f5eabef",
+      "paperFile": "tifr/2023-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            54.0,
+            352.419,
+            540.276,
+            573.08
+          ],
+          "choiceTop": 388.29184
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2023-cs-02.webp",
+      "imageSha256": "cd89e1f2dafd536d2c7e2ece0f0786efe5f1c10efb540ecfba4134d53f27cb39",
+      "width": 1052,
+      "height": 506,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2023:3",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2023,
+      "set": null,
+      "masterNumber": 3,
+      "printedNumber": 3,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2023_QP_CSS.pdf",
+      "paperSha256": "f4a83e63c887e3350cbf58e222426c67ef7451cc9923b3917d35c3e05f5eabef",
+      "paperFile": "tifr/2023-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            54.0,
+            574.08,
+            540.276,
+            799.89
+          ]
+        },
+        {
+          "page": 7,
+          "box": [
+            54.0,
+            72.892,
+            540.276,
+            299.444
+          ],
+          "choiceTop": 200.32683
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2023-cs-03.webp",
+      "imageSha256": "4b2299275e2078c318da8cfa0064a68b55e411a1ad606ea318372c026132bd8e",
+      "width": 1053,
+      "height": 918,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2023:4",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2023,
+      "set": null,
+      "masterNumber": 4,
+      "printedNumber": 4,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2023_QP_CSS.pdf",
+      "paperSha256": "f4a83e63c887e3350cbf58e222426c67ef7451cc9923b3917d35c3e05f5eabef",
+      "paperFile": "tifr/2023-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            54.0,
+            300.444,
+            540.276,
+            517.77
+          ],
+          "choiceTop": 418.20987
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2023-cs-04.webp",
+      "imageSha256": "f2817459b4f29247f439510c7911ecc9b29f94a567f3bd225fe95aa2f8a4c8b5",
+      "width": 1052,
+      "height": 507,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2023:5",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2023,
+      "set": null,
+      "masterNumber": 5,
+      "printedNumber": 5,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2023_QP_CSS.pdf",
+      "paperSha256": "f4a83e63c887e3350cbf58e222426c67ef7451cc9923b3917d35c3e05f5eabef",
+      "paperFile": "tifr/2023-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            54.0,
+            518.77,
+            540.276,
+            799.89
+          ],
+          "choiceTop": 699.45496
+        },
+        {
+          "page": 8,
+          "box": [
+            54.0,
+            72.892,
+            540.276,
+            142.181
+          ],
+          "choiceTop": 71.892
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2023-cs-05.webp",
+      "imageSha256": "eb024d3808499b2879e9b0cf9a84d115405dcbdd729647a98b136ec287c6d53b",
+      "width": 1051,
+      "height": 679,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2023:6",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2023,
+      "set": null,
+      "masterNumber": 6,
+      "printedNumber": 6,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2023_QP_CSS.pdf",
+      "paperSha256": "f4a83e63c887e3350cbf58e222426c67ef7451cc9923b3917d35c3e05f5eabef",
+      "paperFile": "tifr/2023-paper.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            54.0,
+            143.181,
+            540.276,
+            306.791
+          ],
+          "choiceTop": 211.28516
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2023-cs-06.webp",
+      "imageSha256": "0438fb403f32ef69a318328ac46f6aeda3df41712cf3070d2cf194191f814f5e",
+      "width": 773,
+      "height": 375,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2023:7",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2023,
+      "set": null,
+      "masterNumber": 7,
+      "printedNumber": 7,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2023_QP_CSS.pdf",
+      "paperSha256": "f4a83e63c887e3350cbf58e222426c67ef7451cc9923b3917d35c3e05f5eabef",
+      "paperFile": "tifr/2023-paper.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            54.0,
+            307.791,
+            540.276,
+            622.702
+          ],
+          "choiceTop": 513.75287
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2023-cs-07.webp",
+      "imageSha256": "bd374251da96cc5281e19c889c0960550e331411372977ac8497f0532f6e38af",
+      "width": 1051,
+      "height": 723,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2023:8",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2023,
+      "set": null,
+      "masterNumber": 8,
+      "printedNumber": 8,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2023_QP_CSS.pdf",
+      "paperSha256": "f4a83e63c887e3350cbf58e222426c67ef7451cc9923b3917d35c3e05f5eabef",
+      "paperFile": "tifr/2023-paper.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            54.0,
+            623.702,
+            540.276,
+            799.89
+          ]
+        },
+        {
+          "page": 9,
+          "box": [
+            54.0,
+            72.892,
+            540.276,
+            197.958
+          ],
+          "choiceTop": 98.40881
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2023-cs-08.webp",
+      "imageSha256": "162b27aff91fff278dd934ebbedee392f6a3bf77842a069d1b0602c34ceeed29",
+      "width": 1051,
+      "height": 598,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2023:9",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2023,
+      "set": null,
+      "masterNumber": 9,
+      "printedNumber": 9,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2023_QP_CSS.pdf",
+      "paperSha256": "f4a83e63c887e3350cbf58e222426c67ef7451cc9923b3917d35c3e05f5eabef",
+      "paperFile": "tifr/2023-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            54.0,
+            198.958,
+            540.276,
+            364.868
+          ],
+          "choiceTop": 265.36578
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2023-cs-09.webp",
+      "imageSha256": "a94b6b83a3a8473c985c4caf6502dbc0d9f012b1861f90d9f8d46a86be18a139",
+      "width": 1050,
+      "height": 376,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2023:10",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2023,
+      "set": null,
+      "masterNumber": 10,
+      "printedNumber": 10,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2023_QP_CSS.pdf",
+      "paperSha256": "f4a83e63c887e3350cbf58e222426c67ef7451cc9923b3917d35c3e05f5eabef",
+      "paperFile": "tifr/2023-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            54.0,
+            365.868,
+            540.276,
+            570.38
+          ],
+          "choiceTop": 473.72397
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2023-cs-10.webp",
+      "imageSha256": "e7a2c27ede36a3312872671fe7c811c8c70ea93bc59df1b5858f3153ff8297ce",
+      "width": 1062,
+      "height": 469,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2023:11",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2023,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 11,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2023_QP_CSS.pdf",
+      "paperSha256": "f4a83e63c887e3350cbf58e222426c67ef7451cc9923b3917d35c3e05f5eabef",
+      "paperFile": "tifr/2023-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            54.0,
+            571.38,
+            540.276,
+            703.664
+          ],
+          "choiceTop": 602.22491
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2023-cs-11.webp",
+      "imageSha256": "7cdc6605057958fec5012193f62d8bec6f89e432397c1970ca490ee5298413fc",
+      "width": 1060,
+      "height": 302,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2023:12",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2023,
+      "set": null,
+      "masterNumber": 12,
+      "printedNumber": 12,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2023_QP_CSS.pdf",
+      "paperSha256": "f4a83e63c887e3350cbf58e222426c67ef7451cc9923b3917d35c3e05f5eabef",
+      "paperFile": "tifr/2023-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            54.0,
+            704.664,
+            540.276,
+            799.89
+          ]
+        },
+        {
+          "page": 10,
+          "box": [
+            54.0,
+            72.892,
+            540.276,
+            377.432
+          ],
+          "choiceTop": 282.68878
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2023-cs-12.webp",
+      "imageSha256": "a2efa90920ce22dbb1ff466f35cdaa7f9174a7097e373760c3383713f32815e6",
+      "width": 1060,
+      "height": 828,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2023:13",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2023,
+      "set": null,
+      "masterNumber": 13,
+      "printedNumber": 13,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2023_QP_CSS.pdf",
+      "paperSha256": "f4a83e63c887e3350cbf58e222426c67ef7451cc9923b3917d35c3e05f5eabef",
+      "paperFile": "tifr/2023-paper.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            54.0,
+            378.432,
+            540.276,
+            670.559
+          ],
+          "choiceTop": 575.81488
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2023-cs-13.webp",
+      "imageSha256": "d56bac0400c2f9c69e16b1766c9d0d7d38ce98b1ef39302a4f01e660d08f09e7",
+      "width": 1062,
+      "height": 671,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2023:14",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2023,
+      "set": null,
+      "masterNumber": 14,
+      "printedNumber": 14,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2023_QP_CSS.pdf",
+      "paperSha256": "f4a83e63c887e3350cbf58e222426c67ef7451cc9923b3917d35c3e05f5eabef",
+      "paperFile": "tifr/2023-paper.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            54.0,
+            671.559,
+            540.276,
+            799.89
+          ]
+        },
+        {
+          "page": 11,
+          "box": [
+            54.0,
+            72.892,
+            540.276,
+            297.053
+          ],
+          "choiceTop": 195.54478
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2023-cs-14.webp",
+      "imageSha256": "8d75bd2cd310a8d87f7af9ada03cd1d2c894339e8321762b90959f8fd793ec54",
+      "width": 1061,
+      "height": 720,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2023:15",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2023,
+      "set": null,
+      "masterNumber": 15,
+      "printedNumber": 15,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2023_QP_CSS.pdf",
+      "paperSha256": "f4a83e63c887e3350cbf58e222426c67ef7451cc9923b3917d35c3e05f5eabef",
+      "paperFile": "tifr/2023-paper.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            54.0,
+            298.053,
+            540.276,
+            799.89
+          ],
+          "choiceTop": 350.76288,
+          "closeOptionGap": [
+            279,
+            406,
+            303,
+            424
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2023-cs-15.webp",
+      "imageSha256": "ba6fbd1f71625875b80f2b8b8289082067facfabc084cbdd256252cdfe7c4f06",
+      "width": 1059,
+      "height": 343,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2024:1",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2024,
+      "set": null,
+      "masterNumber": 1,
+      "printedNumber": 1,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2024_QP_CS.pdf",
+      "paperSha256": "6988aaff1471391fe96ac177666183cca9e63a6b2f53b8d17c187a1c67a27447",
+      "paperFile": "tifr/2024-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            54.0,
+            127.539,
+            540.276,
+            416.109
+          ],
+          "choiceTop": 317.33173
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2024-cs-01.webp",
+      "imageSha256": "f5629aae0b3fb595f2f2ae00bacac1dbce78b21bbf79986d6aec8bfc60664bc3",
+      "width": 958,
+      "height": 660,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2024:2",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2024,
+      "set": null,
+      "masterNumber": 2,
+      "printedNumber": 2,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2024_QP_CS.pdf",
+      "paperSha256": "6988aaff1471391fe96ac177666183cca9e63a6b2f53b8d17c187a1c67a27447",
+      "paperFile": "tifr/2024-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            54.0,
+            417.109,
+            540.276,
+            566.544
+          ],
+          "choiceTop": 467.76776
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2024-cs-02.webp",
+      "imageSha256": "332a82b5123972fd2597c693b4365f59ad007a4426ed8d4e0d2c64214723245b",
+      "width": 1050,
+      "height": 341,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2024:4",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2024,
+      "set": null,
+      "masterNumber": 4,
+      "printedNumber": 4,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2024_QP_CS.pdf",
+      "paperSha256": "6988aaff1471391fe96ac177666183cca9e63a6b2f53b8d17c187a1c67a27447",
+      "paperFile": "tifr/2024-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            54.0,
+            101.412,
+            540.276,
+            299.734
+          ],
+          "choiceTop": 195.91978
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2024-cs-04.webp",
+      "imageSha256": "4aa98a8e652f33a5de4a77f4d74c5b83e553b50f1cbd63b6435c336bc86e08cd",
+      "width": 1050,
+      "height": 454,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2024:5",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2024,
+      "set": null,
+      "masterNumber": 5,
+      "printedNumber": 5,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2024_QP_CS.pdf",
+      "paperSha256": "6988aaff1471391fe96ac177666183cca9e63a6b2f53b8d17c187a1c67a27447",
+      "paperFile": "tifr/2024-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            54.0,
+            300.734,
+            540.276,
+            592.688
+          ],
+          "choiceTop": 488.87387
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2024-cs-05.webp",
+      "imageSha256": "94876bea2051d81784efeade18ad1dee425c384ad9df979aeba4eb6822e152d0",
+      "width": 1050,
+      "height": 669,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2024:6",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2024,
+      "set": null,
+      "masterNumber": 6,
+      "printedNumber": 6,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2024_QP_CS.pdf",
+      "paperSha256": "6988aaff1471391fe96ac177666183cca9e63a6b2f53b8d17c187a1c67a27447",
+      "paperFile": "tifr/2024-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            54.0,
+            593.688,
+            540.276,
+            799.89
+          ],
+          "choiceTop": 721.72266
+        },
+        {
+          "page": 8,
+          "box": [
+            54.0,
+            73.269,
+            540.276,
+            142.04
+          ],
+          "choiceTop": 72.269
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2024-cs-06.webp",
+      "imageSha256": "f57b8b0cb4bfa7c12fa327ae2e3fc7b4ebb82e5ba7e12d9b1edb9b6e0511350b",
+      "width": 1050,
+      "height": 540,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2024:7",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2024,
+      "set": null,
+      "masterNumber": 7,
+      "printedNumber": 7,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2024_QP_CS.pdf",
+      "paperSha256": "6988aaff1471391fe96ac177666183cca9e63a6b2f53b8d17c187a1c67a27447",
+      "paperFile": "tifr/2024-paper.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            54.0,
+            143.04,
+            540.276,
+            558.423
+          ],
+          "choiceTop": 420.41702
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2024-cs-07.webp",
+      "imageSha256": "aa59ee7807534dd05f928eaca097c4750e621f10f04553c65facb53dec009cbe",
+      "width": 1050,
+      "height": 955,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2024:8",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2024,
+      "set": null,
+      "masterNumber": 8,
+      "printedNumber": 8,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2024_QP_CS.pdf",
+      "paperSha256": "6988aaff1471391fe96ac177666183cca9e63a6b2f53b8d17c187a1c67a27447",
+      "paperFile": "tifr/2024-paper.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            54.0,
+            559.423,
+            540.276,
+            799.89
+          ]
+        },
+        {
+          "page": 9,
+          "box": [
+            54.0,
+            73.269,
+            540.276,
+            248.236
+          ],
+          "choiceTop": 122.83864
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2024-cs-08.webp",
+      "imageSha256": "e76d5c44e99e32e45e88ba7600617019f58c2c39bda3d4540112c9ff54805ca6",
+      "width": 1050,
+      "height": 828,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2024:9",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2024,
+      "set": null,
+      "masterNumber": 9,
+      "printedNumber": 9,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2024_QP_CS.pdf",
+      "paperSha256": "6988aaff1471391fe96ac177666183cca9e63a6b2f53b8d17c187a1c67a27447",
+      "paperFile": "tifr/2024-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            54.0,
+            249.236,
+            540.276,
+            449.447
+          ],
+          "choiceTop": 350.48462
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2024-cs-09.webp",
+      "imageSha256": "f59b01baa1c9e3ed4e583d3d60af11cdbcaf2ef0619439863bda8d4d87569dfe",
+      "width": 1050,
+      "height": 455,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2024:10",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2024,
+      "set": null,
+      "masterNumber": 10,
+      "printedNumber": 10,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2024_QP_CS.pdf",
+      "paperSha256": "6988aaff1471391fe96ac177666183cca9e63a6b2f53b8d17c187a1c67a27447",
+      "paperFile": "tifr/2024-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            54.0,
+            450.447,
+            540.276,
+            665.172
+          ],
+          "choiceTop": 569.00775
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2024-cs-10.webp",
+      "imageSha256": "a013ac1c2760857075394ae20fbd87746a50759df4ad868baa44acfa9dae7110",
+      "width": 1060,
+      "height": 498,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2024:13",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2024,
+      "set": null,
+      "masterNumber": 13,
+      "printedNumber": 13,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2024_QP_CS.pdf",
+      "paperSha256": "6988aaff1471391fe96ac177666183cca9e63a6b2f53b8d17c187a1c67a27447",
+      "paperFile": "tifr/2024-paper.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            54.0,
+            615.329,
+            540.276,
+            799.89
+          ]
+        },
+        {
+          "page": 11,
+          "box": [
+            54.0,
+            73.269,
+            540.276,
+            202.529
+          ],
+          "choiceTop": 103.75274
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2024-cs-13.webp",
+      "imageSha256": "6fcd5724093a059ad5971d47d2514d6414612322869a7588c51e4f79f5e38a2d",
+      "width": 1058,
+      "height": 622,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2024:14",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2024,
+      "set": null,
+      "masterNumber": 14,
+      "printedNumber": 14,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2024_QP_CS.pdf",
+      "paperSha256": "6988aaff1471391fe96ac177666183cca9e63a6b2f53b8d17c187a1c67a27447",
+      "paperFile": "tifr/2024-paper.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            54.0,
+            203.529,
+            540.276,
+            479.831
+          ],
+          "choiceTop": 380.71375
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2024-cs-14.webp",
+      "imageSha256": "23c2eb906f7b0f59b7f3297900260fed1e90cc68fbbb402f0da7149c6ff21bed",
+      "width": 1060,
+      "height": 635,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2025:1",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2025,
+      "set": null,
+      "masterNumber": 1,
+      "printedNumber": 1,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2025_QP_CS_LIDS.pdf",
+      "paperSha256": "32a2dbbe43ab3898f0af76a53737be1154ad3be7ce83d436b022ebc0714b473e",
+      "paperFile": "tifr/2025-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            54.0,
+            138.318,
+            540.276,
+            313.034
+          ],
+          "choiceTop": 210.5808
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2025-cs-01.webp",
+      "imageSha256": "1b8a710c44339feddf05e04e86cc96bd61c4e0083d59326398151b493f051652",
+      "width": 800,
+      "height": 401,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2025:2",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2025,
+      "set": null,
+      "masterNumber": 2,
+      "printedNumber": 2,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2025_QP_CS_LIDS.pdf",
+      "paperSha256": "32a2dbbe43ab3898f0af76a53737be1154ad3be7ce83d436b022ebc0714b473e",
+      "paperFile": "tifr/2025-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            54.0,
+            314.034,
+            540.276,
+            553.445
+          ],
+          "choiceTop": 450.49478
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2025-cs-02.webp",
+      "imageSha256": "6d6c21f1f0b03f6d09461206d345519699c46f6aacfa2b3e40132c5a5d4d07fb",
+      "width": 1050,
+      "height": 547,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2025:3",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2025,
+      "set": null,
+      "masterNumber": 3,
+      "printedNumber": 3,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2025_QP_CS_LIDS.pdf",
+      "paperSha256": "32a2dbbe43ab3898f0af76a53737be1154ad3be7ce83d436b022ebc0714b473e",
+      "paperFile": "tifr/2025-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            54.0,
+            554.445,
+            540.276,
+            799.89
+          ],
+          "choiceTop": 681.30768
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2025-cs-03.webp",
+      "imageSha256": "4c2c1e466e52f7b9449f3abb30d9a2a9dc5cafac3ebb99568d5264d2b2eaba04",
+      "width": 675,
+      "height": 514,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2025:4",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2025,
+      "set": null,
+      "masterNumber": 4,
+      "printedNumber": 4,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2025_QP_CS_LIDS.pdf",
+      "paperSha256": "32a2dbbe43ab3898f0af76a53737be1154ad3be7ce83d436b022ebc0714b473e",
+      "paperFile": "tifr/2025-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            54.0,
+            101.753,
+            540.276,
+            343.262
+          ],
+          "choiceTop": 241.64575
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2025-cs-04.webp",
+      "imageSha256": "df23a6a863ed673e3445ae544bd04376c098ddce66cca5956f5ef91d4a771a4d",
+      "width": 1050,
+      "height": 554,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2025:5",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2025,
+      "set": null,
+      "masterNumber": 5,
+      "printedNumber": 5,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2025_QP_CS_LIDS.pdf",
+      "paperSha256": "32a2dbbe43ab3898f0af76a53737be1154ad3be7ce83d436b022ebc0714b473e",
+      "paperFile": "tifr/2025-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            54.0,
+            344.262,
+            540.276,
+            709.147
+          ],
+          "choiceTop": 552.36066
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2025-cs-05.webp",
+      "imageSha256": "8dbc48be760b75b8be8cd0b8c8282586a5ae10465c24a9a15f287be6cee26b97",
+      "width": 1050,
+      "height": 835,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2025:6",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2025,
+      "set": null,
+      "masterNumber": 6,
+      "printedNumber": 6,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2025_QP_CS_LIDS.pdf",
+      "paperSha256": "32a2dbbe43ab3898f0af76a53737be1154ad3be7ce83d436b022ebc0714b473e",
+      "paperFile": "tifr/2025-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            54.0,
+            710.147,
+            540.276,
+            799.89
+          ]
+        },
+        {
+          "page": 8,
+          "box": [
+            54.0,
+            68.0,
+            540.276,
+            389.461
+          ],
+          "choiceTop": 292.48071
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2025-cs-06.webp",
+      "imageSha256": "86b7a484ab79ca7da34e41e586d9da4e4131f487519a314520fdc56ffed398a3",
+      "width": 1063,
+      "height": 911,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2025:8",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2025,
+      "set": null,
+      "masterNumber": 8,
+      "printedNumber": 8,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2025_QP_CS_LIDS.pdf",
+      "paperSha256": "32a2dbbe43ab3898f0af76a53737be1154ad3be7ce83d436b022ebc0714b473e",
+      "paperFile": "tifr/2025-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            54.0,
+            101.257,
+            540.276,
+            415.729
+          ],
+          "choiceTop": 316.95276
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2025-cs-08.webp",
+      "imageSha256": "15129d195fe4245902ddf5f03dececf5a7360bb254879f63509d27c170e7998e",
+      "width": 1050,
+      "height": 721,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2025:9",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2025,
+      "set": null,
+      "masterNumber": 9,
+      "printedNumber": 9,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2025_QP_CS_LIDS.pdf",
+      "paperSha256": "32a2dbbe43ab3898f0af76a53737be1154ad3be7ce83d436b022ebc0714b473e",
+      "paperFile": "tifr/2025-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            54.0,
+            416.729,
+            540.276,
+            799.89
+          ],
+          "choiceTop": 666.62781
+        },
+        {
+          "page": 10,
+          "box": [
+            54.0,
+            68.0,
+            540.276,
+            132.904
+          ],
+          "choiceTop": 67.0
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2025-cs-09.webp",
+      "imageSha256": "e64ac1c5c4819b78690853c2209a4a22913bdea87beb784520d735a4f9ef2edd",
+      "width": 1063,
+      "height": 986,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2025:10",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2025,
+      "set": null,
+      "masterNumber": 10,
+      "printedNumber": 10,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2025_QP_CS_LIDS.pdf",
+      "paperSha256": "32a2dbbe43ab3898f0af76a53737be1154ad3be7ce83d436b022ebc0714b473e",
+      "paperFile": "tifr/2025-paper.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            54.0,
+            133.904,
+            540.276,
+            298.127
+          ],
+          "choiceTop": 199.0097
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2025-cs-10.webp",
+      "imageSha256": "0bf29bd18a78276bf89858b1df8cfb7b9bc1b62e8ef302a261e1532c96d7fc45",
+      "width": 1059,
+      "height": 374,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2025:11",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2025,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 11,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2025_QP_CS_LIDS.pdf",
+      "paperSha256": "32a2dbbe43ab3898f0af76a53737be1154ad3be7ce83d436b022ebc0714b473e",
+      "paperFile": "tifr/2025-paper.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            54.0,
+            299.127,
+            540.276,
+            631.079
+          ],
+          "choiceTop": 527.11395
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2025-cs-11.webp",
+      "imageSha256": "56919879eaf0016c0035f243298a565d739cb3b33c68e47b1111c796c4e6f273",
+      "width": 1060,
+      "height": 762,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2025:12",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2025,
+      "set": null,
+      "masterNumber": 12,
+      "printedNumber": 12,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2025_QP_CS_LIDS.pdf",
+      "paperSha256": "32a2dbbe43ab3898f0af76a53737be1154ad3be7ce83d436b022ebc0714b473e",
+      "paperFile": "tifr/2025-paper.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            54.0,
+            632.079,
+            540.276,
+            799.89
+          ],
+          "choiceTop": 711.44476
+        },
+        {
+          "page": 11,
+          "box": [
+            54.0,
+            68.0,
+            540.276,
+            144.248
+          ],
+          "choiceTop": 67.0
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2025-cs-12.webp",
+      "imageSha256": "07bb82f762ba63028b8917bf312f84444281b55f80a7c5d2690e2311d28702e8",
+      "width": 1063,
+      "height": 505,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2025:13",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2025,
+      "set": null,
+      "masterNumber": 13,
+      "printedNumber": 13,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2025_QP_CS_LIDS.pdf",
+      "paperSha256": "32a2dbbe43ab3898f0af76a53737be1154ad3be7ce83d436b022ebc0714b473e",
+      "paperFile": "tifr/2025-paper.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            54.0,
+            145.248,
+            540.276,
+            527.311
+          ],
+          "choiceTop": 428.53476
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2025-cs-13.webp",
+      "imageSha256": "24c8320d69cfb3bbc671fb543fb62ba5c1935efa8dfcb5a14e5c5bc93b1031a1",
+      "width": 1065,
+      "height": 876,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2025:14",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2025,
+      "set": null,
+      "masterNumber": 14,
+      "printedNumber": 14,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2025_QP_CS_LIDS.pdf",
+      "paperSha256": "32a2dbbe43ab3898f0af76a53737be1154ad3be7ce83d436b022ebc0714b473e",
+      "paperFile": "tifr/2025-paper.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            54.0,
+            528.311,
+            540.276,
+            799.89
+          ],
+          "choiceTop": 700.51483
+        },
+        {
+          "page": 12,
+          "box": [
+            54.0,
+            68.0,
+            540.276,
+            124.665
+          ],
+          "choiceTop": 67.0
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2025-cs-14.webp",
+      "imageSha256": "85013260cba0c6d7e65f7adda7a44c1391cb7f9a1f2cb81dda5fe376ca08dc4c",
+      "width": 1063,
+      "height": 719,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2025:15",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2025,
+      "set": null,
+      "masterNumber": 15,
+      "printedNumber": 15,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2025_QP_CS_LIDS.pdf",
+      "paperSha256": "32a2dbbe43ab3898f0af76a53737be1154ad3be7ce83d436b022ebc0714b473e",
+      "paperFile": "tifr/2025-paper.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            54.0,
+            125.665,
+            540.276,
+            799.89
+          ],
+          "choiceTop": 283.57874
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2025-cs-15.webp",
+      "imageSha256": "f6071c828012d1caea7fbe67c8583363c86143d3fa569164abf5ae41e2d15fcc",
+      "width": 1060,
+      "height": 589,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2026:1",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2026,
+      "set": null,
+      "masterNumber": 1,
+      "printedNumber": 1,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2026_QP_CS_LIDS.pdf",
+      "paperSha256": "15f3d651a90baf0843e8e2e8983789b2b5cb851022899f1299a1af704e63ed4e",
+      "paperFile": "tifr/2026-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            54.0,
+            101.412,
+            540.276,
+            221.956
+          ],
+          "choiceTop": 121.24615
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2026-cs-01.webp",
+      "imageSha256": "9f54d89e505ff5a76d550d396b20b0287db5dbfa9a9b7c082899591e4fe9f6a0",
+      "width": 939,
+      "height": 276,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2026:2",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2026,
+      "set": null,
+      "masterNumber": 2,
+      "printedNumber": 2,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2026_QP_CS_LIDS.pdf",
+      "paperSha256": "15f3d651a90baf0843e8e2e8983789b2b5cb851022899f1299a1af704e63ed4e",
+      "paperFile": "tifr/2026-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            54.0,
+            222.956,
+            540.276,
+            401.295
+          ],
+          "choiceTop": 302.1666
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2026-cs-02.webp",
+      "imageSha256": "9a07a5a7384082e9f3f9f3d033c380d4cef9d4360ec98ae129bc8e08efdcfbaf",
+      "width": 1051,
+      "height": 408,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2026:4",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2026,
+      "set": null,
+      "masterNumber": 4,
+      "printedNumber": 4,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2026_QP_CS_LIDS.pdf",
+      "paperSha256": "15f3d651a90baf0843e8e2e8983789b2b5cb851022899f1299a1af704e63ed4e",
+      "paperFile": "tifr/2026-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            54.0,
+            143.059,
+            540.276,
+            375.444
+          ],
+          "choiceTop": 281.81351
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2026-cs-04.webp",
+      "imageSha256": "cb5ef8bcc188a45fae905d2c7498e81d7d2ba0fbd89f29b708995c3e7c2feb62",
+      "width": 1052,
+      "height": 535,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2026:5",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2026,
+      "set": null,
+      "masterNumber": 5,
+      "printedNumber": 5,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2026_QP_CS_LIDS.pdf",
+      "paperSha256": "15f3d651a90baf0843e8e2e8983789b2b5cb851022899f1299a1af704e63ed4e",
+      "paperFile": "tifr/2026-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            54.0,
+            376.444,
+            540.276,
+            615.079
+          ],
+          "choiceTop": 525.77161
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2026-cs-05.webp",
+      "imageSha256": "5ae17cd095dcba586785e7a0042c55756f5ebda07b62c4f541de4478926bacd4",
+      "width": 898,
+      "height": 559,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2026:7",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2026,
+      "set": null,
+      "masterNumber": 7,
+      "printedNumber": 7,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2026_QP_CS_LIDS.pdf",
+      "paperSha256": "15f3d651a90baf0843e8e2e8983789b2b5cb851022899f1299a1af704e63ed4e",
+      "paperFile": "tifr/2026-paper.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            54.0,
+            266.792,
+            540.276,
+            445.119
+          ],
+          "choiceTop": 346.00165
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2026-cs-07.webp",
+      "imageSha256": "2a842e58ab85555f92de2a134fd6bd6a1edb2c716425d5035b4272da254622e4",
+      "width": 1051,
+      "height": 407,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2026:8",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2026,
+      "set": null,
+      "masterNumber": 8,
+      "printedNumber": 8,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2026_QP_CS_LIDS.pdf",
+      "paperSha256": "15f3d651a90baf0843e8e2e8983789b2b5cb851022899f1299a1af704e63ed4e",
+      "paperFile": "tifr/2026-paper.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            54.0,
+            446.119,
+            540.276,
+            638.738
+          ],
+          "choiceTop": 534.77289
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2026-cs-08.webp",
+      "imageSha256": "548069cbb98248263695471e1f41e83caee8f0167c6c4e412d325b59029d62b5",
+      "width": 1050,
+      "height": 442,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2026:9",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2026,
+      "set": null,
+      "masterNumber": 9,
+      "printedNumber": 9,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2026_QP_CS_LIDS.pdf",
+      "paperSha256": "15f3d651a90baf0843e8e2e8983789b2b5cb851022899f1299a1af704e63ed4e",
+      "paperFile": "tifr/2026-paper.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            54.0,
+            639.738,
+            540.276,
+            799.89
+          ]
+        },
+        {
+          "page": 9,
+          "box": [
+            54.0,
+            68.0,
+            540.276,
+            269.851
+          ],
+          "choiceTop": 171.08662
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2026-cs-09.webp",
+      "imageSha256": "4e6d9b433db3093344a291bf1610ad6856aa11503f5ad9e649401f123d527ac1",
+      "width": 1063,
+      "height": 738,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2026:10",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2026,
+      "set": null,
+      "masterNumber": 10,
+      "printedNumber": 10,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2026_QP_CS_LIDS.pdf",
+      "paperSha256": "15f3d651a90baf0843e8e2e8983789b2b5cb851022899f1299a1af704e63ed4e",
+      "paperFile": "tifr/2026-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            54.0,
+            270.851,
+            540.276,
+            529.38
+          ],
+          "choiceTop": 422.31885
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2026-cs-10.webp",
+      "imageSha256": "f40006ea8c26b50277e5c8195a31a1c02fe6b9e7ecebb0a6cb630791df0860c4",
+      "width": 1060,
+      "height": 585,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2026:11",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2026,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 11,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2026_QP_CS_LIDS.pdf",
+      "paperSha256": "15f3d651a90baf0843e8e2e8983789b2b5cb851022899f1299a1af704e63ed4e",
+      "paperFile": "tifr/2026-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            54.0,
+            530.38,
+            540.276,
+            682.05
+          ],
+          "choiceTop": 583.27466
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2026-cs-11.webp",
+      "imageSha256": "e1bfcc1863f4699e65cb9092fb707fab40965967ab48f27501d60e720107d1e5",
+      "width": 1059,
+      "height": 341,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2026:12",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2026,
+      "set": null,
+      "masterNumber": 12,
+      "printedNumber": 12,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2026_QP_CS_LIDS.pdf",
+      "paperSha256": "15f3d651a90baf0843e8e2e8983789b2b5cb851022899f1299a1af704e63ed4e",
+      "paperFile": "tifr/2026-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            54.0,
+            683.05,
+            540.276,
+            799.89
+          ],
+          "choiceTop": 755.45184
+        },
+        {
+          "page": 10,
+          "box": [
+            54.0,
+            68.0,
+            540.276,
+            183.113
+          ],
+          "choiceTop": 67.0
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2026-cs-12.webp",
+      "imageSha256": "b43df11547c58836b8de967908035ffe158cde8bbe7b92ff488fbe483cc7a752",
+      "width": 1063,
+      "height": 501,
+      "wrongAnswerPenaltyThirds": 3
+    },
+    {
+      "id": "tifr-gs-cs:2026:14",
+      "bookSlug": "tifr-gs-cs",
+      "year": 2026,
+      "set": null,
+      "masterNumber": 14,
+      "printedNumber": 14,
+      "paperUrl": "https://www.tifr.res.in/academics/docs/past_QP/GS2026_QP_CS_LIDS.pdf",
+      "paperSha256": "15f3d651a90baf0843e8e2e8983789b2b5cb851022899f1299a1af704e63ed4e",
+      "paperFile": "tifr/2026-paper.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            54.0,
+            454.838,
+            540.276,
+            799.89
+          ]
+        },
+        {
+          "page": 11,
+          "box": [
+            54.0,
+            68.0,
+            540.276,
+            293.991
+          ],
+          "choiceTop": 194.71867
+        }
+      ],
+      "image": "/pyq/images/official/tifr-2026-cs-14.webp",
+      "imageSha256": "c72f172890610333d2943df5180adec215d893a15cf2356e5c92688c954fa6de",
+      "width": 1100,
+      "height": 1236,
+      "wrongAnswerPenaltyThirds": 3
     }
   ]
 }

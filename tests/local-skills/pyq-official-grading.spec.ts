@@ -13,7 +13,9 @@ for (const example of [
   { id: 'go:523099', selected: '2.3', key: '2.35', thirds: 6 },
   { id: 'es:gate-da:msp62wrl', selected: ['A'], key: 'A', thirds: 6 },
   { id: 'cmi-cs:2013:5', selected: ['D'], key: 'B or D', thirds: 9 },
-  { id: 'cmi-cs:2025:2', selected: ['B', 'D'], key: 'B, D', thirds: 9 }
+  { id: 'cmi-cs:2025:2', selected: ['B', 'D'], key: 'B, D', thirds: 9 },
+  { id: 'tifr-gs-cs:2026:9', selected: ['B'], key: 'B', thirds: 12 },
+  { id: 'tifr-gs-cs:2026:1', selected: ['E'], key: 'E', thirds: 12 }
 ]) {
   test(`official accepted answer saves and reveals correctly: ${example.id}`, async ({
     page,
@@ -61,6 +63,9 @@ for (const example of [
     );
     expect(saved.mark_correct).toBe(true);
     expect(saved.score_thirds).toBe(example.thirds);
+    if (example.id.startsWith('tifr-gs-cs:')) {
+      expect(saved.question_snapshot).toMatchObject({ wrong_answer_penalty_thirds: 3 });
+    }
     await page.screenshot({ path: testInfo.outputPath('official-key-receipt.png') });
     await page.getByRole('button', { name: 'Finish set', exact: true }).click();
     expect(errors).toEqual([]);

@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v27-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v28-checked-practice",
   "sources": [
     {
       "name": "GateQA",
@@ -70,7 +70,7 @@
   "verifiedPdfMarkMetadata": {
     "policyVersion": "pdf-answer-key-marks-v1",
     "authoritativeSourceKind": "pdf_answer_key",
-    "questionCount": 2370,
+    "questionCount": 2435,
     "oneMarkCount": 1069,
     "twoMarkCount": 1179,
     "correctedQuestionIds": [

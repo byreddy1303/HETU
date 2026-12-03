@@ -100,6 +100,12 @@ def main():
                 if args.render_dir and not reopen_for_crop:
                     import pymupdf
                     documents[name] = pymupdf.open(path)
+                    if book_slug == 'tifr-gs-cs':
+                        from pyq_tifr_render import prepare_tifr_document
+
+                        source_records = [r for r in layouts['records'] if r.get('paperFile') == name]
+                        with pymupdf.open(path) as original:
+                            prepare_tifr_document(documents[name], original, year, source_records)
                     if year == 2017:
                         for page in list(documents[name])[1:]:
                             page.get_text('dict')
@@ -119,6 +125,11 @@ def main():
                             matrix=pymupdf.Matrix(layouts['renderScale'], layouts['renderScale']),
                             clip=pymupdf.Rect(part['box']), alpha=False)
                         im = Image.frombytes('RGB', (pix.width, pix.height), pix.samples)
+                        if gap := part.get('closeOptionGap'):
+                            assert book_slug == 'tifr-gs-cs', uid
+                            from pyq_tifr_render import close_option_gap
+
+                            close_option_gap(im, pix, layouts['renderScale'], gap)
                         bbox = im.convert('L').point(lambda v: 255 if v < 240 else 0).getbbox()
                         assert bbox is not None, uid
                         pieces.append(ImageOps.expand(im.crop(bbox), border=12, fill='white'))

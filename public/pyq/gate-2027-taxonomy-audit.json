@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v38-checked-practice",
-  "bankGeneratedAt": "2026-12-03T14:31:14.032Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v39-checked-practice",
+  "bankGeneratedAt": "2026-12-03T15:54:13.420Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -41,14 +41,14 @@
     "bankSubjectCount": 14,
     "bankTopicCount": 100,
     "canonicalSubjectQuestionCounts": {
-      "discrete-mathematics": 399,
+      "discrete-mathematics": 400,
       "engineering-mathematics": 754,
       "digital-logic": 516,
       "coa": 283,
       "programming-data-structures": 394,
       "algorithms": 372,
-      "theory-of-computation": 307,
-      "compiler-design": 177,
+      "theory-of-computation": 308,
+      "compiler-design": 175,
       "operating-systems": 324,
       "databases": 246,
       "computer-networks": 257,
@@ -56,9 +56,9 @@
     },
     "questionScopeCounts": {
       "current": 4128,
-      "supporting": 113,
+      "supporting": 115,
       "historical": 46,
-      "review-required": 47
+      "review-required": 45
     },
     "questionTypes": {
       "AMBIGUOUS": 1,
@@ -70,8 +70,8 @@
       "UNSUPPORTED": 90
     },
     "marks": {
-      "1": 1750,
-      "2": 2319,
+      "1": 1749,
+      "2": 2320,
       "3": 122,
       "4": 66,
       "5": 62,
@@ -87,15 +87,15 @@
       "unsupported": 90
     },
     "answerProvenanceKinds": {
-      "examside-key": 384,
-      "gateoverflow_top_answer": 33,
-      "independent_paper_review": 419,
+      "examside-key": 369,
+      "gateoverflow_top_answer": 30,
+      "independent_paper_review": 505,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
-      "legacy-structured": 1020,
+      "legacy-structured": 953,
       "manual-audit": 1,
       "missing": 3,
-      "official_key": 2,
+      "official_key": 1,
       "official-answer-key": 5,
       "pdf_answer_key": 2435
     },
@@ -819,14 +819,14 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "propositional-logic",
       "status": "current",
-      "questionCount": 91
+      "questionCount": 92
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "set-theory",
       "status": "current",
-      "questionCount": 34
+      "questionCount": 35
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -854,7 +854,7 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "group-theory",
       "status": "current",
-      "questionCount": 32
+      "questionCount": 31
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -1120,7 +1120,7 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "asymptotic-notation",
       "status": "current",
-      "questionCount": 100
+      "questionCount": 96
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1141,7 +1141,7 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "complexity-theory",
       "status": "supporting",
-      "questionCount": 12
+      "questionCount": 14
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1155,14 +1155,14 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "searching",
       "status": "current",
-      "questionCount": 10
+      "questionCount": 11
     },
     {
       "bankSubjectSlug": "algorithms",
       "canonicalSubjectId": "algorithms",
       "topicSlug": "sorting",
       "status": "current",
-      "questionCount": 48
+      "questionCount": 49
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1232,7 +1232,7 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "context-free-grammar",
       "status": "current",
-      "questionCount": 17
+      "questionCount": 19
     },
     {
       "bankSubjectSlug": "theory-of-computation",
@@ -1267,7 +1267,7 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "undecidability",
       "status": "current",
-      "questionCount": 25
+      "questionCount": 24
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1281,7 +1281,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "parsing",
       "status": "current",
-      "questionCount": 86
+      "questionCount": 84
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1316,14 +1316,14 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "code-optimization",
       "status": "current",
-      "questionCount": 16
+      "questionCount": 18
     },
     {
       "bankSubjectSlug": "compiler-design",
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "matching",
       "status": "review-required",
-      "questionCount": 7
+      "questionCount": 5
     },
     {
       "bankSubjectSlug": "operating-systems",

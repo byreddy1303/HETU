@@ -838,5 +838,55 @@
     "subjectSlug": "theory-of-computation",
     "topicSlug": "context-free-grammar",
     "reason": "Counts distinct parse trees for a context-free grammar."
+  },
+  "go:977": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "complexity-theory",
+    "reason": "Infers NP-hardness by composing polynomial reductions."
+  },
+  "go:978": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "searching",
+    "reason": "Identifies array leaders by tracking suffix maxima."
+  },
+  "go:991": {
+    "subjectSlug": "discrete-mathematics",
+    "topicSlug": "propositional-logic",
+    "reason": "Uses the truth table of a binary connective."
+  },
+  "go:994": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "complexity-theory",
+    "reason": "Uses polynomial reductions to establish NP-hardness."
+  },
+  "go:995": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "context-free-grammar",
+    "reason": "Analyzes ambiguity and the language of a grammar."
+  },
+  "go:1828": {
+    "subjectSlug": "discrete-mathematics",
+    "topicSlug": "set-theory",
+    "reason": "Computes symmetric difference using membership vectors."
+  },
+  "go:1831": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "sorting",
+    "reason": "Analyzes a loop that merges two sorted arrays."
+  },
+  "go:1833": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "code-optimization",
+    "reason": "Checks whether array aliasing invalidates a compiler transformation."
+  },
+  "go:1838": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "code-optimization",
+    "reason": "Identifies applicable loop optimizations."
+  },
+  "go:1856": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "context-free-grammar",
+    "reason": "Identifies a grammar for unequal counts in a two-block word."
   }
 }

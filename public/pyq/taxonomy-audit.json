@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v38-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v39-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -9,12 +9,12 @@
     "audited-source-scope": 1226,
     "broad-topic-tag": 10,
     "content-rule": 92,
-    "manual-content-audit": 320,
-    "ordered-topic-tag": 2115,
+    "manual-content-audit": 330,
+    "ordered-topic-tag": 2108,
     "subject-rule": 267,
-    "topic-rule": 304
+    "topic-rule": 301
   },
-  "manualCorrectionCount": 320,
+  "manualCorrectionCount": 330,
   "manualCorrections": [
     {
       "id": "es:gate-da:mdj6jatk",
@@ -791,6 +791,33 @@
       "reason": "Tests a static hazard under a single input transition."
     },
     {
+      "id": "go:1828",
+      "year": 2006,
+      "set": null,
+      "number": "50",
+      "subjectSlug": "discrete-mathematics",
+      "topicSlug": "set-theory",
+      "reason": "Computes symmetric difference using membership vectors."
+    },
+    {
+      "id": "go:1831",
+      "year": 2006,
+      "set": null,
+      "number": "53",
+      "subjectSlug": "algorithms",
+      "topicSlug": "sorting",
+      "reason": "Analyzes a loop that merges two sorted arrays."
+    },
+    {
+      "id": "go:1833",
+      "year": 2006,
+      "set": null,
+      "number": "55",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "code-optimization",
+      "reason": "Checks whether array aliasing invalidates a compiler transformation."
+    },
+    {
       "id": "go:1837",
       "year": 2006,
       "set": null,
@@ -798,6 +825,24 @@
       "subjectSlug": "compiler-design",
       "topicSlug": "syntax-directed-translation",
       "reason": "Traces semantic print actions in a translation scheme."
+    },
+    {
+      "id": "go:1838",
+      "year": 2006,
+      "set": null,
+      "number": "60",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "code-optimization",
+      "reason": "Identifies applicable loop optimizations."
+    },
+    {
+      "id": "go:1856",
+      "year": 2006,
+      "set": null,
+      "number": "84",
+      "subjectSlug": "theory-of-computation",
+      "topicSlug": "context-free-grammar",
+      "reason": "Identifies a grammar for unequal counts in a two-block word."
     },
     {
       "id": "go:1916",
@@ -2789,6 +2834,33 @@
       "reason": "Tests method dispatch and dynamic binding."
     },
     {
+      "id": "go:977",
+      "year": 2006,
+      "set": null,
+      "number": "16, ISRO-DEC2017-27",
+      "subjectSlug": "algorithms",
+      "topicSlug": "complexity-theory",
+      "reason": "Infers NP-hardness by composing polynomial reductions."
+    },
+    {
+      "id": "go:978",
+      "year": 2006,
+      "set": null,
+      "number": "17",
+      "subjectSlug": "algorithms",
+      "topicSlug": "searching",
+      "reason": "Identifies array leaders by tracking suffix maxima."
+    },
+    {
+      "id": "go:991",
+      "year": 2006,
+      "set": null,
+      "number": "28",
+      "subjectSlug": "discrete-mathematics",
+      "topicSlug": "propositional-logic",
+      "reason": "Uses the truth table of a binary connective."
+    },
+    {
       "id": "go:993",
       "year": 2006,
       "set": null,
@@ -2796,6 +2868,24 @@
       "subjectSlug": "theory-of-computation",
       "topicSlug": "regular-language",
       "reason": "Tests regularity of a language defined by modular constraints."
+    },
+    {
+      "id": "go:994",
+      "year": 2006,
+      "set": null,
+      "number": "31",
+      "subjectSlug": "algorithms",
+      "topicSlug": "complexity-theory",
+      "reason": "Uses polynomial reductions to establish NP-hardness."
+    },
+    {
+      "id": "go:995",
+      "year": 2006,
+      "set": null,
+      "number": "32, ISRO2016-35",
+      "subjectSlug": "theory-of-computation",
+      "topicSlug": "context-free-grammar",
+      "reason": "Analyzes ambiguity and the language of a grammar."
     },
     {
       "id": "tifr-gs-cs:2022:10",
@@ -2911,17 +3001,17 @@
     },
     {
       "slug": "discrete-mathematics",
-      "count": 399,
+      "count": 400,
       "topics": [
         {
           "slug": "propositional-logic",
           "label": "Propositional and Predicate Logic",
-          "count": 91
+          "count": 92
         },
         {
           "slug": "set-theory",
           "label": "Set Theory",
-          "count": 34
+          "count": 35
         },
         {
           "slug": "relation",
@@ -2941,7 +3031,7 @@
         {
           "slug": "group-theory",
           "label": "Group Theory",
-          "count": 32
+          "count": 31
         },
         {
           "slug": "modular-arithmetic",
@@ -3167,7 +3257,7 @@
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 100
+          "count": 96
         },
         {
           "slug": "recurrence-relation",
@@ -3182,7 +3272,7 @@
         {
           "slug": "complexity-theory",
           "label": "Complexity Classes and Reductions",
-          "count": 12
+          "count": 14
         },
         {
           "slug": "divide-and-conquer",
@@ -3192,12 +3282,12 @@
         {
           "slug": "searching",
           "label": "Searching",
-          "count": 10
+          "count": 11
         },
         {
           "slug": "sorting",
           "label": "Sorting",
-          "count": 48
+          "count": 49
         },
         {
           "slug": "greedy-technique",
@@ -3228,7 +3318,7 @@
     },
     {
       "slug": "theory-of-computation",
-      "count": 307,
+      "count": 308,
       "topics": [
         {
           "slug": "regular-expression",
@@ -3253,7 +3343,7 @@
         {
           "slug": "context-free-grammar",
           "label": "Context Free Grammar",
-          "count": 17
+          "count": 19
         },
         {
           "slug": "context-free-language",
@@ -3278,13 +3368,13 @@
         {
           "slug": "undecidability",
           "label": "Undecidability",
-          "count": 25
+          "count": 24
         }
       ]
     },
     {
       "slug": "compiler-design",
-      "count": 177,
+      "count": 175,
       "topics": [
         {
           "slug": "lexical-analysis",
@@ -3294,7 +3384,7 @@
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 86
+          "count": 84
         },
         {
           "slug": "syntax-directed-translation",
@@ -3319,12 +3409,12 @@
         {
           "slug": "code-optimization",
           "label": "Code Optimization and Data Flow",
-          "count": 16
+          "count": 18
         },
         {
           "slug": "matching",
           "label": "Matching",
-          "count": 7
+          "count": 5
         }
       ]
     },

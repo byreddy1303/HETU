@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v38-checked-practice",
-  "generatedAt": "2026-12-03T14:31:14.032Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v39-checked-practice",
+  "generatedAt": "2026-12-03T15:54:13.420Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -181,18 +181,18 @@
     {
       "slug": "discrete-mathematics",
       "label": "Discrete Mathematics",
-      "count": 399,
+      "count": 400,
       "file": "/pyq/subjects/discrete-mathematics.json",
       "topics": [
         {
           "slug": "propositional-logic",
           "label": "Propositional and Predicate Logic",
-          "count": 91
+          "count": 92
         },
         {
           "slug": "set-theory",
           "label": "Set Theory",
-          "count": 34
+          "count": 35
         },
         {
           "slug": "relation",
@@ -212,7 +212,7 @@
         {
           "slug": "group-theory",
           "label": "Group Theory",
-          "count": 32
+          "count": 31
         },
         {
           "slug": "modular-arithmetic",
@@ -450,7 +450,7 @@
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 100
+          "count": 96
         },
         {
           "slug": "recurrence-relation",
@@ -465,7 +465,7 @@
         {
           "slug": "complexity-theory",
           "label": "Complexity Classes and Reductions",
-          "count": 12
+          "count": 14
         },
         {
           "slug": "divide-and-conquer",
@@ -475,12 +475,12 @@
         {
           "slug": "searching",
           "label": "Searching",
-          "count": 10
+          "count": 11
         },
         {
           "slug": "sorting",
           "label": "Sorting",
-          "count": 48
+          "count": 49
         },
         {
           "slug": "greedy-technique",
@@ -512,7 +512,7 @@
     {
       "slug": "theory-of-computation",
       "label": "Theory of Computation",
-      "count": 307,
+      "count": 308,
       "file": "/pyq/subjects/theory-of-computation.json",
       "topics": [
         {
@@ -538,7 +538,7 @@
         {
           "slug": "context-free-grammar",
           "label": "Context Free Grammar",
-          "count": 17
+          "count": 19
         },
         {
           "slug": "context-free-language",
@@ -563,14 +563,14 @@
         {
           "slug": "undecidability",
           "label": "Undecidability",
-          "count": 25
+          "count": 24
         }
       ]
     },
     {
       "slug": "compiler-design",
       "label": "Compiler Design",
-      "count": 177,
+      "count": 175,
       "file": "/pyq/subjects/compiler-design.json",
       "topics": [
         {
@@ -581,7 +581,7 @@
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 86
+          "count": 84
         },
         {
           "slug": "syntax-directed-translation",
@@ -606,12 +606,12 @@
         {
           "slug": "code-optimization",
           "label": "Code Optimization and Data Flow",
-          "count": 16
+          "count": 18
         },
         {
           "slug": "matching",
           "label": "Matching",
-          "count": 7
+          "count": 5
         }
       ]
     },
@@ -964,18 +964,18 @@
         {
           "slug": "discrete-mathematics",
           "label": "Discrete Mathematics",
-          "count": 286,
+          "count": 287,
           "file": "/pyq/subjects/discrete-mathematics.json",
           "topics": [
             {
               "slug": "propositional-logic",
               "label": "Propositional and Predicate Logic",
-              "count": 61
+              "count": 62
             },
             {
               "slug": "set-theory",
               "label": "Set Theory",
-              "count": 23
+              "count": 24
             },
             {
               "slug": "relation",
@@ -995,7 +995,7 @@
             {
               "slug": "group-theory",
               "label": "Group Theory",
-              "count": 31
+              "count": 30
             },
             {
               "slug": "modular-arithmetic",
@@ -1233,7 +1233,7 @@
             {
               "slug": "asymptotic-notation",
               "label": "Asymptotic Notation",
-              "count": 77
+              "count": 73
             },
             {
               "slug": "recurrence-relation",
@@ -1248,7 +1248,7 @@
             {
               "slug": "complexity-theory",
               "label": "Complexity Classes and Reductions",
-              "count": 7
+              "count": 9
             },
             {
               "slug": "divide-and-conquer",
@@ -1258,12 +1258,12 @@
             {
               "slug": "searching",
               "label": "Searching",
-              "count": 7
+              "count": 8
             },
             {
               "slug": "sorting",
               "label": "Sorting",
-              "count": 33
+              "count": 34
             },
             {
               "slug": "greedy-technique",
@@ -1295,7 +1295,7 @@
         {
           "slug": "theory-of-computation",
           "label": "Theory of Computation",
-          "count": 235,
+          "count": 236,
           "file": "/pyq/subjects/theory-of-computation.json",
           "topics": [
             {
@@ -1321,7 +1321,7 @@
             {
               "slug": "context-free-grammar",
               "label": "Context Free Grammar",
-              "count": 11
+              "count": 13
             },
             {
               "slug": "context-free-language",
@@ -1346,14 +1346,14 @@
             {
               "slug": "undecidability",
               "label": "Undecidability",
-              "count": 24
+              "count": 23
             }
           ]
         },
         {
           "slug": "compiler-design",
           "label": "Compiler Design",
-          "count": 169,
+          "count": 167,
           "file": "/pyq/subjects/compiler-design.json",
           "topics": [
             {
@@ -1364,7 +1364,7 @@
             {
               "slug": "parsing",
               "label": "Parsing",
-              "count": 81
+              "count": 79
             },
             {
               "slug": "syntax-directed-translation",
@@ -1389,12 +1389,12 @@
             {
               "slug": "code-optimization",
               "label": "Code Optimization and Data Flow",
-              "count": 16
+              "count": 18
             },
             {
               "slug": "matching",
               "label": "Matching",
-              "count": 7
+              "count": 5
             }
           ]
         },
@@ -3946,10 +3946,10 @@
     "assignedCount": 4043,
     "missingCount": 0,
     "newlyAssignedCount": 2722,
-    "correctedExistingCount": 168,
+    "correctedExistingCount": 169,
     "distribution": {
-      "1": 1694,
-      "2": 2278,
+      "1": 1693,
+      "2": 2279,
       "4": 1,
       "5": 62,
       "6": 1,

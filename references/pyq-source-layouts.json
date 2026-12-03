@@ -82010,6 +82010,35 @@
       "wrongAnswerPenaltyThirds": 1.5,
       "paperOrder": 28,
       "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-ee:Z0zcDTbQvMwOgyCo",
+      "bookSlug": "gate-cross-math",
+      "year": 2007,
+      "set": null,
+      "masterNumber": 26,
+      "printedNumber": 26,
+      "paperUrl": "https://drive.google.com/file/d/1L_dAqEwUIxgYwszJlHF7lks45mkyHR37/view?usp=drivesdk",
+      "paperSha256": "9c04ae0406dab475fd56e2602ba49cace2eaebe76609cabb237fcb9c9cf3903b",
+      "paperFile": "cross-2007/pi-drive.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            64.0,
+            344.0,
+            458.0,
+            408.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2007-pi-26.webp",
+      "imageSha256": "16b963ce95407a342db5e931d6ad78ad65912a6e794da27ea0abcc0e66835b3c",
+      "width": 931,
+      "height": 172,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 26,
+      "sourcePaperCode": "PI"
     }
   ]
 }

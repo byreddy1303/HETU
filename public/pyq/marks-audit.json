@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-12-03T08:21:32.388Z",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v37-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v38-checked-practice",
   "policyVersion": "gate-paper-allocation-marks-v2",
   "scope": "Every GATE-derived row shipped in the bank (CSE, IT, DA/AI overlap, ECE/EE Digital Logic, and cross-branch Engineering Mathematics). Non-GATE collections are reported but not modified.",
   "result": {
@@ -24,11 +24,11 @@
     "10": 5
   },
   "evidenceCounts": {
-    "archive-canonical-url": 193,
+    "archive-canonical-url": 192,
     "archive-structured-metadata": 176,
     "legacy-question-page-and-paper-section": 16,
     "official-pdf-answer-key": 2187,
-    "original-question-paper": 276,
+    "original-question-paper": 277,
     "published-paper-numbering-rule": 1195
   },
   "modernCompletePaperChecks": [
@@ -1741,13 +1741,13 @@
       "paperLabel": "GATE EE 2007",
       "year": 2007,
       "set": null,
-      "questionCount": 5,
-      "assignedCount": 5,
+      "questionCount": 4,
+      "assignedCount": 4,
       "missingCount": 0,
-      "representedMarkSum": 9,
+      "representedMarkSum": 7,
       "markDistribution": {
         "1": 1,
-        "2": 4
+        "2": 3
       }
     },
     {
@@ -1776,6 +1776,19 @@
       "markDistribution": {
         "1": 1,
         "2": 2
+      }
+    },
+    {
+      "bookSlug": "gate-cross-math",
+      "paperLabel": "GATE PI 2007",
+      "year": 2007,
+      "set": null,
+      "questionCount": 1,
+      "assignedCount": 1,
+      "missingCount": 0,
+      "representedMarkSum": 2,
+      "markDistribution": {
+        "2": 1
       }
     },
     {
@@ -4847,7 +4860,7 @@
     "es:gate-ee:Y8DVHFXDEC90xoxN": "original-question-paper",
     "es:gate-ee:YeY6vG87ROzDau6m": "archive-canonical-url",
     "es:gate-ee:yg9OqrNWKtfhxsCM": "official-pdf-answer-key",
-    "es:gate-ee:Z0zcDTbQvMwOgyCo": "archive-canonical-url",
+    "es:gate-ee:Z0zcDTbQvMwOgyCo": "original-question-paper",
     "es:gate-ee:Z26Ephi9A1gMgzYx": "official-pdf-answer-key",
     "es:gate-ee:ZbgvJEyXZ2hqOdA2": "official-pdf-answer-key",
     "es:gate-ee:ZcN48LAQzxlPB2iz": "official-pdf-answer-key",

@@ -7759,6 +7759,37 @@
           "wrongAnswerPenaltyThirds": 1.5
         }
       ]
+    },
+    {
+      "year": 2007,
+      "set": null,
+      "bookSlug": "gate-cross-math",
+      "questionCount": 85,
+      "totalMarks": 150,
+      "questionPaperUrl": "https://drive.google.com/file/d/1L_dAqEwUIxgYwszJlHF7lks45mkyHR37/view?usp=drivesdk",
+      "questionPaperSha256": "9c04ae0406dab475fd56e2602ba49cace2eaebe76609cabb237fcb9c9cf3903b",
+      "numbering": "printed",
+      "sourcePaperCode": "PI",
+      "rows": [
+        {
+          "id": "es:gate-ee:Z0zcDTbQvMwOgyCo",
+          "number": 26,
+          "printedNumber": 26,
+          "archiveNumber": "45",
+          "type": "MCQ",
+          "marks": 2,
+          "key": "A",
+          "gradingNote": "Rank is the dimension of the column span. Since the m columns are dependent, the rank is less than m. The prompt is Q26 of the PI booklet.",
+          "questionPage": 5,
+          "contentSha256": "19370d9b7332532bed6a3726fda1a8d493bb356f0df0ffa4ff4529241ab4812f",
+          "archiveAnswer": "A",
+          "archiveMarks": 2,
+          "section": "Technical",
+          "examSession": "PI booklet",
+          "wrongAnswerPenaltyThirds": 1.5,
+          "paperLabel": "GATE PI 2007"
+        }
+      ]
     }
   ]
 }

@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v37-checked-practice",
-  "bankGeneratedAt": "2026-12-03T14:23:36.957Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v38-checked-practice",
+  "bankGeneratedAt": "2026-12-03T14:31:14.032Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -87,9 +87,9 @@
       "unsupported": 90
     },
     "answerProvenanceKinds": {
-      "examside-key": 385,
+      "examside-key": 384,
       "gateoverflow_top_answer": 33,
-      "independent_paper_review": 418,
+      "independent_paper_review": 419,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
       "legacy-structured": 1020,

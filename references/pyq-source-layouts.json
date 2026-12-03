@@ -67258,6 +67258,398 @@
       "height": 295,
       "wrongAnswerPenaltyThirds": 2,
       "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-ce:hpl25756SESGWTOo",
+      "bookSlug": "gate-cross-math",
+      "year": 2011,
+      "set": null,
+      "masterNumber": 13,
+      "printedNumber": 3,
+      "paperUrl": "https://web.archive.org/web/20111216040907id_/http://gate.iitm.ac.in:80/gateqps/2011/ce.pdf",
+      "paperSha256": "9c525d4708754a9ae2f7451c4383f66bb51ba9b047df9b06c18c994e8fa8abb7",
+      "paperFile": "cross-legacy/archives-2011-2013/2011-ce-original.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            23,
+            365.625,
+            509.52001953125,
+            446.337
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2011-ce-a-13.webp",
+      "imageSha256": "0a505a00579fb70d253f626b9fcaf9aeb5506ea72d5fcf4d1b80a29ed919b8dc",
+      "width": 1115,
+      "height": 153,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ece:AVxi6BFYXO6zdH4F",
+      "bookSlug": "gate-cross-digital",
+      "year": 2011,
+      "set": null,
+      "masterNumber": 29,
+      "printedNumber": 19,
+      "paperUrl": "https://web.archive.org/web/20111216040915id_/http://gate.iitm.ac.in:80/gateqps/2011/ec.pdf",
+      "paperSha256": "b697cafd3037eb2c6f091321d81d4c2d403e88ef3b862137f4b4d0431e472c9c",
+      "paperFile": "cross-legacy/archives-2011-2013/2011-ec-original.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            23,
+            204.15,
+            582.239990234375,
+            412.257
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2011-ec-a-29.webp",
+      "imageSha256": "c880f89cd8e8bbd27b454b29e913863414326ed97ed55f19e4ffd753688fcffd",
+      "width": 886,
+      "height": 463,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:qoQqwULItqFDHAOI",
+      "bookSlug": "gate-cross-digital",
+      "year": 2011,
+      "set": null,
+      "masterNumber": 17,
+      "printedNumber": 7,
+      "paperUrl": "https://web.archive.org/web/20111216040915id_/http://gate.iitm.ac.in:80/gateqps/2011/ec.pdf",
+      "paperSha256": "b697cafd3037eb2c6f091321d81d4c2d403e88ef3b862137f4b4d0431e472c9c",
+      "paperFile": "cross-legacy/archives-2011-2013/2011-ec-original.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            23,
+            560.736,
+            583.6799926757812,
+            742.896
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2011-ec-a-17.webp",
+      "imageSha256": "816507c9200c7b1a889a7085f3d9ecb233f5da75f2853c94004c81cebfae2848",
+      "width": 1018,
+      "height": 421,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:K4GWUkHmcA3Kn7Ql",
+      "bookSlug": "gate-cross-digital",
+      "year": 2011,
+      "set": null,
+      "masterNumber": 16,
+      "printedNumber": 6,
+      "paperUrl": "https://web.archive.org/web/20111216040915id_/http://gate.iitm.ac.in:80/gateqps/2011/ec.pdf",
+      "paperSha256": "b697cafd3037eb2c6f091321d81d4c2d403e88ef3b862137f4b4d0431e472c9c",
+      "paperFile": "cross-legacy/archives-2011-2013/2011-ec-original.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            23,
+            381.744,
+            583.6799926757812,
+            560.736
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2011-ec-a-16.webp",
+      "imageSha256": "e72a8991051ee15100ae0d67541df335f33e68f1ec51bf22643013a2ff8b21b0",
+      "width": 1081,
+      "height": 420,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:jTNh4dqsAXTnYVz0",
+      "bookSlug": "gate-cross-digital",
+      "year": 2011,
+      "set": null,
+      "masterNumber": 51,
+      "printedNumber": 41,
+      "paperUrl": "https://web.archive.org/web/20111216040915id_/http://gate.iitm.ac.in:80/gateqps/2011/ec.pdf",
+      "paperSha256": "b697cafd3037eb2c6f091321d81d4c2d403e88ef3b862137f4b4d0431e472c9c",
+      "paperFile": "cross-legacy/archives-2011-2013/2011-ec-original.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            23,
+            64.152,
+            583.6799926757812,
+            198.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2011-ec-a-51.webp",
+      "imageSha256": "c3f65146589ba3ce558cb6025ba280a9986a2ef05fda76e58e835e3a19855a88",
+      "width": 1164,
+      "height": 302,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:DBld98mDx40u9Jc3",
+      "bookSlug": "gate-cross-math",
+      "year": 2011,
+      "set": null,
+      "masterNumber": 46,
+      "printedNumber": 36,
+      "paperUrl": "https://web.archive.org/web/20111216040915id_/http://gate.iitm.ac.in:80/gateqps/2011/ec.pdf",
+      "paperSha256": "b697cafd3037eb2c6f091321d81d4c2d403e88ef3b862137f4b4d0431e472c9c",
+      "paperFile": "cross-legacy/archives-2011-2013/2011-ec-original.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            23,
+            414.176,
+            585.1199951171875,
+            482.412
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2011-ec-a-46.webp",
+      "imageSha256": "677d78adb4adef1fb2a9d77b46796da6fedfb3dd101afd95c98214a312d2f09e",
+      "width": 1108,
+      "height": 138,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:UoEN2uvqVERZU4FJ",
+      "bookSlug": "gate-cross-math",
+      "year": 2011,
+      "set": null,
+      "masterNumber": 45,
+      "printedNumber": 35,
+      "paperUrl": "https://web.archive.org/web/20111216040915id_/http://gate.iitm.ac.in:80/gateqps/2011/ec.pdf",
+      "paperSha256": "b697cafd3037eb2c6f091321d81d4c2d403e88ef3b862137f4b4d0431e472c9c",
+      "paperFile": "cross-legacy/archives-2011-2013/2011-ec-original.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            23,
+            299.92,
+            585.1199951171875,
+            414.176
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2011-ec-a-45.webp",
+      "imageSha256": "2b61a04d5ffe1a19a30c4a4391cf12a42515788fbfb7f8e62ff3f78d1f240e59",
+      "width": 1150,
+      "height": 248,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ee:DxMso8ofmuqMau1n",
+      "bookSlug": "gate-cross-digital",
+      "year": 2011,
+      "set": null,
+      "masterNumber": 34,
+      "printedNumber": 24,
+      "paperUrl": "https://web.archive.org/web/20230118073720id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/ee_2011.pdf",
+      "paperSha256": "ce7c72a40c17fe97318c59d7857dbfe8e2ba50942751f53c34a97d9e8247e0b0",
+      "paperFile": "cross-legacy/archives-2011-2013/2011-ee-original.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            23,
+            518.394,
+            585.8400268554688,
+            610.16
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2011-ee-a-34.webp",
+      "imageSha256": "31c90a180dde1235033be44a029e35200cc57fb1559b059630278a6c70ed163d",
+      "width": 1180,
+      "height": 225,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:6F4xdfPQ8ucIt5gT",
+      "bookSlug": "gate-cross-digital",
+      "year": 2011,
+      "set": null,
+      "masterNumber": 56,
+      "printedNumber": 46,
+      "paperUrl": "https://web.archive.org/web/20230118073720id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/ee_2011.pdf",
+      "paperSha256": "ce7c72a40c17fe97318c59d7857dbfe8e2ba50942751f53c34a97d9e8247e0b0",
+      "paperFile": "cross-legacy/archives-2011-2013/2011-ee-original.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            23,
+            63.023,
+            583.6799926757812,
+            267.25
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2011-ee-a-56.webp",
+      "imageSha256": "7a2c610f233b330be86df9c8266d3fef42ffd4d09af251f9bb2c5183643a3f48",
+      "width": 1294,
+      "height": 483,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:RrCQ5sSSKB9wvTiP",
+      "bookSlug": "gate-cross-math",
+      "year": 2011,
+      "set": null,
+      "masterNumber": 47,
+      "printedNumber": 37,
+      "paperUrl": "https://web.archive.org/web/20230118073720id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/ee_2011.pdf",
+      "paperSha256": "ce7c72a40c17fe97318c59d7857dbfe8e2ba50942751f53c34a97d9e8247e0b0",
+      "paperFile": "cross-legacy/archives-2011-2013/2011-ee-original.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            23,
+            83.84,
+            584.4000244140625,
+            252.32
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2011-ee-a-47.webp",
+      "imageSha256": "7eed55ac84b3179c011e3a3ef82ec276ad2c11f1dcd2c8e9a01784f3682c3802",
+      "width": 1206,
+      "height": 411,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:m9OYjlyR2VKvL8MU",
+      "bookSlug": "gate-cross-math",
+      "year": 2011,
+      "set": null,
+      "masterNumber": 48,
+      "printedNumber": 38,
+      "paperUrl": "https://web.archive.org/web/20230118073720id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/ee_2011.pdf",
+      "paperSha256": "ce7c72a40c17fe97318c59d7857dbfe8e2ba50942751f53c34a97d9e8247e0b0",
+      "paperFile": "cross-legacy/archives-2011-2013/2011-ee-original.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            23,
+            253.917,
+            584.4000244140625,
+            337.757
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2011-ee-a-48.webp",
+      "imageSha256": "31057b40617f7a9b518d2565ed19d556a3c6f81df4b868b2e9ce2d9f9ed890a5",
+      "width": 1065,
+      "height": 183,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-me:NpnwKGfGhUBwRlZC",
+      "bookSlug": "gate-cross-math",
+      "year": 2011,
+      "set": null,
+      "masterNumber": 24,
+      "printedNumber": 14,
+      "paperUrl": "https://web.archive.org/web/20230209062637id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/me_2011.pdf",
+      "paperSha256": "ca57b58490bf20429f5a06f7b8fead5f97ffec86dd9ef25c5e4d77646f3de7fb",
+      "paperFile": "cross-legacy/archives-2011-2013/2011-me-original.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            23,
+            553.821,
+            579.3599853515625,
+            597.46
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2011-me-a-24.webp",
+      "imageSha256": "2daf7a117b0f8e9a88035611326ec57a32047e611389ca83bc7e181190032ca3",
+      "width": 967,
+      "height": 96,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:S26cD5jgIyK81vcI",
+      "bookSlug": "gate-cross-math",
+      "year": 2011,
+      "set": null,
+      "masterNumber": 54,
+      "printedNumber": 44,
+      "paperUrl": "https://web.archive.org/web/20230209062637id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/me_2011.pdf",
+      "paperSha256": "ca57b58490bf20429f5a06f7b8fead5f97ffec86dd9ef25c5e4d77646f3de7fb",
+      "paperFile": "cross-legacy/archives-2011-2013/2011-me-original.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            23,
+            556.776,
+            580.0800170898438,
+            719.136
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2011-me-a-54.webp",
+      "imageSha256": "42c5676f96c89d9869b1faa436e5d484db413b2e62c790699ac6005571d69317",
+      "width": 1056,
+      "height": 376,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:tBwKsg6RbKIWmGby",
+      "bookSlug": "gate-cross-math",
+      "year": 2011,
+      "set": null,
+      "masterNumber": 44,
+      "printedNumber": 34,
+      "paperUrl": "https://web.archive.org/web/20230209062637id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/me_2011.pdf",
+      "paperSha256": "ca57b58490bf20429f5a06f7b8fead5f97ffec86dd9ef25c5e4d77646f3de7fb",
+      "paperFile": "cross-legacy/archives-2011-2013/2011-me-original.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            23,
+            200.74,
+            580.7999877929688,
+            275.324
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2011-me-a-44.webp",
+      "imageSha256": "68e39c3d2e62c5e50f12c9e6a331353eefe86dabdd8fbfadf7b4790127eb647f",
+      "width": 1121,
+      "height": 165,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "ME"
     }
   ]
 }

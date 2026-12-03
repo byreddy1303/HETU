@@ -1,6 +1,6 @@
 {
   "auditedOn": "2026-12-02",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v26-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v27-checked-practice",
   "counts": {
     "questions": 4334,
     "books": 11,
@@ -12,7 +12,7 @@
     "standardScorableQuestions": 4108,
     "missingMarks": 78,
     "quarantinedRows": 4,
-    "officialKeysReviewedThisAudit": 2356
+    "officialKeysReviewedThisAudit": 2370
   },
   "errors": [],
   "papers": [
@@ -929,7 +929,7 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 2
     },
     {
       "book": "gate-cross-digital",
@@ -946,7 +946,7 @@
       "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 4
     },
     {
       "book": "gate-cross-digital",
@@ -2554,7 +2554,7 @@
       "year": 2011,
       "set": null,
       "questionCount": 3,
-      "marksRepresented": 4,
+      "marksRepresented": 5,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -2563,7 +2563,7 @@
       "standardScorableQuestions": 3,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 3
     },
     {
       "book": "gate-cross-math",
@@ -2571,7 +2571,7 @@
       "year": 2011,
       "set": null,
       "questionCount": 1,
-      "marksRepresented": 2,
+      "marksRepresented": 1,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -2580,7 +2580,7 @@
       "standardScorableQuestions": 1,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 1
     },
     {
       "book": "gate-cross-math",
@@ -2597,7 +2597,7 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 2
     },
     {
       "book": "gate-cross-math",
@@ -2605,7 +2605,7 @@
       "year": 2011,
       "set": null,
       "questionCount": 2,
-      "marksRepresented": 2,
+      "marksRepresented": 4,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -2614,7 +2614,7 @@
       "standardScorableQuestions": 2,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
-      "officialKeysReviewedThisAudit": 0
+      "officialKeysReviewedThisAudit": 2
     },
     {
       "book": "gate-cross-math",
@@ -5439,7 +5439,7 @@
   ],
   "limits": [
     "Structure-complete checks counts, slots and marks, not every word, option or diagram against the original paper.",
-    "Independent source-key reconciliation covers 2356 questions across CSE and reviewed supplemental collections.",
+    "Independent source-key reconciliation covers 2370 questions across CSE and reviewed supplemental collections.",
     "Older CSE and filtered supplemental collections must not be called complete official papers without original-paper reconciliation.",
     "Available objective keys and stored integrity labels do not certify independent answer correctness.",
     "Missing supplemental marks and quarantined conflicts are retained explicitly; no values were guessed."

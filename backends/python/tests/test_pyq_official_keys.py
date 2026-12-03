@@ -70,7 +70,7 @@ def test_official_2011_2026_keys_and_range_boundaries():
                     assert score_question(q, 'MARK', True, linked_prerequisite_met=True)['score_thirds'] == key['marks'] * 3
                     blocked = score_question(q, 'MARK', True, linked_prerequisite_met=False)
                     assert (blocked['outcome'], blocked['score_thirds'], blocked['mark_correct']) == ('not-evaluated', 0, None)
-    assert checked == 2356
+    assert checked == 2370
 
 
 def test_official_alternatives_survive_backend_snapshot():

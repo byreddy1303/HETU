@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T04:19:58.685Z",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v26-checked-practice",
+  "generatedAt": "2026-12-03T05:31:14.798Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v27-checked-practice",
   "policyVersion": "gate-paper-allocation-marks-v2",
   "scope": "Every GATE-derived row shipped in the bank (CSE, IT, DA/AI overlap, ECE/EE Digital Logic, and cross-branch Engineering Mathematics). Non-GATE collections are reported but not modified.",
   "result": {
@@ -9,14 +9,14 @@
     "gateQuestionCount": 4043,
     "gateMissingBefore": 2722,
     "gateNewlyAssigned": 2722,
-    "gateCorrectedExisting": 140,
+    "gateCorrectedExisting": 144,
     "gateAssignedAfter": 4043,
     "gateMissingAfter": 0,
     "nonGateMissingUnchanged": 78
   },
   "markDistributionAfter": {
-    "1": 1714,
-    "2": 2258,
+    "1": 1712,
+    "2": 2260,
     "4": 1,
     "5": 62,
     "6": 1,
@@ -24,10 +24,10 @@
     "10": 5
   },
   "evidenceCounts": {
-    "archive-canonical-url": 289,
+    "archive-canonical-url": 275,
     "archive-structured-metadata": 176,
     "legacy-question-page-and-paper-section": 16,
-    "official-pdf-answer-key": 2173,
+    "official-pdf-answer-key": 2187,
     "published-paper-numbering-rule": 1389
   },
   "modernCompletePaperChecks": [
@@ -98,8 +98,8 @@
       "assignedCount": 424,
       "missingCount": 0,
       "markDistribution": {
-        "1": 253,
-        "2": 171
+        "1": 251,
+        "2": 173
       }
     },
     {
@@ -1987,9 +1987,9 @@
       "questionCount": 1,
       "assignedCount": 1,
       "missingCount": 0,
-      "representedMarkSum": 2,
+      "representedMarkSum": 1,
       "markDistribution": {
-        "2": 1
+        "1": 1
       }
     },
     {
@@ -2000,9 +2000,9 @@
       "questionCount": 2,
       "assignedCount": 2,
       "missingCount": 0,
-      "representedMarkSum": 2,
+      "representedMarkSum": 4,
       "markDistribution": {
-        "1": 2
+        "2": 2
       }
     },
     {
@@ -2040,10 +2040,10 @@
       "questionCount": 3,
       "assignedCount": 3,
       "missingCount": 0,
-      "representedMarkSum": 4,
+      "representedMarkSum": 5,
       "markDistribution": {
-        "1": 2,
-        "2": 1
+        "1": 1,
+        "2": 2
       }
     },
     {
@@ -4045,7 +4045,7 @@
     "es:gate-ce:fgYrFZbVmbZ5iKpx": "archive-canonical-url",
     "es:gate-ce:gvMPDG9FFWGzZe0F": "official-pdf-answer-key",
     "es:gate-ce:GZZKsqePOg8onhKA": "archive-canonical-url",
-    "es:gate-ce:hpl25756SESGWTOo": "archive-canonical-url",
+    "es:gate-ce:hpl25756SESGWTOo": "official-pdf-answer-key",
     "es:gate-ce:I1qhYTcVmx5o2w9K": "archive-canonical-url",
     "es:gate-ce:I20TQ13agHoM5429": "official-pdf-answer-key",
     "es:gate-ce:iubEvwhOT20EctBT": "official-pdf-answer-key",
@@ -4460,7 +4460,7 @@
     "es:gate-ece:aOyu7d4MmVX1wMbW": "archive-canonical-url",
     "es:gate-ece:aQADGwkgoVvIbMGT": "archive-canonical-url",
     "es:gate-ece:arJuNLAVb6ZTuRNx": "official-pdf-answer-key",
-    "es:gate-ece:AVxi6BFYXO6zdH4F": "archive-canonical-url",
+    "es:gate-ece:AVxi6BFYXO6zdH4F": "official-pdf-answer-key",
     "es:gate-ece:B5GGI9gSsjTKJx4I": "official-pdf-answer-key",
     "es:gate-ece:BEqlUdz7YBCAgpyh": "official-pdf-answer-key",
     "es:gate-ece:bINSB3B1SUH6j0Zz": "official-pdf-answer-key",
@@ -4478,7 +4478,7 @@
     "es:gate-ece:cmIWsEyHi5tNVNVv": "archive-canonical-url",
     "es:gate-ece:coyWMfHSQSUPqcdOxIjf7629jjz1mxbe1": "official-pdf-answer-key",
     "es:gate-ece:csASygTTdGt2d1Oo": "official-pdf-answer-key",
-    "es:gate-ece:DBld98mDx40u9Jc3": "archive-canonical-url",
+    "es:gate-ece:DBld98mDx40u9Jc3": "official-pdf-answer-key",
     "es:gate-ece:dkVYpHNYd9Tojo7EtLjf76htyjzkjh866": "official-pdf-answer-key",
     "es:gate-ece:DVATiXecAOlQje6E": "official-pdf-answer-key",
     "es:gate-ece:E5HO35KsmzMlOJaZ": "archive-canonical-url",
@@ -4531,8 +4531,8 @@
     "es:gate-ece:JgralymuTWdT4AZC": "archive-canonical-url",
     "es:gate-ece:JMhwJieUYXIW0RIi": "archive-canonical-url",
     "es:gate-ece:JQWztreycLrFBlYH": "archive-canonical-url",
-    "es:gate-ece:jTNh4dqsAXTnYVz0": "archive-canonical-url",
-    "es:gate-ece:K4GWUkHmcA3Kn7Ql": "archive-canonical-url",
+    "es:gate-ece:jTNh4dqsAXTnYVz0": "official-pdf-answer-key",
+    "es:gate-ece:K4GWUkHmcA3Kn7Ql": "official-pdf-answer-key",
     "es:gate-ece:kBlAs0IAgUlVfrfL": "official-pdf-answer-key",
     "es:gate-ece:KendHxucgWAC1pMT": "archive-canonical-url",
     "es:gate-ece:kg6XJ0uIWPUhAusZ": "archive-canonical-url",
@@ -4610,7 +4610,7 @@
     "es:gate-ece:q2Fp440oyvT58oGp": "official-pdf-answer-key",
     "es:gate-ece:QjLMRbfZArXRvri3": "official-pdf-answer-key",
     "es:gate-ece:QnE9SxncIcIF0dE6": "archive-canonical-url",
-    "es:gate-ece:qoQqwULItqFDHAOI": "archive-canonical-url",
+    "es:gate-ece:qoQqwULItqFDHAOI": "official-pdf-answer-key",
     "es:gate-ece:QTpuVu7h0pR9Xjj9": "official-pdf-answer-key",
     "es:gate-ece:R1Drpx53f5BHcJTU": "archive-canonical-url",
     "es:gate-ece:R4aLvrtdILX2kihC": "archive-canonical-url",
@@ -4642,7 +4642,7 @@
     "es:gate-ece:Ua1IGhhoGs84pS9m": "archive-canonical-url",
     "es:gate-ece:UAO84UsSaSoGMGLF": "archive-canonical-url",
     "es:gate-ece:UMkXvPjrPIzP3Nmq": "official-pdf-answer-key",
-    "es:gate-ece:UoEN2uvqVERZU4FJ": "archive-canonical-url",
+    "es:gate-ece:UoEN2uvqVERZU4FJ": "official-pdf-answer-key",
     "es:gate-ece:utcVlk2zRke8ziQU": "official-pdf-answer-key",
     "es:gate-ece:Uweg9hwE9xNQQOK7": "archive-canonical-url",
     "es:gate-ece:v3HcmfwfVRyF6Tno": "archive-canonical-url",
@@ -4715,7 +4715,7 @@
     "es:gate-ee:62OPj77JpfAvDPfn": "official-pdf-answer-key",
     "es:gate-ee:63rgwlr5TKU8O0RV": "archive-canonical-url",
     "es:gate-ee:6cSMzd1YxhUsJfyd": "archive-canonical-url",
-    "es:gate-ee:6F4xdfPQ8ucIt5gT": "archive-canonical-url",
+    "es:gate-ee:6F4xdfPQ8ucIt5gT": "official-pdf-answer-key",
     "es:gate-ee:7AYeCSzmRyN36L3V": "archive-canonical-url",
     "es:gate-ee:7SiXQ6GR6RIQGWlq": "official-pdf-answer-key",
     "es:gate-ee:8Zc3ypdrFPEGQqAg": "archive-canonical-url",
@@ -4737,7 +4737,7 @@
     "es:gate-ee:dD8MhgCeBCfUVj7Y": "archive-canonical-url",
     "es:gate-ee:dh1UsI18bb9dw0F1": "archive-canonical-url",
     "es:gate-ee:DH6BQTK0R0U8do2C": "official-pdf-answer-key",
-    "es:gate-ee:DxMso8ofmuqMau1n": "archive-canonical-url",
+    "es:gate-ee:DxMso8ofmuqMau1n": "official-pdf-answer-key",
     "es:gate-ee:fatQOKOglBQrcN7G": "official-pdf-answer-key",
     "es:gate-ee:fMqc7ZgibsgW3X9A": "official-pdf-answer-key",
     "es:gate-ee:fv1XddZQNi7t89PC": "archive-canonical-url",
@@ -4771,7 +4771,7 @@
     "es:gate-ee:lxolgrqr": "official-pdf-answer-key",
     "es:gate-ee:lyD2azHh61s3JeyR": "archive-canonical-url",
     "es:gate-ee:m1Pjf1g3m4jHYeY8": "archive-canonical-url",
-    "es:gate-ee:m9OYjlyR2VKvL8MU": "archive-canonical-url",
+    "es:gate-ee:m9OYjlyR2VKvL8MU": "official-pdf-answer-key",
     "es:gate-ee:mbgy0ccs": "official-pdf-answer-key",
     "es:gate-ee:mbgy0cek": "official-pdf-answer-key",
     "es:gate-ee:mbgy0cg3": "official-pdf-answer-key",
@@ -4807,7 +4807,7 @@
     "es:gate-ee:R39qerqhbAy5XhoZ": "archive-canonical-url",
     "es:gate-ee:rm2TFEspdFhtWByo": "official-pdf-answer-key",
     "es:gate-ee:rOxa5RzfducI5KJR": "official-pdf-answer-key",
-    "es:gate-ee:RrCQ5sSSKB9wvTiP": "archive-canonical-url",
+    "es:gate-ee:RrCQ5sSSKB9wvTiP": "official-pdf-answer-key",
     "es:gate-ee:S2Hv44ofzp4ei4FN": "archive-canonical-url",
     "es:gate-ee:sa4h2tHvX9kz1lUS": "official-pdf-answer-key",
     "es:gate-ee:SaL6N8LAd208KNfj": "archive-canonical-url",
@@ -4936,7 +4936,7 @@
     "es:gate-me:mbhqry4z": "official-pdf-answer-key",
     "es:gate-me:MIGiCD4G2xVFnze8": "official-pdf-answer-key",
     "es:gate-me:mnakh9vn": "official-pdf-answer-key",
-    "es:gate-me:NpnwKGfGhUBwRlZC": "archive-canonical-url",
+    "es:gate-me:NpnwKGfGhUBwRlZC": "official-pdf-answer-key",
     "es:gate-me:NuUzsGN88pXwXwuo": "archive-canonical-url",
     "es:gate-me:O077R502e1bb3eVW": "official-pdf-answer-key",
     "es:gate-me:OBxJpRj93C6Ui7QP": "official-pdf-answer-key",
@@ -4949,11 +4949,11 @@
     "es:gate-me:qHhuHpOqTUN9yGMp": "archive-canonical-url",
     "es:gate-me:qZPV1mw6XD7PrdOZ": "official-pdf-answer-key",
     "es:gate-me:RdirJwZJcbQMlWwl": "archive-canonical-url",
-    "es:gate-me:S26cD5jgIyK81vcI": "archive-canonical-url",
+    "es:gate-me:S26cD5jgIyK81vcI": "official-pdf-answer-key",
     "es:gate-me:s2y4pbI908T4pWs4": "official-pdf-answer-key",
     "es:gate-me:shGGmXQrHzd4cJAP": "archive-canonical-url",
     "es:gate-me:SkqAHmQB36SsCA1s": "archive-canonical-url",
-    "es:gate-me:tBwKsg6RbKIWmGby": "archive-canonical-url",
+    "es:gate-me:tBwKsg6RbKIWmGby": "official-pdf-answer-key",
     "es:gate-me:TJu0J5I4apmtlUuX": "archive-canonical-url",
     "es:gate-me:tllyh6qoin": "official-pdf-answer-key",
     "es:gate-me:tllyh6qoo0": "official-pdf-answer-key",
@@ -45268,6 +45268,58 @@
       "marks": 2,
       "evidence": "official-pdf-answer-key",
       "sourceUrl": "https://questions.examside.com/past-years/gate/question/given-that-a-left-matrix-5-3-cr-2-0-cr-right-and-rm-i-left-m-gate-ece-2012-marks-1-incp7ecardpmkami.htm"
+    },
+    {
+      "id": "es:gate-me:S26cD5jgIyK81vcI",
+      "bookSlug": "gate-cross-math",
+      "paperLabel": "GATE ME 2011",
+      "year": 2011,
+      "set": null,
+      "number": "28",
+      "subjectSlug": "engineering-mathematics",
+      "previousMarks": 1,
+      "marks": 2,
+      "evidence": "official-pdf-answer-key",
+      "sourceUrl": "https://questions.examside.com/past-years/gate/question/consider-the-following-system-of-equations-2x1-x2-x3-0x2-x3-gate-me-2011-marks-1-s26cd5jgiyk81vci.htm"
+    },
+    {
+      "id": "es:gate-ce:hpl25756SESGWTOo",
+      "bookSlug": "gate-cross-math",
+      "paperLabel": "GATE CE 2011",
+      "year": 2011,
+      "set": null,
+      "number": "30",
+      "subjectSlug": "engineering-mathematics",
+      "previousMarks": 2,
+      "marks": 1,
+      "evidence": "official-pdf-answer-key",
+      "sourceUrl": "https://questions.examside.com/past-years/gate/question/there-are-two-containers-with-one-containing-4-red-and-3-gre-gate-ce-2011-marks-2-hpl25756sesgwtoo.htm"
+    },
+    {
+      "id": "es:gate-ece:DBld98mDx40u9Jc3",
+      "bookSlug": "gate-cross-math",
+      "paperLabel": "GATE ECE 2011",
+      "year": 2011,
+      "set": null,
+      "number": "39",
+      "subjectSlug": "engineering-mathematics",
+      "previousMarks": 1,
+      "marks": 2,
+      "evidence": "official-pdf-answer-key",
+      "sourceUrl": "https://questions.examside.com/past-years/gate/question/a-fair-dice-is-tossed-two-times-the-probability-that-the-2nd-gate-ece-2011-marks-1-dbld98mdx40u9jc3.htm"
+    },
+    {
+      "id": "es:gate-ece:UoEN2uvqVERZU4FJ",
+      "bookSlug": "gate-cross-math",
+      "paperLabel": "GATE ECE 2011",
+      "year": 2011,
+      "set": null,
+      "number": "40",
+      "subjectSlug": "engineering-mathematics",
+      "previousMarks": 1,
+      "marks": 2,
+      "evidence": "official-pdf-answer-key",
+      "sourceUrl": "https://questions.examside.com/past-years/gate/question/the-system-of-equations-xyz6-x4y6z20-x-4y-lambda-z-mu-has-no-gate-ece-2011-marks-1-uoen2uvqverzu4fj.htm"
     }
   ],
   "unresolvedGateQuestions": [],

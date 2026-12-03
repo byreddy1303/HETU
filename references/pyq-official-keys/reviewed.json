@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "retrievedOn": "2026-11-28",
-  "scope": "Official question and key reconciliation for GATE CSE 2011–2026, the bundled GATE DA 2024–2026 and GATE cross-branch 2012–2018 and 2020–2026 overlaps, and the bundled UGC NET June 2012, CMI 2013–2025 and ISRO 2023 objective questions.",
+  "scope": "Official question and key reconciliation for GATE CSE 2011–2026, the bundled GATE DA 2024–2026 and GATE cross-branch 2011–2018 and 2020–2026 overlaps, and the bundled UGC NET June 2012, CMI 2013–2025 and ISRO 2023 objective questions.",
   "papers": [
     {
       "year": 2011,
@@ -33003,6 +33003,285 @@
           "examSession": "A",
           "section": "ME",
           "contentSha256": "5c343dbbed7136ceca1ed9a453f020737f334d67fba784c667cec0c03bbd49ed",
+          "wrongAnswerPenaltyThirds": 2
+        }
+      ],
+      "sourcePaperCode": "ME",
+      "booklet": "A"
+    },
+    {
+      "year": 2011,
+      "set": null,
+      "bookSlug": "gate-cross-math",
+      "questionPaperUrl": "https://web.archive.org/web/20111216040907id_/http://gate.iitm.ac.in:80/gateqps/2011/ce.pdf",
+      "answerKeyUrl": "https://web.archive.org/web/20110627004622id_/http://gate.iitm.ac.in:80/gate2011/pdffiles/keyce.pdf",
+      "answerKeySha256": "d0718b6a2174923befe6a784de070ae208e430647526650a021504428122d335",
+      "numbering": "technical-first",
+      "retrievedOn": "2026-12-03",
+      "rows": [
+        {
+          "id": "es:gate-ce:hpl25756SESGWTOo",
+          "number": 13,
+          "printedNumber": 3,
+          "archiveNumber": "30",
+          "type": "MCQ",
+          "marks": 1,
+          "key": "C",
+          "keyPage": 1,
+          "examSession": "2011",
+          "section": "CE",
+          "contentSha256": "110ffee2bbfcdfbf6e94b42e1b0f7b560cbf381a7967a1d63e1b5326fde1db85",
+          "wrongAnswerPenaltyThirds": 1
+        }
+      ],
+      "sourcePaperCode": "CE"
+    },
+    {
+      "year": 2011,
+      "set": null,
+      "bookSlug": "gate-cross-digital",
+      "questionPaperUrl": "https://web.archive.org/web/20111216040915id_/http://gate.iitm.ac.in:80/gateqps/2011/ec.pdf",
+      "answerKeyUrl": "https://web.archive.org/web/20121119035411id_/http://gate.iitm.ac.in:80/gate2011/pdffiles/keyec.pdf",
+      "answerKeySha256": "624d33006941cf16bc387443641407498817cc810ef3311ae6344636c48770c5",
+      "numbering": "technical-first",
+      "retrievedOn": "2026-12-03",
+      "rows": [
+        {
+          "id": "es:gate-ece:AVxi6BFYXO6zdH4F",
+          "number": 29,
+          "printedNumber": 19,
+          "archiveNumber": "16",
+          "type": "MCQ",
+          "marks": 1,
+          "key": "B",
+          "keyPage": 1,
+          "examSession": "A",
+          "section": "EC",
+          "contentSha256": "2c6dfea0e4fec2169bdadd8d3188de58c4c6c8965b280e8a76b587f13af1368d",
+          "wrongAnswerPenaltyThirds": 1
+        },
+        {
+          "id": "es:gate-ece:qoQqwULItqFDHAOI",
+          "number": 17,
+          "printedNumber": 7,
+          "archiveNumber": "24",
+          "type": "MCQ",
+          "marks": 1,
+          "key": "D",
+          "keyPage": 1,
+          "examSession": "A",
+          "section": "EC",
+          "contentSha256": "5885734bf113fc8e8aecb41836c150697d02329bb8a56a16c571b0ccbd1bc0ca",
+          "wrongAnswerPenaltyThirds": 1
+        },
+        {
+          "id": "es:gate-ece:K4GWUkHmcA3Kn7Ql",
+          "number": 16,
+          "printedNumber": 6,
+          "archiveNumber": "39",
+          "type": "MCQ",
+          "marks": 1,
+          "key": "A",
+          "keyPage": 1,
+          "examSession": "A",
+          "section": "EC",
+          "contentSha256": "7ec1ecd1c5ea3e639f447461de3c5a7e65677abd9429bd374e68cd20dd10c94c",
+          "wrongAnswerPenaltyThirds": 1
+        },
+        {
+          "id": "es:gate-ece:jTNh4dqsAXTnYVz0",
+          "number": 51,
+          "printedNumber": 41,
+          "archiveNumber": "37",
+          "type": "MCQ",
+          "marks": 2,
+          "key": "D",
+          "keyPage": 2,
+          "examSession": "A",
+          "section": "EC",
+          "contentSha256": "a6d86403bfb5e5348b7356651eb03e4498fd8ecf3514d74701a1414fd3e56b70",
+          "wrongAnswerPenaltyThirds": 2
+        }
+      ],
+      "sourcePaperCode": "EC",
+      "booklet": "A"
+    },
+    {
+      "year": 2011,
+      "set": null,
+      "bookSlug": "gate-cross-math",
+      "questionPaperUrl": "https://web.archive.org/web/20111216040915id_/http://gate.iitm.ac.in:80/gateqps/2011/ec.pdf",
+      "answerKeyUrl": "https://web.archive.org/web/20121119035411id_/http://gate.iitm.ac.in:80/gate2011/pdffiles/keyec.pdf",
+      "answerKeySha256": "624d33006941cf16bc387443641407498817cc810ef3311ae6344636c48770c5",
+      "numbering": "technical-first",
+      "retrievedOn": "2026-12-03",
+      "rows": [
+        {
+          "id": "es:gate-ece:DBld98mDx40u9Jc3",
+          "number": 46,
+          "printedNumber": 36,
+          "archiveNumber": "39",
+          "type": "MCQ",
+          "marks": 2,
+          "key": "C",
+          "keyPage": 1,
+          "examSession": "A",
+          "section": "EC",
+          "contentSha256": "209eeaab93db942b72be2bde90a6bd7247b90506b43584e199a0546a50280496",
+          "wrongAnswerPenaltyThirds": 2
+        },
+        {
+          "id": "es:gate-ece:UoEN2uvqVERZU4FJ",
+          "number": 45,
+          "printedNumber": 35,
+          "archiveNumber": "40",
+          "type": "MCQ",
+          "marks": 2,
+          "key": "B",
+          "keyPage": 1,
+          "examSession": "A",
+          "section": "EC",
+          "contentSha256": "ee5b106369b56e0960be375c668955b3613988b12cf6c3d0755f80a6ad42e56d",
+          "wrongAnswerPenaltyThirds": 2
+        }
+      ],
+      "sourcePaperCode": "EC",
+      "booklet": "A"
+    },
+    {
+      "year": 2011,
+      "set": null,
+      "bookSlug": "gate-cross-digital",
+      "questionPaperUrl": "https://web.archive.org/web/20230118073720id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/ee_2011.pdf",
+      "answerKeyUrl": "https://web.archive.org/web/20130513003225id_/http://gate.iitm.ac.in:80/gate2011/pdffiles/keyee.pdf",
+      "answerKeySha256": "f9dd038a73d9258f3a4f6ac20af955c788ed70208372acf1e59f3d1eb93193b7",
+      "numbering": "technical-first",
+      "retrievedOn": "2026-12-03",
+      "rows": [
+        {
+          "id": "es:gate-ee:DxMso8ofmuqMau1n",
+          "number": 34,
+          "printedNumber": 24,
+          "archiveNumber": "8",
+          "type": "MCQ",
+          "marks": 1,
+          "key": "A",
+          "keyPage": 1,
+          "examSession": "A",
+          "section": "EE",
+          "contentSha256": "aa4a421b44ff9846ce096fbcbd4c61ade783e6e54ea0bdfde6fa9f0298c357c5",
+          "wrongAnswerPenaltyThirds": 1
+        },
+        {
+          "id": "es:gate-ee:6F4xdfPQ8ucIt5gT",
+          "number": 56,
+          "printedNumber": 46,
+          "archiveNumber": "16",
+          "type": "MCQ",
+          "marks": 2,
+          "key": "C",
+          "keyPage": 2,
+          "examSession": "A",
+          "section": "EE",
+          "contentSha256": "d8e79005c74285f94f0a9bae7030725b2036b5a958a5eca7efafcd558ebbba2b",
+          "wrongAnswerPenaltyThirds": 2
+        }
+      ],
+      "sourcePaperCode": "EE",
+      "booklet": "A"
+    },
+    {
+      "year": 2011,
+      "set": null,
+      "bookSlug": "gate-cross-math",
+      "questionPaperUrl": "https://web.archive.org/web/20230118073720id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/ee_2011.pdf",
+      "answerKeyUrl": "https://web.archive.org/web/20130513003225id_/http://gate.iitm.ac.in:80/gate2011/pdffiles/keyee.pdf",
+      "answerKeySha256": "f9dd038a73d9258f3a4f6ac20af955c788ed70208372acf1e59f3d1eb93193b7",
+      "numbering": "technical-first",
+      "retrievedOn": "2026-12-03",
+      "rows": [
+        {
+          "id": "es:gate-ee:RrCQ5sSSKB9wvTiP",
+          "number": 47,
+          "printedNumber": 37,
+          "archiveNumber": "36",
+          "type": "MCQ",
+          "marks": 2,
+          "key": "D",
+          "keyPage": 1,
+          "examSession": "A",
+          "section": "EE",
+          "contentSha256": "8590c8be10b154703e986637e4c19197481893e10daa338a6965388919f9ed76",
+          "wrongAnswerPenaltyThirds": 2
+        },
+        {
+          "id": "es:gate-ee:m9OYjlyR2VKvL8MU",
+          "number": 48,
+          "printedNumber": 38,
+          "archiveNumber": "37",
+          "type": "MCQ",
+          "marks": 2,
+          "key": "B",
+          "keyPage": 1,
+          "examSession": "A",
+          "section": "EE",
+          "contentSha256": "accec6e71975c2c6e68a6fe27f2a3b99bca6604bf1ea7044f9c2fe0922f4c9f4",
+          "wrongAnswerPenaltyThirds": 2
+        }
+      ],
+      "sourcePaperCode": "EE",
+      "booklet": "A"
+    },
+    {
+      "year": 2011,
+      "set": null,
+      "bookSlug": "gate-cross-math",
+      "questionPaperUrl": "https://web.archive.org/web/20230209062637id_/https://gate.iitkgp.ac.in/documents/gatepapers/2011/me_2011.pdf",
+      "answerKeyUrl": "https://web.archive.org/web/20111216071319id_/http://gate.iitm.ac.in:80/gate2011/pdffiles/keyme.pdf",
+      "answerKeySha256": "38a7635d3c11a1a260cb5b02eb9a17718348fcaa90d0b80e76946208fadec742",
+      "numbering": "technical-first",
+      "retrievedOn": "2026-12-03",
+      "rows": [
+        {
+          "id": "es:gate-me:NpnwKGfGhUBwRlZC",
+          "number": 24,
+          "printedNumber": 14,
+          "archiveNumber": "28",
+          "type": "MCQ",
+          "marks": 1,
+          "key": "C",
+          "keyPage": 1,
+          "examSession": "A",
+          "section": "ME",
+          "contentSha256": "1162d1fda925abe9de4323b99b22db14099c623eeea891b8fac85fb34636781f",
+          "wrongAnswerPenaltyThirds": 1
+        },
+        {
+          "id": "es:gate-me:S26cD5jgIyK81vcI",
+          "number": 54,
+          "printedNumber": 44,
+          "archiveNumber": "28",
+          "type": "MCQ",
+          "marks": 2,
+          "key": "C",
+          "keyPage": 1,
+          "examSession": "A",
+          "section": "ME",
+          "contentSha256": "e2420b9ecc39dee23d7125de823aab516ab848fcc312ba8f7ffb99984ee04780",
+          "wrongAnswerPenaltyThirds": 2
+        },
+        {
+          "id": "es:gate-me:tBwKsg6RbKIWmGby",
+          "number": 44,
+          "printedNumber": 34,
+          "archiveNumber": "31",
+          "type": "MCQ",
+          "marks": 2,
+          "key": "D",
+          "keyPage": 1,
+          "examSession": "A",
+          "section": "ME",
+          "contentSha256": "e906c724fbd8fed2ab78c4d7756a6f0b7afc7f2e22ada8c13e562c8f8d78ce4f",
           "wrongAnswerPenaltyThirds": 2
         }
       ],

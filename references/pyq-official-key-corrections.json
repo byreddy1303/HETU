@@ -1,7 +1,7 @@
 {
   "reviewedOn": "2026-12-02",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v26-checked-practice",
-  "checked": 2356,
+  "bankVersion": "gate-and-cs-exams-1990-2026-v27-checked-practice",
+  "checked": 2370,
   "changes": [
     {
       "id": "go:333229",
@@ -14489,6 +14489,76 @@
       },
       "after": {
         "marks": 1
+      }
+    },
+    {
+      "id": "es:gate-ce:hpl25756SESGWTOo",
+      "paper": "GATE CE 2011",
+      "masterNumber": 13,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": 2
+      },
+      "after": {
+        "marks": 1
+      }
+    },
+    {
+      "id": "es:gate-ece:DBld98mDx40u9Jc3",
+      "paper": "GATE ECE 2011",
+      "masterNumber": 46,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": 1
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "es:gate-ece:UoEN2uvqVERZU4FJ",
+      "paper": "GATE ECE 2011",
+      "masterNumber": 45,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": 1
+      },
+      "after": {
+        "marks": 2
+      }
+    },
+    {
+      "id": "es:gate-ee:RrCQ5sSSKB9wvTiP",
+      "paper": "GATE EE 2011",
+      "masterNumber": 47,
+      "fields": [
+        "answer"
+      ],
+      "before": {
+        "answer": "B"
+      },
+      "after": {
+        "answer": "D"
+      }
+    },
+    {
+      "id": "es:gate-me:S26cD5jgIyK81vcI",
+      "paper": "GATE ME 2011",
+      "masterNumber": 54,
+      "fields": [
+        "marks"
+      ],
+      "before": {
+        "marks": 1
+      },
+      "after": {
+        "marks": 2
       }
     }
   ]

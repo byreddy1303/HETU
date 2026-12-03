@@ -57,8 +57,8 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     monkeypatch.setattr('app.services.pyq_catalog.local_test_bank_path', lambda: None)
     bank = _read_bundled_bank()
     manifest = practice_manifest(bank)
-    assert manifest['questionCount'] == 2940
-    assert len(manifest['practiceQuestionUids']) == 2940
+    assert manifest['questionCount'] == 2998
+    assert len(manifest['practiceQuestionUids']) == 2998
     assert manifest['firstYear'] == 2006
     assert manifest['lastYear'] == 2026
     papers = {}
@@ -78,7 +78,7 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     assert book_counts['isro-cs-overlap'] == 40
     assert book_counts['tifr-gs-cs'] == 65
     assert book_counts['iiith-pgee'] == 6
-    assert book_counts['gate-it'] == 60
+    assert book_counts['gate-it'] == 118
     it_recurrence = question_payload(bank.by_uid['go:3354'])
     assert it_recurrence['answer'] == 'A'
     assert it_recurrence['wrongAnswerPenaltyThirds'] == 1.5
@@ -86,6 +86,14 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     assert it_successor['linkedPrerequisiteUid'] == 'go:3403'
     assert it_successor['wrongAnswerPenaltyThirds'] == 0
     assert not bank.by_uid['go:3284'].practice_ready
+    assert sum(q.practice_ready and q.year == 2007 and q.book_slug == 'gate-it' for q in bank.questions) == 58
+    triangle_bound = question_payload(bank.by_uid['go:3434'])
+    assert (triangle_bound['number'], triangle_bound['answer'], triangle_bound['marks']) == ('3', 'D', 1)
+    assert question_payload(bank.by_uid['go:3491'])['answer'] == 'C'
+    assert not bank.by_uid['go:3499'].practice_ready
+    slope_successor = question_payload(bank.by_uid['go:3533'])
+    assert slope_successor['linkedPrerequisiteUid'] == 'go:3532'
+    assert slope_successor['wrongAnswerPenaltyThirds'] == 0
     assert sum(q.practice_ready and q.year == 2006 and q.book_slug == 'gate-cse' for q in bank.questions) == 71
     assert question_payload(bank.by_uid['go:890'])['answer'] == 'B'
     assert not bank.by_uid['go:1826'].practice_ready
@@ -135,4 +143,4 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     for questions in papers.values():
         assert len(questions) == 65
         assert sum(q.marks for q in questions) == 100
-    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 2927
+    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 2985

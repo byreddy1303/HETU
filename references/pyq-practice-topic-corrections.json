@@ -888,5 +888,55 @@
     "subjectSlug": "theory-of-computation",
     "topicSlug": "context-free-grammar",
     "reason": "Identifies a grammar for unequal counts in a two-block word."
+  },
+  "go:3449": {
+    "subjectSlug": "discrete-mathematics",
+    "topicSlug": "modular-arithmetic",
+    "reason": "Computes multiplicative order modulo a prime."
+  },
+  "go:3450": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "divide-and-conquer",
+    "reason": "Analyzes repeated squaring of a modular exponent."
+  },
+  "go:3456": {
+    "subjectSlug": "discrete-mathematics",
+    "topicSlug": "relation",
+    "reason": "Tests membership in a defined digitwise partial order."
+  },
+  "go:3467": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "runtime-environment",
+    "reason": "Compares variable resolution under static and dynamic scoping."
+  },
+  "go:3473": {
+    "subjectSlug": "digital-logic",
+    "topicSlug": "sequential-circuit",
+    "reason": "Traces a linear feedback shift register."
+  },
+  "go:3476": {
+    "subjectSlug": "coa",
+    "topicSlug": "pipeline-processor",
+    "reason": "Schedules dependent instructions using producer-consumer latencies."
+  },
+  "go:3491": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "regular-language",
+    "reason": "Determines whether the generated token languages are regular."
+  },
+  "go:3506": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "physical-layer",
+    "reason": "Computes the backlog under statistical time-division multiplexing."
+  },
+  "go:3509": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "data-link-layer",
+    "reason": "Computes throughput under polling-based medium access."
+  },
+  "go:3510": {
+    "subjectSlug": "databases",
+    "topicSlug": "relational-algebra",
+    "reason": "Estimates the cardinality of a selection from a numeric distribution."
   }
 }

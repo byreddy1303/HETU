@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v39-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v40-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -7,14 +7,14 @@
   "topicCount": 100,
   "classificationBasis": {
     "audited-source-scope": 1226,
-    "broad-topic-tag": 10,
+    "broad-topic-tag": 9,
     "content-rule": 92,
-    "manual-content-audit": 330,
-    "ordered-topic-tag": 2108,
+    "manual-content-audit": 340,
+    "ordered-topic-tag": 2102,
     "subject-rule": 267,
-    "topic-rule": 301
+    "topic-rule": 298
   },
-  "manualCorrectionCount": 330,
+  "manualCorrectionCount": 340,
   "manualCorrections": [
     {
       "id": "es:gate-da:mdj6jatk",
@@ -1455,6 +1455,96 @@
       "subjectSlug": "theory-of-computation",
       "topicSlug": "context-free-grammar",
       "reason": "Counts productions and parse trees for a given grammar."
+    },
+    {
+      "id": "go:3449",
+      "year": 2007,
+      "set": null,
+      "number": "16",
+      "subjectSlug": "discrete-mathematics",
+      "topicSlug": "modular-arithmetic",
+      "reason": "Computes multiplicative order modulo a prime."
+    },
+    {
+      "id": "go:3450",
+      "year": 2007,
+      "set": null,
+      "number": "17",
+      "subjectSlug": "algorithms",
+      "topicSlug": "divide-and-conquer",
+      "reason": "Analyzes repeated squaring of a modular exponent."
+    },
+    {
+      "id": "go:3456",
+      "year": 2007,
+      "set": null,
+      "number": "23",
+      "subjectSlug": "discrete-mathematics",
+      "topicSlug": "relation",
+      "reason": "Tests membership in a defined digitwise partial order."
+    },
+    {
+      "id": "go:3467",
+      "year": 2007,
+      "set": null,
+      "number": "34, UGCNET-Dec2012-III: 52",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "runtime-environment",
+      "reason": "Compares variable resolution under static and dynamic scoping."
+    },
+    {
+      "id": "go:3473",
+      "year": 2007,
+      "set": null,
+      "number": "40",
+      "subjectSlug": "digital-logic",
+      "topicSlug": "sequential-circuit",
+      "reason": "Traces a linear feedback shift register."
+    },
+    {
+      "id": "go:3476",
+      "year": 2007,
+      "set": null,
+      "number": "41",
+      "subjectSlug": "coa",
+      "topicSlug": "pipeline-processor",
+      "reason": "Schedules dependent instructions using producer-consumer latencies."
+    },
+    {
+      "id": "go:3491",
+      "year": 2007,
+      "set": null,
+      "number": "49",
+      "subjectSlug": "theory-of-computation",
+      "topicSlug": "regular-language",
+      "reason": "Determines whether the generated token languages are regular."
+    },
+    {
+      "id": "go:3506",
+      "year": 2007,
+      "set": null,
+      "number": "62",
+      "subjectSlug": "computer-networks",
+      "topicSlug": "physical-layer",
+      "reason": "Computes the backlog under statistical time-division multiplexing."
+    },
+    {
+      "id": "go:3509",
+      "year": 2007,
+      "set": null,
+      "number": "64",
+      "subjectSlug": "computer-networks",
+      "topicSlug": "data-link-layer",
+      "reason": "Computes throughput under polling-based medium access."
+    },
+    {
+      "id": "go:3510",
+      "year": 2007,
+      "set": null,
+      "number": "65",
+      "subjectSlug": "databases",
+      "topicSlug": "relational-algebra",
+      "reason": "Estimates the cardinality of a selection from a numeric distribution."
     },
     {
       "id": "go:355",
@@ -3011,12 +3101,12 @@
         {
           "slug": "set-theory",
           "label": "Set Theory",
-          "count": 35
+          "count": 34
         },
         {
           "slug": "relation",
           "label": "Relation",
-          "count": 30
+          "count": 31
         },
         {
           "slug": "functions",
@@ -3026,7 +3116,7 @@
         {
           "slug": "lattice",
           "label": "Lattice",
-          "count": 14
+          "count": 13
         },
         {
           "slug": "group-theory",
@@ -3036,7 +3126,7 @@
         {
           "slug": "modular-arithmetic",
           "label": "Modular Arithmetic",
-          "count": 5
+          "count": 6
         },
         {
           "slug": "graph-theory",
@@ -3098,12 +3188,12 @@
         {
           "slug": "combinational-circuit",
           "label": "Combinational Circuit",
-          "count": 121
+          "count": 120
         },
         {
           "slug": "sequential-circuit",
           "label": "Sequential Circuit",
-          "count": 136
+          "count": 137
         }
       ]
     },
@@ -3114,7 +3204,7 @@
         {
           "slug": "machine-instruction",
           "label": "Machine Instruction",
-          "count": 64
+          "count": 63
         },
         {
           "slug": "addressing-modes",
@@ -3139,7 +3229,7 @@
         {
           "slug": "pipeline-processor",
           "label": "Pipeline Processor",
-          "count": 54
+          "count": 55
         },
         {
           "slug": "cache-memory",
@@ -3160,12 +3250,12 @@
     },
     {
       "slug": "c-programming",
-      "count": 162,
+      "count": 161,
       "topics": [
         {
           "slug": "arithmetic-operation",
           "label": "Arithmetic Operation",
-          "count": 18
+          "count": 17
         },
         {
           "slug": "conditional-statement",
@@ -3257,7 +3347,7 @@
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 96
+          "count": 95
         },
         {
           "slug": "recurrence-relation",
@@ -3277,7 +3367,7 @@
         {
           "slug": "divide-and-conquer",
           "label": "Divide and Conquer",
-          "count": 6
+          "count": 7
         },
         {
           "slug": "searching",
@@ -3333,7 +3423,7 @@
         {
           "slug": "regular-language",
           "label": "Regular Language",
-          "count": 60
+          "count": 61
         },
         {
           "slug": "finite-automata",
@@ -3348,7 +3438,7 @@
         {
           "slug": "context-free-language",
           "label": "Context Free Language",
-          "count": 51
+          "count": 50
         },
         {
           "slug": "push-down-automata",
@@ -3374,7 +3464,7 @@
     },
     {
       "slug": "compiler-design",
-      "count": 175,
+      "count": 176,
       "topics": [
         {
           "slug": "lexical-analysis",
@@ -3399,7 +3489,7 @@
         {
           "slug": "runtime-environment",
           "label": "Runtime Environment",
-          "count": 19
+          "count": 20
         },
         {
           "slug": "compiler-phases",
@@ -3486,7 +3576,7 @@
         {
           "slug": "relational-algebra",
           "label": "Relational Algebra",
-          "count": 32
+          "count": 33
         },
         {
           "slug": "normal-form",
@@ -3511,7 +3601,7 @@
         {
           "slug": "tuple-calculus",
           "label": "Tuple Calculus",
-          "count": 13
+          "count": 12
         },
         {
           "slug": "file-system",
@@ -3527,17 +3617,17 @@
         {
           "slug": "osi-layer",
           "label": "OSI Layer",
-          "count": 22
+          "count": 20
         },
         {
           "slug": "physical-layer",
           "label": "Physical Layer",
-          "count": 7
+          "count": 8
         },
         {
           "slug": "data-link-layer",
           "label": "Data Link Layer",
-          "count": 69
+          "count": 70
         },
         {
           "slug": "network-layer-protocol",

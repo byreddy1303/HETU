@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v39-checked-practice",
-  "generatedAt": "2026-12-03T15:54:13.420Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v40-checked-practice",
+  "generatedAt": "2026-12-03T16:02:33.646Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -192,12 +192,12 @@
         {
           "slug": "set-theory",
           "label": "Set Theory",
-          "count": 35
+          "count": 34
         },
         {
           "slug": "relation",
           "label": "Relation",
-          "count": 30
+          "count": 31
         },
         {
           "slug": "functions",
@@ -207,7 +207,7 @@
         {
           "slug": "lattice",
           "label": "Lattice",
-          "count": 14
+          "count": 13
         },
         {
           "slug": "group-theory",
@@ -217,7 +217,7 @@
         {
           "slug": "modular-arithmetic",
           "label": "Modular Arithmetic",
-          "count": 5
+          "count": 6
         },
         {
           "slug": "graph-theory",
@@ -283,12 +283,12 @@
         {
           "slug": "combinational-circuit",
           "label": "Combinational Circuit",
-          "count": 121
+          "count": 120
         },
         {
           "slug": "sequential-circuit",
           "label": "Sequential Circuit",
-          "count": 136
+          "count": 137
         }
       ]
     },
@@ -301,7 +301,7 @@
         {
           "slug": "machine-instruction",
           "label": "Machine Instruction",
-          "count": 64
+          "count": 63
         },
         {
           "slug": "addressing-modes",
@@ -326,7 +326,7 @@
         {
           "slug": "pipeline-processor",
           "label": "Pipeline Processor",
-          "count": 54
+          "count": 55
         },
         {
           "slug": "cache-memory",
@@ -348,13 +348,13 @@
     {
       "slug": "c-programming",
       "label": "C Programming",
-      "count": 162,
+      "count": 161,
       "file": "/pyq/subjects/c-programming.json",
       "topics": [
         {
           "slug": "arithmetic-operation",
           "label": "Arithmetic Operation",
-          "count": 18
+          "count": 17
         },
         {
           "slug": "conditional-statement",
@@ -450,7 +450,7 @@
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 96
+          "count": 95
         },
         {
           "slug": "recurrence-relation",
@@ -470,7 +470,7 @@
         {
           "slug": "divide-and-conquer",
           "label": "Divide and Conquer",
-          "count": 6
+          "count": 7
         },
         {
           "slug": "searching",
@@ -528,7 +528,7 @@
         {
           "slug": "regular-language",
           "label": "Regular Language",
-          "count": 60
+          "count": 61
         },
         {
           "slug": "finite-automata",
@@ -543,7 +543,7 @@
         {
           "slug": "context-free-language",
           "label": "Context Free Language",
-          "count": 51
+          "count": 50
         },
         {
           "slug": "push-down-automata",
@@ -570,7 +570,7 @@
     {
       "slug": "compiler-design",
       "label": "Compiler Design",
-      "count": 175,
+      "count": 176,
       "file": "/pyq/subjects/compiler-design.json",
       "topics": [
         {
@@ -596,7 +596,7 @@
         {
           "slug": "runtime-environment",
           "label": "Runtime Environment",
-          "count": 19
+          "count": 20
         },
         {
           "slug": "compiler-phases",
@@ -687,7 +687,7 @@
         {
           "slug": "relational-algebra",
           "label": "Relational Algebra",
-          "count": 32
+          "count": 33
         },
         {
           "slug": "normal-form",
@@ -712,7 +712,7 @@
         {
           "slug": "tuple-calculus",
           "label": "Tuple Calculus",
-          "count": 13
+          "count": 12
         },
         {
           "slug": "file-system",
@@ -730,17 +730,17 @@
         {
           "slug": "osi-layer",
           "label": "OSI Layer",
-          "count": 22
+          "count": 20
         },
         {
           "slug": "physical-layer",
           "label": "Physical Layer",
-          "count": 7
+          "count": 8
         },
         {
           "slug": "data-link-layer",
           "label": "Data Link Layer",
-          "count": 69
+          "count": 70
         },
         {
           "slug": "network-layer-protocol",
@@ -1617,12 +1617,12 @@
             {
               "slug": "set-theory",
               "label": "Set Theory",
-              "count": 6
+              "count": 5
             },
             {
               "slug": "relation",
               "label": "Relation",
-              "count": 1
+              "count": 2
             },
             {
               "slug": "functions",
@@ -1632,7 +1632,7 @@
             {
               "slug": "lattice",
               "label": "Lattice",
-              "count": 2
+              "count": 1
             },
             {
               "slug": "group-theory",
@@ -1642,7 +1642,7 @@
             {
               "slug": "modular-arithmetic",
               "label": "Modular Arithmetic",
-              "count": 1
+              "count": 2
             },
             {
               "slug": "graph-theory",
@@ -1703,12 +1703,12 @@
             {
               "slug": "combinational-circuit",
               "label": "Combinational Circuit",
-              "count": 8
+              "count": 7
             },
             {
               "slug": "sequential-circuit",
               "label": "Sequential Circuit",
-              "count": 3
+              "count": 4
             }
           ]
         },
@@ -1721,7 +1721,7 @@
             {
               "slug": "machine-instruction",
               "label": "Machine Instruction",
-              "count": 3
+              "count": 2
             },
             {
               "slug": "addressing-modes",
@@ -1741,7 +1741,7 @@
             {
               "slug": "pipeline-processor",
               "label": "Pipeline Processor",
-              "count": 8
+              "count": 9
             },
             {
               "slug": "cache-memory",
@@ -1753,13 +1753,13 @@
         {
           "slug": "c-programming",
           "label": "C Programming",
-          "count": 17,
+          "count": 16,
           "file": "/pyq/subjects/c-programming.json",
           "topics": [
             {
               "slug": "arithmetic-operation",
               "label": "Arithmetic Operation",
-              "count": 2
+              "count": 1
             },
             {
               "slug": "conditional-statement",
@@ -1845,12 +1845,17 @@
             {
               "slug": "asymptotic-notation",
               "label": "Asymptotic Notation",
-              "count": 7
+              "count": 6
             },
             {
               "slug": "recurrence-relation",
               "label": "Recurrence Relation",
               "count": 6
+            },
+            {
+              "slug": "divide-and-conquer",
+              "label": "Divide and Conquer",
+              "count": 1
             },
             {
               "slug": "sorting",
@@ -1898,7 +1903,7 @@
             {
               "slug": "regular-language",
               "label": "Regular Language",
-              "count": 10
+              "count": 11
             },
             {
               "slug": "finite-automata",
@@ -1913,7 +1918,7 @@
             {
               "slug": "context-free-language",
               "label": "Context Free Language",
-              "count": 6
+              "count": 5
             },
             {
               "slug": "push-down-automata",
@@ -1925,13 +1930,18 @@
         {
           "slug": "compiler-design",
           "label": "Compiler Design",
-          "count": 3,
+          "count": 4,
           "file": "/pyq/subjects/compiler-design.json",
           "topics": [
             {
               "slug": "parsing",
               "label": "Parsing",
               "count": 3
+            },
+            {
+              "slug": "runtime-environment",
+              "label": "Runtime Environment",
+              "count": 1
             }
           ]
         },
@@ -2002,7 +2012,7 @@
             {
               "slug": "relational-algebra",
               "label": "Relational Algebra",
-              "count": 5
+              "count": 6
             },
             {
               "slug": "normal-form",
@@ -2022,7 +2032,7 @@
             {
               "slug": "tuple-calculus",
               "label": "Tuple Calculus",
-              "count": 2
+              "count": 1
             }
           ]
         },
@@ -2035,12 +2045,17 @@
             {
               "slug": "osi-layer",
               "label": "OSI Layer",
-              "count": 8
+              "count": 6
+            },
+            {
+              "slug": "physical-layer",
+              "label": "Physical Layer",
+              "count": 1
             },
             {
               "slug": "data-link-layer",
               "label": "Data Link Layer",
-              "count": 16
+              "count": 17
             },
             {
               "slug": "network-layer-protocol",

@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v39-checked-practice",
-  "bankGeneratedAt": "2026-12-03T15:54:13.420Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v40-checked-practice",
+  "bankGeneratedAt": "2026-12-03T16:02:33.646Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -45,18 +45,18 @@
       "engineering-mathematics": 754,
       "digital-logic": 516,
       "coa": 283,
-      "programming-data-structures": 394,
+      "programming-data-structures": 393,
       "algorithms": 372,
       "theory-of-computation": 308,
-      "compiler-design": 175,
+      "compiler-design": 176,
       "operating-systems": 324,
       "databases": 246,
       "computer-networks": 257,
       "general-aptitude": 270
     },
     "questionScopeCounts": {
-      "current": 4128,
-      "supporting": 115,
+      "current": 4126,
+      "supporting": 117,
       "historical": 46,
       "review-required": 45
     },
@@ -89,10 +89,10 @@
     "answerProvenanceKinds": {
       "examside-key": 369,
       "gateoverflow_top_answer": 30,
-      "independent_paper_review": 505,
+      "independent_paper_review": 563,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
-      "legacy-structured": 953,
+      "legacy-structured": 895,
       "manual-audit": 1,
       "missing": 3,
       "official_key": 1,
@@ -826,14 +826,14 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "set-theory",
       "status": "current",
-      "questionCount": 35
+      "questionCount": 34
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "relation",
       "status": "current",
-      "questionCount": 30
+      "questionCount": 31
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -847,7 +847,7 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "lattice",
       "status": "current",
-      "questionCount": 14
+      "questionCount": 13
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -861,7 +861,7 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "modular-arithmetic",
       "status": "supporting",
-      "questionCount": 5
+      "questionCount": 6
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -931,21 +931,21 @@
       "canonicalSubjectId": "digital-logic",
       "topicSlug": "combinational-circuit",
       "status": "current",
-      "questionCount": 121
+      "questionCount": 120
     },
     {
       "bankSubjectSlug": "digital-logic",
       "canonicalSubjectId": "digital-logic",
       "topicSlug": "sequential-circuit",
       "status": "current",
-      "questionCount": 136
+      "questionCount": 137
     },
     {
       "bankSubjectSlug": "coa",
       "canonicalSubjectId": "coa",
       "topicSlug": "machine-instruction",
       "status": "current",
-      "questionCount": 64
+      "questionCount": 63
     },
     {
       "bankSubjectSlug": "coa",
@@ -980,7 +980,7 @@
       "canonicalSubjectId": "coa",
       "topicSlug": "pipeline-processor",
       "status": "current",
-      "questionCount": 54
+      "questionCount": 55
     },
     {
       "bankSubjectSlug": "coa",
@@ -1008,7 +1008,7 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "arithmetic-operation",
       "status": "current",
-      "questionCount": 18
+      "questionCount": 17
     },
     {
       "bankSubjectSlug": "c-programming",
@@ -1120,7 +1120,7 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "asymptotic-notation",
       "status": "current",
-      "questionCount": 96
+      "questionCount": 95
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1148,7 +1148,7 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "divide-and-conquer",
       "status": "current",
-      "questionCount": 6
+      "questionCount": 7
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1218,7 +1218,7 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "regular-language",
       "status": "current",
-      "questionCount": 60
+      "questionCount": 61
     },
     {
       "bankSubjectSlug": "theory-of-computation",
@@ -1239,7 +1239,7 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "context-free-language",
       "status": "current",
-      "questionCount": 51
+      "questionCount": 50
     },
     {
       "bankSubjectSlug": "theory-of-computation",
@@ -1302,7 +1302,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "runtime-environment",
       "status": "current",
-      "questionCount": 19
+      "questionCount": 20
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1407,7 +1407,7 @@
       "canonicalSubjectId": "databases",
       "topicSlug": "relational-algebra",
       "status": "current",
-      "questionCount": 32
+      "questionCount": 33
     },
     {
       "bankSubjectSlug": "databases",
@@ -1442,7 +1442,7 @@
       "canonicalSubjectId": "databases",
       "topicSlug": "tuple-calculus",
       "status": "current",
-      "questionCount": 13
+      "questionCount": 12
     },
     {
       "bankSubjectSlug": "databases",
@@ -1456,21 +1456,21 @@
       "canonicalSubjectId": "computer-networks",
       "topicSlug": "osi-layer",
       "status": "current",
-      "questionCount": 22
+      "questionCount": 20
     },
     {
       "bankSubjectSlug": "computer-networks",
       "canonicalSubjectId": "computer-networks",
       "topicSlug": "physical-layer",
       "status": "supporting",
-      "questionCount": 7
+      "questionCount": 8
     },
     {
       "bankSubjectSlug": "computer-networks",
       "canonicalSubjectId": "computer-networks",
       "topicSlug": "data-link-layer",
       "status": "current",
-      "questionCount": 69
+      "questionCount": 70
     },
     {
       "bankSubjectSlug": "computer-networks",

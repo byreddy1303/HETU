@@ -69,6 +69,7 @@ function answerOverrides({ papers, retrievedOn }, independent = false) {
             session: row.examSession,
             section: row.section,
             question_no: row.printedNumber ?? row.number,
+            ...(row.printedPart ? { question_part: row.printedPart } : {}),
             numbering: paper.numbering ?? 'master',
             marks: row.marks,
             ...(row.wrongAnswerPenaltyThirds === undefined

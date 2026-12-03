@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v42-checked-practice",
-  "bankGeneratedAt": "2026-12-03T16:37:45.377Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v43-checked-practice",
+  "bankGeneratedAt": "2026-12-03T19:30:49.207Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -41,22 +41,22 @@
     "bankSubjectCount": 14,
     "bankTopicCount": 100,
     "canonicalSubjectQuestionCounts": {
-      "discrete-mathematics": 398,
+      "discrete-mathematics": 397,
       "engineering-mathematics": 754,
-      "digital-logic": 517,
-      "coa": 285,
+      "digital-logic": 515,
+      "coa": 288,
       "programming-data-structures": 392,
-      "algorithms": 373,
+      "algorithms": 374,
       "theory-of-computation": 307,
       "compiler-design": 176,
-      "operating-systems": 323,
+      "operating-systems": 322,
       "databases": 247,
       "computer-networks": 257,
       "general-aptitude": 270
     },
     "questionScopeCounts": {
-      "current": 4126,
-      "supporting": 118,
+      "current": 4124,
+      "supporting": 120,
       "historical": 46,
       "review-required": 44
     },
@@ -89,10 +89,10 @@
     "answerProvenanceKinds": {
       "examside-key": 347,
       "gateoverflow_top_answer": 30,
-      "independent_paper_review": 648,
+      "independent_paper_review": 722,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
-      "legacy-structured": 832,
+      "legacy-structured": 758,
       "manual-audit": 1,
       "missing": 3,
       "official_key": 1,
@@ -826,7 +826,7 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "set-theory",
       "status": "current",
-      "questionCount": 34
+      "questionCount": 33
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -861,14 +861,14 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "modular-arithmetic",
       "status": "supporting",
-      "questionCount": 6
+      "questionCount": 7
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "graph-theory",
       "status": "current",
-      "questionCount": 87
+      "questionCount": 86
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -924,7 +924,7 @@
       "canonicalSubjectId": "digital-logic",
       "topicSlug": "boolean-algebra",
       "status": "current",
-      "questionCount": 169
+      "questionCount": 167
     },
     {
       "bankSubjectSlug": "digital-logic",
@@ -959,7 +959,7 @@
       "canonicalSubjectId": "coa",
       "topicSlug": "alu-data-path-and-control-unit",
       "status": "current",
-      "questionCount": 24
+      "questionCount": 25
     },
     {
       "bankSubjectSlug": "coa",
@@ -994,14 +994,14 @@
       "canonicalSubjectId": "coa",
       "topicSlug": "secondary-storage",
       "status": "supporting",
-      "questionCount": 9
+      "questionCount": 10
     },
     {
       "bankSubjectSlug": "coa",
       "canonicalSubjectId": "coa",
       "topicSlug": "memory-chip-design",
       "status": "current",
-      "questionCount": 14
+      "questionCount": 15
     },
     {
       "bankSubjectSlug": "c-programming",
@@ -1022,7 +1022,7 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "loops",
       "status": "current",
-      "questionCount": 23
+      "questionCount": 22
     },
     {
       "bankSubjectSlug": "c-programming",
@@ -1036,7 +1036,7 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "function",
       "status": "current",
-      "questionCount": 70
+      "questionCount": 71
     },
     {
       "bankSubjectSlug": "data-structure",
@@ -1155,7 +1155,7 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "searching",
       "status": "current",
-      "questionCount": 11
+      "questionCount": 12
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1211,7 +1211,7 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "regular-grammar",
       "status": "current",
-      "questionCount": 2
+      "questionCount": 3
     },
     {
       "bankSubjectSlug": "theory-of-computation",
@@ -1225,7 +1225,7 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "finite-automata",
       "status": "current",
-      "questionCount": 71
+      "questionCount": 70
     },
     {
       "bankSubjectSlug": "theory-of-computation",
@@ -1330,7 +1330,7 @@
       "canonicalSubjectId": "operating-systems",
       "topicSlug": "process",
       "status": "current",
-      "questionCount": 37
+      "questionCount": 34
     },
     {
       "bankSubjectSlug": "operating-systems",
@@ -1365,14 +1365,14 @@
       "canonicalSubjectId": "operating-systems",
       "topicSlug": "file-systems",
       "status": "current",
-      "questionCount": 20
+      "questionCount": 21
     },
     {
       "bankSubjectSlug": "operating-systems",
       "canonicalSubjectId": "operating-systems",
       "topicSlug": "disk-scheduling",
       "status": "current",
-      "questionCount": 16
+      "questionCount": 17
     },
     {
       "bankSubjectSlug": "operating-systems",
@@ -1407,7 +1407,7 @@
       "canonicalSubjectId": "databases",
       "topicSlug": "relational-algebra",
       "status": "current",
-      "questionCount": 33
+      "questionCount": 31
     },
     {
       "bankSubjectSlug": "databases",
@@ -1449,14 +1449,14 @@
       "canonicalSubjectId": "databases",
       "topicSlug": "file-system",
       "status": "current",
-      "questionCount": 25
+      "questionCount": 27
     },
     {
       "bankSubjectSlug": "computer-networks",
       "canonicalSubjectId": "computer-networks",
       "topicSlug": "osi-layer",
       "status": "current",
-      "questionCount": 20
+      "questionCount": 19
     },
     {
       "bankSubjectSlug": "computer-networks",
@@ -1470,28 +1470,28 @@
       "canonicalSubjectId": "computer-networks",
       "topicSlug": "data-link-layer",
       "status": "current",
-      "questionCount": 70
+      "questionCount": 73
     },
     {
       "bankSubjectSlug": "computer-networks",
       "canonicalSubjectId": "computer-networks",
       "topicSlug": "network-layer-protocol",
       "status": "current",
-      "questionCount": 78
+      "questionCount": 79
     },
     {
       "bankSubjectSlug": "computer-networks",
       "canonicalSubjectId": "computer-networks",
       "topicSlug": "transport-layer-protocol",
       "status": "current",
-      "questionCount": 40
+      "questionCount": 38
     },
     {
       "bankSubjectSlug": "computer-networks",
       "canonicalSubjectId": "computer-networks",
       "topicSlug": "application-layer-protocols",
       "status": "current",
-      "questionCount": 30
+      "questionCount": 29
     },
     {
       "bankSubjectSlug": "computer-networks",

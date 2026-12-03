@@ -978,5 +978,90 @@
     "subjectSlug": "databases",
     "topicSlug": "file-system",
     "reason": "Derives the order of an internal index page from byte sizes."
+  },
+  "go:3753": {
+    "subjectSlug": "coa",
+    "topicSlug": "alu-data-path-and-control-unit",
+    "reason": "Recodes a signed multiplier using Booth’s algorithm."
+  },
+  "go:3754": {
+    "subjectSlug": "coa",
+    "topicSlug": "memory-chip-design",
+    "reason": "Uses DRAM refresh timing and memory availability."
+  },
+  "go:3760": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "asymptotic-notation",
+    "reason": "Matches multiple graph algorithms to their asymptotic running times."
+  },
+  "go:3772": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "network-layer-protocol",
+    "reason": "Uses IPv4 TTL and ICMP messages to identify intermediate routers."
+  },
+  "go:3773": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "data-link-layer",
+    "reason": "Tests CSMA/CD collision detection at the MAC layer."
+  },
+  "go:3780": {
+    "subjectSlug": "discrete-mathematics",
+    "topicSlug": "modular-arithmetic",
+    "reason": "Counts the units modulo a composite integer using Euler’s totient."
+  },
+  "go:3786": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "regular-grammar",
+    "reason": "Compares paths in a left-linear grammar to DFA residue classes."
+  },
+  "go:3817": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "shortest-path",
+    "reason": "Finds the unweighted distance in a directed graph."
+  },
+  "go:3818": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "function",
+    "reason": "Traces the return value of a recursive C function."
+  },
+  "go:3819": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "searching",
+    "reason": "Uses two pointers to search for a fixed difference in a sorted array."
+  },
+  "go:3824": {
+    "subjectSlug": "operating-systems",
+    "topicSlug": "file-systems",
+    "reason": "Rounds file data and bookkeeping to separately allocated disk blocks."
+  },
+  "go:3834": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "data-link-layer",
+    "reason": "Derives the MAC minimum frame size from collision propagation."
+  },
+  "go:3835": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "data-link-layer",
+    "reason": "Calculates channel efficiency for a stop-and-wait protocol."
+  },
+  "go:3845": {
+    "subjectSlug": "coa",
+    "topicSlug": "secondary-storage",
+    "reason": "Compares disk capacity under two recording models."
+  },
+  "go:3846": {
+    "subjectSlug": "operating-systems",
+    "topicSlug": "disk-scheduling",
+    "reason": "Adds seek, rotational latency and transfer time for a disk access."
+  },
+  "go:3847": {
+    "subjectSlug": "databases",
+    "topicSlug": "file-system",
+    "reason": "Computes disk block I/O for a nested-loop join."
+  },
+  "go:3848": {
+    "subjectSlug": "databases",
+    "topicSlug": "file-system",
+    "reason": "Computes the disk I/O saving for a block nested-loop join."
   }
 }

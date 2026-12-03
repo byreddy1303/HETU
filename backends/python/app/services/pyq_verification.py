@@ -58,6 +58,9 @@ def reviewed_practice_content(question: dict, review: dict | None, static_dir: P
     for key in ("printedNumber", "paperOrder"):
         if key in review and (type(review.get(key)) is not int or not 1 <= review[key] <= max_slot):
             return None
+    printed_part = review.get("printedPart", "")
+    if "printedPart" in review and (printed_part not in ("a", "b") or "printedNumber" not in review):
+        return None
     penalty = review.get("wrongAnswerPenaltyThirds")
     if "wrongAnswerPenaltyThirds" in review and penalty is None:
         return None
@@ -81,7 +84,7 @@ def reviewed_practice_content(question: dict, review: dict | None, static_dir: P
     if not intact:
         return None
     prompt = (f'<figure class="pyq-official-question"><img src="{image}" '
-              f'alt="Official question {review.get("printedNumber", review["masterNumber"])}" '
+              f'alt="Official question {review.get("printedNumber", review["masterNumber"])}{printed_part}" '
               f'width="{review["width"]}" height="{review["height"]}" /></figure>')
     if clarification:
         prompt += f'<p><strong>Clarification.</strong> {escape(clarification)}</p>'

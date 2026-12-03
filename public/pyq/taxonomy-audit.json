@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v42-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v43-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -7,14 +7,14 @@
   "topicCount": 100,
   "classificationBasis": {
     "audited-source-scope": 1226,
-    "broad-topic-tag": 9,
-    "content-rule": 92,
-    "manual-content-audit": 348,
-    "ordered-topic-tag": 2096,
+    "broad-topic-tag": 8,
+    "content-rule": 91,
+    "manual-content-audit": 365,
+    "ordered-topic-tag": 2090,
     "subject-rule": 267,
-    "topic-rule": 296
+    "topic-rule": 287
   },
-  "manualCorrectionCount": 348,
+  "manualCorrectionCount": 365,
   "manualCorrections": [
     {
       "id": "es:gate-da:mdj6jatk",
@@ -1826,6 +1826,159 @@
       "reason": "Counts IP subnets separated by routers."
     },
     {
+      "id": "go:3753",
+      "year": 2005,
+      "set": null,
+      "number": "8",
+      "subjectSlug": "coa",
+      "topicSlug": "alu-data-path-and-control-unit",
+      "reason": "Recodes a signed multiplier using Booth’s algorithm."
+    },
+    {
+      "id": "go:3754",
+      "year": 2005,
+      "set": null,
+      "number": "9",
+      "subjectSlug": "coa",
+      "topicSlug": "memory-chip-design",
+      "reason": "Uses DRAM refresh timing and memory availability."
+    },
+    {
+      "id": "go:3760",
+      "year": 2005,
+      "set": null,
+      "number": "15",
+      "subjectSlug": "algorithms",
+      "topicSlug": "asymptotic-notation",
+      "reason": "Matches multiple graph algorithms to their asymptotic running times."
+    },
+    {
+      "id": "go:3772",
+      "year": 2005,
+      "set": null,
+      "number": "26",
+      "subjectSlug": "computer-networks",
+      "topicSlug": "network-layer-protocol",
+      "reason": "Uses IPv4 TTL and ICMP messages to identify intermediate routers."
+    },
+    {
+      "id": "go:3773",
+      "year": 2005,
+      "set": null,
+      "number": "27",
+      "subjectSlug": "computer-networks",
+      "topicSlug": "data-link-layer",
+      "reason": "Tests CSMA/CD collision detection at the MAC layer."
+    },
+    {
+      "id": "go:3780",
+      "year": 2005,
+      "set": null,
+      "number": "34",
+      "subjectSlug": "discrete-mathematics",
+      "topicSlug": "modular-arithmetic",
+      "reason": "Counts the units modulo a composite integer using Euler’s totient."
+    },
+    {
+      "id": "go:3786",
+      "year": 2005,
+      "set": null,
+      "number": "39",
+      "subjectSlug": "theory-of-computation",
+      "topicSlug": "regular-grammar",
+      "reason": "Compares paths in a left-linear grammar to DFA residue classes."
+    },
+    {
+      "id": "go:3817",
+      "year": 2005,
+      "set": null,
+      "number": "56",
+      "subjectSlug": "algorithms",
+      "topicSlug": "shortest-path",
+      "reason": "Finds the unweighted distance in a directed graph."
+    },
+    {
+      "id": "go:3818",
+      "year": 2005,
+      "set": null,
+      "number": "57",
+      "subjectSlug": "c-programming",
+      "topicSlug": "function",
+      "reason": "Traces the return value of a recursive C function."
+    },
+    {
+      "id": "go:3819",
+      "year": 2005,
+      "set": null,
+      "number": "58",
+      "subjectSlug": "algorithms",
+      "topicSlug": "searching",
+      "reason": "Uses two pointers to search for a fixed difference in a sorted array."
+    },
+    {
+      "id": "go:3824",
+      "year": 2005,
+      "set": null,
+      "number": "63",
+      "subjectSlug": "operating-systems",
+      "topicSlug": "file-systems",
+      "reason": "Rounds file data and bookkeeping to separately allocated disk blocks."
+    },
+    {
+      "id": "go:3834",
+      "year": 2005,
+      "set": null,
+      "number": "71",
+      "subjectSlug": "computer-networks",
+      "topicSlug": "data-link-layer",
+      "reason": "Derives the MAC minimum frame size from collision propagation."
+    },
+    {
+      "id": "go:3835",
+      "year": 2005,
+      "set": null,
+      "number": "72",
+      "subjectSlug": "computer-networks",
+      "topicSlug": "data-link-layer",
+      "reason": "Calculates channel efficiency for a stop-and-wait protocol."
+    },
+    {
+      "id": "go:3845",
+      "year": 2005,
+      "set": null,
+      "number": "81-a",
+      "subjectSlug": "coa",
+      "topicSlug": "secondary-storage",
+      "reason": "Compares disk capacity under two recording models."
+    },
+    {
+      "id": "go:3846",
+      "year": 2005,
+      "set": null,
+      "number": "81-b",
+      "subjectSlug": "operating-systems",
+      "topicSlug": "disk-scheduling",
+      "reason": "Adds seek, rotational latency and transfer time for a disk access."
+    },
+    {
+      "id": "go:3847",
+      "year": 2005,
+      "set": null,
+      "number": "82a",
+      "subjectSlug": "databases",
+      "topicSlug": "file-system",
+      "reason": "Computes disk block I/O for a nested-loop join."
+    },
+    {
+      "id": "go:3848",
+      "year": 2005,
+      "set": null,
+      "number": "82b",
+      "subjectSlug": "databases",
+      "topicSlug": "file-system",
+      "reason": "Computes the disk I/O saving for a block nested-loop join."
+    },
+    {
       "id": "go:394",
       "year": 2008,
       "set": null,
@@ -3163,7 +3316,7 @@
     },
     {
       "slug": "discrete-mathematics",
-      "count": 398,
+      "count": 397,
       "topics": [
         {
           "slug": "propositional-logic",
@@ -3173,7 +3326,7 @@
         {
           "slug": "set-theory",
           "label": "Set Theory",
-          "count": 34
+          "count": 33
         },
         {
           "slug": "relation",
@@ -3198,12 +3351,12 @@
         {
           "slug": "modular-arithmetic",
           "label": "Modular Arithmetic",
-          "count": 6
+          "count": 7
         },
         {
           "slug": "graph-theory",
           "label": "Graph Theory",
-          "count": 87
+          "count": 86
         },
         {
           "slug": "planar-graph",
@@ -3245,7 +3398,7 @@
     },
     {
       "slug": "digital-logic",
-      "count": 517,
+      "count": 515,
       "topics": [
         {
           "slug": "number-system",
@@ -3255,7 +3408,7 @@
         {
           "slug": "boolean-algebra",
           "label": "Boolean Algebra",
-          "count": 169
+          "count": 167
         },
         {
           "slug": "combinational-circuit",
@@ -3271,7 +3424,7 @@
     },
     {
       "slug": "coa",
-      "count": 285,
+      "count": 288,
       "topics": [
         {
           "slug": "machine-instruction",
@@ -3286,7 +3439,7 @@
         {
           "slug": "alu-data-path-and-control-unit",
           "label": "ALU Data Path and Control Unit",
-          "count": 24
+          "count": 25
         },
         {
           "slug": "io-interface",
@@ -3311,12 +3464,12 @@
         {
           "slug": "secondary-storage",
           "label": "Secondary Storage",
-          "count": 9
+          "count": 10
         },
         {
           "slug": "memory-chip-design",
           "label": "Memory Chip Design",
-          "count": 14
+          "count": 15
         }
       ]
     },
@@ -3337,7 +3490,7 @@
         {
           "slug": "loops",
           "label": "Loops",
-          "count": 23
+          "count": 22
         },
         {
           "slug": "array-and-pointer",
@@ -3347,7 +3500,7 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 70
+          "count": 71
         }
       ]
     },
@@ -3414,7 +3567,7 @@
     },
     {
       "slug": "algorithms",
-      "count": 373,
+      "count": 374,
       "topics": [
         {
           "slug": "asymptotic-notation",
@@ -3444,7 +3597,7 @@
         {
           "slug": "searching",
           "label": "Searching",
-          "count": 11
+          "count": 12
         },
         {
           "slug": "sorting",
@@ -3490,7 +3643,7 @@
         {
           "slug": "regular-grammar",
           "label": "Regular Grammar",
-          "count": 2
+          "count": 3
         },
         {
           "slug": "regular-language",
@@ -3500,7 +3653,7 @@
         {
           "slug": "finite-automata",
           "label": "Finite Automata",
-          "count": 71
+          "count": 70
         },
         {
           "slug": "context-free-grammar",
@@ -3582,12 +3735,12 @@
     },
     {
       "slug": "operating-systems",
-      "count": 323,
+      "count": 322,
       "topics": [
         {
           "slug": "process",
           "label": "Process",
-          "count": 37
+          "count": 34
         },
         {
           "slug": "cpu-scheduling",
@@ -3612,12 +3765,12 @@
         {
           "slug": "file-systems",
           "label": "File Systems",
-          "count": 20
+          "count": 21
         },
         {
           "slug": "disk-scheduling",
           "label": "Disk I/O and Scheduling",
-          "count": 16
+          "count": 17
         },
         {
           "slug": "system-call",
@@ -3648,7 +3801,7 @@
         {
           "slug": "relational-algebra",
           "label": "Relational Algebra",
-          "count": 33
+          "count": 31
         },
         {
           "slug": "normal-form",
@@ -3678,7 +3831,7 @@
         {
           "slug": "file-system",
           "label": "File Organization and Indexing",
-          "count": 25
+          "count": 27
         }
       ]
     },
@@ -3689,7 +3842,7 @@
         {
           "slug": "osi-layer",
           "label": "OSI Layer",
-          "count": 20
+          "count": 19
         },
         {
           "slug": "physical-layer",
@@ -3699,22 +3852,22 @@
         {
           "slug": "data-link-layer",
           "label": "Data Link Layer",
-          "count": 70
+          "count": 73
         },
         {
           "slug": "network-layer-protocol",
           "label": "Network Layer Protocol",
-          "count": 78
+          "count": 79
         },
         {
           "slug": "transport-layer-protocol",
           "label": "Transport Layer Protocol",
-          "count": 40
+          "count": 38
         },
         {
           "slug": "application-layer-protocols",
           "label": "Application Layer Protocols",
-          "count": 30
+          "count": 29
         },
         {
           "slug": "network-security",

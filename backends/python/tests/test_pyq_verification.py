@@ -25,7 +25,14 @@ def test_requires_exact_review_and_intact_image(tmp_path):
     for field, value in [('answer', 'D'), ('marks', 2), ('html', '<p>Changed</p>'), ('choices', ['A', 'B']), ('type', 'MSQ'), ('number', '2')]:
         changed = {**q, field: value}
         assert reviewed_practice_content(changed, review, tmp_path) is None
-    for invalid in [None, {}, {'status': 'source-verified'}, {**review, 'question': []}, {**review, 'width': None}, {**review, 'paperOrder': 0}]:
+    assert 'Official question 1a' in reviewed_practice_content(
+        q, {**review, 'printedNumber': 1, 'printedPart': 'a'}, tmp_path
+    )
+    for invalid in [
+        None, {}, {'status': 'source-verified'}, {**review, 'question': []},
+        {**review, 'width': None}, {**review, 'paperOrder': 0},
+        {**review, 'printedPart': 'b'}, {**review, 'printedNumber': 1, 'printedPart': 'c'},
+    ]:
         assert reviewed_practice_content(q, invalid, tmp_path) is None
     image.write_bytes(b'corrupt')
     assert reviewed_practice_content(q, review, tmp_path) is None
@@ -57,8 +64,8 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     monkeypatch.setattr('app.services.pyq_catalog.local_test_bank_path', lambda: None)
     bank = _read_bundled_bank()
     manifest = practice_manifest(bank)
-    assert manifest['questionCount'] == 3083
-    assert len(manifest['practiceQuestionUids']) == 3083
+    assert manifest['questionCount'] == 3157
+    assert len(manifest['practiceQuestionUids']) == 3157
     assert manifest['firstYear'] == 2005
     assert manifest['lastYear'] == 2026
     papers = {}
@@ -78,7 +85,7 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     assert book_counts['isro-cs-overlap'] == 40
     assert book_counts['tifr-gs-cs'] == 65
     assert book_counts['iiith-pgee'] == 6
-    assert book_counts['gate-it'] == 181
+    assert book_counts['gate-it'] == 255
     it_recurrence = question_payload(bank.by_uid['go:3354'])
     assert it_recurrence['answer'] == 'A'
     assert it_recurrence['wrongAnswerPenaltyThirds'] == 1.5
@@ -98,6 +105,14 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     assert not evaluate_answer(numerical_methods, ['B', 'D'])
     assert question_payload(bank.by_uid['go:3581'])['answer'] == 'C'
     assert not bank.by_uid['go:3572'].practice_ready
+    assert sum(q.practice_ready and q.year == 2005 and q.book_slug == 'gate-it' for q in bank.questions) == 74
+    traceroute = question_payload(bank.by_uid['go:3772'])
+    assert (traceroute['number'], traceroute['answer'], traceroute['topicSlug']) == ('26', 'C', 'network-layer-protocol')
+    linked_first = question_payload(bank.by_uid['go:3858'])
+    linked_second = question_payload(bank.by_uid['go:3859'])
+    assert (linked_first['number'], linked_second['number']) == ('85a', '85b')
+    assert linked_second['linkedPrerequisiteUid'] == linked_first['id']
+    assert linked_first['wrongAnswerPenaltyThirds'] == 1.5 and linked_second['wrongAnswerPenaltyThirds'] == 0
     slope_successor = question_payload(bank.by_uid['go:3533'])
     assert slope_successor['linkedPrerequisiteUid'] == 'go:3532'
     assert slope_successor['wrongAnswerPenaltyThirds'] == 0
@@ -150,4 +165,4 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     for questions in papers.values():
         assert len(questions) == 65
         assert sum(q.marks for q in questions) == 100
-    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 3070
+    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 3144

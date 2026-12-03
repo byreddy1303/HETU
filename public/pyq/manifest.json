@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v42-checked-practice",
-  "generatedAt": "2026-12-03T16:37:45.377Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v43-checked-practice",
+  "generatedAt": "2026-12-03T19:30:49.207Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -181,7 +181,7 @@
     {
       "slug": "discrete-mathematics",
       "label": "Discrete Mathematics",
-      "count": 398,
+      "count": 397,
       "file": "/pyq/subjects/discrete-mathematics.json",
       "topics": [
         {
@@ -192,7 +192,7 @@
         {
           "slug": "set-theory",
           "label": "Set Theory",
-          "count": 34
+          "count": 33
         },
         {
           "slug": "relation",
@@ -217,12 +217,12 @@
         {
           "slug": "modular-arithmetic",
           "label": "Modular Arithmetic",
-          "count": 6
+          "count": 7
         },
         {
           "slug": "graph-theory",
           "label": "Graph Theory",
-          "count": 87
+          "count": 86
         },
         {
           "slug": "planar-graph",
@@ -267,7 +267,7 @@
     {
       "slug": "digital-logic",
       "label": "Digital Logic",
-      "count": 517,
+      "count": 515,
       "file": "/pyq/subjects/digital-logic.json",
       "topics": [
         {
@@ -278,7 +278,7 @@
         {
           "slug": "boolean-algebra",
           "label": "Boolean Algebra",
-          "count": 169
+          "count": 167
         },
         {
           "slug": "combinational-circuit",
@@ -295,7 +295,7 @@
     {
       "slug": "coa",
       "label": "Computer Organization",
-      "count": 285,
+      "count": 288,
       "file": "/pyq/subjects/coa.json",
       "topics": [
         {
@@ -311,7 +311,7 @@
         {
           "slug": "alu-data-path-and-control-unit",
           "label": "ALU Data Path and Control Unit",
-          "count": 24
+          "count": 25
         },
         {
           "slug": "io-interface",
@@ -336,12 +336,12 @@
         {
           "slug": "secondary-storage",
           "label": "Secondary Storage",
-          "count": 9
+          "count": 10
         },
         {
           "slug": "memory-chip-design",
           "label": "Memory Chip Design",
-          "count": 14
+          "count": 15
         }
       ]
     },
@@ -364,7 +364,7 @@
         {
           "slug": "loops",
           "label": "Loops",
-          "count": 23
+          "count": 22
         },
         {
           "slug": "array-and-pointer",
@@ -374,7 +374,7 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 70
+          "count": 71
         }
       ]
     },
@@ -444,7 +444,7 @@
     {
       "slug": "algorithms",
       "label": "Algorithms",
-      "count": 373,
+      "count": 374,
       "file": "/pyq/subjects/algorithms.json",
       "topics": [
         {
@@ -475,7 +475,7 @@
         {
           "slug": "searching",
           "label": "Searching",
-          "count": 11
+          "count": 12
         },
         {
           "slug": "sorting",
@@ -523,7 +523,7 @@
         {
           "slug": "regular-grammar",
           "label": "Regular Grammar",
-          "count": 2
+          "count": 3
         },
         {
           "slug": "regular-language",
@@ -533,7 +533,7 @@
         {
           "slug": "finite-automata",
           "label": "Finite Automata",
-          "count": 71
+          "count": 70
         },
         {
           "slug": "context-free-grammar",
@@ -618,13 +618,13 @@
     {
       "slug": "operating-systems",
       "label": "Operating Systems",
-      "count": 323,
+      "count": 322,
       "file": "/pyq/subjects/operating-systems.json",
       "topics": [
         {
           "slug": "process",
           "label": "Process",
-          "count": 37
+          "count": 34
         },
         {
           "slug": "cpu-scheduling",
@@ -649,12 +649,12 @@
         {
           "slug": "file-systems",
           "label": "File Systems",
-          "count": 20
+          "count": 21
         },
         {
           "slug": "disk-scheduling",
           "label": "Disk I/O and Scheduling",
-          "count": 16
+          "count": 17
         },
         {
           "slug": "system-call",
@@ -687,7 +687,7 @@
         {
           "slug": "relational-algebra",
           "label": "Relational Algebra",
-          "count": 33
+          "count": 31
         },
         {
           "slug": "normal-form",
@@ -717,7 +717,7 @@
         {
           "slug": "file-system",
           "label": "File Organization and Indexing",
-          "count": 25
+          "count": 27
         }
       ]
     },
@@ -730,7 +730,7 @@
         {
           "slug": "osi-layer",
           "label": "OSI Layer",
-          "count": 20
+          "count": 19
         },
         {
           "slug": "physical-layer",
@@ -740,22 +740,22 @@
         {
           "slug": "data-link-layer",
           "label": "Data Link Layer",
-          "count": 70
+          "count": 73
         },
         {
           "slug": "network-layer-protocol",
           "label": "Network Layer Protocol",
-          "count": 78
+          "count": 79
         },
         {
           "slug": "transport-layer-protocol",
           "label": "Transport Layer Protocol",
-          "count": 40
+          "count": 38
         },
         {
           "slug": "application-layer-protocols",
           "label": "Application Layer Protocols",
-          "count": 30
+          "count": 29
         },
         {
           "slug": "network-security",
@@ -1606,7 +1606,7 @@
         {
           "slug": "discrete-mathematics",
           "label": "Discrete Mathematics",
-          "count": 31,
+          "count": 30,
           "file": "/pyq/subjects/discrete-mathematics.json",
           "topics": [
             {
@@ -1617,7 +1617,7 @@
             {
               "slug": "set-theory",
               "label": "Set Theory",
-              "count": 5
+              "count": 4
             },
             {
               "slug": "relation",
@@ -1642,12 +1642,12 @@
             {
               "slug": "modular-arithmetic",
               "label": "Modular Arithmetic",
-              "count": 2
+              "count": 3
             },
             {
               "slug": "graph-theory",
               "label": "Graph Theory",
-              "count": 8
+              "count": 7
             },
             {
               "slug": "combination",
@@ -1687,7 +1687,7 @@
         {
           "slug": "digital-logic",
           "label": "Digital Logic",
-          "count": 32,
+          "count": 30,
           "file": "/pyq/subjects/digital-logic.json",
           "topics": [
             {
@@ -1698,7 +1698,7 @@
             {
               "slug": "boolean-algebra",
               "label": "Boolean Algebra",
-              "count": 12
+              "count": 10
             },
             {
               "slug": "combinational-circuit",
@@ -1715,7 +1715,7 @@
         {
           "slug": "coa",
           "label": "Computer Organization",
-          "count": 30,
+          "count": 33,
           "file": "/pyq/subjects/coa.json",
           "topics": [
             {
@@ -1731,7 +1731,7 @@
             {
               "slug": "alu-data-path-and-control-unit",
               "label": "ALU Data Path and Control Unit",
-              "count": 6
+              "count": 7
             },
             {
               "slug": "io-interface",
@@ -1747,6 +1747,16 @@
               "slug": "cache-memory",
               "label": "Cache Memory",
               "count": 8
+            },
+            {
+              "slug": "secondary-storage",
+              "label": "Secondary Storage",
+              "count": 1
+            },
+            {
+              "slug": "memory-chip-design",
+              "label": "Memory Chip Design",
+              "count": 1
             }
           ]
         },
@@ -1769,7 +1779,7 @@
             {
               "slug": "loops",
               "label": "Loops",
-              "count": 3
+              "count": 2
             },
             {
               "slug": "array-and-pointer",
@@ -1779,7 +1789,7 @@
             {
               "slug": "function",
               "label": "Function",
-              "count": 5
+              "count": 6
             }
           ]
         },
@@ -1839,7 +1849,7 @@
         {
           "slug": "algorithms",
           "label": "Algorithms",
-          "count": 29,
+          "count": 30,
           "file": "/pyq/subjects/algorithms.json",
           "topics": [
             {
@@ -1855,6 +1865,11 @@
             {
               "slug": "divide-and-conquer",
               "label": "Divide and Conquer",
+              "count": 1
+            },
+            {
+              "slug": "searching",
+              "label": "Searching",
               "count": 1
             },
             {
@@ -1898,7 +1913,7 @@
             {
               "slug": "regular-grammar",
               "label": "Regular Grammar",
-              "count": 1
+              "count": 2
             },
             {
               "slug": "regular-language",
@@ -1908,7 +1923,7 @@
             {
               "slug": "finite-automata",
               "label": "Finite Automata",
-              "count": 11
+              "count": 10
             },
             {
               "slug": "context-free-grammar",
@@ -1948,13 +1963,13 @@
         {
           "slug": "operating-systems",
           "label": "Operating Systems",
-          "count": 37,
+          "count": 36,
           "file": "/pyq/subjects/operating-systems.json",
           "topics": [
             {
               "slug": "process",
               "label": "Process",
-              "count": 7
+              "count": 4
             },
             {
               "slug": "cpu-scheduling",
@@ -1979,12 +1994,12 @@
             {
               "slug": "file-systems",
               "label": "File Systems",
-              "count": 1
+              "count": 2
             },
             {
               "slug": "disk-scheduling",
               "label": "Disk I/O and Scheduling",
-              "count": 3
+              "count": 4
             },
             {
               "slug": "system-call",
@@ -2012,7 +2027,7 @@
             {
               "slug": "relational-algebra",
               "label": "Relational Algebra",
-              "count": 6
+              "count": 4
             },
             {
               "slug": "normal-form",
@@ -2037,7 +2052,7 @@
             {
               "slug": "file-system",
               "label": "File Organization and Indexing",
-              "count": 1
+              "count": 3
             }
           ]
         },
@@ -2050,7 +2065,7 @@
             {
               "slug": "osi-layer",
               "label": "OSI Layer",
-              "count": 6
+              "count": 5
             },
             {
               "slug": "physical-layer",
@@ -2060,22 +2075,22 @@
             {
               "slug": "data-link-layer",
               "label": "Data Link Layer",
-              "count": 17
+              "count": 20
             },
             {
               "slug": "network-layer-protocol",
               "label": "Network Layer Protocol",
-              "count": 13
+              "count": 14
             },
             {
               "slug": "transport-layer-protocol",
               "label": "Transport Layer Protocol",
-              "count": 11
+              "count": 9
             },
             {
               "slug": "application-layer-protocols",
               "label": "Application Layer Protocols",
-              "count": 5
+              "count": 4
             }
           ]
         }

@@ -198,7 +198,7 @@ def build_catalog(
             ordinal=index,
             practice_ready=content is not None,
             practice_html=content,
-            practice_number=str(display_number) if display_number is not None else None,
+            practice_number=f'{display_number}{review.get("printedPart", "")}' if display_number is not None else None,
             practice_paper_order=review.get("paperOrder") if content else None,
             practice_source_url=review.get("paperUrl") if content else None,
             linked_prerequisite_uid=review.get("linkedPrerequisiteUid") if content else None,

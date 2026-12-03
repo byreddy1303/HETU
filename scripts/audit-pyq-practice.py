@@ -92,6 +92,7 @@ def main():
             assert review.get(field) == layout.get(field), (uid, field)
         if 'printedNumber' in review:
             assert review['printedNumber'] == key['printedNumber'], uid
+        assert review.get('printedPart') == layout.get('printedPart') == key.get('printedPart'), uid
         assert review.get('clarification') == key.get('clarification'), uid
         assert review.get('linkedPrerequisiteUid') == key.get('linkedPrerequisiteUid'), uid
         assert review.get('wrongAnswerPenaltyThirds') == key.get('wrongAnswerPenaltyThirds'), uid

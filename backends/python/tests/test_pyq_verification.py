@@ -57,8 +57,8 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     monkeypatch.setattr('app.services.pyq_catalog.local_test_bank_path', lambda: None)
     bank = _read_bundled_bank()
     manifest = practice_manifest(bank)
-    assert manifest['questionCount'] == 2773
-    assert len(manifest['practiceQuestionUids']) == 2773
+    assert manifest['questionCount'] == 2790
+    assert len(manifest['practiceQuestionUids']) == 2790
     assert manifest['firstYear'] == 2007
     assert manifest['lastYear'] == 2026
     papers = {}
@@ -97,10 +97,15 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     assert sum(q.practice_ready and q.year == 2008 and q.book_slug == 'gate-cse' for q in bank.questions) == 73
     assert sum(q.practice_ready and q.year == 2009 and q.book_slug == 'gate-cse' for q in bank.questions) == 57
     assert sum(q.practice_ready and q.year == 2010 and q.book_slug == 'gate-cse' for q in bank.questions) == 64
-    assert book_counts['gate-cross-math'] + book_counts['gate-cross-digital'] == 410
+    assert book_counts['gate-cross-math'] + book_counts['gate-cross-digital'] == 427
+    ee_map = question_payload(bank.by_uid['es:gate-ee:vgsIvoRB9W4MTTi0'])
+    assert ee_map['answer'] == 'B' and ee_map['number'] == '52'
+    ee_circuit = question_payload(bank.by_uid['es:gate-ee:VLvXDGGR1VOLbX2O'])
+    assert ee_circuit['number'] == '53' and ee_circuit['wrongAnswerPenaltyThirds'] == 0
+    assert ee_circuit['linkedPrerequisiteUid'] == 'es:gate-ee:vgsIvoRB9W4MTTi0'
     for excluded in ('4', '12', '23', '28', '46'):
         assert not bank.by_uid[f'isro-cs:2023:{excluded}'].practice_ready
     for questions in papers.values():
         assert len(questions) == 65
         assert sum(q.marks for q in questions) == 100
-    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 2760
+    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 2777

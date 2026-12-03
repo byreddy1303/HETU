@@ -1,6 +1,6 @@
 {
   "auditedOn": "2026-12-03",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v29-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v30-checked-practice",
   "counts": {
     "questions": 4334,
     "books": 11,
@@ -13,7 +13,7 @@
     "missingMarks": 7,
     "quarantinedRows": 4,
     "officialKeysReviewedThisAudit": 2435,
-    "independentlyWorkedKeys": 72
+    "independentlyWorkedKeys": 129
   },
   "errors": [],
   "papers": [
@@ -4741,7 +4741,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 57
     },
     {
       "book": "gate-cse",

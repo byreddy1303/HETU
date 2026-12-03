@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v29-checked-practice",
-  "generatedAt": "2026-12-03T07:58:30.740Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v30-checked-practice",
+  "generatedAt": "2026-12-03T08:04:53.983Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -348,7 +348,7 @@
     {
       "slug": "c-programming",
       "label": "C Programming",
-      "count": 161,
+      "count": 162,
       "file": "/pyq/subjects/c-programming.json",
       "topics": [
         {
@@ -374,7 +374,7 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 69
+          "count": 70
         }
       ]
     },
@@ -455,7 +455,7 @@
         {
           "slug": "recurrence-relation",
           "label": "Recurrence Relation",
-          "count": 51
+          "count": 50
         },
         {
           "slug": "algorithm-design",
@@ -465,7 +465,7 @@
         {
           "slug": "complexity-theory",
           "label": "Complexity Classes and Reductions",
-          "count": 11
+          "count": 12
         },
         {
           "slug": "divide-and-conquer",
@@ -512,7 +512,7 @@
     {
       "slug": "theory-of-computation",
       "label": "Theory of Computation",
-      "count": 304,
+      "count": 303,
       "file": "/pyq/subjects/theory-of-computation.json",
       "topics": [
         {
@@ -563,7 +563,7 @@
         {
           "slug": "undecidability",
           "label": "Undecidability",
-          "count": 26
+          "count": 25
         }
       ]
     },
@@ -581,7 +581,7 @@
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 91
+          "count": 90
         },
         {
           "slug": "syntax-directed-translation",
@@ -601,7 +601,7 @@
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 11
+          "count": 12
         },
         {
           "slug": "code-optimization",
@@ -692,7 +692,7 @@
         {
           "slug": "normal-form",
           "label": "Normal Form",
-          "count": 54
+          "count": 55
         },
         {
           "slug": "transactions",
@@ -707,7 +707,7 @@
         {
           "slug": "sql",
           "label": "SQL",
-          "count": 52
+          "count": 51
         },
         {
           "slug": "tuple-calculus",
@@ -1131,7 +1131,7 @@
         {
           "slug": "c-programming",
           "label": "C Programming",
-          "count": 127,
+          "count": 128,
           "file": "/pyq/subjects/c-programming.json",
           "topics": [
             {
@@ -1157,7 +1157,7 @@
             {
               "slug": "function",
               "label": "Function",
-              "count": 58
+              "count": 59
             }
           ]
         },
@@ -1238,7 +1238,7 @@
             {
               "slug": "recurrence-relation",
               "label": "Recurrence Relation",
-              "count": 38
+              "count": 37
             },
             {
               "slug": "algorithm-design",
@@ -1248,7 +1248,7 @@
             {
               "slug": "complexity-theory",
               "label": "Complexity Classes and Reductions",
-              "count": 6
+              "count": 7
             },
             {
               "slug": "divide-and-conquer",
@@ -1295,7 +1295,7 @@
         {
           "slug": "theory-of-computation",
           "label": "Theory of Computation",
-          "count": 234,
+          "count": 233,
           "file": "/pyq/subjects/theory-of-computation.json",
           "topics": [
             {
@@ -1346,7 +1346,7 @@
             {
               "slug": "undecidability",
               "label": "Undecidability",
-              "count": 25
+              "count": 24
             }
           ]
         },
@@ -1364,7 +1364,7 @@
             {
               "slug": "parsing",
               "label": "Parsing",
-              "count": 84
+              "count": 83
             },
             {
               "slug": "syntax-directed-translation",
@@ -1384,7 +1384,7 @@
             {
               "slug": "compiler-phases",
               "label": "Compiler Phases and Symbol Tables",
-              "count": 11
+              "count": 12
             },
             {
               "slug": "code-optimization",
@@ -1475,7 +1475,7 @@
             {
               "slug": "normal-form",
               "label": "Normal Form",
-              "count": 43
+              "count": 44
             },
             {
               "slug": "transactions",
@@ -1490,7 +1490,7 @@
             {
               "slug": "sql",
               "label": "SQL",
-              "count": 36
+              "count": 35
             },
             {
               "slug": "tuple-calculus",

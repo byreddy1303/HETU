@@ -26,14 +26,16 @@ const changes = [];
 const officialChanges = [];
 for (const paper of [...OFFICIAL_KEY_REVIEW.papers, ...INDEPENDENT_KEY_REVIEW.papers]) {
   const bookSlug = paper.bookSlug ?? 'gate-cse';
-  const maxSlot = bookSlug === 'gate-cse' ? 65 : 100;
+  const originalQuestionCount = paper.questionCount ?? 65;
+  const maxSlot = bookSlug === 'gate-cse' ? originalQuestionCount : 100;
   const coverage = [...paper.rows, ...(paper.withheld ?? [])];
   if (
     !paper.rows.length ||
     new Set(coverage.map((r) => r.number)).size !== coverage.length ||
     coverage.some((r) => !Number.isInteger(r.number) || r.number < 1 || r.number > maxSlot) ||
     (bookSlug === 'gate-cse' &&
-      (coverage.length !== 65 || coverage.reduce((sum, r) => sum + r.marks, 0) !== 100))
+      (coverage.length !== originalQuestionCount ||
+        coverage.reduce((sum, r) => sum + r.marks, 0) !== (paper.totalMarks ?? 100)))
   )
     throw new Error(`Invalid evidence coverage: ${paper.year}/${paper.set}`);
   for (const row of paper.rows) {

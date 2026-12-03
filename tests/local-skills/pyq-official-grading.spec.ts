@@ -17,6 +17,7 @@ for (const example of [
   { id: 'tifr-gs-cs:2026:9', selected: ['B'], key: 'B', thirds: 12 },
   { id: 'tifr-gs-cs:2026:1', selected: ['E'], key: 'E', thirds: 12 },
   { id: 'go:2355', selected: ['D'], key: 'D', thirds: 6, worked: true },
+  { id: 'go:1321', selected: ['A'], key: 'A', thirds: 6, worked: true },
   {
     id: 'iiith-pgee:2018-sample:8',
     selected: ['A', 'B', 'C', 'D'],

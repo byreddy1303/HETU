@@ -743,5 +743,25 @@
     "subjectSlug": "algorithms",
     "topicSlug": "shortest-path",
     "reason": "Compare weighted paths subject to the printed three-edge bound."
+  },
+  "go:1306": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "complexity-theory",
+    "reason": "The question asks how NP membership and NP-hardness characterize NP-completeness."
+  },
+  "go:1309": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Match representations and analysis methods to the corresponding stages of compilation."
+  },
+  "go:1310": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "function",
+    "reason": "Trace the recursive C calls and the value returned through a pointer."
+  },
+  "go:43474": {
+    "subjectSlug": "databases",
+    "topicSlug": "normal-form",
+    "reason": "Decide BCNF from the relation’s determinants and candidate keys."
   }
 }

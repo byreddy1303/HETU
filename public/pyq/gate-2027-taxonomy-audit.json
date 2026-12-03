@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v29-checked-practice",
-  "bankGeneratedAt": "2026-12-03T07:58:30.740Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v30-checked-practice",
+  "bankGeneratedAt": "2026-12-03T08:04:53.983Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -45,9 +45,9 @@
       "engineering-mathematics": 754,
       "digital-logic": 516,
       "coa": 283,
-      "programming-data-structures": 393,
+      "programming-data-structures": 394,
       "algorithms": 372,
-      "theory-of-computation": 304,
+      "theory-of-computation": 303,
       "compiler-design": 181,
       "operating-systems": 324,
       "databases": 246,
@@ -55,8 +55,8 @@
       "general-aptitude": 270
     },
     "questionScopeCounts": {
-      "current": 4129,
-      "supporting": 112,
+      "current": 4128,
+      "supporting": 113,
       "historical": 46,
       "review-required": 47
     },
@@ -88,11 +88,11 @@
     },
     "answerProvenanceKinds": {
       "examside-key": 465,
-      "gateoverflow_top_answer": 42,
-      "independent_paper_review": 72,
+      "gateoverflow_top_answer": 37,
+      "independent_paper_review": 129,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
-      "legacy-structured": 1275,
+      "legacy-structured": 1223,
       "manual-audit": 3,
       "missing": 3,
       "official_key": 2,
@@ -1036,7 +1036,7 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "function",
       "status": "current",
-      "questionCount": 69
+      "questionCount": 70
     },
     {
       "bankSubjectSlug": "data-structure",
@@ -1127,7 +1127,7 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "recurrence-relation",
       "status": "supporting",
-      "questionCount": 51
+      "questionCount": 50
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1141,7 +1141,7 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "complexity-theory",
       "status": "supporting",
-      "questionCount": 11
+      "questionCount": 12
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1267,7 +1267,7 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "undecidability",
       "status": "current",
-      "questionCount": 26
+      "questionCount": 25
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1281,7 +1281,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "parsing",
       "status": "current",
-      "questionCount": 91
+      "questionCount": 90
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1309,7 +1309,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "compiler-phases",
       "status": "supporting",
-      "questionCount": 11
+      "questionCount": 12
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1414,7 +1414,7 @@
       "canonicalSubjectId": "databases",
       "topicSlug": "normal-form",
       "status": "current",
-      "questionCount": 54
+      "questionCount": 55
     },
     {
       "bankSubjectSlug": "databases",
@@ -1435,7 +1435,7 @@
       "canonicalSubjectId": "databases",
       "topicSlug": "sql",
       "status": "current",
-      "questionCount": 52
+      "questionCount": 51
     },
     {
       "bankSubjectSlug": "databases",

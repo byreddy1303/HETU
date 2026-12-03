@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v29-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v30-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -9,12 +9,12 @@
     "audited-source-scope": 1226,
     "broad-topic-tag": 11,
     "content-rule": 92,
-    "manual-content-audit": 301,
-    "ordered-topic-tag": 2129,
+    "manual-content-audit": 305,
+    "ordered-topic-tag": 2126,
     "subject-rule": 267,
-    "topic-rule": 308
+    "topic-rule": 307
   },
-  "manualCorrectionCount": 301,
+  "manualCorrectionCount": 305,
   "manualCorrections": [
     {
       "id": "es:gate-da:mdj6jatk",
@@ -474,6 +474,33 @@
       "subjectSlug": "coa",
       "topicSlug": "memory-chip-design",
       "reason": "Computes the RAM-chip count for a memory capacity."
+    },
+    {
+      "id": "go:1306",
+      "year": 2009,
+      "set": null,
+      "number": "14",
+      "subjectSlug": "algorithms",
+      "topicSlug": "complexity-theory",
+      "reason": "The question asks how NP membership and NP-hardness characterize NP-completeness."
+    },
+    {
+      "id": "go:1309",
+      "year": 2009,
+      "set": null,
+      "number": "17",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "compiler-phases",
+      "reason": "Match representations and analysis methods to the corresponding stages of compilation."
+    },
+    {
+      "id": "go:1310",
+      "year": 2009,
+      "set": null,
+      "number": "18",
+      "subjectSlug": "c-programming",
+      "topicSlug": "function",
+      "reason": "Trace the recursive C calls and the value returned through a pointer."
     },
     {
       "id": "go:1311",
@@ -1862,6 +1889,15 @@
       "reason": "Compare weighted paths subject to the printed three-edge bound."
     },
     {
+      "id": "go:43474",
+      "year": 2009,
+      "set": null,
+      "number": "56",
+      "subjectSlug": "databases",
+      "topicSlug": "normal-form",
+      "reason": "Decide BCNF from the relation’s determinants and candidate keys."
+    },
+    {
       "id": "go:43477",
       "year": 2009,
       "set": null,
@@ -2899,7 +2935,7 @@
     },
     {
       "slug": "c-programming",
-      "count": 161,
+      "count": 162,
       "topics": [
         {
           "slug": "arithmetic-operation",
@@ -2924,7 +2960,7 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 69
+          "count": 70
         }
       ]
     },
@@ -3001,7 +3037,7 @@
         {
           "slug": "recurrence-relation",
           "label": "Recurrence Relation",
-          "count": 51
+          "count": 50
         },
         {
           "slug": "algorithm-design",
@@ -3011,7 +3047,7 @@
         {
           "slug": "complexity-theory",
           "label": "Complexity Classes and Reductions",
-          "count": 11
+          "count": 12
         },
         {
           "slug": "divide-and-conquer",
@@ -3057,7 +3093,7 @@
     },
     {
       "slug": "theory-of-computation",
-      "count": 304,
+      "count": 303,
       "topics": [
         {
           "slug": "regular-expression",
@@ -3107,7 +3143,7 @@
         {
           "slug": "undecidability",
           "label": "Undecidability",
-          "count": 26
+          "count": 25
         }
       ]
     },
@@ -3123,7 +3159,7 @@
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 91
+          "count": 90
         },
         {
           "slug": "syntax-directed-translation",
@@ -3143,7 +3179,7 @@
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 11
+          "count": 12
         },
         {
           "slug": "code-optimization",
@@ -3230,7 +3266,7 @@
         {
           "slug": "normal-form",
           "label": "Normal Form",
-          "count": 54
+          "count": 55
         },
         {
           "slug": "transactions",
@@ -3245,7 +3281,7 @@
         {
           "slug": "sql",
           "label": "SQL",
-          "count": 52
+          "count": 51
         },
         {
           "slug": "tuple-calculus",

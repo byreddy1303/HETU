@@ -10,6 +10,7 @@ from collections import Counter, defaultdict
 from contextlib import nullcontext
 import hashlib
 import json
+import math
 from pathlib import Path
 import sys
 
@@ -145,10 +146,16 @@ def main():
                             matrix=pymupdf.Matrix(layouts['renderScale'], layouts['renderScale']),
                             clip=pymupdf.Rect(part['box']), alpha=False)
                         im = Image.frombytes('RGB', (pix.width, pix.height), pix.samples)
+                        scale = layouts['renderScale']
+                        for x0, y0, x1, y1 in part.get('maskedPageHeaders', []):
+                            ImageDraw.Draw(im).rectangle(
+                                (math.floor(x0 * scale) - pix.x, math.floor(y0 * scale) - pix.y,
+                                 math.ceil(x1 * scale) - pix.x - 1, math.ceil(y1 * scale) - pix.y - 1),
+                                fill='white',
+                            )
                         if polygon := part.get('inkBoundary'):
                             # The scanned page is skewed enough for adjacent
                             # option lines to overlap in a rectangular crop.
-                            scale = layouts['renderScale']
                             mask = Image.new('L', im.size)
                             ImageDraw.Draw(mask).polygon(
                                 [(round(x * scale) - pix.x, round(y * scale) - pix.y) for x, y in polygon],

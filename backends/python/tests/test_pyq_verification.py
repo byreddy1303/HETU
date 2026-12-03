@@ -64,9 +64,9 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     monkeypatch.setattr('app.services.pyq_catalog.local_test_bank_path', lambda: None)
     bank = _read_bundled_bank()
     manifest = practice_manifest(bank)
-    assert manifest['questionCount'] == 3157
-    assert len(manifest['practiceQuestionUids']) == 3157
-    assert manifest['firstYear'] == 2005
+    assert manifest['questionCount'] == 3225
+    assert len(manifest['practiceQuestionUids']) == 3225
+    assert manifest['firstYear'] == 2004
     assert manifest['lastYear'] == 2026
     papers = {}
     for q in bank.questions:
@@ -85,7 +85,7 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     assert book_counts['isro-cs-overlap'] == 40
     assert book_counts['tifr-gs-cs'] == 65
     assert book_counts['iiith-pgee'] == 6
-    assert book_counts['gate-it'] == 255
+    assert book_counts['gate-it'] == 323
     it_recurrence = question_payload(bank.by_uid['go:3354'])
     assert it_recurrence['answer'] == 'A'
     assert it_recurrence['wrongAnswerPenaltyThirds'] == 1.5
@@ -106,6 +106,13 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     assert question_payload(bank.by_uid['go:3581'])['answer'] == 'C'
     assert not bank.by_uid['go:3572'].practice_ready
     assert sum(q.practice_ready and q.year == 2005 and q.book_slug == 'gate-it' for q in bank.questions) == 74
+    assert sum(q.practice_ready and q.year == 2004 and q.book_slug == 'gate-it' for q in bank.questions) == 68
+    harmonic = bank.by_uid['go:3677']
+    assert evaluate_answer(harmonic, 'B') and evaluate_answer(harmonic, 'D')
+    assert not evaluate_answer(harmonic, ['B', 'D'])
+    pda = question_payload(bank.by_uid['go:3683'])
+    assert (pda['type'], pda['answer'], pda['marks']) == ('MCQ', 'D', 2)
+    assert not bank.by_uid['go:3694'].practice_ready
     traceroute = question_payload(bank.by_uid['go:3772'])
     assert (traceroute['number'], traceroute['answer'], traceroute['topicSlug']) == ('26', 'C', 'network-layer-protocol')
     linked_first = question_payload(bank.by_uid['go:3858'])
@@ -165,4 +172,4 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     for questions in papers.values():
         assert len(questions) == 65
         assert sum(q.marks for q in questions) == 100
-    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 3144
+    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 3212

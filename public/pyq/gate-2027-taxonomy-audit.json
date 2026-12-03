@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v43-checked-practice",
-  "bankGeneratedAt": "2026-12-03T19:30:49.207Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v44-checked-practice",
+  "bankGeneratedAt": "2026-12-03T19:37:24.420Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -45,27 +45,27 @@
       "engineering-mathematics": 754,
       "digital-logic": 515,
       "coa": 288,
-      "programming-data-structures": 392,
+      "programming-data-structures": 391,
       "algorithms": 374,
       "theory-of-computation": 307,
       "compiler-design": 176,
       "operating-systems": 322,
-      "databases": 247,
+      "databases": 248,
       "computer-networks": 257,
       "general-aptitude": 270
     },
     "questionScopeCounts": {
-      "current": 4124,
+      "current": 4125,
       "supporting": 120,
       "historical": 46,
-      "review-required": 44
+      "review-required": 43
     },
     "questionTypes": {
       "AMBIGUOUS": 1,
       "MARKS_TO_ALL": 13,
-      "MCQ": 3310,
+      "MCQ": 3311,
       "MSQ": 245,
-      "NAT": 655,
+      "NAT": 654,
       "SUBJECTIVE": 20,
       "UNSUPPORTED": 90
     },
@@ -89,10 +89,10 @@
     "answerProvenanceKinds": {
       "examside-key": 347,
       "gateoverflow_top_answer": 30,
-      "independent_paper_review": 722,
+      "independent_paper_review": 790,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
-      "legacy-structured": 758,
+      "legacy-structured": 690,
       "manual-audit": 1,
       "missing": 3,
       "official_key": 1,
@@ -924,14 +924,14 @@
       "canonicalSubjectId": "digital-logic",
       "topicSlug": "boolean-algebra",
       "status": "current",
-      "questionCount": 167
+      "questionCount": 166
     },
     {
       "bankSubjectSlug": "digital-logic",
       "canonicalSubjectId": "digital-logic",
       "topicSlug": "combinational-circuit",
       "status": "current",
-      "questionCount": 120
+      "questionCount": 121
     },
     {
       "bankSubjectSlug": "digital-logic",
@@ -1015,14 +1015,14 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "conditional-statement",
       "status": "current",
-      "questionCount": 4
+      "questionCount": 3
     },
     {
       "bankSubjectSlug": "c-programming",
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "loops",
       "status": "current",
-      "questionCount": 22
+      "questionCount": 21
     },
     {
       "bankSubjectSlug": "c-programming",
@@ -1036,7 +1036,7 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "function",
       "status": "current",
-      "questionCount": 71
+      "questionCount": 73
     },
     {
       "bankSubjectSlug": "data-structure",
@@ -1092,7 +1092,7 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "b-tree",
       "status": "review-required",
-      "questionCount": 15
+      "questionCount": 14
     },
     {
       "bankSubjectSlug": "data-structure",
@@ -1211,7 +1211,7 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "regular-grammar",
       "status": "current",
-      "questionCount": 3
+      "questionCount": 4
     },
     {
       "bankSubjectSlug": "theory-of-computation",
@@ -1225,7 +1225,7 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "finite-automata",
       "status": "current",
-      "questionCount": 70
+      "questionCount": 69
     },
     {
       "bankSubjectSlug": "theory-of-computation",
@@ -1428,14 +1428,14 @@
       "canonicalSubjectId": "databases",
       "topicSlug": "integrity-constraints",
       "status": "current",
-      "questionCount": 12
+      "questionCount": 13
     },
     {
       "bankSubjectSlug": "databases",
       "canonicalSubjectId": "databases",
       "topicSlug": "sql",
       "status": "current",
-      "questionCount": 51
+      "questionCount": 50
     },
     {
       "bankSubjectSlug": "databases",
@@ -1449,7 +1449,7 @@
       "canonicalSubjectId": "databases",
       "topicSlug": "file-system",
       "status": "current",
-      "questionCount": 27
+      "questionCount": 28
     },
     {
       "bankSubjectSlug": "computer-networks",

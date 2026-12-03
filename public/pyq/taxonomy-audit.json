@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v43-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v44-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -9,12 +9,12 @@
     "audited-source-scope": 1226,
     "broad-topic-tag": 8,
     "content-rule": 91,
-    "manual-content-audit": 365,
-    "ordered-topic-tag": 2090,
+    "manual-content-audit": 371,
+    "ordered-topic-tag": 2087,
     "subject-rule": 267,
-    "topic-rule": 287
+    "topic-rule": 284
   },
-  "manualCorrectionCount": 365,
+  "manualCorrectionCount": 371,
   "manualCorrections": [
     {
       "id": "es:gate-da:mdj6jatk",
@@ -1781,6 +1781,42 @@
       "reason": "Derives the order of an internal index page from byte sizes."
     },
     {
+      "id": "go:3649",
+      "year": 2004,
+      "set": null,
+      "number": "8",
+      "subjectSlug": "digital-logic",
+      "topicSlug": "combinational-circuit",
+      "reason": "Synthesizes an XOR gate using only two-input NAND gates."
+    },
+    {
+      "id": "go:3684",
+      "year": 2004,
+      "set": null,
+      "number": "41",
+      "subjectSlug": "theory-of-computation",
+      "topicSlug": "regular-grammar",
+      "reason": "Converts a DFA to a right-linear grammar."
+    },
+    {
+      "id": "go:3702",
+      "year": 2004,
+      "set": null,
+      "number": "59",
+      "subjectSlug": "c-programming",
+      "topicSlug": "function",
+      "reason": "Traces static storage across nested function calls."
+    },
+    {
+      "id": "go:3703",
+      "year": 2004,
+      "set": null,
+      "number": "60",
+      "subjectSlug": "c-programming",
+      "topicSlug": "function",
+      "reason": "Uses recursive calls to reverse an input string."
+    },
+    {
       "id": "go:371887",
       "year": 2022,
       "set": null,
@@ -1824,6 +1860,24 @@
       "subjectSlug": "computer-networks",
       "topicSlug": "network-layer-protocol",
       "reason": "Counts IP subnets separated by routers."
+    },
+    {
+      "id": "go:3722",
+      "year": 2004,
+      "set": null,
+      "number": "78",
+      "subjectSlug": "databases",
+      "topicSlug": "integrity-constraints",
+      "reason": "Checks nullability of primary and foreign keys."
+    },
+    {
+      "id": "go:3723",
+      "year": 2004,
+      "set": null,
+      "number": "79",
+      "subjectSlug": "databases",
+      "topicSlug": "file-system",
+      "reason": "Finds the maximum B-tree node order that fits a disk block."
     },
     {
       "id": "go:3753",
@@ -3408,12 +3462,12 @@
         {
           "slug": "boolean-algebra",
           "label": "Boolean Algebra",
-          "count": 167
+          "count": 166
         },
         {
           "slug": "combinational-circuit",
           "label": "Combinational Circuit",
-          "count": 120
+          "count": 121
         },
         {
           "slug": "sequential-circuit",
@@ -3485,12 +3539,12 @@
         {
           "slug": "conditional-statement",
           "label": "Conditional Statement",
-          "count": 4
+          "count": 3
         },
         {
           "slug": "loops",
           "label": "Loops",
-          "count": 22
+          "count": 21
         },
         {
           "slug": "array-and-pointer",
@@ -3500,13 +3554,13 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 71
+          "count": 73
         }
       ]
     },
     {
       "slug": "data-structure",
-      "count": 231,
+      "count": 230,
       "topics": [
         {
           "slug": "array",
@@ -3546,7 +3600,7 @@
         {
           "slug": "b-tree",
           "label": "B Tree",
-          "count": 15
+          "count": 14
         },
         {
           "slug": "heap-tree",
@@ -3643,7 +3697,7 @@
         {
           "slug": "regular-grammar",
           "label": "Regular Grammar",
-          "count": 3
+          "count": 4
         },
         {
           "slug": "regular-language",
@@ -3653,7 +3707,7 @@
         {
           "slug": "finite-automata",
           "label": "Finite Automata",
-          "count": 70
+          "count": 69
         },
         {
           "slug": "context-free-grammar",
@@ -3786,7 +3840,7 @@
     },
     {
       "slug": "databases",
-      "count": 247,
+      "count": 248,
       "topics": [
         {
           "slug": "er-model",
@@ -3816,12 +3870,12 @@
         {
           "slug": "integrity-constraints",
           "label": "Integrity Constraints",
-          "count": 12
+          "count": 13
         },
         {
           "slug": "sql",
           "label": "SQL",
-          "count": 51
+          "count": 50
         },
         {
           "slug": "tuple-calculus",
@@ -3831,7 +3885,7 @@
         {
           "slug": "file-system",
           "label": "File Organization and Indexing",
-          "count": 27
+          "count": 28
         }
       ]
     },

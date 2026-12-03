@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v43-checked-practice",
-  "generatedAt": "2026-12-03T19:30:49.207Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v44-checked-practice",
+  "generatedAt": "2026-12-03T19:37:24.420Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -278,12 +278,12 @@
         {
           "slug": "boolean-algebra",
           "label": "Boolean Algebra",
-          "count": 167
+          "count": 166
         },
         {
           "slug": "combinational-circuit",
           "label": "Combinational Circuit",
-          "count": 120
+          "count": 121
         },
         {
           "slug": "sequential-circuit",
@@ -359,12 +359,12 @@
         {
           "slug": "conditional-statement",
           "label": "Conditional Statement",
-          "count": 4
+          "count": 3
         },
         {
           "slug": "loops",
           "label": "Loops",
-          "count": 22
+          "count": 21
         },
         {
           "slug": "array-and-pointer",
@@ -374,14 +374,14 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 71
+          "count": 73
         }
       ]
     },
     {
       "slug": "data-structure",
       "label": "Data Structure",
-      "count": 231,
+      "count": 230,
       "file": "/pyq/subjects/data-structure.json",
       "topics": [
         {
@@ -422,7 +422,7 @@
         {
           "slug": "b-tree",
           "label": "B Tree",
-          "count": 15
+          "count": 14
         },
         {
           "slug": "heap-tree",
@@ -523,7 +523,7 @@
         {
           "slug": "regular-grammar",
           "label": "Regular Grammar",
-          "count": 3
+          "count": 4
         },
         {
           "slug": "regular-language",
@@ -533,7 +533,7 @@
         {
           "slug": "finite-automata",
           "label": "Finite Automata",
-          "count": 70
+          "count": 69
         },
         {
           "slug": "context-free-grammar",
@@ -671,7 +671,7 @@
     {
       "slug": "databases",
       "label": "Database Management System",
-      "count": 247,
+      "count": 248,
       "file": "/pyq/subjects/databases.json",
       "topics": [
         {
@@ -702,12 +702,12 @@
         {
           "slug": "integrity-constraints",
           "label": "Integrity Constraints",
-          "count": 12
+          "count": 13
         },
         {
           "slug": "sql",
           "label": "SQL",
-          "count": 51
+          "count": 50
         },
         {
           "slug": "tuple-calculus",
@@ -717,7 +717,7 @@
         {
           "slug": "file-system",
           "label": "File Organization and Indexing",
-          "count": 27
+          "count": 28
         }
       ]
     },
@@ -1698,12 +1698,12 @@
             {
               "slug": "boolean-algebra",
               "label": "Boolean Algebra",
-              "count": 10
+              "count": 9
             },
             {
               "slug": "combinational-circuit",
               "label": "Combinational Circuit",
-              "count": 7
+              "count": 8
             },
             {
               "slug": "sequential-circuit",
@@ -1772,14 +1772,9 @@
               "count": 1
             },
             {
-              "slug": "conditional-statement",
-              "label": "Conditional Statement",
-              "count": 1
-            },
-            {
               "slug": "loops",
               "label": "Loops",
-              "count": 2
+              "count": 1
             },
             {
               "slug": "array-and-pointer",
@@ -1789,14 +1784,14 @@
             {
               "slug": "function",
               "label": "Function",
-              "count": 6
+              "count": 8
             }
           ]
         },
         {
           "slug": "data-structure",
           "label": "Data Structure",
-          "count": 33,
+          "count": 32,
           "file": "/pyq/subjects/data-structure.json",
           "topics": [
             {
@@ -1832,7 +1827,7 @@
             {
               "slug": "b-tree",
               "label": "B Tree",
-              "count": 4
+              "count": 3
             },
             {
               "slug": "heap-tree",
@@ -1913,7 +1908,7 @@
             {
               "slug": "regular-grammar",
               "label": "Regular Grammar",
-              "count": 2
+              "count": 3
             },
             {
               "slug": "regular-language",
@@ -1923,7 +1918,7 @@
             {
               "slug": "finite-automata",
               "label": "Finite Automata",
-              "count": 10
+              "count": 9
             },
             {
               "slug": "context-free-grammar",
@@ -2016,7 +2011,7 @@
         {
           "slug": "databases",
           "label": "Database Management System",
-          "count": 31,
+          "count": 32,
           "file": "/pyq/subjects/databases.json",
           "topics": [
             {
@@ -2040,9 +2035,14 @@
               "count": 6
             },
             {
+              "slug": "integrity-constraints",
+              "label": "Integrity Constraints",
+              "count": 1
+            },
+            {
               "slug": "sql",
               "label": "SQL",
-              "count": 8
+              "count": 7
             },
             {
               "slug": "tuple-calculus",
@@ -2052,7 +2052,7 @@
             {
               "slug": "file-system",
               "label": "File Organization and Indexing",
-              "count": 3
+              "count": 4
             }
           ]
         },

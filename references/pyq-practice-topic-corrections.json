@@ -1063,5 +1063,35 @@
     "subjectSlug": "databases",
     "topicSlug": "file-system",
     "reason": "Computes the disk I/O saving for a block nested-loop join."
+  },
+  "go:3649": {
+    "subjectSlug": "digital-logic",
+    "topicSlug": "combinational-circuit",
+    "reason": "Synthesizes an XOR gate using only two-input NAND gates."
+  },
+  "go:3684": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "regular-grammar",
+    "reason": "Converts a DFA to a right-linear grammar."
+  },
+  "go:3702": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "function",
+    "reason": "Traces static storage across nested function calls."
+  },
+  "go:3703": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "function",
+    "reason": "Uses recursive calls to reverse an input string."
+  },
+  "go:3722": {
+    "subjectSlug": "databases",
+    "topicSlug": "integrity-constraints",
+    "reason": "Checks nullability of primary and foreign keys."
+  },
+  "go:3723": {
+    "subjectSlug": "databases",
+    "topicSlug": "file-system",
+    "reason": "Finds the maximum B-tree node order that fits a disk block."
   }
 }

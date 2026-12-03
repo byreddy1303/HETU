@@ -80143,6 +80143,531 @@
       "wrongAnswerPenaltyThirds": 2,
       "paperOrder": 30,
       "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-ce:Qyt5QugzmndBVGDN",
+      "bookSlug": "gate-cross-math",
+      "year": 2009,
+      "set": null,
+      "masterNumber": 1,
+      "printedNumber": 1,
+      "paperUrl": "https://iaeacademy.in/files/papers/gate-2009-ce-question-paper.pdf",
+      "paperSha256": "d408a0d457015631c3c211384e7541153a8646b811b950e3ee11f440ce626e1c",
+      "paperFile": "cross-2009/ce.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            16,
+            66,
+            590.52,
+            116
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2009-ce-01.webp",
+      "imageSha256": "25e0f0fcba1bb173dfc6e178c2db36600fb47e01214d88539841fd88fa9bfdfd",
+      "width": 1346,
+      "height": 140,
+      "wrongAnswerPenaltyThirds": 1,
+      "paperOrder": 1,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:4nh0MU760qxWNcpm",
+      "bookSlug": "gate-cross-math",
+      "year": 2009,
+      "set": null,
+      "masterNumber": 25,
+      "printedNumber": 25,
+      "paperUrl": "https://iaeacademy.in/files/papers/gate-2009-ce-question-paper.pdf",
+      "paperSha256": "d408a0d457015631c3c211384e7541153a8646b811b950e3ee11f440ce626e1c",
+      "paperFile": "cross-2009/ce.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            16,
+            368,
+            596.28,
+            445
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2009-ce-25.webp",
+      "imageSha256": "fbaf9de63a4a7af04fd06d14854a7644c7c4599ad00ae4d22fa079029d84c9f8",
+      "width": 1355,
+      "height": 202,
+      "wrongAnswerPenaltyThirds": 2,
+      "paperOrder": 25,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:LSERc3vC4kjpvY6e",
+      "bookSlug": "gate-cross-math",
+      "year": 2009,
+      "set": null,
+      "masterNumber": 26,
+      "printedNumber": 26,
+      "paperUrl": "https://iaeacademy.in/files/papers/gate-2009-ce-question-paper.pdf",
+      "paperSha256": "d408a0d457015631c3c211384e7541153a8646b811b950e3ee11f440ce626e1c",
+      "paperFile": "cross-2009/ce.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            16,
+            451,
+            596.28,
+            579
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2009-ce-26.webp",
+      "imageSha256": "e98ebf2b7303be38ec6cb3cd871a2085e3e3d3dd89aaf192362a8e535f6f7135",
+      "width": 1357,
+      "height": 319,
+      "wrongAnswerPenaltyThirds": 2,
+      "paperOrder": 26,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ece:yrj2NVfxOL3EyRRh",
+      "bookSlug": "gate-cross-math",
+      "year": 2009,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 11,
+      "paperUrl": "https://iaeacademy.in/files/papers/gate-2009-ec-question-paper.pdf",
+      "paperSha256": "2accb05d19c2dcf0414d08debe237ddd674988d7ad1ac8eebf3b3a561fa1c738",
+      "paperFile": "cross-2009/ec.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            16,
+            652,
+            589.08,
+            728
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2009-ec-11.webp",
+      "imageSha256": "c87d84989997e729cbbe8a83c2b9da989c3f66ff68f49e0c66c7680e3173716e",
+      "width": 1343,
+      "height": 200,
+      "wrongAnswerPenaltyThirds": 1,
+      "paperOrder": 11,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:VEX4Ku14TkIl0HrF",
+      "bookSlug": "gate-cross-math",
+      "year": 2009,
+      "set": null,
+      "masterNumber": 21,
+      "printedNumber": 21,
+      "paperUrl": "https://iaeacademy.in/files/papers/gate-2009-ec-question-paper.pdf",
+      "paperSha256": "2accb05d19c2dcf0414d08debe237ddd674988d7ad1ac8eebf3b3a561fa1c738",
+      "paperFile": "cross-2009/ec.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            16,
+            67,
+            579.0,
+            192
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2009-ec-21.webp",
+      "imageSha256": "a278b36fb4e4c35327f2f095b50c8d35e5156484e6da74afc32b9c87702ab649",
+      "width": 1320,
+      "height": 312,
+      "wrongAnswerPenaltyThirds": 2,
+      "paperOrder": 21,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:eprWZncmxvUV626b",
+      "bookSlug": "gate-cross-math",
+      "year": 2009,
+      "set": null,
+      "masterNumber": 26,
+      "printedNumber": 26,
+      "paperUrl": "https://iaeacademy.in/files/papers/gate-2009-ec-question-paper.pdf",
+      "paperSha256": "2accb05d19c2dcf0414d08debe237ddd674988d7ad1ac8eebf3b3a561fa1c738",
+      "paperFile": "cross-2009/ec.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            16,
+            262,
+            584.76,
+            388
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2009-ec-26.webp",
+      "imageSha256": "7d75bf95ce6f8ca08e3918e4af06c40ebba8d09551b1e8051a05da1aee670338",
+      "width": 1333,
+      "height": 315,
+      "wrongAnswerPenaltyThirds": 2,
+      "paperOrder": 26,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:R4aLvrtdILX2kihC",
+      "bookSlug": "gate-cross-digital",
+      "year": 2009,
+      "set": null,
+      "masterNumber": 36,
+      "printedNumber": 36,
+      "paperUrl": "https://iaeacademy.in/files/papers/gate-2009-ec-question-paper.pdf",
+      "paperSha256": "2accb05d19c2dcf0414d08debe237ddd674988d7ad1ac8eebf3b3a561fa1c738",
+      "paperFile": "cross-2009/ec.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            16,
+            51,
+            583.32,
+            114
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2009-ec-36.webp",
+      "imageSha256": "7635b7f6b8b9d7fbc7ab3a2ef2237d97662993ee4966fbf9a87b62260b5d3885",
+      "width": 1330,
+      "height": 170,
+      "wrongAnswerPenaltyThirds": 2,
+      "paperOrder": 36,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:5JaZi30rAPFecyWX",
+      "bookSlug": "gate-cross-digital",
+      "year": 2009,
+      "set": null,
+      "masterNumber": 37,
+      "printedNumber": 37,
+      "paperUrl": "https://iaeacademy.in/files/papers/gate-2009-ec-question-paper.pdf",
+      "paperSha256": "2accb05d19c2dcf0414d08debe237ddd674988d7ad1ac8eebf3b3a561fa1c738",
+      "paperFile": "cross-2009/ec.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            16,
+            119,
+            583.32,
+            190
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2009-ec-37.webp",
+      "imageSha256": "aa898fdf18a7e91fe26636e2e789c0392b38abda7718acbf1bf1d6f2035b9704",
+      "width": 1330,
+      "height": 188,
+      "wrongAnswerPenaltyThirds": 2,
+      "paperOrder": 37,
+      "sourcePaperCode": "EC",
+      "clarification": "Use only multiplexers, the two input signals and constant 0 or 1."
+    },
+    {
+      "id": "es:gate-ece:aakaACi3csa6J6pf",
+      "bookSlug": "gate-cross-digital",
+      "year": 2009,
+      "set": null,
+      "masterNumber": 39,
+      "printedNumber": 39,
+      "paperUrl": "https://iaeacademy.in/files/papers/gate-2009-ec-question-paper.pdf",
+      "paperSha256": "2accb05d19c2dcf0414d08debe237ddd674988d7ad1ac8eebf3b3a561fa1c738",
+      "paperFile": "cross-2009/ec.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            16,
+            449,
+            583.32,
+            715
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2009-ec-39.webp",
+      "imageSha256": "99e06d615bda7ac3c96b1d89404a8d23fe4da3a0da459b6fbbd35b079ac7b9e4",
+      "width": 1330,
+      "height": 637,
+      "wrongAnswerPenaltyThirds": 2,
+      "paperOrder": 39,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:oTR8UlE3NPl357Mo",
+      "bookSlug": "gate-cross-math",
+      "year": 2009,
+      "set": null,
+      "masterNumber": 46,
+      "printedNumber": 46,
+      "paperUrl": "https://iaeacademy.in/files/papers/gate-2009-ec-question-paper.pdf",
+      "paperSha256": "2accb05d19c2dcf0414d08debe237ddd674988d7ad1ac8eebf3b3a561fa1c738",
+      "paperFile": "cross-2009/ec.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            16,
+            333,
+            586.2,
+            529
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2009-ec-46.webp",
+      "imageSha256": "4f3acbca3d6b567e247d4d9c906c89b606b8a80ffd1512e0e644685649374971",
+      "width": 1337,
+      "height": 476,
+      "wrongAnswerPenaltyThirds": 2,
+      "paperOrder": 46,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ee:8Zc3ypdrFPEGQqAg",
+      "bookSlug": "gate-cross-digital",
+      "year": 2009,
+      "set": null,
+      "masterNumber": 13,
+      "printedNumber": 13,
+      "paperUrl": "https://web.archive.org/web/20230405035655id_/https://gate.iitkgp.ac.in/documents/gatepapers/2009/ee_2009.pdf",
+      "paperSha256": "7f8acb4e5ddb8671e7da4ba1abab43fcfb0f7ba4a3213dbc63548b6db0098425",
+      "paperFile": "cross-2009/ee.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            16,
+            464,
+            579.0,
+            548
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2009-ee-13.webp",
+      "imageSha256": "1c2d86a4b9437a258c5a4866b163a7bb1b36ecccd5e1230f6663ad917efece60",
+      "width": 1320,
+      "height": 218,
+      "wrongAnswerPenaltyThirds": 1,
+      "paperOrder": 13,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:p3j8ujLjgLvpp17F",
+      "bookSlug": "gate-cross-math",
+      "year": 2009,
+      "set": null,
+      "masterNumber": 20,
+      "printedNumber": 20,
+      "paperUrl": "https://web.archive.org/web/20230405035655id_/https://gate.iitkgp.ac.in/documents/gatepapers/2009/ee_2009.pdf",
+      "paperSha256": "7f8acb4e5ddb8671e7da4ba1abab43fcfb0f7ba4a3213dbc63548b6db0098425",
+      "paperFile": "cross-2009/ee.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            16,
+            609,
+            579.0,
+            719
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2009-ee-20.webp",
+      "imageSha256": "5df05d168dfae8f6a74f8d8f31f804a362ccea784e116eb1536a1a7b0afe87da",
+      "width": 1320,
+      "height": 278,
+      "wrongAnswerPenaltyThirds": 1,
+      "paperOrder": 20,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:7AYeCSzmRyN36L3V",
+      "bookSlug": "gate-cross-math",
+      "year": 2009,
+      "set": null,
+      "masterNumber": 34,
+      "printedNumber": 34,
+      "paperUrl": "https://web.archive.org/web/20230405035655id_/https://gate.iitkgp.ac.in/documents/gatepapers/2009/ee_2009.pdf",
+      "paperSha256": "7f8acb4e5ddb8671e7da4ba1abab43fcfb0f7ba4a3213dbc63548b6db0098425",
+      "paperFile": "cross-2009/ee.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            16,
+            294,
+            558.84,
+            392
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2009-ee-34.webp",
+      "imageSha256": "98eb19dfa3b9ff500791620e25dc688b10b4f41536cf783058bdc829e33746a1",
+      "width": 1274,
+      "height": 250,
+      "wrongAnswerPenaltyThirds": 2,
+      "paperOrder": 34,
+      "sourcePaperCode": "EE",
+      "clarification": "Assume independent birthdays, uniformly distributed over the 30 days."
+    },
+    {
+      "id": "es:gate-in:xaNpYqXOGIXpBWzs",
+      "bookSlug": "gate-cross-math",
+      "year": 2009,
+      "set": null,
+      "masterNumber": 21,
+      "printedNumber": 21,
+      "paperUrl": "https://iaeacademy.in/files/papers/gate-2009-in-question-paper.pdf",
+      "paperSha256": "71f2c734fea6f06854cc6f9e037b936bef24f252e3a951b129b253e223946ed7",
+      "paperFile": "cross-2009/in.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            16,
+            80,
+            590.52,
+            145
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2009-in-21.webp",
+      "imageSha256": "6000603289908104530493a27b60dcc9701b5188f5ca14b2f845a1e2c39413c3",
+      "width": 1347,
+      "height": 174,
+      "wrongAnswerPenaltyThirds": 2,
+      "paperOrder": 21,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-in:KXiNKyG95kPirpJ3",
+      "bookSlug": "gate-cross-math",
+      "year": 2009,
+      "set": null,
+      "masterNumber": 23,
+      "printedNumber": 23,
+      "paperUrl": "https://iaeacademy.in/files/papers/gate-2009-in-question-paper.pdf",
+      "paperSha256": "71f2c734fea6f06854cc6f9e037b936bef24f252e3a951b129b253e223946ed7",
+      "paperFile": "cross-2009/in.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            16,
+            276,
+            590.52,
+            351
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2009-in-23.webp",
+      "imageSha256": "3bbea801caa3036759a5c33142e777f824d439e57fa7070211e1f31a09e48bae",
+      "width": 1347,
+      "height": 198,
+      "wrongAnswerPenaltyThirds": 2,
+      "paperOrder": 23,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-me:5rUh6AyHXmD3BTY7",
+      "bookSlug": "gate-cross-math",
+      "year": 2009,
+      "set": null,
+      "masterNumber": 1,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/ME/ME-2009.pdf",
+      "paperSha256": "193e32e57f1a025501fc4cac65c29d3ffbcffbfb36ea9a83510db0ff6fb1cd63",
+      "paperFile": "cross-2009/me-alt.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            16,
+            82,
+            589.08,
+            212
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2009-me-01.webp",
+      "imageSha256": "aa47e3ad14e95806f2948792922e3c9ef352f105bd7a5d07745069a317ed042a",
+      "width": 1343,
+      "height": 324,
+      "wrongAnswerPenaltyThirds": 1,
+      "paperOrder": 1,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:pDXXAb2d2HR0JmPF",
+      "bookSlug": "gate-cross-math",
+      "year": 2009,
+      "set": null,
+      "masterNumber": 4,
+      "printedNumber": 4,
+      "paperUrl": "https://www.gateexam.info/docs/papers/ME/ME-2009.pdf",
+      "paperSha256": "193e32e57f1a025501fc4cac65c29d3ffbcffbfb36ea9a83510db0ff6fb1cd63",
+      "paperFile": "cross-2009/me-alt.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            16,
+            333,
+            589.08,
+            373
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2009-me-04.webp",
+      "imageSha256": "031cdd1be45ca606dad5766c4564bb68c9cd9db938d93a6cba453a8dd8aae12a",
+      "width": 1338,
+      "height": 117,
+      "wrongAnswerPenaltyThirds": 1,
+      "paperOrder": 4,
+      "sourcePaperCode": "ME",
+      "clarification": "Assume that the coins are fair and their outcomes are independent."
+    },
+    {
+      "id": "es:gate-me:7Zm8pTIEqIFl6eC0",
+      "bookSlug": "gate-cross-math",
+      "year": 2009,
+      "set": null,
+      "masterNumber": 26,
+      "printedNumber": 26,
+      "paperUrl": "https://www.gateexam.info/docs/papers/ME/ME-2009.pdf",
+      "paperSha256": "193e32e57f1a025501fc4cac65c29d3ffbcffbfb36ea9a83510db0ff6fb1cd63",
+      "paperFile": "cross-2009/me-alt.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            16,
+            339,
+            604.92,
+            405
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2009-me-26.webp",
+      "imageSha256": "449a940078db04c5f1f6d4581021887f9b12aebd474300ea0951d8ee9ac81821",
+      "width": 1380,
+      "height": 177,
+      "wrongAnswerPenaltyThirds": 2,
+      "paperOrder": 26,
+      "sourcePaperCode": "ME"
     }
   ]
 }

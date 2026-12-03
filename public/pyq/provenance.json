@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v34-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v35-checked-practice",
   "sources": [
     {
       "name": "GateQA",
@@ -125,10 +125,10 @@
     "assignedCount": 4043,
     "missingCount": 0,
     "newlyAssignedCount": 2722,
-    "correctedExistingCount": 150,
+    "correctedExistingCount": 155,
     "distribution": {
-      "1": 1706,
-      "2": 2266,
+      "1": 1701,
+      "2": 2271,
       "4": 1,
       "5": 62,
       "6": 1,

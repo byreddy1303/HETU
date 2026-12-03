@@ -15,12 +15,17 @@ REVIEW_FIELDS = (
 )
 
 
-def normalized_scoring_marks(marks: int | None, penalty: int | None = None) -> int | None:
+def valid_score_thirds(value: object) -> bool:
+    """Accept exact integer or quarter units in the stored thirds scale."""
+    return type(value) is int or (type(value) is float and (value * 4).is_integer())
+
+
+def normalized_scoring_marks(marks: int | None, penalty: int | float | None = None) -> int | None:
     if type(marks) is not int or not 1 <= marks <= 100:
         return None
     if penalty is None:
         return marks if marks in (1, 2) else None
-    return marks if type(penalty) is int and 0 <= penalty <= 3 * marks else None
+    return marks if valid_score_thirds(penalty) and 0 <= penalty <= 3 * marks else None
 
 
 def reviewed_practice_content(question: dict, review: dict | None, static_dir: Path | None) -> str | None:
@@ -48,7 +53,8 @@ def reviewed_practice_content(question: dict, review: dict | None, static_dir: P
         return None
     if any(type(review.get(key)) is not int or review[key] <= 0 for key in ("width", "height", "masterNumber")):
         return None
-    max_slot = 65 if question.get("bookSlug", "gate-cse") == "gate-cse" else 100
+    modern_cse = question.get("bookSlug", "gate-cse") == "gate-cse" and question["year"] >= 2010
+    max_slot = 65 if modern_cse else 100
     for key in ("printedNumber", "paperOrder"):
         if key in review and (type(review.get(key)) is not int or not 1 <= review[key] <= max_slot):
             return None

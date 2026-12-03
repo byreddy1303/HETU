@@ -162,7 +162,7 @@ def score_question(
     *,
     linked_prerequisite_met: bool | None = None,
 ) -> dict[str, Any]:
-    """Use integer thirds so repeated MCQ penalties have no float drift."""
+    """Use exact units on the thirds scale to sum modern and historical penalties."""
     penalty = getattr(question, "wrong_answer_penalty_thirds", None)
     marks = normalized_scoring_marks(question.marks, penalty)
     kind = question.question_type

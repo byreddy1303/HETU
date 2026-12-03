@@ -315,7 +315,7 @@ describe('bundled PYQ bank integrity', () => {
     expect(topicCount).toBe(100);
     expect(repairedQuestions).toHaveLength(791); // One TIFR transcription was repaired at source.
     expect(new Set(repairedQuestions.map((row) => row.subjectSlug)).size).toBe(13);
-    expect(new Set(repairedQuestions.map((row) => row.topicSlug)).size).toBe(88);
+    expect(new Set(repairedQuestions.map((row) => row.topicSlug)).size).toBe(89);
     expect(statuses).toEqual(manifest.answerStatuses);
     expect(statuses).toEqual({
       available: 4230,
@@ -335,9 +335,9 @@ describe('bundled PYQ bank integrity', () => {
       unclassifiedCount: 0,
       subjectCount: 14,
       topicCount: 100,
-      manualCorrectionCount: 305
+      manualCorrectionCount: 309
     });
-    expect(taxonomyAudit.classificationBasis['manual-content-audit']).toBe(305);
+    expect(taxonomyAudit.classificationBasis['manual-content-audit']).toBe(309);
 
     for (const book of manifest.books) {
       const rows = [...questionsById.values()].filter((row) => row.bookSlug === book.slug);

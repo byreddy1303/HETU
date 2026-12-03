@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v30-checked-practice",
-  "bankGeneratedAt": "2026-12-03T08:04:53.983Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v31-checked-practice",
+  "bankGeneratedAt": "2026-12-03T08:20:48.411Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -63,9 +63,9 @@
     "questionTypes": {
       "AMBIGUOUS": 1,
       "MARKS_TO_ALL": 13,
-      "MCQ": 3308,
+      "MCQ": 3309,
       "MSQ": 245,
-      "NAT": 657,
+      "NAT": 656,
       "SUBJECTIVE": 20,
       "UNSUPPORTED": 90
     },
@@ -88,12 +88,12 @@
     },
     "answerProvenanceKinds": {
       "examside-key": 465,
-      "gateoverflow_top_answer": 37,
-      "independent_paper_review": 129,
+      "gateoverflow_top_answer": 35,
+      "independent_paper_review": 202,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
-      "legacy-structured": 1223,
-      "manual-audit": 3,
+      "legacy-structured": 1153,
+      "manual-audit": 2,
       "missing": 3,
       "official_key": 2,
       "official-answer-key": 5,
@@ -1120,7 +1120,7 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "asymptotic-notation",
       "status": "current",
-      "questionCount": 101
+      "questionCount": 99
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1155,7 +1155,7 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "searching",
       "status": "current",
-      "questionCount": 9
+      "questionCount": 10
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1190,7 +1190,7 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "graph-traversal",
       "status": "current",
-      "questionCount": 39
+      "questionCount": 40
     },
     {
       "bankSubjectSlug": "algorithms",

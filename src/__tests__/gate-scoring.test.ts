@@ -177,6 +177,14 @@ describe('official GATE scoring', () => {
     ).toMatchObject({ outcome: 'wrong', scoreThirds: -1 });
   });
 
+  it('preserves the historical quarter- and half-mark deductions exactly', () => {
+    const oneMark = scoreGateOutcome(outcome({ marks: 1, correctness: false, wrongAnswerPenaltyThirds: 0.75 }));
+    const twoMarks = scoreGateOutcome(outcome({ marks: 2, correctness: false, wrongAnswerPenaltyThirds: 1.5 }));
+    expect(oneMark.scoreThirds).toBe(-0.75);
+    expect(twoMarks.scoreThirds).toBe(-1.5);
+    expect(aggregateGateScores([oneMark, twoMarks])).toMatchObject({ scoreThirds: -2.25, scoreMarks: -0.75 });
+  });
+
   it('leaves missing responses and malformed answer keys unscorable', () => {
     expect(
       scoreGateAnswer({

@@ -763,5 +763,25 @@
     "subjectSlug": "databases",
     "topicSlug": "normal-form",
     "reason": "Decide BCNF from the relation’s determinants and candidate keys."
+  },
+  "go:405": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "graph-traversal",
+    "reason": "Count connected components with DFS or BFS."
+  },
+  "go:491": {
+    "subjectSlug": "databases",
+    "topicSlug": "relational-algebra",
+    "reason": "Compare projections, natural joins and set operations."
+  },
+  "go:492": {
+    "subjectSlug": "databases",
+    "topicSlug": "normal-form",
+    "reason": "Use functional dependencies to determine which normal forms hold."
+  },
+  "go:394": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "searching",
+    "reason": "Trace binary search and identify a range that fails to shrink."
   }
 }

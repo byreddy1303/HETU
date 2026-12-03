@@ -72,7 +72,8 @@ export function sourceArchiveMark(value, sourceUrl) {
 export function hasVerifiedMarkScheme(marks, wrongAnswerPenaltyThirds) {
   if (!Number.isInteger(marks) || marks < 1 || marks > 100) return false;
   if (wrongAnswerPenaltyThirds === undefined) return marks === 1 || marks === 2;
-  return Number.isInteger(wrongAnswerPenaltyThirds) &&
+  return typeof wrongAnswerPenaltyThirds === 'number' &&
+    Number.isInteger(wrongAnswerPenaltyThirds * 4) &&
     wrongAnswerPenaltyThirds >= 0 &&
     wrongAnswerPenaltyThirds <= marks * 3;
 }

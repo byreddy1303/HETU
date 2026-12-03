@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v30-checked-practice",
-  "generatedAt": "2026-12-03T08:04:53.983Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v31-checked-practice",
+  "generatedAt": "2026-12-03T08:20:48.411Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -450,7 +450,7 @@
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 101
+          "count": 99
         },
         {
           "slug": "recurrence-relation",
@@ -475,7 +475,7 @@
         {
           "slug": "searching",
           "label": "Searching",
-          "count": 9
+          "count": 10
         },
         {
           "slug": "sorting",
@@ -500,7 +500,7 @@
         {
           "slug": "graph-traversal",
           "label": "Graph Traversal",
-          "count": 39
+          "count": 40
         },
         {
           "slug": "dynamic-programming",
@@ -1233,7 +1233,7 @@
             {
               "slug": "asymptotic-notation",
               "label": "Asymptotic Notation",
-              "count": 78
+              "count": 76
             },
             {
               "slug": "recurrence-relation",
@@ -1258,7 +1258,7 @@
             {
               "slug": "searching",
               "label": "Searching",
-              "count": 6
+              "count": 7
             },
             {
               "slug": "sorting",
@@ -1283,7 +1283,7 @@
             {
               "slug": "graph-traversal",
               "label": "Graph Traversal",
-              "count": 26
+              "count": 27
             },
             {
               "slug": "dynamic-programming",

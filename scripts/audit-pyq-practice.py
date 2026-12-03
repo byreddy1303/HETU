@@ -131,7 +131,7 @@ def main():
                 else:
                     documents[name] = None
             if args.render_dir:
-                from PIL import Image, ImageOps
+                from PIL import Image, ImageDraw, ImageOps
                 pieces = []
                 import pymupdf
                 source_document = pymupdf.open(path) if reopen_for_crop else nullcontext(documents[name])
@@ -144,6 +144,16 @@ def main():
                             matrix=pymupdf.Matrix(layouts['renderScale'], layouts['renderScale']),
                             clip=pymupdf.Rect(part['box']), alpha=False)
                         im = Image.frombytes('RGB', (pix.width, pix.height), pix.samples)
+                        if polygon := part.get('inkBoundary'):
+                            # The scanned page is skewed enough for adjacent
+                            # option lines to overlap in a rectangular crop.
+                            scale = layouts['renderScale']
+                            mask = Image.new('L', im.size)
+                            ImageDraw.Draw(mask).polygon(
+                                [(round(x * scale) - pix.x, round(y * scale) - pix.y) for x, y in polygon],
+                                fill=255,
+                            )
+                            im = Image.composite(im, Image.new('RGB', im.size, 'white'), mask)
                         if gap := part.get('closeOptionGap'):
                             assert book_slug == 'tifr-gs-cs', uid
                             from pyq_tifr_render import close_option_gap

@@ -149,7 +149,7 @@ class CatalogQuestion:
     practice_paper_order: int | None = None
     practice_source_url: str | None = None
     linked_prerequisite_uid: str | None = None
-    wrong_answer_penalty_thirds: int | None = None
+    wrong_answer_penalty_thirds: int | float | None = None
     ordinal: int = 0
 
 

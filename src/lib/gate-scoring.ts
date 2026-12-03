@@ -107,7 +107,10 @@ export function normalizedScoringMarks(
 ): number | null {
   if (marks == null || !Number.isInteger(marks) || marks < 1 || marks > 100) return null;
   if (wrongAnswerPenaltyThirds === undefined) return marks === 1 || marks === 2 ? marks : null;
-  return Number.isInteger(wrongAnswerPenaltyThirds) &&
+  // Older papers deduct quarter marks. A quarter of a third is exactly
+  // representable, so the existing score field can preserve both schemes.
+  return typeof wrongAnswerPenaltyThirds === 'number' &&
+    Number.isInteger(wrongAnswerPenaltyThirds * 4) &&
     wrongAnswerPenaltyThirds >= 0 &&
     wrongAnswerPenaltyThirds <= marks * GATE_THIRDS_PER_MARK
     ? marks

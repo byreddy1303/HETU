@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v30-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v31-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -9,12 +9,12 @@
     "audited-source-scope": 1226,
     "broad-topic-tag": 11,
     "content-rule": 92,
-    "manual-content-audit": 305,
-    "ordered-topic-tag": 2126,
+    "manual-content-audit": 309,
+    "ordered-topic-tag": 2123,
     "subject-rule": 267,
-    "topic-rule": 307
+    "topic-rule": 306
   },
-  "manualCorrectionCount": 305,
+  "manualCorrectionCount": 309,
   "manualCorrections": [
     {
       "id": "es:gate-da:mdj6jatk",
@@ -1529,6 +1529,15 @@
       "reason": "Counts IP subnets separated by routers."
     },
     {
+      "id": "go:394",
+      "year": 2008,
+      "set": null,
+      "number": "84",
+      "subjectSlug": "algorithms",
+      "topicSlug": "searching",
+      "reason": "Trace binary search and identify a range that fails to shrink."
+    },
+    {
       "id": "go:39548",
       "year": 2016,
       "set": 2,
@@ -1698,6 +1707,15 @@
       "subjectSlug": "compiler-design",
       "topicSlug": "compiler-phases",
       "reason": "Distinguishes front-end and back-end phases."
+    },
+    {
+      "id": "go:405",
+      "year": 2008,
+      "set": null,
+      "number": "7",
+      "subjectSlug": "algorithms",
+      "topicSlug": "graph-traversal",
+      "reason": "Count connected components with DFS or BFS."
     },
     {
       "id": "go:416",
@@ -2121,6 +2139,24 @@
       "subjectSlug": "operating-systems",
       "topicSlug": "system-call",
       "reason": "Compares synchronous and asynchronous I/O behavior."
+    },
+    {
+      "id": "go:491",
+      "year": 2008,
+      "set": null,
+      "number": "68",
+      "subjectSlug": "databases",
+      "topicSlug": "relational-algebra",
+      "reason": "Compare projections, natural joins and set operations."
+    },
+    {
+      "id": "go:492",
+      "year": 2008,
+      "set": null,
+      "number": "69",
+      "subjectSlug": "databases",
+      "topicSlug": "normal-form",
+      "reason": "Use functional dependencies to determine which normal forms hold."
     },
     {
       "id": "go:51",
@@ -3032,7 +3068,7 @@
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 101
+          "count": 99
         },
         {
           "slug": "recurrence-relation",
@@ -3057,7 +3093,7 @@
         {
           "slug": "searching",
           "label": "Searching",
-          "count": 9
+          "count": 10
         },
         {
           "slug": "sorting",
@@ -3082,7 +3118,7 @@
         {
           "slug": "graph-traversal",
           "label": "Graph Traversal",
-          "count": 39
+          "count": 40
         },
         {
           "slug": "dynamic-programming",

@@ -18,6 +18,7 @@ for (const example of [
   { id: 'tifr-gs-cs:2026:1', selected: ['E'], key: 'E', thirds: 12 },
   { id: 'go:2355', selected: ['D'], key: 'D', thirds: 6, worked: true },
   { id: 'go:1321', selected: ['A'], key: 'A', thirds: 6, worked: true },
+  { id: 'go:405', selected: ['C'], key: 'C', thirds: 3, worked: true },
   {
     id: 'iiith-pgee:2018-sample:8',
     selected: ['A', 'B', 'C', 'D'],
@@ -86,6 +87,26 @@ for (const example of [
     expect(errors).toEqual([]);
   });
 }
+
+test('a 2008 wrong answer records its original quarter-mark deduction', async ({ page, request }) => {
+  const uid = 'go:405';
+  await page.goto(`/pyq?questionUids=${encodeURIComponent(uid)}&count=all&mode=practice&protectSealed=0`);
+  await page.getByRole('button', { name: /Start (?:selected practice|practice set|fresh set)/ }).click();
+  await expect(page.locator('.pyq-official-question img')).toHaveAttribute('alt', 'Official question 7');
+  await page.getByRole('button', { name: 'A', exact: true }).click();
+  await page.getByRole('button', { name: 'Commit & reveal key', exact: true }).click();
+  await page.getByRole('button', { name: 'Worked it out on paper first', exact: true }).click();
+  await expect(page.getByRole('region', { name: 'PYQ attempt receipt' }).getByText('Score -0.25')).toBeVisible();
+  const response = await request.post('http://127.0.0.1:18766/v1/records/pyq_attempts/query', {
+    data: { filters: [{ field: 'question_uid', value: uid }], limit: 10 }
+  });
+  expect(response.ok()).toBe(true);
+  expect((await response.json()).items).toContainEqual(expect.objectContaining({
+    mark_correct: false,
+    score_thirds: -0.75,
+    question_snapshot: expect.objectContaining({ wrong_answer_penalty_thirds: 0.75 })
+  }));
+});
 
 test('checked full papers preserve bonus questions and original booklet order', async ({
   page,

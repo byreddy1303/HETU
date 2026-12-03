@@ -33,7 +33,7 @@ from app.services.local_models import (
 )
 from app.services.pyq_catalog import active_bank
 from app.services.pyq_practice import evaluate_answer, score_question
-from app.services.pyq_verification import normalized_scoring_marks
+from app.services.pyq_verification import normalized_scoring_marks, valid_score_thirds
 from app.services.records import lock_identity, snapshot_for_sqlite, to_api
 from app.services.study_memory import StudyMemoryDraft, save_entry
 
@@ -288,7 +288,7 @@ def _frozen_score(raw: dict) -> dict | None:
         return None
     if raw.get("mark_correct") is not None and type(raw.get("mark_correct")) is not bool:
         return None
-    if type(raw.get("score_thirds")) is not int or type(raw.get("scoring_version")) is not int:
+    if not valid_score_thirds(raw.get("score_thirds")) or type(raw.get("scoring_version")) is not int:
         return None
     decision = raw.get("mark_decision")
     if decision not in {"MARK", "FIFTY_FIFTY", "SKIP"}:

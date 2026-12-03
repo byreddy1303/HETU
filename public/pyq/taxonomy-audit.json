@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v32-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v33-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -9,12 +9,12 @@
     "audited-source-scope": 1226,
     "broad-topic-tag": 10,
     "content-rule": 92,
-    "manual-content-audit": 315,
-    "ordered-topic-tag": 2120,
+    "manual-content-audit": 320,
+    "ordered-topic-tag": 2115,
     "subject-rule": 267,
     "topic-rule": 304
   },
-  "manualCorrectionCount": 315,
+  "manualCorrectionCount": 320,
   "manualCorrections": [
     {
       "id": "es:gate-da:mdj6jatk",
@@ -431,6 +431,15 @@
       "reason": "Computes disk-pack capacity and sector-address width."
     },
     {
+      "id": "go:1224",
+      "year": 2007,
+      "set": null,
+      "number": "26",
+      "subjectSlug": "discrete-mathematics",
+      "topicSlug": "lattice",
+      "reason": "Uses a Hasse diagram for refinement of partitions."
+    },
+    {
       "id": "go:1228",
       "year": 2007,
       "set": null,
@@ -449,6 +458,15 @@
       "reason": "Tests control inputs of a binary counter."
     },
     {
+      "id": "go:1242",
+      "year": 2007,
+      "set": null,
+      "number": "44",
+      "subjectSlug": "algorithms",
+      "topicSlug": "asymptotic-notation",
+      "reason": "Asks for the worst-case number of calls by Euclid’s algorithm."
+    },
+    {
       "id": "go:1246",
       "year": 2007,
       "set": null,
@@ -456,6 +474,24 @@
       "subjectSlug": "discrete-mathematics",
       "topicSlug": "propositional-logic",
       "reason": "Tests truth assignments for CNF formulae, not digital circuitry."
+    },
+    {
+      "id": "go:1270",
+      "year": 2007,
+      "set": null,
+      "number": "74",
+      "subjectSlug": "theory-of-computation",
+      "topicSlug": "regular-expression",
+      "reason": "Reads the language of an automaton as a regular expression."
+    },
+    {
+      "id": "go:1272",
+      "year": 2007,
+      "set": null,
+      "number": "78",
+      "subjectSlug": "theory-of-computation",
+      "topicSlug": "context-free-grammar",
+      "reason": "Determines which string the original grammar generates."
     },
     {
       "id": "go:1295",
@@ -1979,6 +2015,15 @@
       "reason": "Converts a sector number to a disk geometry address."
     },
     {
+      "id": "go:43512",
+      "year": 2007,
+      "set": null,
+      "number": "79",
+      "subjectSlug": "theory-of-computation",
+      "topicSlug": "context-free-grammar",
+      "reason": "Counts distinct parse trees for a context-free grammar."
+    },
+    {
       "id": "go:443",
       "year": 2008,
       "set": null,
@@ -2876,7 +2921,7 @@
         {
           "slug": "set-theory",
           "label": "Set Theory",
-          "count": 35
+          "count": 34
         },
         {
           "slug": "relation",
@@ -2891,7 +2936,7 @@
         {
           "slug": "lattice",
           "label": "Lattice",
-          "count": 13
+          "count": 14
         },
         {
           "slug": "group-theory",
@@ -3122,12 +3167,12 @@
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 99
+          "count": 100
         },
         {
           "slug": "recurrence-relation",
           "label": "Recurrence Relation",
-          "count": 50
+          "count": 49
         },
         {
           "slug": "algorithm-design",
@@ -3183,12 +3228,12 @@
     },
     {
       "slug": "theory-of-computation",
-      "count": 305,
+      "count": 307,
       "topics": [
         {
           "slug": "regular-expression",
           "label": "Regular Expression",
-          "count": 29
+          "count": 30
         },
         {
           "slug": "regular-grammar",
@@ -3203,12 +3248,12 @@
         {
           "slug": "finite-automata",
           "label": "Finite Automata",
-          "count": 73
+          "count": 72
         },
         {
           "slug": "context-free-grammar",
           "label": "Context Free Grammar",
-          "count": 15
+          "count": 17
         },
         {
           "slug": "context-free-language",
@@ -3239,7 +3284,7 @@
     },
     {
       "slug": "compiler-design",
-      "count": 179,
+      "count": 177,
       "topics": [
         {
           "slug": "lexical-analysis",
@@ -3249,7 +3294,7 @@
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 88
+          "count": 86
         },
         {
           "slug": "syntax-directed-translation",

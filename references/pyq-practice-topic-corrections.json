@@ -813,5 +813,30 @@
     "subjectSlug": "theory-of-computation",
     "topicSlug": "context-free-grammar",
     "reason": "Counts productions and parse trees for a given grammar."
+  },
+  "go:1224": {
+    "subjectSlug": "discrete-mathematics",
+    "topicSlug": "lattice",
+    "reason": "Uses a Hasse diagram for refinement of partitions."
+  },
+  "go:1242": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "asymptotic-notation",
+    "reason": "Asks for the worst-case number of calls by Euclid’s algorithm."
+  },
+  "go:1270": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "regular-expression",
+    "reason": "Reads the language of an automaton as a regular expression."
+  },
+  "go:1272": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "context-free-grammar",
+    "reason": "Determines which string the original grammar generates."
+  },
+  "go:43512": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "context-free-grammar",
+    "reason": "Counts distinct parse trees for a context-free grammar."
   }
 }

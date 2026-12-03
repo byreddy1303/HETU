@@ -57,9 +57,9 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     monkeypatch.setattr('app.services.pyq_catalog.local_test_bank_path', lambda: None)
     bank = _read_bundled_bank()
     manifest = practice_manifest(bank)
-    assert manifest['questionCount'] == 2697
-    assert len(manifest['practiceQuestionUids']) == 2697
-    assert manifest['firstYear'] == 2008
+    assert manifest['questionCount'] == 2773
+    assert len(manifest['practiceQuestionUids']) == 2773
+    assert manifest['firstYear'] == 2007
     assert manifest['lastYear'] == 2026
     papers = {}
     for q in bank.questions:
@@ -86,6 +86,14 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     assert it_successor['linkedPrerequisiteUid'] == 'go:3403'
     assert it_successor['wrongAnswerPenaltyThirds'] == 0
     assert not bank.by_uid['go:3284'].practice_ready
+    assert sum(q.practice_ready and q.year == 2007 and q.book_slug == 'gate-cse' for q in bank.questions) == 76
+    euclid = question_payload(bank.by_uid['go:1242'])
+    assert (euclid['type'], euclid['answer'], euclid['wrongAnswerPenaltyThirds']) == ('MCQ', 'A', 1.5)
+    assert question_payload(bank.by_uid['go:1239'])['answer'] == 'D'
+    huffman_successor = question_payload(bank.by_uid['go:43513'])
+    assert huffman_successor['linkedPrerequisiteUid'] == 'go:1271'
+    assert huffman_successor['wrongAnswerPenaltyThirds'] == 0
+    assert not bank.by_uid['go:1267'].practice_ready
     assert sum(q.practice_ready and q.year == 2008 and q.book_slug == 'gate-cse' for q in bank.questions) == 73
     assert sum(q.practice_ready and q.year == 2009 and q.book_slug == 'gate-cse' for q in bank.questions) == 57
     assert sum(q.practice_ready and q.year == 2010 and q.book_slug == 'gate-cse' for q in bank.questions) == 64
@@ -95,4 +103,4 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     for questions in papers.values():
         assert len(questions) == 65
         assert sum(q.marks for q in questions) == 100
-    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 2684
+    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 2760

@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v32-checked-practice",
-  "generatedAt": "2026-12-03T08:50:37.406Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v33-checked-practice",
+  "generatedAt": "2026-12-03T11:09:59.745Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -192,7 +192,7 @@
         {
           "slug": "set-theory",
           "label": "Set Theory",
-          "count": 35
+          "count": 34
         },
         {
           "slug": "relation",
@@ -207,7 +207,7 @@
         {
           "slug": "lattice",
           "label": "Lattice",
-          "count": 13
+          "count": 14
         },
         {
           "slug": "group-theory",
@@ -450,12 +450,12 @@
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 99
+          "count": 100
         },
         {
           "slug": "recurrence-relation",
           "label": "Recurrence Relation",
-          "count": 50
+          "count": 49
         },
         {
           "slug": "algorithm-design",
@@ -512,13 +512,13 @@
     {
       "slug": "theory-of-computation",
       "label": "Theory of Computation",
-      "count": 305,
+      "count": 307,
       "file": "/pyq/subjects/theory-of-computation.json",
       "topics": [
         {
           "slug": "regular-expression",
           "label": "Regular Expression",
-          "count": 29
+          "count": 30
         },
         {
           "slug": "regular-grammar",
@@ -533,12 +533,12 @@
         {
           "slug": "finite-automata",
           "label": "Finite Automata",
-          "count": 73
+          "count": 72
         },
         {
           "slug": "context-free-grammar",
           "label": "Context Free Grammar",
-          "count": 15
+          "count": 17
         },
         {
           "slug": "context-free-language",
@@ -570,7 +570,7 @@
     {
       "slug": "compiler-design",
       "label": "Compiler Design",
-      "count": 179,
+      "count": 177,
       "file": "/pyq/subjects/compiler-design.json",
       "topics": [
         {
@@ -581,7 +581,7 @@
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 88
+          "count": 86
         },
         {
           "slug": "syntax-directed-translation",
@@ -975,7 +975,7 @@
             {
               "slug": "set-theory",
               "label": "Set Theory",
-              "count": 24
+              "count": 23
             },
             {
               "slug": "relation",
@@ -990,7 +990,7 @@
             {
               "slug": "lattice",
               "label": "Lattice",
-              "count": 11
+              "count": 12
             },
             {
               "slug": "group-theory",
@@ -1233,12 +1233,12 @@
             {
               "slug": "asymptotic-notation",
               "label": "Asymptotic Notation",
-              "count": 76
+              "count": 77
             },
             {
               "slug": "recurrence-relation",
               "label": "Recurrence Relation",
-              "count": 37
+              "count": 36
             },
             {
               "slug": "algorithm-design",
@@ -1295,13 +1295,13 @@
         {
           "slug": "theory-of-computation",
           "label": "Theory of Computation",
-          "count": 233,
+          "count": 235,
           "file": "/pyq/subjects/theory-of-computation.json",
           "topics": [
             {
               "slug": "regular-expression",
               "label": "Regular Expression",
-              "count": 18
+              "count": 19
             },
             {
               "slug": "regular-grammar",
@@ -1316,12 +1316,12 @@
             {
               "slug": "finite-automata",
               "label": "Finite Automata",
-              "count": 57
+              "count": 56
             },
             {
               "slug": "context-free-grammar",
               "label": "Context Free Grammar",
-              "count": 9
+              "count": 11
             },
             {
               "slug": "context-free-language",
@@ -1353,7 +1353,7 @@
         {
           "slug": "compiler-design",
           "label": "Compiler Design",
-          "count": 171,
+          "count": 169,
           "file": "/pyq/subjects/compiler-design.json",
           "topics": [
             {
@@ -1364,7 +1364,7 @@
             {
               "slug": "parsing",
               "label": "Parsing",
-              "count": 83
+              "count": 81
             },
             {
               "slug": "syntax-directed-translation",

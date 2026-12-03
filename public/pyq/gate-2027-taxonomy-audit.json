@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v32-checked-practice",
-  "bankGeneratedAt": "2026-12-03T08:50:37.406Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v33-checked-practice",
+  "bankGeneratedAt": "2026-12-03T11:09:59.745Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -47,25 +47,25 @@
       "coa": 283,
       "programming-data-structures": 394,
       "algorithms": 372,
-      "theory-of-computation": 305,
-      "compiler-design": 179,
+      "theory-of-computation": 307,
+      "compiler-design": 177,
       "operating-systems": 324,
       "databases": 246,
       "computer-networks": 257,
       "general-aptitude": 270
     },
     "questionScopeCounts": {
-      "current": 4127,
-      "supporting": 114,
+      "current": 4128,
+      "supporting": 113,
       "historical": 46,
       "review-required": 47
     },
     "questionTypes": {
       "AMBIGUOUS": 1,
       "MARKS_TO_ALL": 13,
-      "MCQ": 3309,
+      "MCQ": 3310,
       "MSQ": 245,
-      "NAT": 656,
+      "NAT": 655,
       "SUBJECTIVE": 20,
       "UNSUPPORTED": 90
     },
@@ -88,12 +88,12 @@
     },
     "answerProvenanceKinds": {
       "examside-key": 465,
-      "gateoverflow_top_answer": 35,
-      "independent_paper_review": 262,
+      "gateoverflow_top_answer": 33,
+      "independent_paper_review": 338,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
-      "legacy-structured": 1093,
-      "manual-audit": 2,
+      "legacy-structured": 1020,
+      "manual-audit": 1,
       "missing": 3,
       "official_key": 2,
       "official-answer-key": 5,
@@ -826,7 +826,7 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "set-theory",
       "status": "current",
-      "questionCount": 35
+      "questionCount": 34
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -847,7 +847,7 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "lattice",
       "status": "current",
-      "questionCount": 13
+      "questionCount": 14
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -1120,14 +1120,14 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "asymptotic-notation",
       "status": "current",
-      "questionCount": 99
+      "questionCount": 100
     },
     {
       "bankSubjectSlug": "algorithms",
       "canonicalSubjectId": "algorithms",
       "topicSlug": "recurrence-relation",
       "status": "supporting",
-      "questionCount": 50
+      "questionCount": 49
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1204,7 +1204,7 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "regular-expression",
       "status": "current",
-      "questionCount": 29
+      "questionCount": 30
     },
     {
       "bankSubjectSlug": "theory-of-computation",
@@ -1225,14 +1225,14 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "finite-automata",
       "status": "current",
-      "questionCount": 73
+      "questionCount": 72
     },
     {
       "bankSubjectSlug": "theory-of-computation",
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "context-free-grammar",
       "status": "current",
-      "questionCount": 15
+      "questionCount": 17
     },
     {
       "bankSubjectSlug": "theory-of-computation",
@@ -1281,7 +1281,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "parsing",
       "status": "current",
-      "questionCount": 88
+      "questionCount": 86
     },
     {
       "bankSubjectSlug": "compiler-design",

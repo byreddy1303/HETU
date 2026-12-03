@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v41-checked-practice",
-  "generatedAt": "2026-12-03T16:29:48.080Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v42-checked-practice",
+  "generatedAt": "2026-12-03T16:37:45.377Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -3966,10 +3966,10 @@
     "assignedCount": 4043,
     "missingCount": 0,
     "newlyAssignedCount": 2722,
-    "correctedExistingCount": 169,
+    "correctedExistingCount": 173,
     "distribution": {
-      "1": 1693,
-      "2": 2279,
+      "1": 1691,
+      "2": 2281,
       "4": 1,
       "5": 62,
       "6": 1,

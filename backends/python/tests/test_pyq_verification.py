@@ -57,9 +57,9 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     monkeypatch.setattr('app.services.pyq_catalog.local_test_bank_path', lambda: None)
     bank = _read_bundled_bank()
     manifest = practice_manifest(bank)
-    assert manifest['questionCount'] == 3061
-    assert len(manifest['practiceQuestionUids']) == 3061
-    assert manifest['firstYear'] == 2006
+    assert manifest['questionCount'] == 3083
+    assert len(manifest['practiceQuestionUids']) == 3083
+    assert manifest['firstYear'] == 2005
     assert manifest['lastYear'] == 2026
     papers = {}
     for q in bank.questions:
@@ -119,7 +119,7 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     assert sum(q.practice_ready and q.year == 2008 and q.book_slug == 'gate-cse' for q in bank.questions) == 73
     assert sum(q.practice_ready and q.year == 2009 and q.book_slug == 'gate-cse' for q in bank.questions) == 57
     assert sum(q.practice_ready and q.year == 2010 and q.book_slug == 'gate-cse' for q in bank.questions) == 64
-    assert book_counts['gate-cross-math'] + book_counts['gate-cross-digital'] == 506
+    assert book_counts['gate-cross-math'] + book_counts['gate-cross-digital'] == 528
     ee_matrix = bank.by_uid['es:gate-ee:C0GxK2gdOWzw3qhw']
     assert question_payload(ee_matrix)['answer'] == ['A', 'C']
     assert evaluate_answer(ee_matrix, 'A') and evaluate_answer(ee_matrix, 'C')
@@ -150,4 +150,4 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     for questions in papers.values():
         assert len(questions) == 65
         assert sum(q.marks for q in questions) == 100
-    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 3048
+    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 3070

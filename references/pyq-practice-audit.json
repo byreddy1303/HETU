@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v41-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v42-checked-practice",
   "questionCount": 4334,
   "uniqueIdCount": 4334,
   "missingMarksByBook": {
@@ -15,7 +15,7 @@
   "provenance": {
     "pdfMappingsChecked": 2435,
     "uidMappingsChecked": 30,
-    "archiveUrlMappingsChecked": 369,
+    "archiveUrlMappingsChecked": 347,
     "mismatches": []
   },
   "duplicateContentGroups": [
@@ -263,7 +263,7 @@
     ]
   ],
   "unquarantinedConflicts": [],
-  "archiveNumberCollisionGroups": 81,
+  "archiveNumberCollisionGroups": 80,
   "limitations": [
     "Mapping consistency is not independent proof of mathematical answer correctness.",
     "These PDF mappings check stored provenance; the separate official-key evidence fixture records the fresh source review.",

@@ -1,6 +1,6 @@
 {
   "auditedOn": "2026-12-03",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v41-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v42-checked-practice",
   "counts": {
     "questions": 4334,
     "books": 11,
@@ -13,7 +13,7 @@
     "missingMarks": 7,
     "quarantinedRows": 4,
     "officialKeysReviewedThisAudit": 2435,
-    "independentlyWorkedKeys": 626
+    "independentlyWorkedKeys": 648
   },
   "errors": [],
   "papers": [
@@ -755,7 +755,7 @@
       "year": 2005,
       "set": null,
       "questionCount": 3,
-      "marksRepresented": 6,
+      "marksRepresented": 5,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -765,7 +765,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 2
     },
     {
       "book": "gate-cross-digital",
@@ -773,7 +773,7 @@
       "year": 2005,
       "set": null,
       "questionCount": 5,
-      "marksRepresented": 5,
+      "marksRepresented": 7,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -783,7 +783,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 3
     },
     {
       "book": "gate-cross-digital",
@@ -2160,18 +2160,18 @@
       "paper": "GATE IN 2005",
       "year": 2005,
       "set": null,
-      "questionCount": 3,
-      "marksRepresented": 3,
+      "questionCount": 4,
+      "marksRepresented": 5,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
-      "availableObjectiveKeys": 3,
-      "standardScorableQuestions": 3,
+      "availableObjectiveKeys": 4,
+      "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 4
     },
     {
       "book": "gate-cross-math",
@@ -2189,25 +2189,25 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 5
     },
     {
       "book": "gate-cross-math",
       "paper": "GATE ME 2005",
       "year": 2005,
       "set": null,
-      "questionCount": 5,
-      "marksRepresented": 7,
+      "questionCount": 4,
+      "marksRepresented": 6,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
-      "availableObjectiveKeys": 5,
-      "standardScorableQuestions": 5,
+      "availableObjectiveKeys": 4,
+      "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 3
     },
     {
       "book": "gate-cross-math",
@@ -2225,7 +2225,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 1
     },
     {
       "book": "gate-cross-math",
@@ -2243,7 +2243,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 4
     },
     {
       "book": "gate-cross-math",

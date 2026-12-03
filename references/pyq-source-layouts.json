@@ -88674,6 +88674,665 @@
       "wrongAnswerPenaltyThirds": 1.5,
       "paperOrder": 84,
       "clarification": "The three relation tables are the common data for Questions 84 and 85."
+    },
+    {
+      "id": "es:gate-ce:Y8VBTAYBMtejjzEl",
+      "bookSlug": "gate-cross-math",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 1,
+      "printedNumber": 1,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/GATE-CE-2005.pdf",
+      "paperSha256": "762c3af9a563348e930964544111bd75858d28054b14f2ed00c60234295d5d90",
+      "paperFile": "cross-2005/ce.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            87,
+            111,
+            558,
+            159
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-ce-01.webp",
+      "imageSha256": "d0301d0d29c00d373c38abd219fa79a77c96c7580eebd76ac86c2b97c6e05095",
+      "width": 1026,
+      "height": 124,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "sourcePaperCode": "CE",
+      "paperOrder": 1
+    },
+    {
+      "id": "es:gate-ece:v3HcmfwfVRyF6Tno",
+      "bookSlug": "gate-cross-math",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 3,
+      "printedNumber": 3,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EC-2005.pdf",
+      "paperSha256": "c511d22617077caba13301aa1674efe9dd118092ead20b8b7cdd22c9d9e9f3f8",
+      "paperFile": "cross-2005/ec.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            87,
+            285,
+            558,
+            346
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-ec-03.webp",
+      "imageSha256": "681441c7b30869e9c1cfce2a57959c45f73341c48f5a6a52e982f71a89605f80",
+      "width": 1056,
+      "height": 154,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "sourcePaperCode": "EC",
+      "paperOrder": 3,
+      "clarification": "The event is an even first roll followed by an odd second roll."
+    },
+    {
+      "id": "es:gate-ece:5a103d269b8ff",
+      "bookSlug": "gate-cross-digital",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 18,
+      "printedNumber": 18,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EC-2005.pdf",
+      "paperSha256": "c511d22617077caba13301aa1674efe9dd118092ead20b8b7cdd22c9d9e9f3f8",
+      "paperFile": "cross-2005/ec.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            87,
+            376,
+            558,
+            440
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-ec-18.webp",
+      "imageSha256": "16d9c96125d58856afb07f55ddd45c4c4063e89780e77042b516a2612b05f7a4",
+      "width": 886,
+      "height": 133,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "sourcePaperCode": "EC",
+      "paperOrder": 18
+    },
+    {
+      "id": "es:gate-ece:WVy7mBEhq4EJctWb",
+      "bookSlug": "gate-cross-math",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 32,
+      "printedNumber": 32,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EC-2005.pdf",
+      "paperSha256": "c511d22617077caba13301aa1674efe9dd118092ead20b8b7cdd22c9d9e9f3f8",
+      "paperFile": "cross-2005/ec.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            87,
+            538,
+            558,
+            670
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-ec-32.webp",
+      "imageSha256": "38c4f4bbf424b9b695cf04d73a115c82b11efeb9b9f240836eb5e0750b0726b4",
+      "width": 942,
+      "height": 203,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "EC",
+      "paperOrder": 32
+    },
+    {
+      "id": "es:gate-ece:zhC4ESuctGtOHj8D",
+      "bookSlug": "gate-cross-math",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 33,
+      "printedNumber": 33,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EC-2005.pdf",
+      "paperSha256": "c511d22617077caba13301aa1674efe9dd118092ead20b8b7cdd22c9d9e9f3f8",
+      "paperFile": "cross-2005/ec.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            87,
+            673,
+            558,
+            693
+          ]
+        },
+        {
+          "page": 8,
+          "box": [
+            87,
+            70,
+            558,
+            168
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-ec-33.webp",
+      "imageSha256": "3cf9439cc9e637e95bf9b3ee8e830d1bad14a1625ea8a90e301ea187efad505e",
+      "width": 848,
+      "height": 284,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "EC",
+      "paperOrder": 33
+    },
+    {
+      "id": "es:gate-ece:wj32Qe9diCoEWa4h",
+      "bookSlug": "gate-cross-math",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 37,
+      "printedNumber": 37,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EC-2005.pdf",
+      "paperSha256": "c511d22617077caba13301aa1674efe9dd118092ead20b8b7cdd22c9d9e9f3f8",
+      "paperFile": "cross-2005/ec.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            87,
+            250,
+            558,
+            482
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-ec-37.webp",
+      "imageSha256": "69a3d151ea77b379a48919d2e09d80c59d98c6ad1ef588c3ec7138c2cf044430",
+      "width": 1014,
+      "height": 521,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "EC",
+      "paperOrder": 37,
+      "clarification": "Use the displayed matrix entries and the lengths of its four orthogonal rows."
+    },
+    {
+      "id": "es:gate-ece:PK1s5sB5moV47Ado",
+      "bookSlug": "gate-cross-digital",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 54,
+      "printedNumber": 54,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EC-2005.pdf",
+      "paperSha256": "c511d22617077caba13301aa1674efe9dd118092ead20b8b7cdd22c9d9e9f3f8",
+      "paperFile": "cross-2005/ec.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            87,
+            632,
+            558,
+            696
+          ]
+        },
+        {
+          "page": 14,
+          "box": [
+            87,
+            70,
+            558,
+            264
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-ec-54.webp",
+      "imageSha256": "6d78ac7deaa06d0a2589397b1b031ed131a04beaa6c190848bdaf8e7a57303b7",
+      "width": 770,
+      "height": 604,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "EC",
+      "paperOrder": 54
+    },
+    {
+      "id": "es:gate-ece:6NTWCqht8BlNZ98T",
+      "bookSlug": "gate-cross-digital",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 56,
+      "printedNumber": 56,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EC-2005.pdf",
+      "paperSha256": "c511d22617077caba13301aa1674efe9dd118092ead20b8b7cdd22c9d9e9f3f8",
+      "paperFile": "cross-2005/ec.pdf",
+      "parts": [
+        {
+          "page": 14,
+          "box": [
+            87,
+            498,
+            558,
+            619
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-ec-56.webp",
+      "imageSha256": "df572c3e9eadfcb46320303c0a91ad6d379b23aa89c6920bb3939016726ac21b",
+      "width": 1055,
+      "height": 162,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "EC",
+      "paperOrder": 56
+    },
+    {
+      "id": "es:gate-ee:wwhPeslkeGXSc9wO",
+      "bookSlug": "gate-cross-math",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 9,
+      "printedNumber": 9,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EE-2005.pdf",
+      "paperSha256": "a79c2d9246fff87e2ab2212b888c1b65366a3c71bd7de130de147fb1bb576bf8",
+      "paperFile": "cross-2005/ee-forum.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            87,
+            377,
+            558,
+            472
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-ee-09.webp",
+      "imageSha256": "1b6ea9d765cf840a76b37c8cd76dbfdeb6d25096004eed057b380c26e79cdf4c",
+      "width": 1059,
+      "height": 233,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "sourcePaperCode": "EE",
+      "paperOrder": 9
+    },
+    {
+      "id": "es:gate-ee:lyD2azHh61s3JeyR",
+      "bookSlug": "gate-cross-math",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 10,
+      "printedNumber": 10,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EE-2005.pdf",
+      "paperSha256": "a79c2d9246fff87e2ab2212b888c1b65366a3c71bd7de130de147fb1bb576bf8",
+      "paperFile": "cross-2005/ee-forum.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            87,
+            483,
+            558,
+            580
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-ee-10.webp",
+      "imageSha256": "c961ff1dcb0fc27ba4eede687c8a60226a6ac1788dea1dbaf2f3c0be240d3db0",
+      "width": 918,
+      "height": 224,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "sourcePaperCode": "EE",
+      "paperOrder": 10
+    },
+    {
+      "id": "es:gate-ee:wKjWlHRIFLYehwPy",
+      "bookSlug": "gate-cross-digital",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 26,
+      "printedNumber": 26,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EE-2005.pdf",
+      "paperSha256": "a79c2d9246fff87e2ab2212b888c1b65366a3c71bd7de130de147fb1bb576bf8",
+      "paperFile": "cross-2005/ee-forum.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            87,
+            230,
+            558,
+            335
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-ee-26.webp",
+      "imageSha256": "c53558bcccebdfe55ddb59b0c674d0010a6a593afd7f2a8b6085d77025a485fb",
+      "width": 845,
+      "height": 231,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "sourcePaperCode": "EE",
+      "paperOrder": 26
+    },
+    {
+      "id": "es:gate-ee:OCe4MNwn8yrNSzt2",
+      "bookSlug": "gate-cross-math",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 41,
+      "printedNumber": 41,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EE-2005.pdf",
+      "paperSha256": "a79c2d9246fff87e2ab2212b888c1b65366a3c71bd7de130de147fb1bb576bf8",
+      "paperFile": "cross-2005/ee-forum.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            87,
+            414,
+            558,
+            565
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-ee-41.webp",
+      "imageSha256": "b24ec504740a4625ed6134a703aa05dba2345538a7506fbc8ab2780cb7cc3bbb",
+      "width": 1058,
+      "height": 305,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "EE",
+      "paperOrder": 41
+    },
+    {
+      "id": "es:gate-ee:SaL6N8LAd208KNfj",
+      "bookSlug": "gate-cross-math",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 42,
+      "printedNumber": 42,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EE-2005.pdf",
+      "paperSha256": "a79c2d9246fff87e2ab2212b888c1b65366a3c71bd7de130de147fb1bb576bf8",
+      "paperFile": "cross-2005/ee-forum.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            87,
+            566,
+            558,
+            694
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-ee-42.webp",
+      "imageSha256": "66105726dcc18e6b153e9fed0c769276e703ad613223b2d683f9304315f65226",
+      "width": 1017,
+      "height": 239,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "EE",
+      "paperOrder": 42
+    },
+    {
+      "id": "es:gate-ee:azk7M37RrMzOUrkT",
+      "bookSlug": "gate-cross-math",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 43,
+      "printedNumber": 43,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EE-2005.pdf",
+      "paperSha256": "a79c2d9246fff87e2ab2212b888c1b65366a3c71bd7de130de147fb1bb576bf8",
+      "paperFile": "cross-2005/ee-forum.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            87,
+            68,
+            558,
+            125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-ee-43.webp",
+      "imageSha256": "186d20ed543504bad698652a00226f939f291752ac1f67140c142b864042f97d",
+      "width": 1057,
+      "height": 141,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "EE",
+      "paperOrder": 43
+    },
+    {
+      "id": "es:gate-ee:h9diQecoE5EPRFhE",
+      "bookSlug": "gate-cross-digital",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 75,
+      "printedNumber": 75,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EE-2005.pdf",
+      "paperSha256": "a79c2d9246fff87e2ab2212b888c1b65366a3c71bd7de130de147fb1bb576bf8",
+      "paperFile": "cross-2005/ee-forum.pdf",
+      "parts": [
+        {
+          "page": 17,
+          "box": [
+            87,
+            69,
+            558,
+            187
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-ee-75.webp",
+      "imageSha256": "42d3af61ed7187d6f61e97ef392d77980fefbabbf542f7f86cda80c7c9af1fda",
+      "width": 845,
+      "height": 255,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "EE",
+      "paperOrder": 75
+    },
+    {
+      "id": "es:gate-in:8fdibGX2pzYYbSkH",
+      "bookSlug": "gate-cross-math",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 1,
+      "printedNumber": 1,
+      "paperUrl": "https://s3.amazonaws.com/media.careerlauncher.com/acads_download_section/gate/GATE%20IN%202005%20Actual%20Paper.pdf",
+      "paperSha256": "c09783379274a15bf13c3c13d092ac7c1afdb87e1dee4464e98994d1da43bd27",
+      "paperFile": "cross-2005/in.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            31,
+            166,
+            493,
+            212
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-in-01.webp",
+      "imageSha256": "1a0305475075a67df3ab9b42ab1e4d80d0dcac692f98547955a700d753bba9f5",
+      "width": 1047,
+      "height": 131,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "sourcePaperCode": "IN",
+      "paperOrder": 1
+    },
+    {
+      "id": "es:gate-in:Xs5qRAZ4Uf25ogtH",
+      "bookSlug": "gate-cross-math",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 2,
+      "printedNumber": 2,
+      "paperUrl": "https://s3.amazonaws.com/media.careerlauncher.com/acads_download_section/gate/GATE%20IN%202005%20Actual%20Paper.pdf",
+      "paperSha256": "c09783379274a15bf13c3c13d092ac7c1afdb87e1dee4464e98994d1da43bd27",
+      "paperFile": "cross-2005/in.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            31,
+            216,
+            493,
+            270
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-in-02.webp",
+      "imageSha256": "391e80259aa4ba97f7f10f31adfea3c3efeaa749ae8c7b332b97ca49792a098f",
+      "width": 1059,
+      "height": 149,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "sourcePaperCode": "IN",
+      "paperOrder": 2
+    },
+    {
+      "id": "es:gate-in:7EhpbT75C6NwLuZz",
+      "bookSlug": "gate-cross-math",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 6,
+      "printedNumber": 6,
+      "paperUrl": "https://s3.amazonaws.com/media.careerlauncher.com/acads_download_section/gate/GATE%20IN%202005%20Actual%20Paper.pdf",
+      "paperSha256": "c09783379274a15bf13c3c13d092ac7c1afdb87e1dee4464e98994d1da43bd27",
+      "paperFile": "cross-2005/in.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            31,
+            467,
+            493,
+            531
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-in-06.webp",
+      "imageSha256": "43113a93f3f1868a323abe63a7907c166dd4caf8a8705c657c2d387ff5d674b7",
+      "width": 828,
+      "height": 172,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "sourcePaperCode": "IN",
+      "paperOrder": 6,
+      "clarification": "Use the standard model in which the starting weekday is equally likely to be any of the seven weekdays."
+    },
+    {
+      "id": "es:gate-me:6SMDatwrLd1wdTWs",
+      "bookSlug": "gate-cross-math",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 31,
+      "printedNumber": 31,
+      "paperUrl": "https://s3.amazonaws.com/media.careerlauncher.com/acads_download_section/gate/GATE%20IN%202005%20Actual%20Paper.pdf",
+      "paperSha256": "c09783379274a15bf13c3c13d092ac7c1afdb87e1dee4464e98994d1da43bd27",
+      "paperFile": "cross-2005/in.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            31,
+            81,
+            493,
+            179
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-in-31.webp",
+      "imageSha256": "e4eae38dbd24856ae2d0067f97db2f0bee370fd58c85e8f20ecc202773caf2f1",
+      "width": 1058,
+      "height": 234,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "IN",
+      "paperOrder": 31
+    },
+    {
+      "id": "es:gate-me:Ag1KLqFewcF3VVGR",
+      "bookSlug": "gate-cross-math",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 4,
+      "printedNumber": 4,
+      "paperUrl": "https://freeexampapers.com/exam-papers/GATE-Mechanical-Engineering/ME2005.pdf",
+      "paperSha256": "60d19714cb6563a9e9713a803af78d79b70c30905c60359b9954202c0e20cfb3",
+      "paperFile": "cross-2005/me-archive.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            87,
+            403,
+            558,
+            467
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-me-04.webp",
+      "imageSha256": "032e8cfa54f06dc20d2ebbbba305c7e723fc88a321eb20cfec4b5f831e64b3b9",
+      "width": 1058,
+      "height": 113,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "sourcePaperCode": "ME",
+      "paperOrder": 4
+    },
+    {
+      "id": "es:gate-me:EIU3iy7mCtdk49xa",
+      "bookSlug": "gate-cross-math",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 31,
+      "printedNumber": 31,
+      "paperUrl": "https://freeexampapers.com/exam-papers/GATE-Mechanical-Engineering/ME2005.pdf",
+      "paperSha256": "60d19714cb6563a9e9713a803af78d79b70c30905c60359b9954202c0e20cfb3",
+      "paperFile": "cross-2005/me-archive.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            87,
+            104,
+            558,
+            266
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-me-31.webp",
+      "imageSha256": "61012e3608f2e51a76b248d9d8a2a3cf2ea022b1bd55f0f854115712d75e00e3",
+      "width": 942,
+      "height": 341,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "ME",
+      "paperOrder": 31
+    },
+    {
+      "id": "es:gate-me:eJE6Z5qKtlceQPl5",
+      "bookSlug": "gate-cross-math",
+      "year": 2005,
+      "set": null,
+      "masterNumber": 38,
+      "printedNumber": 38,
+      "paperUrl": "https://freeexampapers.com/exam-papers/GATE-Mechanical-Engineering/ME2005.pdf",
+      "paperSha256": "60d19714cb6563a9e9713a803af78d79b70c30905c60359b9954202c0e20cfb3",
+      "paperFile": "cross-2005/me-archive.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            87,
+            135,
+            558,
+            213
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2005-me-38.webp",
+      "imageSha256": "fda39b5dfd7ae1b1f7a7423e7d4e4d8d7cf68f512110c7292a343fe22c6f50c5",
+      "width": 1059,
+      "height": 142,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "ME",
+      "paperOrder": 38
     }
   ]
 }

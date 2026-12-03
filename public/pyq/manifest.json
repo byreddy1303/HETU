@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v25-checked-practice",
-  "generatedAt": "2026-12-03T04:12:55.039Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v26-checked-practice",
+  "generatedAt": "2026-12-03T04:19:58.494Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -9,9 +9,9 @@
   "questionCount": 4334,
   "imageCount": 706,
   "answerStatuses": {
-    "available": 4231,
+    "available": 4230,
     "ambiguous": 1,
-    "marks-to-all": 12,
+    "marks-to-all": 13,
     "unsupported": 90
   },
   "years": [
@@ -69,11 +69,11 @@
     },
     {
       "year": 2013,
-      "count": 95
+      "count": 94
     },
     {
       "year": 2012,
-      "count": 109
+      "count": 110
     },
     {
       "year": 2011,
@@ -2310,11 +2310,11 @@
         },
         {
           "year": 2013,
-          "count": 4
+          "count": 3
         },
         {
           "year": 2012,
-          "count": 7
+          "count": 8
         },
         {
           "year": 2011,
@@ -2449,9 +2449,9 @@
       "firstYear": 1994,
       "lastYear": 2026,
       "answerStatuses": {
-        "available": 424,
+        "available": 423,
         "ambiguous": 0,
-        "marks-to-all": 0,
+        "marks-to-all": 1,
         "unsupported": 0
       },
       "years": [
@@ -3727,9 +3727,9 @@
   "verifiedPdfMarkMetadata": {
     "policyVersion": "pdf-answer-key-marks-v1",
     "authoritativeSourceKind": "pdf_answer_key",
-    "questionCount": 2313,
-    "oneMarkCount": 1042,
-    "twoMarkCount": 1149,
+    "questionCount": 2356,
+    "oneMarkCount": 1063,
+    "twoMarkCount": 1171,
     "correctedQuestionIds": [
       "go:523026",
       "go:523027",
@@ -3936,10 +3936,10 @@
     "assignedCount": 4043,
     "missingCount": 0,
     "newlyAssignedCount": 2722,
-    "correctedExistingCount": 131,
+    "correctedExistingCount": 140,
     "distribution": {
-      "1": 1717,
-      "2": 2255,
+      "1": 1714,
+      "2": 2258,
       "4": 1,
       "5": 62,
       "6": 1,

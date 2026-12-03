@@ -66054,6 +66054,1210 @@
       "width": 820,
       "height": 320,
       "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ce:0qJB2BOAAx4evkvq",
+      "bookSlug": "gate-cross-math",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 37,
+      "printedNumber": 27,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ce2012.pdf",
+      "paperSha256": "af3ef69d832a39a9e78a6b7735643caaa50ab788065662f593acfe720a5a1eef",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-ce-paper.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            27,
+            296,
+            570.4400024414062,
+            364.97
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-ce-a-37.webp",
+      "imageSha256": "1dbbeee97022643913a1d656830ebaf3c0fb63afb95127fd257f3b1f124d7c88",
+      "width": 1117,
+      "height": 152,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:81bLBZIKnKou4zLB",
+      "bookSlug": "gate-cross-math",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 12,
+      "printedNumber": 2,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ce2012.pdf",
+      "paperSha256": "af3ef69d832a39a9e78a6b7735643caaa50ab788065662f593acfe720a5a1eef",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-ce-paper.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            27,
+            188.66,
+            570.4400024414062,
+            265.37
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-ce-a-12.webp",
+      "imageSha256": "f769f69db41fe94d4273234e13b9e3856d96c79708ebb86e57dfea6183903406",
+      "width": 1115,
+      "height": 151,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:nSjAHAv5cBLz1Z11",
+      "bookSlug": "gate-cross-math",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 38,
+      "printedNumber": 28,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ce2012.pdf",
+      "paperSha256": "af3ef69d832a39a9e78a6b7735643caaa50ab788065662f593acfe720a5a1eef",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-ce-paper.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            27,
+            364.97,
+            570.4400024414062,
+            414.91
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-ce-a-38.webp",
+      "imageSha256": "1db29a71fb0589682b5f51b6924d7343127d4e3f3907339994e69a35ed5bb985",
+      "width": 1014,
+      "height": 135,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ece:hYBDOwOykd7WXpNF",
+      "bookSlug": "gate-cross-digital",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 29,
+      "printedNumber": 19,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ec2012.pdf",
+      "paperSha256": "862ca21025e2e987b11a8cbbde3641f36f06d81d97638afc3f49175fbd4e8f63",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            27,
+            147,
+            570.4400024414062,
+            205
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-ec-a-29.webp",
+      "imageSha256": "afcce9cef61827b92c6b74e8ee11613cffb878dc2ea24118f08d72698d6cc8de",
+      "width": 979,
+      "height": 142,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:6PkmzQRw0r6EhjpX",
+      "bookSlug": "gate-cross-digital",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 17,
+      "printedNumber": 7,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ec2012.pdf",
+      "paperSha256": "862ca21025e2e987b11a8cbbde3641f36f06d81d97638afc3f49175fbd4e8f63",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            27,
+            219,
+            570.4400024414062,
+            272
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-ec-a-17.webp",
+      "imageSha256": "8d1cdb58afe433ff667215f726f12c1293d337d8240170daa332744a5cb40bac",
+      "width": 1116,
+      "height": 122,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:nHTSU66YtErAare1",
+      "bookSlug": "gate-cross-digital",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 53,
+      "printedNumber": 43,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ec2012.pdf",
+      "paperSha256": "862ca21025e2e987b11a8cbbde3641f36f06d81d97638afc3f49175fbd4e8f63",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            27,
+            414.19,
+            570.4400024414062,
+            802.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-ec-a-53.webp",
+      "imageSha256": "ac030413c226d44813fd262e84293c692c3288691f9171a120485b36a3caf200",
+      "width": 1154,
+      "height": 825,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:bytwbLbs0YLjtniP",
+      "bookSlug": "gate-cross-digital",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 16,
+      "printedNumber": 6,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ec2012.pdf",
+      "paperSha256": "862ca21025e2e987b11a8cbbde3641f36f06d81d97638afc3f49175fbd4e8f63",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            27,
+            85.7,
+            570.4400024414062,
+            219
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-ec-a-16.webp",
+      "imageSha256": "eba808bcc25a45227ddf305202d5cd66c94075dcecf51aecb4e37ea74ac94f99",
+      "width": 1012,
+      "height": 303,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:WifHHf5YQ5r6BO5g",
+      "bookSlug": "gate-cross-math",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 34,
+      "printedNumber": 24,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ec2012.pdf",
+      "paperSha256": "862ca21025e2e987b11a8cbbde3641f36f06d81d97638afc3f49175fbd4e8f63",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            27,
+            85.7,
+            570.4400024414062,
+            153.62
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-ec-a-34.webp",
+      "imageSha256": "97f5a6885ffca2a84d5be10ee788d175d4b2887669b1a37596ee407c26e60b1d",
+      "width": 1116,
+      "height": 134,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:43IcVn4Gh7Q4Tfa3",
+      "bookSlug": "gate-cross-math",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 46,
+      "printedNumber": 36,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ec2012.pdf",
+      "paperSha256": "862ca21025e2e987b11a8cbbde3641f36f06d81d97638afc3f49175fbd4e8f63",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            27,
+            642.1,
+            570.4400024414062,
+            802.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-ec-a-46.webp",
+      "imageSha256": "fcdb99a3702e1a243789ca02f8a1e87c72d8b2cf3d55015c1ae8cead0b2ff73a",
+      "width": 1154,
+      "height": 301,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:iNcP7EcArDPMkAMi",
+      "bookSlug": "gate-cross-math",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 57,
+      "printedNumber": 47,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ec2012.pdf",
+      "paperSha256": "862ca21025e2e987b11a8cbbde3641f36f06d81d97638afc3f49175fbd4e8f63",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            27,
+            505.03,
+            570.4400024414062,
+            802.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-ec-a-57.webp",
+      "imageSha256": "7a6b799ef4628248c8a71455559e49e43acdedc75f9f992850640fc94ec76804",
+      "width": 1154,
+      "height": 616,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ee:WFLNViBuTnNUg2xi",
+      "bookSlug": "gate-cross-digital",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 29,
+      "printedNumber": 19,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ee2012.pdf",
+      "paperSha256": "375149698ad6977a2047de151bd9bdf5669fe7d6c3439551511a8dd736d203ce",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-ee-paper.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            27,
+            700.66,
+            570.4400024414062,
+            802.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-ee-a-29.webp",
+      "imageSha256": "ef3c316528a018afdb5aa38fd9904975d27ae01eaf85b06498af0e62434e3898",
+      "width": 1154,
+      "height": 166,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:rm2TFEspdFhtWByo",
+      "bookSlug": "gate-cross-digital",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 17,
+      "printedNumber": 7,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ee2012.pdf",
+      "paperSha256": "375149698ad6977a2047de151bd9bdf5669fe7d6c3439551511a8dd736d203ce",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-ee-paper.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            27,
+            88.7,
+            570.4400024414062,
+            162.5
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-ee-a-17.webp",
+      "imageSha256": "4a4f5eb0b1543f1cee42467bb45916feaf3cdabb13aac08f70d3fe27fc5b36d8",
+      "width": 973,
+      "height": 153,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:9wJnpodRLYUpeXc1",
+      "bookSlug": "gate-cross-digital",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 30,
+      "printedNumber": 20,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ee2012.pdf",
+      "paperSha256": "375149698ad6977a2047de151bd9bdf5669fe7d6c3439551511a8dd736d203ce",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-ee-paper.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            27,
+            85.7,
+            570.4400024414062,
+            227.78
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-ee-a-30.webp",
+      "imageSha256": "578212567805b42763b471b3a5904df67ca428715f3a9f2310cd1e66ac9c5702",
+      "width": 1006,
+      "height": 312,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:WF6ZX2yhmySlGCVF",
+      "bookSlug": "gate-cross-digital",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 40,
+      "printedNumber": 30,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ee2012.pdf",
+      "paperSha256": "375149698ad6977a2047de151bd9bdf5669fe7d6c3439551511a8dd736d203ce",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-ee-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            27,
+            278.45,
+            570.4400024414062,
+            589.66
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-ee-a-40.webp",
+      "imageSha256": "3b578c2c669950c4aa16c18b6736bc6aa3f4be198d6e8eed08d4b69a4417cd53",
+      "width": 901,
+      "height": 689,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:jXyBWM4oY1xeOJCu",
+      "bookSlug": "gate-cross-math",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ee2012.pdf",
+      "paperSha256": "375149698ad6977a2047de151bd9bdf5669fe7d6c3439551511a8dd736d203ce",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-ee-paper.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            27,
+            110,
+            570.4400024414062,
+            165
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-ee-a-11.webp",
+      "imageSha256": "dcd9306e5fa8272acc5b3f587f1e5084ce95dd8deb99141b5854d793ec3e383a",
+      "width": 1116,
+      "height": 129,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:b3ioOzRnK0hDJwdf",
+      "bookSlug": "gate-cross-math",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 47,
+      "printedNumber": 37,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ee2012.pdf",
+      "paperSha256": "375149698ad6977a2047de151bd9bdf5669fe7d6c3439551511a8dd736d203ce",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-ee-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            27,
+            156.98,
+            570.4400024414062,
+            217.7
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-ee-a-47.webp",
+      "imageSha256": "00acc9b2a780ff8390feaf1795f93eb0445b6a8dae944577cff1712ad588fefd",
+      "width": 1029,
+      "height": 122,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:fatQOKOglBQrcN7G",
+      "bookSlug": "gate-cross-math",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 36,
+      "printedNumber": 26,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ee2012.pdf",
+      "paperSha256": "375149698ad6977a2047de151bd9bdf5669fe7d6c3439551511a8dd736d203ce",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-ee-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            27,
+            347.33,
+            570.4400024414062,
+            454.87
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-ee-a-36.webp",
+      "imageSha256": "45fbd8654e7fd92e0bba5ca6602713f79459bf662a74045ab77490fa89352f7d",
+      "width": 756,
+      "height": 226,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-in:fk24FqclEgEt7Rmv",
+      "bookSlug": "gate-cross-math",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 13,
+      "printedNumber": 3,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/in2012.pdf",
+      "paperSha256": "5806af87ec12fdbca3dfdf5c202fe5a52412d91fbc0a8f9b6518e90e4346d267",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-in-paper.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            27,
+            237,
+            570.4400024414062,
+            299.45
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-in-a-13.webp",
+      "imageSha256": "fe84275cb7868dacf19e3d6ff9764ddf0a9818bd82b5deb3a748fb6ffd2935d6",
+      "width": 1116,
+      "height": 133,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-in:gPNwXSA0VfkRR6ZP",
+      "bookSlug": "gate-cross-math",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 37,
+      "printedNumber": 27,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/in2012.pdf",
+      "paperSha256": "5806af87ec12fdbca3dfdf5c202fe5a52412d91fbc0a8f9b6518e90e4346d267",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-in-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            27,
+            608,
+            570.4400024414062,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-in-a-37.webp",
+      "imageSha256": "2c41ec7996d55ba9bf1170fd3a561e3a2e8a7abb29f733d14ca7c24be492c5e2",
+      "width": 756,
+      "height": 209,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-in:PvKb0EM2lGLybU5V",
+      "bookSlug": "gate-cross-math",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 36,
+      "printedNumber": 26,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/in2012.pdf",
+      "paperSha256": "5806af87ec12fdbca3dfdf5c202fe5a52412d91fbc0a8f9b6518e90e4346d267",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-in-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            27,
+            559,
+            570.4400024414062,
+            607
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-in-a-36.webp",
+      "imageSha256": "fda14579fe7b7820cd8be38877c8548bb356cdf13ef47b3fffd192cb649afc70",
+      "width": 1117,
+      "height": 122,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-me:llTGhQ0C8H2RrdOf",
+      "bookSlug": "gate-cross-math",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 46,
+      "printedNumber": 36,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/me2012.pdf",
+      "paperSha256": "13cd4b22d11546f936de266237488c46c920de2789a4e9e44e95c4a9df530419",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-me-paper.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            27,
+            84.02,
+            570.4400024414062,
+            191.06
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-me-a-46.webp",
+      "imageSha256": "9752f4bae50deab5a9c0db6fdb55499381f238663882cd606e5690c4025b308d",
+      "width": 951,
+      "height": 271,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:9XAfRkBrHt4O2449",
+      "bookSlug": "gate-cross-math",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 57,
+      "printedNumber": 47,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/me2012.pdf",
+      "paperSha256": "13cd4b22d11546f936de266237488c46c920de2789a4e9e44e95c4a9df530419",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-me-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            27,
+            613.9,
+            570.4400024414062,
+            802.68
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-me-a-57.webp",
+      "imageSha256": "800acaaa7b16fed7be1ddb017399bdf790b23438b8e193451a24668b8c5c0cfc",
+      "width": 1154,
+      "height": 366,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:l8dwXUroEt2xOJJB",
+      "bookSlug": "gate-cross-math",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 9,
+      "printedNumber": 64,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/me2012.pdf",
+      "paperSha256": "13cd4b22d11546f936de266237488c46c920de2789a4e9e44e95c4a9df530419",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-me-paper.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            27,
+            159.62,
+            570.4400024414062,
+            280.61
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-me-a-09.webp",
+      "imageSha256": "ac6a1bc133b14f5580290fccff41a958278411e09fdf33a3ebe02711c4913fac",
+      "width": 1108,
+      "height": 267,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:s2y4pbI908T4pWs4",
+      "bookSlug": "gate-cross-math",
+      "year": 2012,
+      "set": null,
+      "masterNumber": 55,
+      "printedNumber": 45,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/me2012.pdf",
+      "paperSha256": "13cd4b22d11546f936de266237488c46c920de2789a4e9e44e95c4a9df530419",
+      "paperFile": "cross-legacy/archives-2011-2013/2012-me-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            27,
+            449.23,
+            570.4400024414062,
+            523.27
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2012-me-a-55.webp",
+      "imageSha256": "0b45d1a878e6716957e51987b3079dd40b928b0a07e754074ff62a8214fc0e2e",
+      "width": 1115,
+      "height": 174,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-ce:zWmYKZxFay5xUEJx",
+      "bookSlug": "gate-cross-math",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 39,
+      "printedNumber": 29,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ce2013.pdf",
+      "paperSha256": "049060323b5299bf1cd335f24f64d70959af0e6226a3947e2c5799ea3333b469",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-ce-paper.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            27,
+            402.18,
+            570.219970703125,
+            484.32
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-ce-a-39.webp",
+      "imageSha256": "77f6ead0e70482f851be81ff548aff5212af3b69f1209ff2af4284fc5dc1afbf",
+      "width": 1099,
+      "height": 151,
+      "wrongAnswerPenaltyThirds": 0,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ce:ljnb3QlifxkGepxa",
+      "bookSlug": "gate-cross-math",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 12,
+      "printedNumber": 2,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ce2013.pdf",
+      "paperSha256": "049060323b5299bf1cd335f24f64d70959af0e6226a3947e2c5799ea3333b469",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-ce-paper.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            27,
+            175.14,
+            570.219970703125,
+            258.48
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-ce-a-12.webp",
+      "imageSha256": "4580899d5e1f5c2e3fca10471a62d4e4a5bfecb7205b23b7ff0982c955956e8d",
+      "width": 1116,
+      "height": 107,
+      "wrongAnswerPenaltyThirds": 0,
+      "sourcePaperCode": "CE"
+    },
+    {
+      "id": "es:gate-ece:xlb1qeiJK9De231Z",
+      "bookSlug": "gate-cross-digital",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ec2013.pdf",
+      "paperSha256": "69e51dad0fc391513b79f20e96d96a77000e60cf53cc5331f5dde59c837bb42b",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            27,
+            110.64,
+            587.0,
+            185.76
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-ec-a-11.webp",
+      "imageSha256": "ca2f264808714bc3d959db973a0767f99653068ccfdf2e39b40093e2cdba09b9",
+      "width": 1064,
+      "height": 145,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:XdR5FuFDTEnGf7Db",
+      "bookSlug": "gate-cross-math",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 36,
+      "printedNumber": 26,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ec2013.pdf",
+      "paperSha256": "69e51dad0fc391513b79f20e96d96a77000e60cf53cc5331f5dde59c837bb42b",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            27,
+            105.84,
+            587.0,
+            176.4
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-ec-a-36.webp",
+      "imageSha256": "8ef302e9778845a6603ac21a70195a62e89b42280281bc1dd6d1e307eaada6af",
+      "width": 1060,
+      "height": 159,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:GzrAEYrej8XuisoU",
+      "bookSlug": "gate-cross-math",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 48,
+      "printedNumber": 38,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ec2013.pdf",
+      "paperSha256": "69e51dad0fc391513b79f20e96d96a77000e60cf53cc5331f5dde59c837bb42b",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            27,
+            439.32,
+            587.0,
+            527.52
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-ec-a-48.webp",
+      "imageSha256": "c4f2bfeb0c7a4122d1c349d8d2bd0404fef2be2dba7b8b6245a39a40592084ae",
+      "width": 1064,
+      "height": 165,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:hqQSGj2zy7gOTtVi",
+      "bookSlug": "gate-cross-math",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 37,
+      "printedNumber": 27,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ec2013.pdf",
+      "paperSha256": "69e51dad0fc391513b79f20e96d96a77000e60cf53cc5331f5dde59c837bb42b",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            27,
+            176.4,
+            587.0,
+            325.44
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-ec-a-37.webp",
+      "imageSha256": "365e015af02b38386abad2aee775fe4a0dadecb666b017acf706ad751e798e9e",
+      "width": 1064,
+      "height": 322,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:9BMiMFOuisiF5wok",
+      "bookSlug": "gate-cross-math",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 29,
+      "printedNumber": 19,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ec2013.pdf",
+      "paperSha256": "69e51dad0fc391513b79f20e96d96a77000e60cf53cc5331f5dde59c837bb42b",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-ec-paper.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            27,
+            601.92,
+            587.0,
+            753.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-ec-a-29.webp",
+      "imageSha256": "93e76c74dfab889468e1579d13986235339d82d0215d74aef59bef22ff66a03c",
+      "width": 1087,
+      "height": 288,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ee:4bexPXZRYWq9dW6K",
+      "bookSlug": "gate-cross-digital",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 26,
+      "printedNumber": 16,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ee2013.pdf",
+      "paperSha256": "5f91301bee4f420612ddc6bf370a572d79fa8c65a82ec6871310857f11a4fe92",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-ee-paper.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            27,
+            362.64,
+            587.0,
+            428.88
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-ee-a-26.webp",
+      "imageSha256": "2072e9651f94dc5fbd2bd39f463d5dad0ef4edf082ccbd3bd057b80d61f12da6",
+      "width": 1052,
+      "height": 145,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:BRcxWgN4ljyWToGb",
+      "bookSlug": "gate-cross-digital",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 47,
+      "printedNumber": 37,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ee2013.pdf",
+      "paperSha256": "5f91301bee4f420612ddc6bf370a572d79fa8c65a82ec6871310857f11a4fe92",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-ee-paper.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            27,
+            79.68,
+            587.0,
+            242.28
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-ee-a-47.webp",
+      "imageSha256": "dec3fea3f0267a7a987e765505446ae1630e6194ae34d6e8085909f8ccfd5ee0",
+      "width": 1052,
+      "height": 364,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:Gxv0IWidRn37KTjh",
+      "bookSlug": "gate-cross-math",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 21,
+      "printedNumber": 11,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ee2013.pdf",
+      "paperSha256": "5f91301bee4f420612ddc6bf370a572d79fa8c65a82ec6871310857f11a4fe92",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-ee-paper.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            27,
+            623.4,
+            587.0,
+            753.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-ee-a-21.webp",
+      "imageSha256": "a38585c611011ef9409cedb01e092db846b29f97b75d6aa7aefa603d83e3bcec",
+      "width": 1087,
+      "height": 238,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:gByZ9oIivACAxJ10",
+      "bookSlug": "gate-cross-math",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 35,
+      "printedNumber": 25,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ee2013.pdf",
+      "paperSha256": "5f91301bee4f420612ddc6bf370a572d79fa8c65a82ec6871310857f11a4fe92",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-ee-paper.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            27,
+            593.28,
+            587.0,
+            753.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-ee-a-35.webp",
+      "imageSha256": "3d7ee5e943156c7080a1432d0334938fed9b6bc33e34defbad4dee9dc34d2dd9",
+      "width": 1087,
+      "height": 320,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-ee:lhunW5G9qJL5SGxg",
+      "bookSlug": "gate-cross-math",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 45,
+      "printedNumber": 35,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/ee2013.pdf",
+      "paperSha256": "5f91301bee4f420612ddc6bf370a572d79fa8c65a82ec6871310857f11a4fe92",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-ee-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            27,
+            437.52,
+            587.0,
+            532.2
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-ee-a-45.webp",
+      "imageSha256": "e175e461fc6c093ded5140ddfa1d465ce36aace67e5f0b45e7769ae248a8888a",
+      "width": 1047,
+      "height": 205,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "EE"
+    },
+    {
+      "id": "es:gate-in:RWCXXBRU8O9qpOon",
+      "bookSlug": "gate-cross-math",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 26,
+      "printedNumber": 16,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/in2013.pdf",
+      "paperSha256": "aa04be8d346855fc6bc358ab8e9d8c725d6538c78d479144267447635e4e263a",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-in-paper.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            27,
+            661.2,
+            587.0,
+            714
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-in-a-26.webp",
+      "imageSha256": "398ca29c2127d04e2d1bc470243c1bd549ca3d631f8a39d7112741536484f4cd",
+      "width": 1052,
+      "height": 125,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-in:TQsrw4EPFynEnBqb",
+      "bookSlug": "gate-cross-math",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/in2013.pdf",
+      "paperSha256": "aa04be8d346855fc6bc358ab8e9d8c725d6538c78d479144267447635e4e263a",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-in-paper.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            27,
+            119.04,
+            587.0,
+            183.12
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-in-a-11.webp",
+      "imageSha256": "15c5af398a7609e23d7f942cbd6d965bc1a2b0ebc620155dc4ee6c3c5926e32e",
+      "width": 843,
+      "height": 155,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-in:sCBL9JgBn4Bj8oHm",
+      "bookSlug": "gate-cross-math",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 37,
+      "printedNumber": 27,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/in2013.pdf",
+      "paperSha256": "aa04be8d346855fc6bc358ab8e9d8c725d6538c78d479144267447635e4e263a",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-in-paper.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            27,
+            189.24,
+            587.0,
+            258.72
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-in-a-37.webp",
+      "imageSha256": "ebfa203034c0304f4968aee22928b965efe7253866aca586fd6d05c80713940d",
+      "width": 931,
+      "height": 166,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "IN"
+    },
+    {
+      "id": "es:gate-me:oVJHAlkeXtpf29Ys",
+      "bookSlug": "gate-cross-math",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 35,
+      "printedNumber": 25,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/me2013.pdf",
+      "paperSha256": "812e28dd0411614f57f66c590241a920df6c4f1976d01569335920b2b53b399f",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-me-paper.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            27,
+            378.12,
+            587.0,
+            753.0
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-me-a-35.webp",
+      "imageSha256": "3b2edb2768c49f5d6e068dae4eb6f334f2d611df891b78e9e35598f237d5dc3c",
+      "width": 1087,
+      "height": 803,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:8LqhkuPsCsxydMHD",
+      "bookSlug": "gate-cross-math",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 12,
+      "printedNumber": 2,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/me2013.pdf",
+      "paperSha256": "812e28dd0411614f57f66c590241a920df6c4f1976d01569335920b2b53b399f",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-me-paper.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            27,
+            174.84,
+            587.0,
+            252.96
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-me-a-12.webp",
+      "imageSha256": "d70d880587ab7541c14d0eeffae1f1ac4474455ecca515bfb62ffa76886db815",
+      "width": 593,
+      "height": 172,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:YF7fNjhjtyEAkqqq",
+      "bookSlug": "gate-cross-math",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 34,
+      "printedNumber": 24,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/me2013.pdf",
+      "paperSha256": "812e28dd0411614f57f66c590241a920df6c4f1976d01569335920b2b53b399f",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-me-paper.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            27,
+            321.12,
+            587.0,
+            378.12
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-me-a-34.webp",
+      "imageSha256": "8432e18cf2ca79f0deea1269c1f19e2a73d9b69a450180a3c91f37ce4669d832",
+      "width": 999,
+      "height": 120,
+      "wrongAnswerPenaltyThirds": 1,
+      "sourcePaperCode": "ME"
+    },
+    {
+      "id": "es:gate-me:u1nFNckYzA6SjFFy",
+      "bookSlug": "gate-cross-math",
+      "year": 2013,
+      "set": null,
+      "masterNumber": 55,
+      "printedNumber": 45,
+      "paperUrl": "https://www.mywbut.com/gate/gate%20papers/me2013.pdf",
+      "paperSha256": "812e28dd0411614f57f66c590241a920df6c4f1976d01569335920b2b53b399f",
+      "paperFile": "cross-legacy/archives-2011-2013/2013-me-paper.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            27,
+            333.0,
+            587.0,
+            454.08
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2013-me-a-55.webp",
+      "imageSha256": "8d495a0725d7c675a3b33c4870ce3add13516eb4efbd20fe87239ed976bfb7aa",
+      "width": 1052,
+      "height": 295,
+      "wrongAnswerPenaltyThirds": 2,
+      "sourcePaperCode": "ME"
     }
   ]
 }

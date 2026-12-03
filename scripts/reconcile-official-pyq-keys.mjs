@@ -35,11 +35,13 @@ for (const paper of OFFICIAL_KEY_REVIEW.papers) {
     throw new Error(`Invalid evidence coverage: ${paper.year}/${paper.set}`);
   for (const row of paper.rows) {
     const q = byId.get(row.id);
+    const matchesSourcePaper = q?.year === paper.year && q?.set === paper.set;
+    const matchesArchivedPaper = row.paperLabel &&
+      q?.year === (row.archiveYear ?? paper.year) && q?.set === row.archiveSet;
     if (
       !q ||
       q.bookSlug !== bookSlug ||
-      q.year !== paper.year ||
-      (q.set !== paper.set && !(row.paperLabel && q.set === row.archiveSet)) ||
+      (!matchesSourcePaper && !matchesArchivedPaper) ||
       q.number !== row.archiveNumber ||
       createHash('sha256').update(q.html).digest('hex') !== row.contentSha256
     )

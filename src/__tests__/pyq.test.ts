@@ -318,9 +318,9 @@ describe('bundled PYQ bank integrity', () => {
     expect(new Set(repairedQuestions.map((row) => row.topicSlug)).size).toBe(88);
     expect(statuses).toEqual(manifest.answerStatuses);
     expect(statuses).toEqual({
-      available: 4231,
+      available: 4230,
       ambiguous: 1,
-      'marks-to-all': 12,
+      'marks-to-all': 13,
       unsupported: 90
     });
     const taxonomyAudit = JSON.parse(

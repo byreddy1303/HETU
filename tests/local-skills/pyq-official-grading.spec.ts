@@ -19,6 +19,7 @@ for (const example of [
   { id: 'go:2355', selected: ['D'], key: 'D', thirds: 6, worked: true },
   { id: 'go:1321', selected: ['A'], key: 'A', thirds: 6, worked: true },
   { id: 'go:405', selected: ['C'], key: 'C', thirds: 3, worked: true },
+  { id: 'es:gate-ee:C0GxK2gdOWzw3qhw', selected: ['A'], key: 'A or C', thirds: 6, worked: true },
   {
     id: 'iiith-pgee:2018-sample:8',
     selected: ['A', 'B', 'C', 'D'],

@@ -3,7 +3,7 @@ import pytest
 from fastapi import HTTPException
 from app.services.pyq_verification import REVIEW_FIELDS, reviewed_practice_content, practice_manifest, load_practice_reviews
 from app.services.pyq_catalog import _read_bundled_bank, build_catalog, question_payload
-from app.services.pyq_practice import validate_question_response, PyqAttemptDraft
+from app.services.pyq_practice import evaluate_answer, score_question, validate_question_response, PyqAttemptDraft
 from tests.test_pyq_catalog import sample_question
 
 
@@ -57,8 +57,8 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     monkeypatch.setattr('app.services.pyq_catalog.local_test_bank_path', lambda: None)
     bank = _read_bundled_bank()
     manifest = practice_manifest(bank)
-    assert manifest['questionCount'] == 2830
-    assert len(manifest['practiceQuestionUids']) == 2830
+    assert manifest['questionCount'] == 2853
+    assert len(manifest['practiceQuestionUids']) == 2853
     assert manifest['firstYear'] == 2007
     assert manifest['lastYear'] == 2026
     papers = {}
@@ -97,7 +97,16 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     assert sum(q.practice_ready and q.year == 2008 and q.book_slug == 'gate-cse' for q in bank.questions) == 73
     assert sum(q.practice_ready and q.year == 2009 and q.book_slug == 'gate-cse' for q in bank.questions) == 57
     assert sum(q.practice_ready and q.year == 2010 and q.book_slug == 'gate-cse' for q in bank.questions) == 64
-    assert book_counts['gate-cross-math'] + book_counts['gate-cross-digital'] == 467
+    assert book_counts['gate-cross-math'] + book_counts['gate-cross-digital'] == 490
+    ee_matrix = bank.by_uid['es:gate-ee:C0GxK2gdOWzw3qhw']
+    assert question_payload(ee_matrix)['answer'] == ['A', 'C']
+    assert evaluate_answer(ee_matrix, 'A') and evaluate_answer(ee_matrix, 'C')
+    assert not evaluate_answer(ee_matrix, ['A', 'C'])
+    ee_power = bank.by_uid['es:gate-ee:ixMugx00S403ppNf']
+    assert ee_power.linked_prerequisite_uid == ee_matrix.question_uid
+    assert score_question(ee_power, 'MARK', False)['score_thirds'] == 0
+    assert score_question(ee_power, 'MARK', True, linked_prerequisite_met=False)['outcome'] == 'not-evaluated'
+    assert not bank.by_uid['es:gate-ee:Z0zcDTbQvMwOgyCo'].practice_ready
     ee_map = question_payload(bank.by_uid['es:gate-ee:vgsIvoRB9W4MTTi0'])
     assert ee_map['answer'] == 'B' and ee_map['number'] == '52'
     ee_circuit = question_payload(bank.by_uid['es:gate-ee:VLvXDGGR1VOLbX2O'])
@@ -117,4 +126,4 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     for questions in papers.values():
         assert len(questions) == 65
         assert sum(q.marks for q in questions) == 100
-    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 2817
+    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 2840

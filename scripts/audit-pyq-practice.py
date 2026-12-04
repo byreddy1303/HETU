@@ -74,6 +74,10 @@ def main():
             assert row.get('questionPage'), uid
         assert question['year'] == paper['year'] and question['bookSlug'] == paper['bookSlug'], uid
     paper_orders = defaultdict(list)
+
+    def paper_slot(number, part=None):
+        return number, part if part and 'a' <= part <= 'z' and len(part) == 1 else ''
+
     cse_paper_sizes = {(p['year'], p['set']): p.get('questionCount', 65)
                        for p in papers if p.get('bookSlug', 'gate-cse') == 'gate-cse'}
     partial_cse_papers = set()
@@ -127,7 +131,7 @@ def main():
             assert first_key['type'] == key['type'] == 'MCQ' and first_key['key'] != 'MTA', uid
             assert not first_key.get('linkedPrerequisiteUid'), uid
         assert layout.get('sourcePaperCode') == paper.get('sourcePaperCode'), uid
-        paper_orders[(book_slug, paper['year'], paper['set'], paper.get('sourcePaperCode'))].append(review.get('paperOrder', key['number']))
+        paper_orders[(book_slug, paper['year'], paper['set'], paper.get('sourcePaperCode'))].append(paper_slot(review.get('paperOrder', key['number']), review.get('printedPart')))
         assert review['question'] == {f: q.get(f) for f in REVIEW_FIELDS}, uid
         if correction := topic_corrections.get(uid):
             assert q['subjectSlug'] == correction['subjectSlug'], uid
@@ -204,15 +208,21 @@ def main():
                 combined.save(target, 'WEBP', lossless=True)
                 assert digest(target) == review['imageSha256'], f'Render differs: {uid}'
     for paper, row in withheld.values():
-        if (canonical := keys.get(row.get('duplicateOf'))) and canonical[0] is paper:
-            assert canonical[1]['number'] == row.get('number'), row['id']
+        duplicate_of = row.get('duplicateOf')
+        canonical = keys.get(duplicate_of) or withheld.get(duplicate_of)
+        if canonical and canonical[0] is paper:
+            other = canonical[1]
+            assert not other.get('duplicateOf'), row['id']
+            assert paper_slot(other['number'], other.get('printedPart')) == paper_slot(
+                row['number'], row.get('printedPart')), row['id']
         elif row.get('number') is not None:
-            paper_orders[(paper['bookSlug'], paper['year'], paper['set'], paper.get('sourcePaperCode'))].append(row['number'])
+            slot = paper_slot(row['number'], row.get('printedPart'))
+            paper_orders[(paper['bookSlug'], paper['year'], paper['set'], paper.get('sourcePaperCode'))].append(slot)
     for paper, order in paper_orders.items():
         max_slot = cse_paper_sizes[(paper[1], paper[2])] if paper[0] == 'gate-cse' else 100
-        assert len(order) == len(set(order)) and all(1 <= n <= max_slot for n in order), paper
+        assert len(order) == len(set(order)) and all(1 <= n <= max_slot for n, _ in order), paper
         if paper[0] == 'gate-cse' and paper[1:3] not in partial_cse_papers:
-            assert sorted(order) == list(range(1, max_slot + 1)), f'Invalid question order: {paper}'
+            assert sorted(n for n, _ in order) == list(range(1, max_slot + 1)), f'Invalid question order: {paper}'
     print(json.dumps({'verifiedQuestions': len(reviews),
                       'officialCsePapers': sum(p.get('bookSlug', 'gate-cse') == 'gate-cse' for p in evidence['papers']),
                       'independentlyVerifiedQuestions': len(independent_keys),

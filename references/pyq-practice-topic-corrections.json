@@ -1338,5 +1338,30 @@
     "subjectSlug": "compiler-design",
     "topicSlug": "lexical-analysis",
     "reason": "Tokenizes a fixed-form FORTRAN statement."
+  },
+  "es:gate-cse:qpaXpez1Q1cIYJAv": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "syntax-directed-translation",
+    "reason": "Identifies type checking as semantic actions attached to syntax."
+  },
+  "es:gate-cse:tgmtl2rqUXbgmFB0": {
+    "subjectSlug": "coa",
+    "topicSlug": "interrupt",
+    "reason": "Checks ordinary processor instruction-boundary interrupt behavior."
+  },
+  "es:gate-cse:GJyIjiNMTrFPlP9e": {
+    "subjectSlug": "operating-systems",
+    "topicSlug": "disk-scheduling",
+    "reason": "Identifies low-level disk formatting and sector identification."
+  },
+  "es:gate-cse:mhObGiyPYxso3jog": {
+    "subjectSlug": "operating-systems",
+    "topicSlug": "process-synchronization",
+    "reason": "Recognizes a race condition from an interleaving-dependent result."
+  },
+  "es:gate-cse:0jQbt9gXXZhW7gNR": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "runtime-environment",
+    "reason": "Explains a display used to locate nonlocal variables."
   }
 }

@@ -1,6 +1,6 @@
 {
   "auditedOn": "2026-12-03",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v51-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v52-checked-practice",
   "counts": {
     "questions": 4334,
     "books": 11,
@@ -8,12 +8,12 @@
     "csePapers": 47,
     "missingCsePaperLabels": [],
     "locallyPresentImages": 706,
-    "availableObjectiveKeys": 4207,
-    "standardScorableQuestions": 4180,
+    "availableObjectiveKeys": 4208,
+    "standardScorableQuestions": 4181,
     "missingMarks": 7,
-    "quarantinedRows": 3,
+    "quarantinedRows": 2,
     "officialKeysReviewedThisAudit": 2435,
-    "independentlyWorkedKeys": 1286
+    "independentlyWorkedKeys": 1339
   },
   "errors": [],
   "papers": [
@@ -479,7 +479,7 @@
       "year": 1998,
       "set": null,
       "questionCount": 6,
-      "marksRepresented": 11,
+      "marksRepresented": 10,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -491,7 +491,7 @@
       ],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 5
     },
     {
       "book": "gate-cross-digital",
@@ -1829,7 +1829,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 1
     },
     {
       "book": "gate-cross-math",
@@ -1847,7 +1847,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 1
     },
     {
       "book": "gate-cross-math",
@@ -1855,7 +1855,7 @@
       "year": 1998,
       "set": null,
       "questionCount": 4,
-      "marksRepresented": 4,
+      "marksRepresented": 5,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -1865,7 +1865,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 4
     },
     {
       "book": "gate-cross-math",
@@ -1883,7 +1883,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 2
     },
     {
       "book": "gate-cross-math",
@@ -4500,13 +4500,13 @@
       "year": 1998,
       "set": null,
       "questionCount": 57,
-      "marksRepresented": 91,
+      "marksRepresented": 92,
       "expected": null,
       "coverage": "legacy-coverage-unverified",
       "missingSlots": null,
       "duplicateSlots": null,
-      "availableObjectiveKeys": 44,
-      "standardScorableQuestions": 44,
+      "availableObjectiveKeys": 45,
+      "standardScorableQuestions": 45,
       "unavailableObjectiveKeyIds": [
         "es:gate-cse:b3EhETr8AfnoyD1b",
         "es:gate-cse:HUipyR03FyUTfe1i",
@@ -4516,7 +4516,6 @@
         "es:gate-cse:g3z3rCFxZY6lWpJR",
         "es:gate-cse:aREGhJ5ikXga7BRY",
         "es:gate-cse:42fYt4sDptwdWNMt",
-        "es:gate-cse:tgmtl2rqUXbgmFB0",
         "es:gate-cse:ZOEa3G5QckbHg6Wc",
         "es:gate-cse:ZsCagqDWvJahHOId",
         "es:gate-cse:zMpdXqI7KKWEUskG",
@@ -4524,7 +4523,7 @@
       ],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 40
     },
     {
       "book": "gate-cse",

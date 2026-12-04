@@ -34,9 +34,11 @@ for (const paper of [...OFFICIAL_KEY_REVIEW.papers, ...INDEPENDENT_KEY_REVIEW.pa
   const withheld = paper.withheld ?? [];
   const coverage = [...paper.rows, ...withheld];
   const archiveSubset = paper.coverage === 'archived-subset';
+  const coverageById = new Map(coverage.map((row) => [row.id, row]));
+  const slot = (row) => `${row.number}${/^[a-z]$/.test(row.printedPart) ? row.printedPart : ''}`;
   const paperSlots = [...paper.rows, ...withheld.filter((row) => {
-    const canonical = paper.rows.find((entry) => entry.id === row.duplicateOf);
-    if (canonical && canonical.number === row.number) return false;
+    const canonical = coverageById.get(row.duplicateOf);
+    if (canonical && !canonical.duplicateOf && slot(canonical) === slot(row)) return false;
     if (row.number != null || !row.supportingSourceUrl?.startsWith('https://')) return true;
     if (row.sourceMatch === 'unmatched' && row.archiveNumber === byId.get(row.id)?.number) return false;
     return !(archiveSubset && byId.has(row.duplicateOf));
@@ -53,7 +55,7 @@ for (const paper of [...OFFICIAL_KEY_REVIEW.papers, ...INDEPENDENT_KEY_REVIEW.pa
     (!paper.rows.length &&
       (!withheld.length || !paper.questionPaperUrl?.startsWith('https://') ||
         !/^[0-9a-f]{64}$/.test(paper.questionPaperSha256))) ||
-    new Set(paperSlots.map((r) => r.number)).size !== paperSlots.length ||
+    new Set(paperSlots.map(archiveSubset ? slot : (row) => row.number)).size !== paperSlots.length ||
     paperSlots.some((r) => !Number.isInteger(r.number) || r.number < 1 || r.number > maxSlot) ||
     (bookSlug === 'gate-cse' && !archiveSubset &&
       (coverage.length !== originalQuestionCount ||

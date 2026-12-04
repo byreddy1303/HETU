@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v51-checked-practice",
-  "bankGeneratedAt": "2026-12-04T10:16:43.937Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v52-checked-practice",
+  "bankGeneratedAt": "2026-12-04T13:49:27.637Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -44,12 +44,12 @@
       "discrete-mathematics": 399,
       "engineering-mathematics": 755,
       "digital-logic": 514,
-      "coa": 289,
-      "programming-data-structures": 383,
+      "coa": 290,
+      "programming-data-structures": 382,
       "algorithms": 371,
       "theory-of-computation": 307,
-      "compiler-design": 179,
-      "operating-systems": 320,
+      "compiler-design": 180,
+      "operating-systems": 319,
       "databases": 249,
       "computer-networks": 257,
       "general-aptitude": 270
@@ -63,15 +63,15 @@
     "questionTypes": {
       "AMBIGUOUS": 1,
       "MARKS_TO_ALL": 13,
-      "MCQ": 3314,
-      "MSQ": 243,
+      "MCQ": 3315,
+      "MSQ": 242,
       "NAT": 653,
       "SUBJECTIVE": 20,
       "UNSUPPORTED": 90
     },
     "marks": {
-      "1": 1740,
-      "2": 2329,
+      "1": 1739,
+      "2": 2330,
       "3": 122,
       "4": 66,
       "5": 62,
@@ -87,9 +87,9 @@
       "unsupported": 90
     },
     "answerProvenanceKinds": {
-      "examside-key": 239,
+      "examside-key": 186,
       "gateoverflow_top_answer": 20,
-      "independent_paper_review": 1286,
+      "independent_paper_review": 1339,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
       "legacy-structured": 313,
@@ -972,7 +972,7 @@
       "canonicalSubjectId": "coa",
       "topicSlug": "interrupt",
       "status": "current",
-      "questionCount": 15
+      "questionCount": 16
     },
     {
       "bankSubjectSlug": "coa",
@@ -1035,7 +1035,7 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "function",
       "status": "current",
-      "questionCount": 70
+      "questionCount": 69
     },
     {
       "bankSubjectSlug": "data-structure",
@@ -1273,7 +1273,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "lexical-analysis",
       "status": "current",
-      "questionCount": 8
+      "questionCount": 7
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1287,7 +1287,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "syntax-directed-translation",
       "status": "current",
-      "questionCount": 16
+      "questionCount": 17
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1301,7 +1301,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "runtime-environment",
       "status": "current",
-      "questionCount": 19
+      "questionCount": 20
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1329,7 +1329,7 @@
       "canonicalSubjectId": "operating-systems",
       "topicSlug": "process",
       "status": "current",
-      "questionCount": 33
+      "questionCount": 32
     },
     {
       "bankSubjectSlug": "operating-systems",
@@ -1343,7 +1343,7 @@
       "canonicalSubjectId": "operating-systems",
       "topicSlug": "process-synchronization",
       "status": "current",
-      "questionCount": 51
+      "questionCount": 52
     },
     {
       "bankSubjectSlug": "operating-systems",
@@ -1364,14 +1364,14 @@
       "canonicalSubjectId": "operating-systems",
       "topicSlug": "file-systems",
       "status": "current",
-      "questionCount": 21
+      "questionCount": 19
     },
     {
       "bankSubjectSlug": "operating-systems",
       "canonicalSubjectId": "operating-systems",
       "topicSlug": "disk-scheduling",
       "status": "current",
-      "questionCount": 17
+      "questionCount": 18
     },
     {
       "bankSubjectSlug": "operating-systems",

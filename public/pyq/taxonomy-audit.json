@@ -1,21 +1,30 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v51-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v52-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
   "subjectCount": 14,
   "topicCount": 100,
   "classificationBasis": {
-    "audited-source-scope": 1222,
+    "audited-source-scope": 1217,
     "broad-topic-tag": 8,
     "content-rule": 91,
-    "manual-content-audit": 414,
+    "manual-content-audit": 419,
     "ordered-topic-tag": 2057,
     "subject-rule": 267,
     "topic-rule": 275
   },
-  "manualCorrectionCount": 414,
+  "manualCorrectionCount": 419,
   "manualCorrections": [
+    {
+      "id": "es:gate-cse:0jQbt9gXXZhW7gNR",
+      "year": 1998,
+      "set": null,
+      "number": "49",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "runtime-environment",
+      "reason": "Explains a display used to locate nonlocal variables."
+    },
     {
       "id": "es:gate-cse:C7oNdZhNqUAg3wxs",
       "year": 2001,
@@ -24,6 +33,24 @@
       "subjectSlug": "theory-of-computation",
       "topicSlug": "undecidability",
       "reason": "Reduces halting to a finite-state reachability event within a Turing machine computation."
+    },
+    {
+      "id": "es:gate-cse:GJyIjiNMTrFPlP9e",
+      "year": 1998,
+      "set": null,
+      "number": "42",
+      "subjectSlug": "operating-systems",
+      "topicSlug": "disk-scheduling",
+      "reason": "Identifies low-level disk formatting and sector identification."
+    },
+    {
+      "id": "es:gate-cse:mhObGiyPYxso3jog",
+      "year": 1998,
+      "set": null,
+      "number": "46",
+      "subjectSlug": "operating-systems",
+      "topicSlug": "process-synchronization",
+      "reason": "Recognizes a race condition from an interleaving-dependent result."
     },
     {
       "id": "es:gate-cse:Qc7KJnqQFAIyykhM",
@@ -42,6 +69,24 @@
       "subjectSlug": "compiler-design",
       "topicSlug": "compiler-phases",
       "reason": "Identifies relocation during loading."
+    },
+    {
+      "id": "es:gate-cse:qpaXpez1Q1cIYJAv",
+      "year": 1998,
+      "set": null,
+      "number": "3",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "syntax-directed-translation",
+      "reason": "Identifies type checking as semantic actions attached to syntax."
+    },
+    {
+      "id": "es:gate-cse:tgmtl2rqUXbgmFB0",
+      "year": 1998,
+      "set": null,
+      "number": "41",
+      "subjectSlug": "coa",
+      "topicSlug": "interrupt",
+      "reason": "Checks ordinary processor instruction-boundary interrupt behavior."
     },
     {
       "id": "es:gate-da:mdj6jatk",
@@ -3865,7 +3910,7 @@
     },
     {
       "slug": "coa",
-      "count": 289,
+      "count": 290,
       "topics": [
         {
           "slug": "machine-instruction",
@@ -3890,7 +3935,7 @@
         {
           "slug": "interrupt",
           "label": "Interrupt",
-          "count": 15
+          "count": 16
         },
         {
           "slug": "pipeline-processor",
@@ -3916,7 +3961,7 @@
     },
     {
       "slug": "c-programming",
-      "count": 153,
+      "count": 152,
       "topics": [
         {
           "slug": "arithmetic-operation",
@@ -3941,7 +3986,7 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 70
+          "count": 69
         }
       ]
     },
@@ -4130,12 +4175,12 @@
     },
     {
       "slug": "compiler-design",
-      "count": 179,
+      "count": 180,
       "topics": [
         {
           "slug": "lexical-analysis",
           "label": "Lexical Analysis",
-          "count": 8
+          "count": 7
         },
         {
           "slug": "parsing",
@@ -4145,7 +4190,7 @@
         {
           "slug": "syntax-directed-translation",
           "label": "Syntax-directed Translation",
-          "count": 16
+          "count": 17
         },
         {
           "slug": "intermediate-code-generation",
@@ -4155,7 +4200,7 @@
         {
           "slug": "runtime-environment",
           "label": "Runtime Environment",
-          "count": 19
+          "count": 20
         },
         {
           "slug": "compiler-phases",
@@ -4176,12 +4221,12 @@
     },
     {
       "slug": "operating-systems",
-      "count": 320,
+      "count": 319,
       "topics": [
         {
           "slug": "process",
           "label": "Process",
-          "count": 33
+          "count": 32
         },
         {
           "slug": "cpu-scheduling",
@@ -4191,7 +4236,7 @@
         {
           "slug": "process-synchronization",
           "label": "Process Synchronization",
-          "count": 51
+          "count": 52
         },
         {
           "slug": "deadlock",
@@ -4206,12 +4251,12 @@
         {
           "slug": "file-systems",
           "label": "File Systems",
-          "count": 21
+          "count": 19
         },
         {
           "slug": "disk-scheduling",
           "label": "Disk I/O and Scheduling",
-          "count": 17
+          "count": 18
         },
         {
           "slug": "system-call",

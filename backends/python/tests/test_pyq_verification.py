@@ -64,8 +64,8 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     monkeypatch.setattr('app.services.pyq_catalog.local_test_bank_path', lambda: None)
     bank = _read_bundled_bank()
     manifest = practice_manifest(bank)
-    assert manifest['questionCount'] == 3310
-    assert len(manifest['practiceQuestionUids']) == 3310
+    assert manifest['questionCount'] == 3413
+    assert len(manifest['practiceQuestionUids']) == 3413
     assert manifest['firstYear'] == 2004
     assert manifest['lastYear'] == 2026
     papers = {}
@@ -148,7 +148,14 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     assert sum(q.practice_ready and q.year == 2008 and q.book_slug == 'gate-cse' for q in bank.questions) == 73
     assert sum(q.practice_ready and q.year == 2009 and q.book_slug == 'gate-cse' for q in bank.questions) == 57
     assert sum(q.practice_ready and q.year == 2010 and q.book_slug == 'gate-cse' for q in bank.questions) == 64
-    assert book_counts['gate-cross-math'] + book_counts['gate-cross-digital'] == 528
+    assert sum(q.practice_ready and q.year == 2004 and q.book_slug == 'gate-cse' for q in bank.questions) == 86
+    alternate = question_payload(bank.by_uid['go:1020'])
+    assert alternate['answer'] == 'D' and alternate['sourceUrl'].endswith('/GATE2004.pdf')
+    assert not bank.by_uid['go:1011'].practice_ready
+    determinant = question_payload(bank.by_uid['es:gate-me:IqPbiLWeg50SFOFM'])
+    assert (determinant['number'], determinant['type'], determinant['answer'], determinant['marks']) == ('36', 'MCQ', 'A', 2)
+    assert not bank.by_uid['es:gate-ece:q1vzhKkRnjPtk5NA'].practice_ready
+    assert book_counts['gate-cross-math'] + book_counts['gate-cross-digital'] == 545
     ee_matrix = bank.by_uid['es:gate-ee:C0GxK2gdOWzw3qhw']
     assert question_payload(ee_matrix)['answer'] == ['A', 'C']
     assert evaluate_answer(ee_matrix, 'A') and evaluate_answer(ee_matrix, 'C')
@@ -179,4 +186,4 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     for questions in papers.values():
         assert len(questions) == 65
         assert sum(q.marks for q in questions) == 100
-    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 3297
+    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 3400

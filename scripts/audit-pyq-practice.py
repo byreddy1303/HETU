@@ -78,14 +78,16 @@ def main():
         assert reviewed_practice_content(q, review, ROOT / 'public'), f'Unverified content: {uid}'
         assert review['archiveContentSha256'] == key['contentSha256'], uid
         assert q['marks'] == key['marks'] and review['masterNumber'] == key['number'], uid
-        assert layout['paperUrl'] == paper['questionPaperUrl'], uid
+        question_paper = key.get('questionPaper', {'url': paper['questionPaperUrl'],
+                                                   'sha256': paper.get('questionPaperSha256')})
+        assert layout['paperUrl'] == review['paperUrl'] == question_paper['url'], uid
         if uid in independent_keys:
             source = q['answerSource']
             assert source == review['answerSource'], uid
             assert source['kind'] == 'independent_paper_review' and source['reviewed_key'] == key['key'], uid
             assert source['marks'] == key['marks'] and source['question_paper_page'] == key['questionPage'], uid
-            assert (source['pdf_sha256'] == paper['questionPaperSha256'] == layout['paperSha256']
-                    and source['pdf'] == paper['questionPaperUrl']), uid
+            assert (source['pdf_sha256'] == question_paper['sha256'] == layout['paperSha256']
+                    and source['pdf'] == question_paper['url']), uid
             assert source['grading_note'] == key['gradingNote'], uid
         assert all(review[k] == layout[k] for k in ('image', 'imageSha256', 'width', 'height', 'paperSha256')), uid
         for field in ('printedNumber', 'paperOrder', 'clarification', 'linkedPrerequisiteUid', 'wrongAnswerPenaltyThirds'):

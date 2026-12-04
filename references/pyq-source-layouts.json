@@ -96189,6 +96189,2976 @@
       "printedPart": "b",
       "clarification": "Start with the stored, truncated mantissa of the previous part, then shift with zero fill.",
       "linkedPrerequisiteUid": "go:1407"
+    },
+    {
+      "id": "go:998",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 1,
+      "printedNumber": 1,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            79,
+            106,
+            555,
+            206
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-01.webp",
+      "imageSha256": "4624023275d92264a7e64e89e90cf57cb12eb3cd78ba2f3c47efaa9523423876",
+      "width": 826,
+      "height": 196,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 1
+    },
+    {
+      "id": "go:999",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 2,
+      "printedNumber": 2,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            79,
+            205,
+            555,
+            415
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-02.webp",
+      "imageSha256": "25c1e4f4a3c0fc9091e0b5fb57fea6cc5423223533638f8e1ee4e434fc7a597b",
+      "width": 919,
+      "height": 456,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 2,
+      "clarification": "Read the return type as void."
+    },
+    {
+      "id": "go:1000",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 3,
+      "printedNumber": 3,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            79,
+            414,
+            555,
+            546
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-03.webp",
+      "imageSha256": "2e4587dba5cc39968e365e877e8156b1d9be0bd481fb7cfeadefeb9850e76fad",
+      "width": 1058,
+      "height": 280,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 3
+    },
+    {
+      "id": "go:1001",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 4,
+      "printedNumber": 4,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            79,
+            545,
+            555,
+            617
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-04.webp",
+      "imageSha256": "5d4a60cffedd9bcb18ae743037cec1708c4bb9d48f23eacd7c92bead81d11cf3",
+      "width": 1058,
+      "height": 140,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 4
+    },
+    {
+      "id": "go:1002",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 5,
+      "printedNumber": 5,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            79,
+            616,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-05.webp",
+      "imageSha256": "81e3bdfb5e61e837cee0dfd0d9d8a943d8617b85d3c413343fafd9d50fb90be9",
+      "width": 1055,
+      "height": 112,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 5
+    },
+    {
+      "id": "go:1003",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 6,
+      "printedNumber": 6,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            79,
+            84,
+            555,
+            159
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-06.webp",
+      "imageSha256": "a36dc844a7e1c2e40232b5451d7b88803fe9b6c5776462741ff4640dfee02b9f",
+      "width": 1056,
+      "height": 149,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 6
+    },
+    {
+      "id": "go:1004",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 7,
+      "printedNumber": 7,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            79,
+            158,
+            555,
+            282
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-07.webp",
+      "imageSha256": "46cdec87572f73bf56afb76f073b05320fc23d538badde151810359d9d847116",
+      "width": 1056,
+      "height": 261,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 7
+    },
+    {
+      "id": "go:1005",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 8,
+      "printedNumber": 8,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            79,
+            281,
+            555,
+            385
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-08.webp",
+      "imageSha256": "4c1cb647464522555c9756fb80998e6b7839af5ce20fb3db770c7fb15c286e0b",
+      "width": 1059,
+      "height": 255,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 8
+    },
+    {
+      "id": "go:1006",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 9,
+      "printedNumber": 9,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            79,
+            384,
+            555,
+            469
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-09.webp",
+      "imageSha256": "8eaed5e72a0f0da6b520d6956720bf4891b9d6705cafdd647cde34047f1576c1",
+      "width": 1057,
+      "height": 185,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 9
+    },
+    {
+      "id": "go:4069",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 10,
+      "printedNumber": 10,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            79,
+            468,
+            555,
+            598
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-10.webp",
+      "imageSha256": "40f13316dd39b2358f38bb8648437fe3f0ccabc49b08fc4db700c436d8a9157d",
+      "width": 1055,
+      "height": 274,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 10
+    },
+    {
+      "id": "go:1008",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 11,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            79,
+            597,
+            555,
+            697
+          ]
+        },
+        {
+          "page": 4,
+          "box": [
+            79,
+            70,
+            555,
+            120
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-11.webp",
+      "imageSha256": "70def3afaec2f861d9004546495e3cc3f90e541400f24c8c0dfb1e55349be384",
+      "width": 1055,
+      "height": 360,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 11,
+      "clarification": "Use the traditional many-to-one model for user-level threads."
+    },
+    {
+      "id": "go:1009",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 12,
+      "printedNumber": 12,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            79,
+            133,
+            555,
+            231
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-12.webp",
+      "imageSha256": "41a64f3a4818ff4dda48ace04a35747586017b524b46573f6f5f9ec5c024377c",
+      "width": 1056,
+      "height": 196,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 12,
+      "clarification": "Assume synchronous disk I/O so the single sequential process has at most one disk request outstanding."
+    },
+    {
+      "id": "go:1010",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 13,
+      "printedNumber": 13,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            79,
+            230,
+            555,
+            354
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-13.webp",
+      "imageSha256": "40cc942597d524593866cc561e3aa19d6f2504860a0da64b208bdfebb200b468",
+      "width": 1056,
+      "height": 296,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 13
+    },
+    {
+      "id": "go:1012",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 15,
+      "printedNumber": 15,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            79,
+            487,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-15.webp",
+      "imageSha256": "739d86c0115b38aba814d10f8892859152943dae7b10c28c82a5cfcfa3a7d615",
+      "width": 1039,
+      "height": 437,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 15
+    },
+    {
+      "id": "go:1013",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 16,
+      "printedNumber": 16,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            79,
+            70,
+            555,
+            164
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-16.webp",
+      "imageSha256": "62452e4c4221c0d6c5dad67e5e4be1cf85dfd695bbb88b86964d4186f7acf05e",
+      "width": 1054,
+      "height": 223,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 16
+    },
+    {
+      "id": "go:1014",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 17,
+      "printedNumber": 17,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            79,
+            163,
+            555,
+            219
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-17.webp",
+      "imageSha256": "aaafd52a6ecb0b30eef14cd67f24e71db258927668065560b198b8af6776d529",
+      "width": 958,
+      "height": 91,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 17
+    },
+    {
+      "id": "go:1015",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 18,
+      "printedNumber": 18,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            79,
+            218,
+            555,
+            296
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-18.webp",
+      "imageSha256": "197738ecf02a70f941facfda048b26df357ea213c5be8df9d07f4c144025565c",
+      "width": 1056,
+      "height": 154,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 18
+    },
+    {
+      "id": "go:1016",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 19,
+      "printedNumber": 19,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            79,
+            295,
+            555,
+            357
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-19.webp",
+      "imageSha256": "977865a0318b7615132f6dcd9d7aa84f48bca63b35cb6af72c25863c5d6c60f5",
+      "width": 1055,
+      "height": 152,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 19
+    },
+    {
+      "id": "go:1017",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 20,
+      "printedNumber": 20,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            79,
+            356,
+            555,
+            466
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-20.webp",
+      "imageSha256": "c8bbe780de45835c444320e30c76fe1ee5d20b541960f2524157eaa848a18e1d",
+      "width": 1058,
+      "height": 239,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 20
+    },
+    {
+      "id": "go:1018",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 21,
+      "printedNumber": 21,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            79,
+            465,
+            555,
+            577
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-21.webp",
+      "imageSha256": "230a48c65f87158e5896bb5655691ee9572346be7c2c8d01ce3fd6c5aad3f499",
+      "width": 1056,
+      "height": 223,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 21
+    },
+    {
+      "id": "go:1019",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 22,
+      "printedNumber": 22,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            79,
+            576,
+            555,
+            650
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-22.webp",
+      "imageSha256": "4016bdb1901f0675d76ae33c7c5bcaf4979ae170ca9d6150d64c6b63e3232ef4",
+      "width": 1057,
+      "height": 140,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 22,
+      "clarification": "Assume one bit per symbol and transmission without gaps."
+    },
+    {
+      "id": "go:1020",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 23,
+      "printedNumber": 23,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203330/GATE2004.pdf",
+      "paperSha256": "ba48acc7ffb92c1722d6efc85bd324a1001e35f5bb1b8766dddbf3d629e081a5",
+      "paperFile": "cs-2004/alternate.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            298.368,
+            322.8015,
+            526.464,
+            506.19450000000006
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-23.webp",
+      "imageSha256": "8c4c71f54a35b4b4ee17a567c8c30966f8b869f458b70ac06072e57c69c4b5dd",
+      "width": 528,
+      "height": 447,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 23,
+      "clarification": "Read the assertion as “Some boys in the class are taller than all the girls.”"
+    },
+    {
+      "id": "go:1021",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 24,
+      "printedNumber": 24,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            79,
+            151,
+            555,
+            273
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-24.webp",
+      "imageSha256": "07b2a74376cc1af343dc90f389d2bf0e7edd853b9eecc329d691bd549b9ebb25",
+      "width": 1024,
+      "height": 250,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 24
+    },
+    {
+      "id": "go:1022",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 25,
+      "printedNumber": 25,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            79,
+            272,
+            555,
+            349
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-25.webp",
+      "imageSha256": "96ae341d53f5f8f88ac603161c36d7157dcd24884d60f779834d39c468ef32c2",
+      "width": 1057,
+      "height": 186,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 25
+    },
+    {
+      "id": "go:1023",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 26,
+      "printedNumber": 26,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203330/GATE2004.pdf",
+      "paperSha256": "ba48acc7ffb92c1722d6efc85bd324a1001e35f5bb1b8766dddbf3d629e081a5",
+      "paperFile": "cs-2004/alternate.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            48.384,
+            142.0335,
+            280.512,
+            244.989
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-26.webp",
+      "imageSha256": "00157f79c8927241bbc7c339967c0d4c4dc3039a46d2ed1b80a5119b392d69ff",
+      "width": 545,
+      "height": 262,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 26
+    },
+    {
+      "id": "go:1024",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 27,
+      "printedNumber": 27,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            79,
+            426,
+            555,
+            503
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-27.webp",
+      "imageSha256": "51d4c57237fbd77efbf5436bbd899aba2b3a28a9718faf6defa59acff204cca0",
+      "width": 1056,
+      "height": 149,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 27
+    },
+    {
+      "id": "go:1025",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 28,
+      "printedNumber": 28,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            79,
+            502,
+            555,
+            620
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-28.webp",
+      "imageSha256": "30f3034275887745fc36fb4feeba86dbe79195e2804dd204a407c9e71b42c10f",
+      "width": 1058,
+      "height": 239,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 28
+    },
+    {
+      "id": "go:1026",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 29,
+      "printedNumber": 29,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            79,
+            619,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-29.webp",
+      "imageSha256": "34100a6ca88b530b4e828444887067079bf1b2d7d81258c68cb85330018070f3",
+      "width": 1059,
+      "height": 112,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 29
+    },
+    {
+      "id": "go:1027",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 30,
+      "printedNumber": 30,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            79,
+            70,
+            555,
+            131
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-30.webp",
+      "imageSha256": "100dfe0dea4d9f07f1af48ea8c4460a4935f6ef6c110ef4209e03a9ebae148d5",
+      "width": 872,
+      "height": 155,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "paperOrder": 30
+    },
+    {
+      "id": "go:1028",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 31,
+      "printedNumber": 31,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            79,
+            167,
+            555,
+            345
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-31.webp",
+      "imageSha256": "612bfde181aea5cf71a15e844897fccb7eb1ace763a880554f05fa9bcf0cbdc4",
+      "width": 906,
+      "height": 424,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 31,
+      "clarification": "Use the same lowercase i in the declaration, addition and increment."
+    },
+    {
+      "id": "go:1029",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 32,
+      "printedNumber": 32,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            79,
+            344,
+            555,
+            576
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-32.webp",
+      "imageSha256": "552dcef0ff9ee43eb16f5a2acbf3ceba832787576dd97240857edd3a04149a61",
+      "width": 1056,
+      "height": 510,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 32
+    },
+    {
+      "id": "go:1030",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 33,
+      "printedNumber": 33,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203330/GATE2004.pdf",
+      "paperSha256": "ba48acc7ffb92c1722d6efc85bd324a1001e35f5bb1b8766dddbf3d629e081a5",
+      "paperFile": "cs-2004/alternate.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            298.368,
+            420.84000000000003,
+            526.464,
+            580.158
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-33.webp",
+      "imageSha256": "893ef7d0d131358c5b320bbd7d716f5fd01ac56c9935bf5edaf1ea8bfaa562cb",
+      "width": 534,
+      "height": 392,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 33,
+      "clarification": "Treat i as declared in the surrounding code. Read the final call as printf(\"%s\", p)."
+    },
+    {
+      "id": "go:1031",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 34,
+      "printedNumber": 34,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            79,
+            135,
+            555,
+            538
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-34.webp",
+      "imageSha256": "acb65040ed0d0c01410a354dce8cb3ba85720fa9f27bed516f0016722ab6916b",
+      "width": 1058,
+      "height": 902,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 34
+    },
+    {
+      "id": "go:1032",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 35,
+      "printedNumber": 35,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            79,
+            537,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-35.webp",
+      "imageSha256": "df9ecc0c233988359688e6c23a3d0de709d2d0842437e119daaf635326d029f3",
+      "width": 1057,
+      "height": 187,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 35,
+      "clarification": "Use distinct node labels."
+    },
+    {
+      "id": "go:1033",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 36,
+      "printedNumber": 36,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            79,
+            67,
+            555,
+            289
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-36.webp",
+      "imageSha256": "1cfcb904defca2bce91bed44f4d01ed8b13d2b95c80fc724ae6c8237541374fd",
+      "width": 1058,
+      "height": 474,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 36
+    },
+    {
+      "id": "go:1034",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 37,
+      "printedNumber": 37,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            79,
+            288,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-37.webp",
+      "imageSha256": "f9403a9220f15c36571d6bae93e9930b133c67a518da9cbc055fb15c34f52e8e",
+      "width": 1056,
+      "height": 902,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 37
+    },
+    {
+      "id": "go:1035",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 38,
+      "printedNumber": 38,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            79,
+            70,
+            555,
+            159
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-38.webp",
+      "imageSha256": "fc66a4949793aa861e1404e92c93a858d388c9c176711b74936f98f3def4a286",
+      "width": 1058,
+      "height": 178,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 38
+    },
+    {
+      "id": "go:1036",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 39,
+      "printedNumber": 39,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            79,
+            158,
+            555,
+            289
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-39.webp",
+      "imageSha256": "39f1e0f4679591c8eebb0816cec30da629d186eff4f31ce1f46a17b69ca8bbf7",
+      "width": 1058,
+      "height": 272,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 39,
+      "clarification": "Compare asymptotic time under a unit-cost memory access model."
+    },
+    {
+      "id": "go:1037",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 40,
+      "printedNumber": 40,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            79,
+            288,
+            555,
+            374
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-40.webp",
+      "imageSha256": "f807022341547a0875ced46d7583ad0c9a3814da001a1797f1d36404196d0673",
+      "width": 1057,
+      "height": 213,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 40,
+      "clarification": "Compare worst-case time for comparable list lengths using only the unsorted linked-list representation."
+    },
+    {
+      "id": "go:1038",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 41,
+      "printedNumber": 41,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            79,
+            373,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-41.webp",
+      "imageSha256": "0a701903566241d2a1c499a7c3e1d92cc41e96d3bf0764ad10b02e898de844e7",
+      "width": 761,
+      "height": 726,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 41
+    },
+    {
+      "id": "go:1039",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 42,
+      "printedNumber": 42,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            79,
+            69,
+            555,
+            255
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-42.webp",
+      "imageSha256": "9089099af879ac3c176ff06aaefe5095cde229131c408a2c0db16d5bbf2259f9",
+      "width": 956,
+      "height": 400,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 42,
+      "clarification": "Use real arithmetic and read X and Y as the same variables as x and y."
+    },
+    {
+      "id": "go:1040",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 43,
+      "printedNumber": 43,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 11,
+          "box": [
+            79,
+            254,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-43.webp",
+      "imageSha256": "5af5eda987196c4f7d9bc727b8d24c4c18837068db8f6ab14792971f8ba392b2",
+      "width": 1058,
+      "height": 855,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 43,
+      "clarification": "Read the calls as recursive calls to the function shown. The max function returns the larger operand."
+    },
+    {
+      "id": "go:1041",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 44,
+      "printedNumber": 44,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            79,
+            70,
+            555,
+            303
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-44.webp",
+      "imageSha256": "5fefc3ee17c965f939271bd4b2935778bb79f04978442d6bdbb6538a37f32d33",
+      "width": 1059,
+      "height": 511,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 44
+    },
+    {
+      "id": "go:1042",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 45,
+      "printedNumber": 45,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            79,
+            302,
+            555,
+            472
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-45.webp",
+      "imageSha256": "1a6949790f5d4be74351c6e3822cea8983d209dc31ecfe8882b3f2a11131fcd9",
+      "width": 1059,
+      "height": 363,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 45
+    },
+    {
+      "id": "go:1043",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 46,
+      "printedNumber": 46,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            79,
+            471,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-46.webp",
+      "imageSha256": "25ec6fcc529c1a095389736f160d5862321894920f4d73b61cf069c0e81ec362",
+      "width": 1059,
+      "height": 456,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 46
+    },
+    {
+      "id": "go:1044",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 48,
+      "printedNumber": 48,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            79,
+            183,
+            555,
+            450
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-48.webp",
+      "imageSha256": "15273012dc0d4690e4036b59b647504e42e54d633d9f38e43b28177f1bb80f17",
+      "width": 1072,
+      "height": 584,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 48
+    },
+    {
+      "id": "go:1045",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 49,
+      "printedNumber": 49,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            79,
+            449,
+            555,
+            524
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-49.webp",
+      "imageSha256": "a2cb0111a24683a7864412bd4a43197016900b4f457b69982c39db2db87204f9",
+      "width": 1059,
+      "height": 145,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 49
+    },
+    {
+      "id": "go:1046",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 50,
+      "printedNumber": 50,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            79,
+            523,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-50.webp",
+      "imageSha256": "e8faf395a3d0b7fc74a42b98a5a99ffd4db5ffa81e84a52615bf0b5da8e3cbf3",
+      "width": 1057,
+      "height": 298,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 50
+    },
+    {
+      "id": "go:1047",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 51,
+      "printedNumber": 51,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 14,
+          "box": [
+            79,
+            70,
+            555,
+            276
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-51.webp",
+      "imageSha256": "5f7a1fb90f9580dee4dc0ab00ab98c134e5b4d334be7a7439a1199f30a4a660a",
+      "width": 1057,
+      "height": 448,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 51
+    },
+    {
+      "id": "go:1048",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 52,
+      "printedNumber": 52,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 14,
+          "box": [
+            79,
+            275,
+            555,
+            362
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-52.webp",
+      "imageSha256": "4e077e8ebdd93758d5d029b4aafc47ac74868c5dfb9288029449aa8b954d30e6",
+      "width": 1058,
+      "height": 211,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 52
+    },
+    {
+      "id": "go:1049",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 53,
+      "printedNumber": 53,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 14,
+          "box": [
+            79,
+            361,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-53.webp",
+      "imageSha256": "1672aa93b1d7b3d934ee2df623715dbe2d9e7d41ca0ebc2398b7f6ee73d9f445",
+      "width": 1058,
+      "height": 625,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 53
+    },
+    {
+      "id": "go:1050",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 54,
+      "printedNumber": 54,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            79,
+            67,
+            555,
+            165
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-54.webp",
+      "imageSha256": "5d3e981942d402f59fa2005a753a21326fb7e8acf01b4176459729c98548a8b3",
+      "width": 1058,
+      "height": 196,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 54,
+      "clarification": "Treat success on the next attempt as A choosing a strictly shorter backoff than B."
+    },
+    {
+      "id": "go:1051",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 55,
+      "printedNumber": 55,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            79,
+            164,
+            555,
+            356
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-55.webp",
+      "imageSha256": "4765e8274ed72f6a2ebcffb1b73771244ad4a2057c65761b8fb12a033b73f7e8",
+      "width": 1057,
+      "height": 449,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 55
+    },
+    {
+      "id": "go:1052",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 56,
+      "printedNumber": 56,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            79,
+            390,
+            555,
+            594
+          ]
+        },
+        {
+          "page": 15,
+          "box": [
+            79,
+            597,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-56.webp",
+      "imageSha256": "90cc4044d4127b74591b3edac140b6b3bf7a881665e2dd3227470f64546bf8f1",
+      "width": 1060,
+      "height": 601,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 56
+    },
+    {
+      "id": "go:43572",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 57,
+      "printedNumber": 57,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 15,
+          "box": [
+            79,
+            390,
+            555,
+            594
+          ]
+        },
+        {
+          "page": 16,
+          "box": [
+            79,
+            70,
+            555,
+            131
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-57.webp",
+      "imageSha256": "7ffdda0f92bd018291078c46f6613fdd4fd064345f3ef56d7de83dc91f4645f5",
+      "width": 1060,
+      "height": 573,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 57,
+      "clarification": "Use the 512 kb/s link rate stated in the shared text for the link from B to C."
+    },
+    {
+      "id": "go:1053",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 58,
+      "printedNumber": 58,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            79,
+            130,
+            555,
+            217
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-58.webp",
+      "imageSha256": "b86a6438d8812480f64ec9e6567b0c88d8c74086227179bd764eda9d1abe05cf",
+      "width": 1057,
+      "height": 168,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 58
+    },
+    {
+      "id": "go:1054",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 59,
+      "printedNumber": 59,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            79,
+            216,
+            555,
+            286
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-59.webp",
+      "imageSha256": "af1052b00cc084bf7acf8559d2837ddfdb8f2803a4f2a7f3cf9daf65282d37e5",
+      "width": 1023,
+      "height": 134,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 59
+    },
+    {
+      "id": "go:1055",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 60,
+      "printedNumber": 60,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            79,
+            285,
+            555,
+            388
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-60.webp",
+      "imageSha256": "5432919cecee8d4fa5a7fa6c5d6bc75265a769d5932af0b9cf7899e692121049",
+      "width": 1057,
+      "height": 239,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 60
+    },
+    {
+      "id": "go:1056",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 61,
+      "printedNumber": 61,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 16,
+          "box": [
+            79,
+            387,
+            555,
+            618
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-61.webp",
+      "imageSha256": "91d254a6673c221fd7172fa3185eaf511d7e35e8de1ea918ba3a79fb8cf9b02b",
+      "width": 1056,
+      "height": 500,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 61
+    },
+    {
+      "id": "go:1058",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 63,
+      "printedNumber": 63,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 17,
+          "box": [
+            79,
+            100,
+            555,
+            287
+          ]
+        },
+        {
+          "page": 17,
+          "box": [
+            79,
+            289,
+            555,
+            376
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-63.webp",
+      "imageSha256": "e155fb174b087485de60635c5c725050383c1aa2d40ecc088db989304c94d52f",
+      "width": 1059,
+      "height": 628,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 63,
+      "clarification": "Interpret the stated 32 bits as the machine word size. Memory is byte-addressable."
+    },
+    {
+      "id": "go:43570",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 64,
+      "printedNumber": 64,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 17,
+          "box": [
+            79,
+            100,
+            555,
+            287
+          ]
+        },
+        {
+          "page": 17,
+          "box": [
+            79,
+            375,
+            555,
+            489
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-64.webp",
+      "imageSha256": "e735f5759ef87188f9feccfc6aad5445ba6a240aa4fb58b56c5f5d5e74357acb",
+      "width": 1059,
+      "height": 659,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 64,
+      "clarification": "Count fetch and decode for every word. Use the stated execution costs for reads, writes and additions."
+    },
+    {
+      "id": "go:1059",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 65,
+      "printedNumber": 65,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 17,
+          "box": [
+            79,
+            488,
+            555,
+            572
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-65.webp",
+      "imageSha256": "ac0d194b392fc5dab3247e88ebe6d4fb0bd99085c0c6fd5081582142be275e4a",
+      "width": 1059,
+      "height": 168,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 65,
+      "clarification": "Start with an empty cache."
+    },
+    {
+      "id": "go:1060",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 66,
+      "printedNumber": 66,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 17,
+          "box": [
+            79,
+            571,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-66.webp",
+      "imageSha256": "29403b974256580a9f0ab9eafd114b7feac0ca28cb15a9fc2139e1fd88210011",
+      "width": 1056,
+      "height": 111,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 66
+    },
+    {
+      "id": "go:1061",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 67,
+      "printedNumber": 67,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 18,
+          "box": [
+            79,
+            67,
+            555,
+            424
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-67.webp",
+      "imageSha256": "f8681768b516ceac274da9442960cdb87ea1c41a49dd2b9dbbf82f9c7dbcb2e3",
+      "width": 1057,
+      "height": 790,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 67
+    },
+    {
+      "id": "go:1062",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 68,
+      "printedNumber": 68,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 18,
+          "box": [
+            79,
+            423,
+            555,
+            521
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-68.webp",
+      "imageSha256": "b886232671d16f71c4b733ea8a992d57c18cfcb65c524642e4f148ee97cab1ef",
+      "width": 1059,
+      "height": 196,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 68
+    },
+    {
+      "id": "go:1063",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 69,
+      "printedNumber": 69,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 18,
+          "box": [
+            79,
+            520,
+            555,
+            622
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-69.webp",
+      "imageSha256": "2f318706bdf70ecedee0717c94acc1be5e2fcd9e86f094a152b46494ff9d9843",
+      "width": 1058,
+      "height": 205,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 69
+    },
+    {
+      "id": "go:1064",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 70,
+      "printedNumber": 70,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 18,
+          "box": [
+            79,
+            621,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-70.webp",
+      "imageSha256": "00ddfda4c9a61331e7b8188e44f5e27b8d31e7d0de590996ebcb0f9f5fa2e27f",
+      "width": 897,
+      "height": 137,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 70
+    },
+    {
+      "id": "go:1065",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 71,
+      "printedNumber": 71,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 19,
+          "box": [
+            79,
+            67,
+            555,
+            182
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-71.webp",
+      "imageSha256": "2855e65e16cd1b3547e1dd1819722fa24ebba4f65464c2a643cd3f5468b72c1c",
+      "width": 945,
+      "height": 234,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 71
+    },
+    {
+      "id": "go:1066",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 72,
+      "printedNumber": 72,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203330/GATE2004.pdf",
+      "paperSha256": "ba48acc7ffb92c1722d6efc85bd324a1001e35f5bb1b8766dddbf3d629e081a5",
+      "paperFile": "cs-2004/alternate.pdf",
+      "parts": [
+        {
+          "page": 10,
+          "box": [
+            297.216,
+            241.7655,
+            525.888,
+            407.184
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-72.webp",
+      "imageSha256": "17b36dab1dcdb58da62c597f0ecec4e58114e57c1b2e4f6f505047df6dd4026c",
+      "width": 535,
+      "height": 405,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 72
+    },
+    {
+      "id": "go:1067",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 73,
+      "printedNumber": 73,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 19,
+          "box": [
+            79,
+            360,
+            555,
+            484
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-73.webp",
+      "imageSha256": "85a865d9dee791090da817c47a5219317b4597d93c07d1424d32fccd36f97061",
+      "width": 1059,
+      "height": 273,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 73,
+      "clarification": "Choose the smallest sufficient addition from the listed choices."
+    },
+    {
+      "id": "go:1068",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 74,
+      "printedNumber": 74,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 19,
+          "box": [
+            79,
+            483,
+            555,
+            552
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-74.webp",
+      "imageSha256": "8ceca79ccf7420f8876903d32d85ace76f7839b5a4ffb36a86ab877b7e958d0a",
+      "width": 1057,
+      "height": 168,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 74
+    },
+    {
+      "id": "go:1069",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 75,
+      "printedNumber": 75,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 19,
+          "box": [
+            79,
+            551,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-75.webp",
+      "imageSha256": "7d2033defb47bb6a35d211f8cbd601d128686065eb51d4d82891c8e217098cfe",
+      "width": 1059,
+      "height": 211,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 75,
+      "clarification": "Treat each pair as unordered and allow equal colors."
+    },
+    {
+      "id": "go:1070",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 76,
+      "printedNumber": 76,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 20,
+          "box": [
+            79,
+            67,
+            555,
+            141
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-76.webp",
+      "imageSha256": "24903cf448a1e9c16ee1014f8ac9255817cc570422da8c2faf6942f48e338836",
+      "width": 1058,
+      "height": 140,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 76
+    },
+    {
+      "id": "go:1071",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 77,
+      "printedNumber": 77,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 20,
+          "box": [
+            79,
+            140,
+            555,
+            266
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-77.webp",
+      "imageSha256": "94283f6335ce3617f5c1196c7a968b7eab7db60f2e629495d0b527a9110b4ca1",
+      "width": 1058,
+      "height": 262,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 77
+    },
+    {
+      "id": "go:1072",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 78,
+      "printedNumber": 78,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 20,
+          "box": [
+            79,
+            265,
+            555,
+            348
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-78.webp",
+      "imageSha256": "bfbe4684a886f5c08e6a9b411f96ee9c68e2946c544e4fc36eded6f6d4d08926",
+      "width": 1059,
+      "height": 199,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 78,
+      "clarification": "Use independently and uniformly chosen binary strings."
+    },
+    {
+      "id": "go:1073",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 79,
+      "printedNumber": 79,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 20,
+          "box": [
+            79,
+            350,
+            555,
+            438
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-79.webp",
+      "imageSha256": "450c593b2c65fe64fa9989938748bba901ed62d1d43ae0aabdf9b935beae0df9",
+      "width": 1034,
+      "height": 178,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 79,
+      "clarification": "Treat the graphs as undirected and simple."
+    },
+    {
+      "id": "go:1074",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 80,
+      "printedNumber": 80,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 20,
+          "box": [
+            79,
+            437,
+            555,
+            533
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-80.webp",
+      "imageSha256": "2c270016a5c4385cc1d4df30eec3faedf8d7bdbf3228385657266c9223ac93b9",
+      "width": 1057,
+      "height": 181,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 80
+    },
+    {
+      "id": "go:1075",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 81,
+      "printedNumber": 81,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 20,
+          "box": [
+            79,
+            532,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-81.webp",
+      "imageSha256": "59df5154dd04581c5b8d18c762242ea498b322b04376bcefbd52caa0bdc64144",
+      "width": 1058,
+      "height": 287,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 81
+    },
+    {
+      "id": "go:1076",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 82,
+      "printedNumber": 82,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 21,
+          "box": [
+            79,
+            67,
+            555,
+            262
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-82.webp",
+      "imageSha256": "52c7e18683da3d70b799ac2d098585694e2f0af59c0c6132f033900c26bfcc81",
+      "width": 1058,
+      "height": 416,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 82
+    },
+    {
+      "id": "go:1077",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 83,
+      "printedNumber": 83,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 21,
+          "box": [
+            79,
+            261,
+            555,
+            416
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-83.webp",
+      "imageSha256": "30fd954e20288e123e9ddf971ea2bb995a46ee9a3473fd6265c4f805273693fb",
+      "width": 954,
+      "height": 318,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 83,
+      "clarification": "Read the return statement as the sum of the two recursive calls, with both parentheses closed. Count both calls in the usual unit-cost model."
+    },
+    {
+      "id": "go:1078",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 84,
+      "printedNumber": 84,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 21,
+          "box": [
+            79,
+            415,
+            555,
+            520
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-84.webp",
+      "imageSha256": "ac49cffb2bccc0ecfedce0df909df40a51962692f477f6ae115a68e3e1a95bf0",
+      "width": 964,
+      "height": 216,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 84
+    },
+    {
+      "id": "go:1079",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 85,
+      "printedNumber": 85,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 21,
+          "box": [
+            79,
+            519,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-85.webp",
+      "imageSha256": "d55b84d9a5f039be142377d3a38e5c21ea5f84fe5edcb41666163b73c47469d6",
+      "width": 1056,
+      "height": 179,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 85
+    },
+    {
+      "id": "go:1080",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 86,
+      "printedNumber": 86,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 22,
+          "box": [
+            79,
+            69,
+            555,
+            312
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-86.webp",
+      "imageSha256": "3d9aa782f49ee3b5eff38645f47012465ef0bc48100fcb58a75ca2471999047b",
+      "width": 1057,
+      "height": 520,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 86
+    },
+    {
+      "id": "go:1081",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 87,
+      "printedNumber": 87,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 22,
+          "box": [
+            79,
+            311,
+            555,
+            381
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-87.webp",
+      "imageSha256": "4e38d85895dc70f39a63770935a641fc5be559b565d1ad0813d1f3999d6a0975",
+      "width": 1038,
+      "height": 183,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 87
+    },
+    {
+      "id": "go:1082",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 88,
+      "printedNumber": 88,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 22,
+          "box": [
+            79,
+            380,
+            555,
+            560
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-88.webp",
+      "imageSha256": "f9e4b98ffc108d674bedcad97d5f4618495618c8adcb8acbff6009c45e5bed9d",
+      "width": 1056,
+      "height": 392,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 88
+    },
+    {
+      "id": "go:1084",
+      "bookSlug": "gate-cse",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 90,
+      "printedNumber": 90,
+      "paperUrl": "https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2004.pdf",
+      "paperSha256": "9d9a5644524dc5c675f61882f95fc85b3c6f06dead1551093f0939823c214b06",
+      "paperFile": "cs-2004/wordpress.pdf",
+      "parts": [
+        {
+          "page": 23,
+          "box": [
+            79,
+            116,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-cse-90.webp",
+      "imageSha256": "0b7093730997b319edec94bb8c04bf47e7073e25a56fb74bd10b64bb33213b8e",
+      "width": 1059,
+      "height": 627,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "paperOrder": 90
+    },
+    {
+      "id": "es:gate-ce:XFAe0pJ2lgTNxD6x",
+      "bookSlug": "gate-cross-math",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 1,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CE/CE-2004.pdf",
+      "paperSha256": "87ca69797bb977cd0f9dfb3ff73cb905a70b3b6a778e13e0929921db5d72a4f5",
+      "paperFile": "cross-2004/ce.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            26.083199462890626,
+            125.45279516601563,
+            233.32607519531248,
+            252.80639025878907
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-ce-01.webp",
+      "imageSha256": "0e77711a0b241774f20d6a0329d07525e79b47fdb59c9b499087cf71824a4c05",
+      "width": 486,
+      "height": 313,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "sourcePaperCode": "CE",
+      "paperOrder": 1
+    },
+    {
+      "id": "es:gate-ce:LkVzLc8nVX4wSHOs",
+      "bookSlug": "gate-cross-math",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 31,
+      "printedNumber": 31,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CE/CE-2004.pdf",
+      "paperSha256": "87ca69797bb977cd0f9dfb3ff73cb905a70b3b6a778e13e0929921db5d72a4f5",
+      "paperFile": "cross-2004/ce.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            227.95055813598634,
+            163.61568127441407,
+            430.82207647705076,
+            215.6467216796875
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-ce-31.webp",
+      "imageSha256": "1e74208e5540dd7830b4ff0ff0d33c2fde9256071ae8f2db18681a2568a3b705",
+      "width": 448,
+      "height": 130,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "CE",
+      "paperOrder": 31
+    },
+    {
+      "id": "es:gate-ce:TJ2Ai8glfpHnxVzx",
+      "bookSlug": "gate-cross-math",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 34,
+      "printedNumber": 34,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CE/CE-2004.pdf",
+      "paperSha256": "87ca69797bb977cd0f9dfb3ff73cb905a70b3b6a778e13e0929921db5d72a4f5",
+      "paperFile": "cross-2004/ce.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            228.39839813232422,
+            360.45600280761715,
+            432.6134364624023,
+            430.6665633544922
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-ce-34.webp",
+      "imageSha256": "3920d384239af0ddab02058ee1f12248497cd5a27a86298129834593142f9549",
+      "width": 454,
+      "height": 165,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "CE",
+      "paperOrder": 34
+    },
+    {
+      "id": "es:gate-ece:oabA5FpzGnLBSF6r",
+      "bookSlug": "gate-cross-digital",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 13,
+      "printedNumber": 13,
+      "paperUrl": "https://www.gateexam.info/docs/papers/EC/EC-2004.pdf",
+      "paperSha256": "fa5f38b51d7f1fdbd281cde5488f02bb2582d1502e878a69c70a19650f39f281",
+      "paperFile": "cross-2004/ec.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            261.04848394775394,
+            494.52958129882813,
+            470.75904711914063,
+            610.0919769287109
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-ec-13.webp",
+      "imageSha256": "f479db431650df108315a073e2c69af692a86fcdb4792e3b50ab84b41e003a83",
+      "width": 440,
+      "height": 212,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "sourcePaperCode": "EC",
+      "paperOrder": 13
+    },
+    {
+      "id": "es:gate-ece:5a103c99ea954",
+      "bookSlug": "gate-cross-digital",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 14,
+      "printedNumber": 14,
+      "paperUrl": "https://www.gateexam.info/docs/papers/EC/EC-2004.pdf",
+      "paperSha256": "fa5f38b51d7f1fdbd281cde5488f02bb2582d1502e878a69c70a19650f39f281",
+      "paperFile": "cross-2004/ec.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            64.4145609741211,
+            60.04079772949218,
+            260.0798439331055,
+            99.42239624023438
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-ec-14.webp",
+      "imageSha256": "941865c7fd9eb975c1d6636380e9a59bfcf1dc88e932b11d619e9eed01103796",
+      "width": 427,
+      "height": 103,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "sourcePaperCode": "EC",
+      "paperOrder": 14
+    },
+    {
+      "id": "es:gate-ece:EmaDbPGs0aQrG3Gy",
+      "bookSlug": "gate-cross-digital",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 16,
+      "printedNumber": 16,
+      "paperUrl": "https://www.gateexam.info/docs/papers/EC/EC-2004.pdf",
+      "paperSha256": "fa5f38b51d7f1fdbd281cde5488f02bb2582d1502e878a69c70a19650f39f281",
+      "paperFile": "cross-2004/ec.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            61.024320922851565,
+            173.02079345703126,
+            255.2366438598633,
+            302.1407885742188
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-ec-16.webp",
+      "imageSha256": "571cf11028d72829c0019152b8ff3230ceb3c751635a34821c0017b61df8c41f",
+      "width": 441,
+      "height": 305,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "sourcePaperCode": "EC",
+      "paperOrder": 16
+    },
+    {
+      "id": "es:gate-ece:0HbdPhU4DePhc2B3",
+      "bookSlug": "gate-cross-digital",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 51,
+      "printedNumber": 51,
+      "paperUrl": "https://www.gateexam.info/docs/papers/EC/EC-2004.pdf",
+      "paperSha256": "fa5f38b51d7f1fdbd281cde5488f02bb2582d1502e878a69c70a19650f39f281",
+      "paperFile": "cross-2004/ec.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            45.52608068847656,
+            41.3183984375,
+            249.42480377197268,
+            87.8015966796875
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-ec-51.webp",
+      "imageSha256": "2697bf6a012a2feeab0416d5f4dd293e463b3df2946dba12b8552b367aa8a605",
+      "width": 468,
+      "height": 127,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "EC",
+      "paperOrder": 51
+    },
+    {
+      "id": "es:gate-ece:5a103e785bafe",
+      "bookSlug": "gate-cross-digital",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 53,
+      "printedNumber": 53,
+      "paperUrl": "https://www.gateexam.info/docs/papers/EC/EC-2004.pdf",
+      "paperSha256": "fa5f38b51d7f1fdbd281cde5488f02bb2582d1502e878a69c70a19650f39f281",
+      "paperFile": "cross-2004/ec.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            45.52608068847656,
+            175.603193359375,
+            249.42480377197268,
+            271.15198974609376
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-ec-53.webp",
+      "imageSha256": "532fa3da7175655a44874b245dee910b9b9fd141016f43b418d8ceaf662ee534",
+      "width": 458,
+      "height": 229,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "EC",
+      "paperOrder": 53
+    },
+    {
+      "id": "es:gate-ece:GOePmvAEvqiFWQD5",
+      "bookSlug": "gate-cross-digital",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 56,
+      "printedNumber": 56,
+      "paperUrl": "https://www.gateexam.info/docs/papers/EC/EC-2004.pdf",
+      "paperSha256": "fa5f38b51d7f1fdbd281cde5488f02bb2582d1502e878a69c70a19650f39f281",
+      "paperFile": "cross-2004/ec.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            257.17392388916016,
+            43.90079833984375,
+            470.2747271118164,
+            217.56719177246094
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-ec-56.webp",
+      "imageSha256": "052f73fb1c0b5da42fece2164fbb86b568d7c97963122b26a89adac070821bb3",
+      "width": 436,
+      "height": 411,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "EC",
+      "paperOrder": 56,
+      "clarification": "The two-input gate receives the complemented outputs B̅ and C̅. The clear inputs are active low."
+    },
+    {
+      "id": "es:gate-ece:XJqYCsNcbN4JIPsX",
+      "bookSlug": "gate-cross-digital",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 58,
+      "printedNumber": 58,
+      "paperUrl": "https://www.gateexam.info/docs/papers/EC/EC-2004.pdf",
+      "paperSha256": "fa5f38b51d7f1fdbd281cde5488f02bb2582d1502e878a69c70a19650f39f281",
+      "paperFile": "cross-2004/ec.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            257.17392388916016,
+            356.37118652343753,
+            470.75904711914063,
+            464.83198242187495
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-ec-58.webp",
+      "imageSha256": "d0a95ec3542ef739e5493495db2ece9e1ead21a21ebe90b9968238bf5830dbe3",
+      "width": 456,
+      "height": 263,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "EC",
+      "paperOrder": 58
+    },
+    {
+      "id": "es:gate-ee:t9TIiZlVbt4G81eX",
+      "bookSlug": "gate-cross-digital",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 19,
+      "printedNumber": 19,
+      "paperUrl": "https://www.gateexam.info/docs/papers/EE/EE-2004.pdf",
+      "paperSha256": "3ec0742aabbdf8fcb8f7bbc8e76627def1ff4e25425fc57bbdbcee1eced1f5c4",
+      "paperFile": "cross-2004/ee.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            86,
+            280,
+            550,
+            373
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-ee-19.webp",
+      "imageSha256": "2376ac59bfe75e96120b6444a41107e5a85aa5d5198d196488a685ef1b9bd01f",
+      "width": 892,
+      "height": 228,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "sourcePaperCode": "EE",
+      "paperOrder": 19
+    },
+    {
+      "id": "es:gate-ee:UGyNlhD6v4sHTvXE",
+      "bookSlug": "gate-cross-digital",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 66,
+      "printedNumber": 66,
+      "paperUrl": "https://www.gateexam.info/docs/papers/EE/EE-2004.pdf",
+      "paperSha256": "3ec0742aabbdf8fcb8f7bbc8e76627def1ff4e25425fc57bbdbcee1eced1f5c4",
+      "paperFile": "cross-2004/ee.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            86,
+            616,
+            550,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-ee-66.webp",
+      "imageSha256": "217a3d3ad16fa6fe8d7d62ec8af0332cc00cfa899cac1a7d31db75d9ea5b6d1e",
+      "width": 1057,
+      "height": 198,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "EE",
+      "paperOrder": 66
+    },
+    {
+      "id": "es:gate-ee:6cSMzd1YxhUsJfyd",
+      "bookSlug": "gate-cross-digital",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 67,
+      "printedNumber": 67,
+      "paperUrl": "https://www.gateexam.info/docs/papers/EE/EE-2004.pdf",
+      "paperSha256": "3ec0742aabbdf8fcb8f7bbc8e76627def1ff4e25425fc57bbdbcee1eced1f5c4",
+      "paperFile": "cross-2004/ee.pdf",
+      "parts": [
+        {
+          "page": 13,
+          "box": [
+            86,
+            69,
+            550,
+            361
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-ee-67.webp",
+      "imageSha256": "3b451c5d79da5df2965a9143cbb02ae9b70077a84da715a280c205963de868e8",
+      "width": 1056,
+      "height": 684,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "EE",
+      "paperOrder": 67
+    },
+    {
+      "id": "es:gate-me:CTk0Fcgh5ssJLPuf",
+      "bookSlug": "gate-cross-math",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 3,
+      "printedNumber": 3,
+      "paperUrl": "https://www.gateexam.info/docs/papers/ME/ME-2004.pdf",
+      "paperSha256": "198ad8bb1fa04b89c0495641783e93884193e60cdc465dbcb0711121d8762704",
+      "paperFile": "cross-2004/me.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            86,
+            227,
+            550,
+            296
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-me-03.webp",
+      "imageSha256": "9eb57acb2d33a3038158ae139de29b9d10dba343bec3fe6b51fe4e4e0ea303cb",
+      "width": 923,
+      "height": 161,
+      "wrongAnswerPenaltyThirds": 0.75,
+      "sourcePaperCode": "ME",
+      "paperOrder": 3
+    },
+    {
+      "id": "es:gate-me:NuUzsGN88pXwXwuo",
+      "bookSlug": "gate-cross-math",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 31,
+      "printedNumber": 31,
+      "paperUrl": "https://www.gateexam.info/docs/papers/ME/ME-2004.pdf",
+      "paperSha256": "198ad8bb1fa04b89c0495641783e93884193e60cdc465dbcb0711121d8762704",
+      "paperFile": "cross-2004/me.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            86,
+            365,
+            550,
+            542
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-me-31.webp",
+      "imageSha256": "9c921b875505b3a465bfedf4512dd9d16a758ddb048a78d71b7f8ba0af3edd10",
+      "width": 1030,
+      "height": 402,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "ME",
+      "paperOrder": 31,
+      "clarification": "Estimate the mean using the midpoint of each interval."
+    },
+    {
+      "id": "es:gate-me:bouEPchmQ1DV2RKf",
+      "bookSlug": "gate-cross-math",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 32,
+      "printedNumber": 32,
+      "paperUrl": "https://www.gateexam.info/docs/papers/ME/ME-2004.pdf",
+      "paperSha256": "198ad8bb1fa04b89c0495641783e93884193e60cdc465dbcb0711121d8762704",
+      "paperFile": "cross-2004/me.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            86,
+            544,
+            550,
+            632
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-me-32.webp",
+      "imageSha256": "363d26ce20e4bdffee7537fd0a1a5fcfe791572486f8ff32790c2fb9817e7614",
+      "width": 1017,
+      "height": 142,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "ME",
+      "paperOrder": 32
+    },
+    {
+      "id": "es:gate-me:IqPbiLWeg50SFOFM",
+      "bookSlug": "gate-cross-math",
+      "year": 2004,
+      "set": null,
+      "masterNumber": 36,
+      "printedNumber": 36,
+      "paperUrl": "https://www.gateexam.info/docs/papers/ME/ME-2004.pdf",
+      "paperSha256": "198ad8bb1fa04b89c0495641783e93884193e60cdc465dbcb0711121d8762704",
+      "paperFile": "cross-2004/me.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            86,
+            450,
+            550,
+            632
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-2004-me-36.webp",
+      "imageSha256": "fac133d326aacbed0fc53f04b6f857d422ce2d487b14effda6a16644bf967392",
+      "width": 922,
+      "height": 276,
+      "wrongAnswerPenaltyThirds": 1.5,
+      "sourcePaperCode": "ME",
+      "paperOrder": 36
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v45-checked-practice",
-  "generatedAt": "2026-12-03T19:42:47.408Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v46-checked-practice",
+  "generatedAt": "2026-12-04T04:17:38.897Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -181,7 +181,7 @@
     {
       "slug": "discrete-mathematics",
       "label": "Discrete Mathematics",
-      "count": 396,
+      "count": 398,
       "file": "/pyq/subjects/discrete-mathematics.json",
       "topics": [
         {
@@ -222,7 +222,7 @@
         {
           "slug": "graph-theory",
           "label": "Graph Theory",
-          "count": 85
+          "count": 86
         },
         {
           "slug": "planar-graph",
@@ -232,7 +232,7 @@
         {
           "slug": "combination",
           "label": "Combination",
-          "count": 55
+          "count": 56
         },
         {
           "slug": "recurrence",
@@ -244,13 +244,13 @@
     {
       "slug": "engineering-mathematics",
       "label": "Engineering Mathematics",
-      "count": 754,
+      "count": 752,
       "file": "/pyq/subjects/engineering-mathematics.json",
       "topics": [
         {
           "slug": "linear-algebra",
           "label": "Linear Algebra",
-          "count": 354
+          "count": 352
         },
         {
           "slug": "calculus",
@@ -278,12 +278,12 @@
         {
           "slug": "boolean-algebra",
           "label": "Boolean Algebra",
-          "count": 166
+          "count": 165
         },
         {
           "slug": "combinational-circuit",
           "label": "Combinational Circuit",
-          "count": 121
+          "count": 122
         },
         {
           "slug": "sequential-circuit",
@@ -348,13 +348,13 @@
     {
       "slug": "c-programming",
       "label": "C Programming",
-      "count": 159,
+      "count": 157,
       "file": "/pyq/subjects/c-programming.json",
       "topics": [
         {
           "slug": "arithmetic-operation",
           "label": "Arithmetic Operation",
-          "count": 15
+          "count": 13
         },
         {
           "slug": "conditional-statement",
@@ -450,22 +450,22 @@
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 95
+          "count": 92
         },
         {
           "slug": "recurrence-relation",
           "label": "Recurrence Relation",
-          "count": 49
+          "count": 50
         },
         {
           "slug": "algorithm-design",
           "label": "Algorithm Design Paradigms",
-          "count": 3
+          "count": 4
         },
         {
           "slug": "complexity-theory",
           "label": "Complexity Classes and Reductions",
-          "count": 15
+          "count": 16
         },
         {
           "slug": "divide-and-conquer",
@@ -512,7 +512,7 @@
     {
       "slug": "theory-of-computation",
       "label": "Theory of Computation",
-      "count": 306,
+      "count": 307,
       "file": "/pyq/subjects/theory-of-computation.json",
       "topics": [
         {
@@ -538,7 +538,7 @@
         {
           "slug": "context-free-grammar",
           "label": "Context Free Grammar",
-          "count": 19
+          "count": 20
         },
         {
           "slug": "context-free-language",
@@ -570,7 +570,7 @@
     {
       "slug": "compiler-design",
       "label": "Compiler Design",
-      "count": 176,
+      "count": 174,
       "file": "/pyq/subjects/compiler-design.json",
       "topics": [
         {
@@ -581,7 +581,7 @@
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 83
+          "count": 82
         },
         {
           "slug": "syntax-directed-translation",
@@ -596,22 +596,22 @@
         {
           "slug": "runtime-environment",
           "label": "Runtime Environment",
-          "count": 20
+          "count": 18
         },
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 13
+          "count": 14
         },
         {
           "slug": "code-optimization",
           "label": "Code Optimization and Data Flow",
-          "count": 18
+          "count": 19
         },
         {
           "slug": "matching",
           "label": "Matching",
-          "count": 5
+          "count": 4
         }
       ]
     },
@@ -702,7 +702,7 @@
         {
           "slug": "integrity-constraints",
           "label": "Integrity Constraints",
-          "count": 13
+          "count": 14
         },
         {
           "slug": "sql",
@@ -712,7 +712,7 @@
         {
           "slug": "tuple-calculus",
           "label": "Tuple Calculus",
-          "count": 12
+          "count": 11
         },
         {
           "slug": "file-system",
@@ -767,13 +767,13 @@
     {
       "slug": "other-optional",
       "label": "Other / Optional",
-      "count": 37,
+      "count": 40,
       "file": "/pyq/subjects/other-optional.json",
       "topics": [
         {
           "slug": "software-engineering",
           "label": "Software Engineering",
-          "count": 37
+          "count": 40
         }
       ]
     }
@@ -964,7 +964,7 @@
         {
           "slug": "discrete-mathematics",
           "label": "Discrete Mathematics",
-          "count": 286,
+          "count": 288,
           "file": "/pyq/subjects/discrete-mathematics.json",
           "topics": [
             {
@@ -1005,7 +1005,7 @@
             {
               "slug": "graph-theory",
               "label": "Graph Theory",
-              "count": 59
+              "count": 60
             },
             {
               "slug": "planar-graph",
@@ -1015,7 +1015,7 @@
             {
               "slug": "combination",
               "label": "Combination",
-              "count": 33
+              "count": 34
             },
             {
               "slug": "recurrence",
@@ -1027,13 +1027,13 @@
         {
           "slug": "engineering-mathematics",
           "label": "Engineering Mathematics",
-          "count": 242,
+          "count": 240,
           "file": "/pyq/subjects/engineering-mathematics.json",
           "topics": [
             {
               "slug": "linear-algebra",
               "label": "Linear Algebra",
-              "count": 77
+              "count": 75
             },
             {
               "slug": "calculus",
@@ -1131,13 +1131,13 @@
         {
           "slug": "c-programming",
           "label": "C Programming",
-          "count": 126,
+          "count": 124,
           "file": "/pyq/subjects/c-programming.json",
           "topics": [
             {
               "slug": "arithmetic-operation",
               "label": "Arithmetic Operation",
-              "count": 14
+              "count": 12
             },
             {
               "slug": "conditional-statement",
@@ -1233,22 +1233,22 @@
             {
               "slug": "asymptotic-notation",
               "label": "Asymptotic Notation",
-              "count": 74
+              "count": 71
             },
             {
               "slug": "recurrence-relation",
               "label": "Recurrence Relation",
-              "count": 35
+              "count": 36
             },
             {
               "slug": "algorithm-design",
               "label": "Algorithm Design Paradigms",
-              "count": 3
+              "count": 4
             },
             {
               "slug": "complexity-theory",
               "label": "Complexity Classes and Reductions",
-              "count": 10
+              "count": 11
             },
             {
               "slug": "divide-and-conquer",
@@ -1295,7 +1295,7 @@
         {
           "slug": "theory-of-computation",
           "label": "Theory of Computation",
-          "count": 235,
+          "count": 236,
           "file": "/pyq/subjects/theory-of-computation.json",
           "topics": [
             {
@@ -1321,7 +1321,7 @@
             {
               "slug": "context-free-grammar",
               "label": "Context Free Grammar",
-              "count": 13
+              "count": 14
             },
             {
               "slug": "context-free-language",
@@ -1353,7 +1353,7 @@
         {
           "slug": "compiler-design",
           "label": "Compiler Design",
-          "count": 167,
+          "count": 165,
           "file": "/pyq/subjects/compiler-design.json",
           "topics": [
             {
@@ -1364,7 +1364,7 @@
             {
               "slug": "parsing",
               "label": "Parsing",
-              "count": 78
+              "count": 77
             },
             {
               "slug": "syntax-directed-translation",
@@ -1379,22 +1379,22 @@
             {
               "slug": "runtime-environment",
               "label": "Runtime Environment",
-              "count": 17
+              "count": 15
             },
             {
               "slug": "compiler-phases",
               "label": "Compiler Phases and Symbol Tables",
-              "count": 13
+              "count": 14
             },
             {
               "slug": "code-optimization",
               "label": "Code Optimization and Data Flow",
-              "count": 18
+              "count": 19
             },
             {
               "slug": "matching",
               "label": "Matching",
-              "count": 5
+              "count": 4
             }
           ]
         },
@@ -1485,7 +1485,7 @@
             {
               "slug": "integrity-constraints",
               "label": "Integrity Constraints",
-              "count": 10
+              "count": 11
             },
             {
               "slug": "sql",
@@ -1495,7 +1495,7 @@
             {
               "slug": "tuple-calculus",
               "label": "Tuple Calculus",
-              "count": 10
+              "count": 9
             },
             {
               "slug": "file-system",
@@ -1550,13 +1550,13 @@
         {
           "slug": "other-optional",
           "label": "Other / Optional",
-          "count": 37,
+          "count": 40,
           "file": "/pyq/subjects/other-optional.json",
           "topics": [
             {
               "slug": "software-engineering",
               "label": "Software Engineering",
-              "count": 37
+              "count": 40
             }
           ]
         }
@@ -2465,12 +2465,12 @@
             {
               "slug": "boolean-algebra",
               "label": "Boolean Algebra",
-              "count": 83
+              "count": 82
             },
             {
               "slug": "combinational-circuit",
               "label": "Combinational Circuit",
-              "count": 63
+              "count": 64
             },
             {
               "slug": "sequential-circuit",
@@ -3981,10 +3981,10 @@
     "assignedCount": 4043,
     "missingCount": 0,
     "newlyAssignedCount": 2722,
-    "correctedExistingCount": 173,
+    "correctedExistingCount": 175,
     "distribution": {
-      "1": 1691,
-      "2": 2281,
+      "1": 1689,
+      "2": 2283,
       "4": 1,
       "5": 62,
       "6": 1,

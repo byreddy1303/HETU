@@ -14,6 +14,10 @@ export const INDEPENDENT_KEY_REVIEW = JSON.parse(
 function answerOverrides({ papers, retrievedOn }, independent = false) {
   return Object.fromEntries(papers.flatMap((paper) =>
     paper.rows.map((row) => {
+      const questionPaper = row.questionPaper ?? {
+        url: paper.questionPaperUrl,
+        sha256: paper.questionPaperSha256
+      };
       const bonus = row.key === 'MTA';
       const numeric = row.type === 'NAT' && !bonus;
       const ranges = row.rangeAlternatives;
@@ -25,7 +29,7 @@ function answerOverrides({ papers, retrievedOn }, independent = false) {
       if (!['MCQ', 'MSQ', 'NAT'].includes(row.type) || !hasVerifiedMarkScheme(row.marks, row.wrongAnswerPenaltyThirds))
         throw new Error(`Invalid reviewed type/marks: ${row.id}`);
       if (independent && (bonus || !row.gradingNote?.trim() || !Number.isInteger(row.questionPage) ||
-          !paper.questionPaperUrl.startsWith('https://') || !/^[0-9a-f]{64}$/.test(paper.questionPaperSha256)))
+          !questionPaper.url?.startsWith('https://') || !/^[0-9a-f]{64}$/.test(questionPaper.sha256)))
         throw new Error(`Missing independent solution or source paper evidence: ${row.id}`);
       if (
         !numeric &&
@@ -77,8 +81,8 @@ function answerOverrides({ papers, retrievedOn }, independent = false) {
               : { wrong_answer_penalty_thirds: row.wrongAnswerPenaltyThirds }),
             ...(independent
               ? {
-                  pdf: paper.questionPaperUrl,
-                  pdf_sha256: paper.questionPaperSha256,
+                  pdf: questionPaper.url,
+                  pdf_sha256: questionPaper.sha256,
                   question_paper_page: row.questionPage,
                   marks_basis: paper.marksBasis ?? 'source-paper',
                   reviewed_key: row.key
@@ -90,7 +94,7 @@ function answerOverrides({ papers, retrievedOn }, independent = false) {
                   official_key: row.key
                 }),
             ...(row.gradingNote ? { grading_note: row.gradingNote } : {}),
-            question_paper_url: paper.questionPaperUrl,
+            question_paper_url: questionPaper.url,
             ...(row.id === 'go:460798' ? { question_paper_page: 36 } : {}),
             reviewed_on: paper.retrievedOn ?? retrievedOn,
             mapping:

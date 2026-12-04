@@ -1,6 +1,6 @@
 {
   "auditedOn": "2026-12-03",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v45-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v46-checked-practice",
   "counts": {
     "questions": 4334,
     "books": 11,
@@ -13,7 +13,7 @@
     "missingMarks": 7,
     "quarantinedRows": 4,
     "officialKeysReviewedThisAudit": 2435,
-    "independentlyWorkedKeys": 875
+    "independentlyWorkedKeys": 978
   },
   "errors": [],
   "papers": [
@@ -729,7 +729,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 3
     },
     {
       "book": "gate-cross-digital",
@@ -747,7 +747,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 7
     },
     {
       "book": "gate-cross-digital",
@@ -2125,7 +2125,7 @@
       "year": 2004,
       "set": null,
       "questionCount": 3,
-      "marksRepresented": 4,
+      "marksRepresented": 5,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -2135,7 +2135,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 3
     },
     {
       "book": "gate-cross-math",
@@ -2143,7 +2143,7 @@
       "year": 2004,
       "set": null,
       "questionCount": 4,
-      "marksRepresented": 6,
+      "marksRepresented": 7,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -2153,7 +2153,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 4
     },
     {
       "book": "gate-cross-math",
@@ -4650,7 +4650,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 86
     },
     {
       "book": "gate-cse",

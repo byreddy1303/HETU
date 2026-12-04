@@ -1093,5 +1093,75 @@
     "subjectSlug": "databases",
     "topicSlug": "file-system",
     "reason": "Finds the maximum B-tree node order that fits a disk block."
+  },
+  "go:1345": {
+    "subjectSlug": "other-optional",
+    "topicSlug": "software-engineering",
+    "reason": "Compares declarative programming paradigms."
+  },
+  "go:1346": {
+    "subjectSlug": "other-optional",
+    "topicSlug": "software-engineering",
+    "reason": "Identifies object-oriented programming language features."
+  },
+  "go:1359": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "network-layer-protocol",
+    "reason": "Distinguishes IP routing from transport behavior."
+  },
+  "go:1362": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "data-link-layer",
+    "reason": "Uses spanning trees to avoid loops in layer-2 bridging."
+  },
+  "go:1364": {
+    "subjectSlug": "databases",
+    "topicSlug": "file-system",
+    "reason": "Links the high fanout of a B-plus tree to disk block transfer."
+  },
+  "go:1367": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "function",
+    "reason": "Traces recursion and pass-by-value semantics in C."
+  },
+  "go:1371": {
+    "subjectSlug": "data-structure",
+    "topicSlug": "binary-search-tree",
+    "reason": "Counts binary search tree shapes for four ordered keys."
+  },
+  "go:1175": {
+    "subjectSlug": "discrete-mathematics",
+    "topicSlug": "recurrence",
+    "reason": "Uses a formal generating function to calculate its coefficients."
+  },
+  "go:1381": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "complexity-theory",
+    "reason": "Classifies fixed-size independent-set and vertex-cover searches."
+  },
+  "go:4066": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Distinguishes translation from external symbol resolution."
+  },
+  "go:1396": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "network-layer-protocol",
+    "reason": "Optimizes end-to-end packetization delay across a routed path."
+  },
+  "go:1402": {
+    "subjectSlug": "coa",
+    "topicSlug": "alu-data-path-and-control-unit",
+    "reason": "Schedules register transfers on the ALU datapath."
+  },
+  "go:1403": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "asymptotic-notation",
+    "reason": "Measures peak recursion-stack space."
+  },
+  "go:82146": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "asymptotic-notation",
+    "reason": "Measures the combined memo table and stack space."
   }
 }

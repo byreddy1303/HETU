@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v55-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v56-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -8,13 +8,13 @@
   "classificationBasis": {
     "audited-source-scope": 1217,
     "broad-topic-tag": 8,
-    "content-rule": 91,
-    "manual-content-audit": 438,
-    "ordered-topic-tag": 2048,
+    "content-rule": 90,
+    "manual-content-audit": 444,
+    "ordered-topic-tag": 2045,
     "subject-rule": 267,
-    "topic-rule": 265
+    "topic-rule": 263
   },
-  "manualCorrectionCount": 438,
+  "manualCorrectionCount": 444,
   "manualCorrections": [
     {
       "id": "es:gate-cse:0jQbt9gXXZhW7gNR",
@@ -1538,6 +1538,51 @@
       "reason": "Find peak live-variable demand for register allocation."
     },
     {
+      "id": "go:2442",
+      "year": 1994,
+      "set": null,
+      "number": "1.5",
+      "subjectSlug": "c-programming",
+      "topicSlug": "conditional-statement",
+      "reason": "Checks the effect of unstructured control transfers on program reasoning."
+    },
+    {
+      "id": "go:2459",
+      "year": 1994,
+      "set": null,
+      "number": "1.16",
+      "subjectSlug": "theory-of-computation",
+      "topicSlug": "push-down-automata",
+      "reason": "Compares deterministic and nondeterministic pushdown automata."
+    },
+    {
+      "id": "go:2461",
+      "year": 1994,
+      "set": null,
+      "number": "1.18",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "compiler-phases",
+      "reason": "Distinguishes context-free parsing from declaration checks in semantic analysis."
+    },
+    {
+      "id": "go:2465",
+      "year": 1994,
+      "set": null,
+      "number": "1.22",
+      "subjectSlug": "algorithms",
+      "topicSlug": "graph-traversal",
+      "reason": "Tests breadth-first search for connected components."
+    },
+    {
+      "id": "go:2517",
+      "year": 1994,
+      "set": null,
+      "number": "21",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "runtime-environment",
+      "reason": "Counts simultaneously live recursive stack frames."
+    },
+    {
       "id": "go:2591",
       "year": 1995,
       "set": null,
@@ -1815,6 +1860,15 @@
       "subjectSlug": "databases",
       "topicSlug": "file-system",
       "reason": "Tests B+ trees specifically as database indexes."
+    },
+    {
+      "id": "go:305",
+      "year": 1994,
+      "set": null,
+      "number": "1.20",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "runtime-environment",
+      "reason": "Compares when call-by-name and call-by-reference bind an indexed argument."
     },
     {
       "id": "go:318",
@@ -4132,17 +4186,17 @@
     },
     {
       "slug": "c-programming",
-      "count": 155,
+      "count": 153,
       "topics": [
         {
           "slug": "arithmetic-operation",
           "label": "Arithmetic Operation",
-          "count": 12
+          "count": 11
         },
         {
           "slug": "conditional-statement",
           "label": "Conditional Statement",
-          "count": 4
+          "count": 5
         },
         {
           "slug": "loops",
@@ -4157,13 +4211,13 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 70
+          "count": 68
         }
       ]
     },
     {
       "slug": "data-structure",
-      "count": 230,
+      "count": 229,
       "topics": [
         {
           "slug": "array",
@@ -4193,7 +4247,7 @@
         {
           "slug": "binary-search-tree",
           "label": "Binary Search Tree",
-          "count": 41
+          "count": 40
         },
         {
           "slug": "avl-tree",
@@ -4224,7 +4278,7 @@
     },
     {
       "slug": "algorithms",
-      "count": 368,
+      "count": 369,
       "topics": [
         {
           "slug": "asymptotic-notation",
@@ -4279,7 +4333,7 @@
         {
           "slug": "graph-traversal",
           "label": "Graph Traversal",
-          "count": 40
+          "count": 41
         },
         {
           "slug": "dynamic-programming",
@@ -4305,7 +4359,7 @@
         {
           "slug": "regular-language",
           "label": "Regular Language",
-          "count": 60
+          "count": 59
         },
         {
           "slug": "finite-automata",
@@ -4325,7 +4379,7 @@
         {
           "slug": "push-down-automata",
           "label": "Push-down Automata",
-          "count": 16
+          "count": 17
         },
         {
           "slug": "recursive-language",
@@ -4346,7 +4400,7 @@
     },
     {
       "slug": "compiler-design",
-      "count": 183,
+      "count": 185,
       "topics": [
         {
           "slug": "lexical-analysis",
@@ -4356,7 +4410,7 @@
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 79
+          "count": 78
         },
         {
           "slug": "syntax-directed-translation",
@@ -4371,12 +4425,12 @@
         {
           "slug": "runtime-environment",
           "label": "Runtime Environment",
-          "count": 21
+          "count": 23
         },
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 21
+          "count": 22
         },
         {
           "slug": "code-optimization",

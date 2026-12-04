@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-12-03T08:21:32.388Z",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v55-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v56-checked-practice",
   "policyVersion": "gate-paper-allocation-marks-v2",
   "scope": "Every GATE-derived row shipped in the bank (CSE, IT, DA/AI overlap, ECE/EE Digital Logic, and cross-branch Engineering Mathematics). Non-GATE collections are reported but not modified.",
   "result": {
@@ -24,11 +24,11 @@
     "10": 5
   },
   "evidenceCounts": {
-    "archive-canonical-url": 65,
+    "archive-canonical-url": 63,
     "archive-structured-metadata": 91,
     "legacy-question-page-and-paper-section": 16,
     "official-pdf-answer-key": 2187,
-    "original-question-paper": 1352,
+    "original-question-paper": 1354,
     "published-paper-numbering-rule": 332
   },
   "modernCompletePaperChecks": [
@@ -4758,7 +4758,7 @@
     "es:gate-ee:cYm8A4auqCptgtpu": "archive-canonical-url",
     "es:gate-ee:d06C2fJc4r4iogBj": "archive-canonical-url",
     "es:gate-ee:D1nLjAeMsEvYK4RF": "original-question-paper",
-    "es:gate-ee:dD8MhgCeBCfUVj7Y": "archive-canonical-url",
+    "es:gate-ee:dD8MhgCeBCfUVj7Y": "original-question-paper",
     "es:gate-ee:dh1UsI18bb9dw0F1": "archive-canonical-url",
     "es:gate-ee:DH6BQTK0R0U8do2C": "official-pdf-answer-key",
     "es:gate-ee:DxMso8ofmuqMau1n": "official-pdf-answer-key",
@@ -4864,7 +4864,7 @@
     "es:gate-ee:xIs238Ag9dIHw9EV": "official-pdf-answer-key",
     "es:gate-ee:y3XtDvvmByekIrVp": "archive-canonical-url",
     "es:gate-ee:Y8DVHFXDEC90xoxN": "original-question-paper",
-    "es:gate-ee:YeY6vG87ROzDau6m": "archive-canonical-url",
+    "es:gate-ee:YeY6vG87ROzDau6m": "original-question-paper",
     "es:gate-ee:yg9OqrNWKtfhxsCM": "official-pdf-answer-key",
     "es:gate-ee:Z0zcDTbQvMwOgyCo": "original-question-paper",
     "es:gate-ee:Z26Ephi9A1gMgzYx": "official-pdf-answer-key",

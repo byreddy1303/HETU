@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v55-checked-practice",
-  "generatedAt": "2026-12-04T15:13:32.929Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v56-checked-practice",
+  "generatedAt": "2026-12-04T15:18:45.868Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -348,18 +348,18 @@
     {
       "slug": "c-programming",
       "label": "C Programming",
-      "count": 155,
+      "count": 153,
       "file": "/pyq/subjects/c-programming.json",
       "topics": [
         {
           "slug": "arithmetic-operation",
           "label": "Arithmetic Operation",
-          "count": 12
+          "count": 11
         },
         {
           "slug": "conditional-statement",
           "label": "Conditional Statement",
-          "count": 4
+          "count": 5
         },
         {
           "slug": "loops",
@@ -374,14 +374,14 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 70
+          "count": 68
         }
       ]
     },
     {
       "slug": "data-structure",
       "label": "Data Structure",
-      "count": 230,
+      "count": 229,
       "file": "/pyq/subjects/data-structure.json",
       "topics": [
         {
@@ -412,7 +412,7 @@
         {
           "slug": "binary-search-tree",
           "label": "Binary Search Tree",
-          "count": 41
+          "count": 40
         },
         {
           "slug": "avl-tree",
@@ -444,7 +444,7 @@
     {
       "slug": "algorithms",
       "label": "Algorithms",
-      "count": 368,
+      "count": 369,
       "file": "/pyq/subjects/algorithms.json",
       "topics": [
         {
@@ -500,7 +500,7 @@
         {
           "slug": "graph-traversal",
           "label": "Graph Traversal",
-          "count": 40
+          "count": 41
         },
         {
           "slug": "dynamic-programming",
@@ -528,7 +528,7 @@
         {
           "slug": "regular-language",
           "label": "Regular Language",
-          "count": 60
+          "count": 59
         },
         {
           "slug": "finite-automata",
@@ -548,7 +548,7 @@
         {
           "slug": "push-down-automata",
           "label": "Push-down Automata",
-          "count": 16
+          "count": 17
         },
         {
           "slug": "recursive-language",
@@ -570,7 +570,7 @@
     {
       "slug": "compiler-design",
       "label": "Compiler Design",
-      "count": 183,
+      "count": 185,
       "file": "/pyq/subjects/compiler-design.json",
       "topics": [
         {
@@ -581,7 +581,7 @@
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 79
+          "count": 78
         },
         {
           "slug": "syntax-directed-translation",
@@ -596,12 +596,12 @@
         {
           "slug": "runtime-environment",
           "label": "Runtime Environment",
-          "count": 21
+          "count": 23
         },
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 21
+          "count": 22
         },
         {
           "slug": "code-optimization",
@@ -1131,18 +1131,18 @@
         {
           "slug": "c-programming",
           "label": "C Programming",
-          "count": 122,
+          "count": 120,
           "file": "/pyq/subjects/c-programming.json",
           "topics": [
             {
               "slug": "arithmetic-operation",
               "label": "Arithmetic Operation",
-              "count": 11
+              "count": 10
             },
             {
               "slug": "conditional-statement",
               "label": "Conditional Statement",
-              "count": 4
+              "count": 5
             },
             {
               "slug": "loops",
@@ -1157,14 +1157,14 @@
             {
               "slug": "function",
               "label": "Function",
-              "count": 56
+              "count": 54
             }
           ]
         },
         {
           "slug": "data-structure",
           "label": "Data Structure",
-          "count": 176,
+          "count": 175,
           "file": "/pyq/subjects/data-structure.json",
           "topics": [
             {
@@ -1195,7 +1195,7 @@
             {
               "slug": "binary-search-tree",
               "label": "Binary Search Tree",
-              "count": 31
+              "count": 30
             },
             {
               "slug": "avl-tree",
@@ -1227,7 +1227,7 @@
         {
           "slug": "algorithms",
           "label": "Algorithms",
-          "count": 271,
+          "count": 272,
           "file": "/pyq/subjects/algorithms.json",
           "topics": [
             {
@@ -1283,7 +1283,7 @@
             {
               "slug": "graph-traversal",
               "label": "Graph Traversal",
-              "count": 27
+              "count": 28
             },
             {
               "slug": "dynamic-programming",
@@ -1311,7 +1311,7 @@
             {
               "slug": "regular-language",
               "label": "Regular Language",
-              "count": 43
+              "count": 42
             },
             {
               "slug": "finite-automata",
@@ -1331,7 +1331,7 @@
             {
               "slug": "push-down-automata",
               "label": "Push-down Automata",
-              "count": 11
+              "count": 12
             },
             {
               "slug": "recursive-language",
@@ -1353,7 +1353,7 @@
         {
           "slug": "compiler-design",
           "label": "Compiler Design",
-          "count": 174,
+          "count": 176,
           "file": "/pyq/subjects/compiler-design.json",
           "topics": [
             {
@@ -1364,7 +1364,7 @@
             {
               "slug": "parsing",
               "label": "Parsing",
-              "count": 74
+              "count": 73
             },
             {
               "slug": "syntax-directed-translation",
@@ -1379,12 +1379,12 @@
             {
               "slug": "runtime-environment",
               "label": "Runtime Environment",
-              "count": 18
+              "count": 20
             },
             {
               "slug": "compiler-phases",
               "label": "Compiler Phases and Symbol Tables",
-              "count": 21
+              "count": 22
             },
             {
               "slug": "code-optimization",

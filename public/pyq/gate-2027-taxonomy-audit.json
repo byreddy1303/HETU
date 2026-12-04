@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v55-checked-practice",
-  "bankGeneratedAt": "2026-12-04T15:13:32.929Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v56-checked-practice",
+  "bankGeneratedAt": "2026-12-04T15:18:45.868Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -45,27 +45,27 @@
       "engineering-mathematics": 755,
       "digital-logic": 513,
       "coa": 293,
-      "programming-data-structures": 385,
-      "algorithms": 368,
+      "programming-data-structures": 382,
+      "algorithms": 369,
       "theory-of-computation": 305,
-      "compiler-design": 183,
+      "compiler-design": 185,
       "operating-systems": 319,
       "databases": 249,
       "computer-networks": 257,
       "general-aptitude": 270
     },
     "questionScopeCounts": {
-      "current": 4113,
-      "supporting": 131,
+      "current": 4112,
+      "supporting": 132,
       "historical": 49,
       "review-required": 41
     },
     "questionTypes": {
       "AMBIGUOUS": 1,
       "MARKS_TO_ALL": 13,
-      "MCQ": 3316,
-      "MSQ": 242,
-      "NAT": 652,
+      "MCQ": 3318,
+      "MSQ": 241,
+      "NAT": 651,
       "SUBJECTIVE": 20,
       "UNSUPPORTED": 90
     },
@@ -87,12 +87,12 @@
       "unsupported": 90
     },
     "answerProvenanceKinds": {
-      "examside-key": 172,
+      "examside-key": 170,
       "gateoverflow_top_answer": 13,
-      "independent_paper_review": 1494,
+      "independent_paper_review": 1522,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
-      "legacy-structured": 179,
+      "legacy-structured": 153,
       "missing": 3,
       "official_key": 1,
       "official-answer-key": 5,
@@ -1007,14 +1007,14 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "arithmetic-operation",
       "status": "current",
-      "questionCount": 12
+      "questionCount": 11
     },
     {
       "bankSubjectSlug": "c-programming",
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "conditional-statement",
       "status": "current",
-      "questionCount": 4
+      "questionCount": 5
     },
     {
       "bankSubjectSlug": "c-programming",
@@ -1035,7 +1035,7 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "function",
       "status": "current",
-      "questionCount": 70
+      "questionCount": 68
     },
     {
       "bankSubjectSlug": "data-structure",
@@ -1077,7 +1077,7 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "binary-search-tree",
       "status": "current",
-      "questionCount": 41
+      "questionCount": 40
     },
     {
       "bankSubjectSlug": "data-structure",
@@ -1189,7 +1189,7 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "graph-traversal",
       "status": "current",
-      "questionCount": 40
+      "questionCount": 41
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1217,7 +1217,7 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "regular-language",
       "status": "current",
-      "questionCount": 60
+      "questionCount": 59
     },
     {
       "bankSubjectSlug": "theory-of-computation",
@@ -1245,7 +1245,7 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "push-down-automata",
       "status": "current",
-      "questionCount": 16
+      "questionCount": 17
     },
     {
       "bankSubjectSlug": "theory-of-computation",
@@ -1280,7 +1280,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "parsing",
       "status": "current",
-      "questionCount": 79
+      "questionCount": 78
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1301,14 +1301,14 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "runtime-environment",
       "status": "current",
-      "questionCount": 21
+      "questionCount": 23
     },
     {
       "bankSubjectSlug": "compiler-design",
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "compiler-phases",
       "status": "supporting",
-      "questionCount": 21
+      "questionCount": 22
     },
     {
       "bankSubjectSlug": "compiler-design",

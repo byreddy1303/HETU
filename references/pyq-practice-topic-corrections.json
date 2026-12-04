@@ -1458,5 +1458,35 @@
     "subjectSlug": "digital-logic",
     "topicSlug": "sequential-circuit",
     "reason": "Finds an input word that synchronizes the states of a sequential circuit."
+  },
+  "go:2442": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "conditional-statement",
+    "reason": "Checks the effect of unstructured control transfers on program reasoning."
+  },
+  "go:2459": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "push-down-automata",
+    "reason": "Compares deterministic and nondeterministic pushdown automata."
+  },
+  "go:2461": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Distinguishes context-free parsing from declaration checks in semantic analysis."
+  },
+  "go:305": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "runtime-environment",
+    "reason": "Compares when call-by-name and call-by-reference bind an indexed argument."
+  },
+  "go:2465": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "graph-traversal",
+    "reason": "Tests breadth-first search for connected components."
+  },
+  "go:2517": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "runtime-environment",
+    "reason": "Counts simultaneously live recursive stack frames."
   }
 }

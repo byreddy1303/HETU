@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v49-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v50-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -9,12 +9,12 @@
     "audited-source-scope": 1222,
     "broad-topic-tag": 8,
     "content-rule": 91,
-    "manual-content-audit": 410,
-    "ordered-topic-tag": 2060,
+    "manual-content-audit": 411,
+    "ordered-topic-tag": 2059,
     "subject-rule": 267,
     "topic-rule": 276
   },
-  "manualCorrectionCount": 410,
+  "manualCorrectionCount": 411,
   "manualCorrections": [
     {
       "id": "es:gate-cse:C7oNdZhNqUAg3wxs",
@@ -3023,6 +3023,15 @@
       "reason": "Bound total work across a sequence of queue operations."
     },
     {
+      "id": "go:659",
+      "year": 2000,
+      "set": null,
+      "number": "2.12",
+      "subjectSlug": "digital-logic",
+      "topicSlug": "sequential-circuit",
+      "reason": "Traces two clocked flip-flops across three active edges."
+    },
+    {
       "id": "go:8030",
       "year": 2015,
       "set": 2,
@@ -3818,12 +3827,12 @@
         {
           "slug": "combinational-circuit",
           "label": "Combinational Circuit",
-          "count": 121
+          "count": 120
         },
         {
           "slug": "sequential-circuit",
           "label": "Sequential Circuit",
-          "count": 138
+          "count": 139
         }
       ]
     },

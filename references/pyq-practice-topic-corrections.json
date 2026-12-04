@@ -1318,5 +1318,10 @@
     "subjectSlug": "theory-of-computation",
     "topicSlug": "undecidability",
     "reason": "Reduces halting to a finite-state reachability event within a Turing machine computation."
+  },
+  "go:659": {
+    "subjectSlug": "digital-logic",
+    "topicSlug": "sequential-circuit",
+    "reason": "Traces two clocked flip-flops across three active edges."
   }
 }

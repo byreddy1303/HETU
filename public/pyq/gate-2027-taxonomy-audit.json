@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v49-checked-practice",
-  "bankGeneratedAt": "2026-12-04T10:00:13.516Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v50-checked-practice",
+  "bankGeneratedAt": "2026-12-04T10:08:59.157Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -63,15 +63,15 @@
     "questionTypes": {
       "AMBIGUOUS": 1,
       "MARKS_TO_ALL": 13,
-      "MCQ": 3313,
-      "MSQ": 244,
+      "MCQ": 3314,
+      "MSQ": 243,
       "NAT": 653,
       "SUBJECTIVE": 20,
       "UNSUPPORTED": 90
     },
     "marks": {
-      "1": 1742,
-      "2": 2327,
+      "1": 1741,
+      "2": 2328,
       "3": 122,
       "4": 66,
       "5": 62,
@@ -87,12 +87,12 @@
       "unsupported": 90
     },
     "answerProvenanceKinds": {
-      "examside-key": 257,
+      "examside-key": 249,
       "gateoverflow_top_answer": 23,
-      "independent_paper_review": 1178,
+      "independent_paper_review": 1228,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
-      "legacy-structured": 400,
+      "legacy-structured": 358,
       "missing": 3,
       "official_key": 1,
       "official-answer-key": 5,
@@ -930,14 +930,14 @@
       "canonicalSubjectId": "digital-logic",
       "topicSlug": "combinational-circuit",
       "status": "current",
-      "questionCount": 121
+      "questionCount": 120
     },
     {
       "bankSubjectSlug": "digital-logic",
       "canonicalSubjectId": "digital-logic",
       "topicSlug": "sequential-circuit",
       "status": "current",
-      "questionCount": 138
+      "questionCount": 139
     },
     {
       "bankSubjectSlug": "coa",

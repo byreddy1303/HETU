@@ -1,6 +1,6 @@
 {
   "auditedOn": "2026-12-03",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v48-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v49-checked-practice",
   "counts": {
     "questions": 4334,
     "books": 11,
@@ -8,12 +8,12 @@
     "csePapers": 47,
     "missingCsePaperLabels": [],
     "locallyPresentImages": 706,
-    "availableObjectiveKeys": 4206,
-    "standardScorableQuestions": 4179,
+    "availableObjectiveKeys": 4207,
+    "standardScorableQuestions": 4180,
     "missingMarks": 7,
-    "quarantinedRows": 4,
+    "quarantinedRows": 3,
     "officialKeysReviewedThisAudit": 2435,
-    "independentlyWorkedKeys": 1124
+    "independentlyWorkedKeys": 1178
   },
   "errors": [],
   "papers": [
@@ -614,7 +614,7 @@
       ],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 2
     },
     {
       "book": "gate-cross-digital",
@@ -634,7 +634,7 @@
       ],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 3
     },
     {
       "book": "gate-cross-digital",
@@ -2027,25 +2027,25 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 1
     },
     {
       "book": "gate-cross-math",
       "paper": "GATE CE 2001",
       "year": 2001,
       "set": null,
-      "questionCount": 3,
-      "marksRepresented": 3,
+      "questionCount": 4,
+      "marksRepresented": 7,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
       "duplicateSlots": null,
-      "availableObjectiveKeys": 3,
-      "standardScorableQuestions": 3,
+      "availableObjectiveKeys": 4,
+      "standardScorableQuestions": 4,
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 4
     },
     {
       "book": "gate-cross-math",
@@ -4570,8 +4570,8 @@
       "paper": "GATE CSE 2001",
       "year": 2001,
       "set": null,
-      "questionCount": 54,
-      "marksRepresented": 95,
+      "questionCount": 53,
+      "marksRepresented": 94,
       "expected": null,
       "coverage": "legacy-coverage-unverified",
       "missingSlots": null,
@@ -4582,13 +4582,12 @@
         "es:gate-cse:64qw606J87pnFuhL",
         "es:gate-cse:DuVAZoxfjOsWDHDX",
         "es:gate-cse:dz6IpID2jG8YtJBH",
-        "es:gate-cse:QLXk6o3rDR5I8HYS",
         "es:gate-cse:bQaW8n8zXVZYHe0F",
         "es:gate-cse:a24nps6qmbR2uNub"
       ],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 44
     },
     {
       "book": "gate-cse",

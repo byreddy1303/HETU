@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v48-checked-practice",
-  "generatedAt": "2026-12-04T04:39:46.303Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v49-checked-practice",
+  "generatedAt": "2026-12-04T10:00:13.516Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -348,7 +348,7 @@
     {
       "slug": "c-programming",
       "label": "C Programming",
-      "count": 155,
+      "count": 154,
       "file": "/pyq/subjects/c-programming.json",
       "topics": [
         {
@@ -374,7 +374,7 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 71
+          "count": 70
         }
       ]
     },
@@ -558,19 +558,19 @@
         {
           "slug": "turing-machine",
           "label": "Turing Machine",
-          "count": 5
+          "count": 4
         },
         {
           "slug": "undecidability",
           "label": "Undecidability",
-          "count": 23
+          "count": 24
         }
       ]
     },
     {
       "slug": "compiler-design",
       "label": "Compiler Design",
-      "count": 176,
+      "count": 178,
       "file": "/pyq/subjects/compiler-design.json",
       "topics": [
         {
@@ -596,12 +596,12 @@
         {
           "slug": "runtime-environment",
           "label": "Runtime Environment",
-          "count": 18
+          "count": 19
         },
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 16
+          "count": 17
         },
         {
           "slug": "code-optimization",
@@ -618,13 +618,13 @@
     {
       "slug": "operating-systems",
       "label": "Operating Systems",
-      "count": 321,
+      "count": 320,
       "file": "/pyq/subjects/operating-systems.json",
       "topics": [
         {
           "slug": "process",
           "label": "Process",
-          "count": 34
+          "count": 33
         },
         {
           "slug": "cpu-scheduling",
@@ -788,11 +788,11 @@
       "sourceClass": "official-exam",
       "source": "GATE CSE",
       "sourceUrl": "https://gate2026.iitg.ac.in/QPs-answer-keys.html",
-      "count": 2911,
+      "count": 2910,
       "firstYear": 1990,
       "lastYear": 2026,
       "answerStatuses": {
-        "available": 2840,
+        "available": 2839,
         "ambiguous": 1,
         "marks-to-all": 10,
         "unsupported": 60
@@ -900,7 +900,7 @@
         },
         {
           "year": 2001,
-          "count": 54
+          "count": 53
         },
         {
           "year": 2000,
@@ -1027,7 +1027,7 @@
         {
           "slug": "engineering-mathematics",
           "label": "Engineering Mathematics",
-          "count": 243,
+          "count": 242,
           "file": "/pyq/subjects/engineering-mathematics.json",
           "topics": [
             {
@@ -1038,7 +1038,7 @@
             {
               "slug": "calculus",
               "label": "Calculus",
-              "count": 87
+              "count": 86
             },
             {
               "slug": "probability-statistics",
@@ -1131,7 +1131,7 @@
         {
           "slug": "c-programming",
           "label": "C Programming",
-          "count": 122,
+          "count": 121,
           "file": "/pyq/subjects/c-programming.json",
           "topics": [
             {
@@ -1157,7 +1157,7 @@
             {
               "slug": "function",
               "label": "Function",
-              "count": 57
+              "count": 56
             }
           ]
         },
@@ -1341,19 +1341,19 @@
             {
               "slug": "turing-machine",
               "label": "Turing Machine",
-              "count": 5
+              "count": 4
             },
             {
               "slug": "undecidability",
               "label": "Undecidability",
-              "count": 22
+              "count": 23
             }
           ]
         },
         {
           "slug": "compiler-design",
           "label": "Compiler Design",
-          "count": 167,
+          "count": 169,
           "file": "/pyq/subjects/compiler-design.json",
           "topics": [
             {
@@ -1379,12 +1379,12 @@
             {
               "slug": "runtime-environment",
               "label": "Runtime Environment",
-              "count": 15
+              "count": 16
             },
             {
               "slug": "compiler-phases",
               "label": "Compiler Phases and Symbol Tables",
-              "count": 16
+              "count": 17
             },
             {
               "slug": "code-optimization",
@@ -1401,13 +1401,13 @@
         {
           "slug": "operating-systems",
           "label": "Operating Systems",
-          "count": 274,
+          "count": 273,
           "file": "/pyq/subjects/operating-systems.json",
           "topics": [
             {
               "slug": "process",
               "label": "Process",
-              "count": 29
+              "count": 28
             },
             {
               "slug": "cpu-scheduling",
@@ -2490,11 +2490,11 @@
       "sourceClass": "official-exam",
       "source": "GATE ECE, EE, ME, CE and IN",
       "sourceUrl": "https://questions.examside.com/past-years/gate",
-      "count": 424,
+      "count": 425,
       "firstYear": 1994,
       "lastYear": 2026,
       "answerStatuses": {
-        "available": 423,
+        "available": 424,
         "ambiguous": 0,
         "marks-to-all": 1,
         "unsupported": 0
@@ -2598,7 +2598,7 @@
         },
         {
           "year": 2001,
-          "count": 4
+          "count": 5
         },
         {
           "year": 2000,
@@ -2646,13 +2646,18 @@
         {
           "slug": "engineering-mathematics",
           "label": "Engineering Mathematics",
-          "count": 423,
+          "count": 424,
           "file": "/pyq/subjects/engineering-mathematics.json",
           "topics": [
             {
               "slug": "linear-algebra",
               "label": "Linear Algebra",
               "count": 252
+            },
+            {
+              "slug": "calculus",
+              "label": "Calculus",
+              "count": 1
             },
             {
               "slug": "probability-statistics",
@@ -3981,10 +3986,10 @@
     "assignedCount": 4043,
     "missingCount": 0,
     "newlyAssignedCount": 2722,
-    "correctedExistingCount": 175,
+    "correctedExistingCount": 178,
     "distribution": {
-      "1": 1689,
-      "2": 2283,
+      "1": 1686,
+      "2": 2286,
       "4": 1,
       "5": 62,
       "6": 1,

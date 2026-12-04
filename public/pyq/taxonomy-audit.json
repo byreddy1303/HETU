@@ -1,21 +1,48 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v48-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v49-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
   "subjectCount": 14,
   "topicCount": 100,
   "classificationBasis": {
-    "audited-source-scope": 1225,
+    "audited-source-scope": 1222,
     "broad-topic-tag": 8,
     "content-rule": 91,
-    "manual-content-audit": 407,
+    "manual-content-audit": 410,
     "ordered-topic-tag": 2060,
     "subject-rule": 267,
     "topic-rule": 276
   },
-  "manualCorrectionCount": 407,
+  "manualCorrectionCount": 410,
   "manualCorrections": [
+    {
+      "id": "es:gate-cse:C7oNdZhNqUAg3wxs",
+      "year": 2001,
+      "set": null,
+      "number": "49",
+      "subjectSlug": "theory-of-computation",
+      "topicSlug": "undecidability",
+      "reason": "Reduces halting to a finite-state reachability event within a Turing machine computation."
+    },
+    {
+      "id": "es:gate-cse:Qc7KJnqQFAIyykhM",
+      "year": 2001,
+      "set": null,
+      "number": "48",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "runtime-environment",
+      "reason": "Distinguishes dynamic scoping and parameter binding."
+    },
+    {
+      "id": "es:gate-cse:QLXk6o3rDR5I8HYS",
+      "year": 2001,
+      "set": null,
+      "number": "32",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "compiler-phases",
+      "reason": "Identifies relocation during loading."
+    },
     {
       "id": "es:gate-da:mdj6jatk",
       "year": 2025,
@@ -3853,7 +3880,7 @@
     },
     {
       "slug": "c-programming",
-      "count": 155,
+      "count": 154,
       "topics": [
         {
           "slug": "arithmetic-operation",
@@ -3878,7 +3905,7 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 71
+          "count": 70
         }
       ]
     },
@@ -4056,18 +4083,18 @@
         {
           "slug": "turing-machine",
           "label": "Turing Machine",
-          "count": 5
+          "count": 4
         },
         {
           "slug": "undecidability",
           "label": "Undecidability",
-          "count": 23
+          "count": 24
         }
       ]
     },
     {
       "slug": "compiler-design",
-      "count": 176,
+      "count": 178,
       "topics": [
         {
           "slug": "lexical-analysis",
@@ -4092,12 +4119,12 @@
         {
           "slug": "runtime-environment",
           "label": "Runtime Environment",
-          "count": 18
+          "count": 19
         },
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 16
+          "count": 17
         },
         {
           "slug": "code-optimization",
@@ -4113,12 +4140,12 @@
     },
     {
       "slug": "operating-systems",
-      "count": 321,
+      "count": 320,
       "topics": [
         {
           "slug": "process",
           "label": "Process",
-          "count": 34
+          "count": 33
         },
         {
           "slug": "cpu-scheduling",

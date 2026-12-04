@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v48-checked-practice",
-  "bankGeneratedAt": "2026-12-04T04:39:46.303Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v49-checked-practice",
+  "bankGeneratedAt": "2026-12-04T10:00:13.516Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -45,18 +45,18 @@
       "engineering-mathematics": 755,
       "digital-logic": 514,
       "coa": 289,
-      "programming-data-structures": 385,
+      "programming-data-structures": 384,
       "algorithms": 371,
       "theory-of-computation": 307,
-      "compiler-design": 176,
-      "operating-systems": 321,
+      "compiler-design": 178,
+      "operating-systems": 320,
       "databases": 249,
       "computer-networks": 257,
       "general-aptitude": 270
     },
     "questionScopeCounts": {
-      "current": 4115,
-      "supporting": 127,
+      "current": 4114,
+      "supporting": 128,
       "historical": 52,
       "review-required": 40
     },
@@ -70,8 +70,8 @@
       "UNSUPPORTED": 90
     },
     "marks": {
-      "1": 1745,
-      "2": 2324,
+      "1": 1742,
+      "2": 2327,
       "3": 122,
       "4": 66,
       "5": 62,
@@ -87,9 +87,9 @@
       "unsupported": 90
     },
     "answerProvenanceKinds": {
-      "examside-key": 311,
+      "examside-key": 257,
       "gateoverflow_top_answer": 23,
-      "independent_paper_review": 1124,
+      "independent_paper_review": 1178,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
       "legacy-structured": 400,
@@ -102,7 +102,7 @@
       {
         "slug": "gate-cse",
         "label": "GATE CSE Core",
-        "questionCount": 2911,
+        "questionCount": 2910,
         "sourceClass": "official-exam",
         "difficultyFloor": "gate",
         "sourceUrl": "https://gate2026.iitg.ac.in/QPs-answer-keys.html"
@@ -134,7 +134,7 @@
       {
         "slug": "gate-cross-math",
         "label": "Cross-Branch Engineering Mathematics",
-        "questionCount": 424,
+        "questionCount": 425,
         "sourceClass": "official-exam",
         "difficultyFloor": "gate",
         "sourceUrl": "https://questions.examside.com/past-years/gate"
@@ -1035,7 +1035,7 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "function",
       "status": "current",
-      "questionCount": 71
+      "questionCount": 70
     },
     {
       "bankSubjectSlug": "data-structure",
@@ -1259,14 +1259,14 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "turing-machine",
       "status": "current",
-      "questionCount": 5
+      "questionCount": 4
     },
     {
       "bankSubjectSlug": "theory-of-computation",
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "undecidability",
       "status": "current",
-      "questionCount": 23
+      "questionCount": 24
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1301,14 +1301,14 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "runtime-environment",
       "status": "current",
-      "questionCount": 18
+      "questionCount": 19
     },
     {
       "bankSubjectSlug": "compiler-design",
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "compiler-phases",
       "status": "supporting",
-      "questionCount": 16
+      "questionCount": 17
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1329,7 +1329,7 @@
       "canonicalSubjectId": "operating-systems",
       "topicSlug": "process",
       "status": "current",
-      "questionCount": 34
+      "questionCount": 33
     },
     {
       "bankSubjectSlug": "operating-systems",

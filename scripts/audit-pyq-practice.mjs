@@ -10,6 +10,8 @@ const read = (file) => JSON.parse(readFileSync(path.join(root, file), 'utf8'));
 const manifest = read('public/pyq/manifest.json');
 const questions = manifest.subjects.flatMap((subject) => read(`public${subject.file}`).questions);
 const quarantine = new Set(read('src/data/pyq-key-conflicts.json').flatMap((row) => row.ids));
+const verifiedPractice = new Set(read('public/pyq/practice-verification.json').questions
+  .filter((row) => row.status === 'source-verified').map((row) => row.id));
 const counts = (rows, key) =>
   rows.reduce((result, row) => {
     const value = key(row);
@@ -102,7 +104,7 @@ const report = {
   conflictingKeyGroups: conflicts.map((rows) => rows.map(brief)),
   unquarantinedConflicts: conflicts
     .flat()
-    .filter((row) => !quarantine.has(row.id))
+    .filter((row) => !quarantine.has(row.id) && !verifiedPractice.has(row.id))
     .map((row) => row.id),
   // Archive list numbers are not necessarily original paper numbers. Report
   // collisions without treating them as proof of an incorrect answer.

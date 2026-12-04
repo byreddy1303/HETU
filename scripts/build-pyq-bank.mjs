@@ -1498,7 +1498,7 @@ async function main() {
   );
   for (const question of questions) {
     const official = REVIEWED_ANSWER_OVERRIDES[question.id];
-    if (official && ['gate-cross-digital', 'gate-cross-math'].includes(question.bookSlug)) {
+    if (official && (official.paperIdentity?.bookSlug || ['gate-cross-digital', 'gate-cross-math'].includes(question.bookSlug))) {
       Object.assign(question, {
         type: official.type,
         answer: official.answer,

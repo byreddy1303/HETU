@@ -261,11 +261,11 @@ describe('bundled PYQ bank integrity', () => {
       new Set(['gate', 'mixed', 'above-gate'])
     );
     expect(Object.fromEntries(manifest.books.map((book) => [book.slug, book.count]))).toEqual({
-      'gate-cse': 2911,
+      'gate-cse': 2910,
       'gate-it': 360,
       'gate-da-overlap': 89,
       'gate-cross-digital': 259,
-      'gate-cross-math': 424,
+      'gate-cross-math': 425,
       'isro-cs-overlap': 45,
       'iiith-pgee': 8,
       'tifr-gs-cs': 65,
@@ -314,8 +314,8 @@ describe('bundled PYQ bank integrity', () => {
     expect(questionCount).toBe(manifest.questionCount);
     expect(topicCount).toBe(100);
     expect(repairedQuestions).toHaveLength(791); // One TIFR transcription was repaired at source.
-    expect(new Set(repairedQuestions.map((row) => row.subjectSlug)).size).toBe(13);
-    expect(new Set(repairedQuestions.map((row) => row.topicSlug)).size).toBe(89);
+    expect(new Set(repairedQuestions.map((row) => row.subjectSlug)).size).toBe(14);
+    expect(new Set(repairedQuestions.map((row) => row.topicSlug)).size).toBe(91);
     expect(statuses).toEqual(manifest.answerStatuses);
     expect(statuses).toEqual({
       available: 4230,
@@ -335,9 +335,9 @@ describe('bundled PYQ bank integrity', () => {
       unclassifiedCount: 0,
       subjectCount: 14,
       topicCount: 100,
-      manualCorrectionCount: 320
+      manualCorrectionCount: 410
     });
-    expect(taxonomyAudit.classificationBasis['manual-content-audit']).toBe(320);
+    expect(taxonomyAudit.classificationBasis['manual-content-audit']).toBe(410);
 
     for (const book of manifest.books) {
       const rows = [...questionsById.values()].filter((row) => row.bookSlug === book.slug);
@@ -449,7 +449,7 @@ describe('bundled PYQ bank integrity', () => {
       1998: 57,
       1999: 51,
       2000: 44,
-      2001: 54
+      2001: 53
     });
 
     const supplementalDigital = allQuestions.filter((row) => row.bookSlug === 'gate-cross-digital');
@@ -464,7 +464,7 @@ describe('bundled PYQ bank integrity', () => {
     expect(supplementalDigital.every((row) => row.subjectSlug === 'digital-logic')).toBe(true);
 
     const supplementalMath = allQuestions.filter((row) => row.bookSlug === 'gate-cross-math');
-    expect(supplementalMath).toHaveLength(424);
+    expect(supplementalMath).toHaveLength(425);
     expect(supplementalMath.filter((row) => row.subjectSlug !== 'engineering-mathematics')).toEqual([
       expect.objectContaining({
         id: 'es:gate-ece:MSaWJBVOZp8acxEp',
@@ -473,7 +473,7 @@ describe('bundled PYQ bank integrity', () => {
       })
     ]);
     expect(new Set(supplementalMath.map((row) => row.topicSlug))).toEqual(
-      new Set(['linear-algebra', 'probability-statistics', 'set-theory'])
+      new Set(['calculus', 'linear-algebra', 'probability-statistics', 'set-theory'])
     );
     for (const excludedId of [
       'es:gate-ece:mh0zaha8',

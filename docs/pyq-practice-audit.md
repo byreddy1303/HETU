@@ -1,12 +1,12 @@
 # PYQ practice reliability audit
 
-Audited 29 November–4 December 2026. The checked bank is version `gate-and-cs-exams-1990-2026-v48-checked-practice`.
+Audited 29 November–4 December 2026. The checked bank is version `gate-and-cs-exams-1990-2026-v49-checked-practice`.
 
-The bank has 4,334 distinct records across 11 books and 299 paper groups. Of these, 3,559 have passed practice verification. All 47 expected GATE CSE year/set labels from 1990 through 2026 are present. Presence is separate from a complete original-paper transcription or a trustworthy answer key.
+The bank has 4,334 distinct records across 11 books and 299 paper groups. Of these, 3,613 have passed practice verification. All 47 expected GATE CSE year/set labels from 1990 through 2026 are present. Presence is separate from a complete original-paper transcription or a trustworthy answer key.
 
 ## Checked practice collection
 
-Fresh practice now uses 1,690 source-reviewed questions from 26 GATE CSE papers in 2011–2026. There are 1,680 ordinary questions and ten official marks-to-all questions. Each of the 26 full papers has 65 questions and 100 marks. The ten CSE bonus questions are available in full papers. The checked catalog also includes 89 CSE-overlap questions from GATE DA 2024–2026, including 88 graded questions and one official marks-to-all entry. Select **Question source** under **More settings** in Custom practice to study the DA questions. The same selector offers the 21 checked UGC NET CS questions from June 2012 Paper II. Each carries two marks and a wrong answer earns zero. Custom practice also offers 122 CMI Part A questions, 40 ISRO technical questions, 564 cross-branch GATE questions and 65 TIFR GS Computer Science questions. It also offers 64 questions from the 2010 CSE booklet, 57 from the 2009 CSE booklet, 73 from the 2008 CSE booklet, 76 from the 2007 CSE booklet, 71 from the 2006 CSE paper, 85 from the 2005 CSE paper, 86 from the 2004 CSE paper, 81 from the 2003 CSE paper, 46 from the 2002 CSE paper, 60 from the separate 2008 Information Technology booklet, 58 from the 2007 Information Technology paper, 63 from the 2006 Information Technology paper, 74 from the 2005 Information Technology paper, 68 from the 2004 Information Technology paper and six IIIT Hyderabad PGEE sample questions with independently worked answers.
+Fresh practice now uses 1,690 source-reviewed questions from 26 GATE CSE papers in 2011–2026. There are 1,680 ordinary questions and ten official marks-to-all questions. Each of the 26 full papers has 65 questions and 100 marks. The ten CSE bonus questions are available in full papers. The checked catalog also includes 89 CSE-overlap questions from GATE DA 2024–2026, including 88 graded questions and one official marks-to-all entry. Select **Question source** under **More settings** in Custom practice to study the DA questions. The same selector offers the 21 checked UGC NET CS questions from June 2012 Paper II. Each carries two marks and a wrong answer earns zero. Custom practice also offers 122 CMI Part A questions, 40 ISRO technical questions, 574 cross-branch GATE questions and 65 TIFR GS Computer Science questions. It also offers 64 questions from the 2010 CSE booklet, 57 from the 2009 CSE booklet, 73 from the 2008 CSE booklet, 76 from the 2007 CSE booklet, 71 from the 2006 CSE paper, 85 from the 2005 CSE paper, 86 from the 2004 CSE paper, 81 from the 2003 CSE paper, 46 from the 2002 CSE paper, 44 from the 2001 CSE paper, 60 from the separate 2008 Information Technology booklet, 58 from the 2007 Information Technology paper, 63 from the 2006 Information Technology paper, 74 from the 2005 Information Technology paper, 68 from the 2004 Information Technology paper and six IIIT Hyderabad PGEE sample questions with independently worked answers.
 
 Each checked prompt displays a lossless crop from its source PDF, preserving formulae, diagrams, tables, options and page continuations. The review records the source PDF digest, page rectangles, image digest and exact question, key and mark fields. Crop boundaries were visually inspected and checked for cut text and omitted source lines. OCR helped locate labels on the scanned 2019 and 2021 papers. The TIFR crops use the typography adjustments described below.
 
@@ -14,7 +14,7 @@ The primary topic pass checked the 1,430 technical questions against their promp
 
 The local API filters subject lists, search, counts and recommendations to these approved records. Changed content, choices, keys, marks or missing/corrupt images fail admission. Direct submissions and recovery answers are also checked. Older paused sets with unchecked questions are withheld from the resume list; saved attempts and session membership are retained. Recovery loads the current checked prompt before accepting another response.
 
-A total of 775 bundled records remain outside checked practice. Of these, 629 still need source review, including 523 CSE and 106 cross-branch GATE questions. Another 111 were reviewed and withheld for grading, source, or duplication issues, five were explicitly excluded by ISRO, and 30 are test-series entries outside review scope. The local private test series was outside review scope as well.
+A total of 721 bundled records remain outside checked practice. Of these, 563 still need source review, including 469 CSE and 94 cross-branch GATE questions. Another 123 were reviewed and withheld for grading, source, or duplication issues, five were explicitly excluded by ISRO, and 30 are test-series entries outside review scope. The local private test series was outside review scope as well.
 
 ## What was checked
 
@@ -25,6 +25,10 @@ A total of 775 bundled records remain outside checked practice. Of these, 629 st
 - All 4,043 GATE-derived records have recorded marks. For older papers the supporting evidence ranges from the original booklet to archive metadata and historical numbering rules.
 
 ## Corrections in the checked collection
+
+The 2001 CSE review checked all 54 bundled entries. Forty-four are available in custom practice with printed subpart numbers and zero deductions for wrong answers. Q1.17 keys relocation, C. Q2.13 needs five execution cycles, D. Q1.3 and Q2.24 each accept either of two valid choices. Four duplicate archive entries, four written problems and a scheduling question with an unspecified throughput horizon were withheld. The remaining entry was refiled as Civil Engineering Q1.2.
+
+The 2001 cross-branch review checked the 12 bundled CE, EC, EE and IN entries and the integral refiled from CSE. Ten are available in custom practice. Three CE questions carry the printed two marks. Companion reprints supply the trigger symbols in EC Q2.12 and the fourth MUX input in EE Q1.21. Two written circuit questions and a question that asks for a five-bit signed encoding of −17 were withheld.
 
 The 2002 CSE review checked all 48 bundled entries. Forty-six are available in custom practice with the printed section numbers. The recurrence in Q1.3 keys to the exact formula in B, and the randomized search in Q2.10 takes an expected n comparisons, A. Q1.14 accepts either binary expansion of 0.25, and Q2.14 accepts either true statement about complements of recursive languages. The review withheld the written Floyd–Warshall question and a question whose grading assumes that a 3NF decomposition cannot also be in BCNF. The archive is missing three multiple-choice slots and most of the written section.
 
@@ -123,20 +127,20 @@ The builder consumes the official overrides, so rebuilding from the archive will
 | CSE 2003–2010 | Structural checks pass. Sixty-four of 65 questions in 2010 are checked against its booklet with independently worked answers. The original linked-answer rules are recorded. Fifty-seven of 60 questions in 2009 are independently verified for practice. Seventy-three of 85 questions in 2008 and 76 of 85 in 2007 are independently verified for practice. The 2006 review admitted 71 questions and withheld 14. The 2005 review admitted 85 questions and withheld five. The 2004 review admitted 86 questions and withheld four. The 2003 review admitted 81 questions and withheld nine. IIT Guwahati reported in a February 2020 reply that its 2010 paper and answer key were unavailable. |
 | Question text and diagrams | Official paper crops checked for CSE 2011–2026 and the reviewed DA, cross-branch GATE, UGC NET, CMI, ISRO and TIFR subsets. The remaining archive is withheld from new practice. |
 | GATE IT 2004–2008 | All 73 bundled 2008 records were reviewed. Sixty are checked for practice and 13 were withheld with reasons. The 66 bundled 2007 questions were reviewed, with 58 admitted and eight withheld. The 70 bundled 2006 questions were reviewed, with 63 admitted and seven withheld. The 80 bundled 2005 questions were reviewed, with 74 admitted and six withheld. The 71 bundled 2004 questions were reviewed, with 68 admitted and three withheld. All bundled standalone IT questions have been reviewed. Mirrors are available and the archive index has no linked examiner keys. |
-| GATE cross-branch | All 57 bundled 2008–2010 questions have been checked. All 24 bundled 2007 questions have also been checked. The 15 bundled 2006 questions were reviewed. The 29 bundled 2005 questions were reviewed, with 22 admitted and seven withheld. The 19 bundled 2004 questions were reviewed, with 17 admitted and two withheld. The 12 bundled 2003 questions were reviewed, with 11 admitted and one withheld. The 11 bundled 2002 questions were reviewed, with eight admitted and three withheld. Another 106 records from 1990–2001 await source review. The two remaining 2011 Instrumentation questions were also independently checked. |
+| GATE cross-branch | All 57 bundled 2008–2010 questions have been checked. All 24 bundled 2007 questions have also been checked. The 15 bundled 2006 questions were reviewed. The 29 bundled 2005 questions were reviewed, with 22 admitted and seven withheld. The 19 bundled 2004 questions were reviewed, with 17 admitted and two withheld. The 12 bundled 2003 questions were reviewed, with 11 admitted and one withheld. The 11 bundled 2002 questions were reviewed, with eight admitted and three withheld. The 12 cross-branch entries from 2001 were reviewed alongside one CSE entry refiled to CE. Ten are admitted and three were withheld. Another 94 records from 1990–2000 await source review. The two remaining 2011 Instrumentation questions were also independently checked. |
 | IIIT-H PGEE | Two illustrative questions remain outside graded practice. Q3 admits several equivalent statements if interpreted over the integers. Q6 depends on the particular sorting implementations, and the archive adds an option absent from the printed sample. |
 | Officially excluded ISRO items | Five entries retained for archive lookup, with official exclusion evidence. |
 | Conflicting archive keys | Four rows across two duplicate pairs remain excluded from automatic grading |
 | Supplemental collections | Often filtered for CS/GATE overlap; do not treat them as complete original papers |
 | Explanations | A stored key is not a worked solution; worked explanations for every question were not verified |
 
-The quarantined pairs are the 1998 interrupt-handling rows (`es:gate-cse:g3z3rCFxZY6lWpJR`, `es:gate-cse:tgmtl2rqUXbgmFB0`) and the 2001 program-relocation rows (`es:gate-cse:dz6IpID2jG8YtJBH`, `es:gate-cse:QLXk6o3rDR5I8HYS`). Each pair has conflicting archive keys. No key or missing mark was guessed.
+The two 1998 interrupt-handling rows remain quarantined because their archive keys disagree. The 2001 relocation question was checked against the printed paper and keys C. The duplicate with key A remains quarantined.
 
-There are ten exact-content duplicate groups and 81 archive-number collision groups. Some numbering reflects section parts or archive listing positions. Existing content deduplication and quarantine rules remain in force.
+There are ten exact-content duplicate groups and 80 archive-number collision groups. Some numbering reflects section parts or archive listing positions. Existing content deduplication and quarantine rules remain in force.
 
 ## CSE paper inventory
 
-“Structure” means count/slot/total checks; “Keys reviewed” is the fresh official-key review scope. The 73 independently worked 2008 keys, 57 from 2009 and 64 from 2010 are listed separately in the evidence fixture. Available objective keys exclude bonus, written, unsupported and quarantined questions.
+“Structure” tracks the question count, printed slots and total marks. “Keys reviewed” includes official-key checks and independently worked answers for matched questions. Available objective keys exclude bonus, written, unsupported and quarantined questions.
 
 | Paper | Questions | Recorded marks | Available objective keys | Structure | Keys reviewed |
 | --- | ---: | ---: | ---: | --- | ---: |
@@ -151,8 +155,8 @@ There are ten exact-content duplicate groups and 81 archive-number collision gro
 | GATE CSE 1998 | 57 | 91 | 44 | Unverified | 0 |
 | GATE CSE 1999 | 51 | 86 | 49 | Unverified | 0 |
 | GATE CSE 2000 | 44 | 71 | 44 | Unverified | 0 |
-| GATE CSE 2001 | 54 | 95 | 48 | Unverified | 0 |
-| GATE CSE 2002 | 48 | 77 | 48 | Unverified | 0 |
+| GATE CSE 2001 | 53 | 94 | 48 | Partial | 44 |
+| GATE CSE 2002 | 48 | 77 | 48 | Partial | 46 |
 | GATE CSE 2003 | 90 | 150 | 89 | Pass | 81 |
 | GATE CSE 2004 | 90 | 150 | 90 | Pass | 86 |
 | GATE CSE 2005 | 90 | 150 | 89 | Pass | 85 |
@@ -190,7 +194,7 @@ There are ten exact-content duplicate groups and 81 archive-number collision gro
 
 ## Reproducible checks
 
-- `npm run pyq:practice:audit`: checks all 3,559 admission records, source identities and image hashes. `scripts/audit-pyq-practice.py --pdf-dir <source-directory> --render-dir <scratch-directory>` reproduces the paper crops from recorded rectangles.
+- `npm run pyq:practice:audit`: checks all 3,613 admission records, source identities and image hashes. `scripts/audit-pyq-practice.py --pdf-dir <source-directory> --render-dir <scratch-directory>` reproduces the paper crops from recorded rectangles.
 - `backends/python/tests/test_pyq_verification.py`: rejects missing evidence, changed content/keys/marks and missing/corrupt images; checks all 26 paper totals and archive retention.
 
 - `npm run pyq:readiness`: complete per-paper inventory and local assets; `-- --write` refreshes `references/pyq-readiness-audit.json`.
@@ -225,6 +229,8 @@ There are ten exact-content duplicate groups and 81 archive-number collision gro
 - GATE 2010 cross-branch booklets from the [IIT Madras archive, CE](https://web.archive.org/web/20110124032628id_/http://gate.iitm.ac.in:80/gateqps/2010/ce.pdf), [IIT Madras archive, EC](https://web.archive.org/web/20110303194733id_/http://gate.iitm.ac.in:80/gateqps/2010/ec.pdf), [IIT Kharagpur archive, EE](https://web.archive.org/web/20230405035655id_/https://gate.iitkgp.ac.in/documents/gatepapers/2010/ee_2010.pdf), [IIT Kharagpur archive, ME](https://web.archive.org/web/20230405035655id_/https://gate.iitkgp.ac.in/documents/gatepapers/2010/me_2010.pdf), and [IN booklet mirror](https://iaeacademy.in/files/papers/gate-2010-in-question-paper.pdf).
 - [GATE 2007 CSE original booklet](https://web.archive.org/web/20230405012902id_/https://gate.iitkgp.ac.in/documents/gatepapers/2007/cs_2007.pdf).
 - [RFC 1878 subnet tables, including the historical subnet count](https://www.rfc-editor.org/rfc/rfc1878.html).
+- GATE 2001 CSE [question reprint](https://www.gateexam.info/docs/papers/CS/CS-2001.pdf), [cover instructions](https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2001.pdf) and [timing diagram scan](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203551/GATE2001.pdf).
+- GATE 2001 cross-branch [CE integral](https://www.gateexam.info/docs/papers/CE/CE-2001.pdf#page=1), [EC reprint](https://www.gateexam.info/docs/papers/EC/EC-2001.pdf), [EC trigger diagram](https://gateforum.com/wp-content/uploads/2013/01/EC-2001.pdf#page=9), [EE reprint](https://www.gateexam.info/docs/papers/EE/EE-2001.pdf), [EE MUX diagram](https://s3.amazonaws.com/media.careerlauncher.com/acads_download_section/gate/GATE%20EE%202001%20Actual%20Paper.pdf#page=5) and [IN reprint](https://s3.amazonaws.com/media.careerlauncher.com/acads_download_section/gate/GATE%20IN%202001%20Actual%20Paper.pdf).
 - GATE 2002 CSE [question reprint](https://www.gateexam.info/docs/papers/CS/CS-2002.pdf), [cover instructions](https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2002.pdf) and [companion scan](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203519/GATE2002.pdf).
 - GATE 2002 cross-branch [CE](https://www.gateexam.info/docs/papers/CE/CE-2002.pdf), [EC](https://www.gateexam.info/docs/papers/EC/EC-2002.pdf), [EE](https://www.gateexam.info/docs/papers/EE/EE-2002.pdf) and [ME](https://www.gateexam.info/docs/papers/ME/ME-2002.pdf) reprints.
 - GATE 2003 CSE [question reprint](https://www.gateexam.info/docs/papers/CS/CS-2003.pdf), [cover instructions](https://gate0000.wordpress.com/wp-content/uploads/2012/03/cs2003.pdf) and [companion scan](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203452/GATE2003.pdf).

@@ -16,11 +16,11 @@ const ROOT = path.resolve(SCRIPT_DIR, '..');
 const PUBLIC_ROOT = path.join(ROOT, 'public');
 const PYQ_ROOT = path.join(PUBLIC_ROOT, 'pyq');
 const EXPECTED_BOOK_COUNTS = {
-  'gate-cse': 2911,
+  'gate-cse': 2910,
   'gate-it': 360,
   'gate-da-overlap': 89,
   'gate-cross-digital': 259,
-  'gate-cross-math': 424,
+  'gate-cross-math': 425,
   'isro-cs-overlap': 45,
   'iiith-pgee': 8,
   'tifr-gs-cs': 65,

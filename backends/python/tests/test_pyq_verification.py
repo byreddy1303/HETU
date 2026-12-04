@@ -64,9 +64,9 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     monkeypatch.setattr('app.services.pyq_catalog.local_test_bank_path', lambda: None)
     bank = _read_bundled_bank()
     manifest = practice_manifest(bank)
-    assert manifest['questionCount'] == 3559
-    assert len(manifest['practiceQuestionUids']) == 3559
-    assert manifest['firstYear'] == 2002
+    assert manifest['questionCount'] == 3613
+    assert len(manifest['practiceQuestionUids']) == 3613
+    assert manifest['firstYear'] == 2001
     assert manifest['lastYear'] == 2026
     papers = {}
     for q in bank.questions:
@@ -148,6 +148,13 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     assert sum(q.practice_ready and q.year == 2008 and q.book_slug == 'gate-cse' for q in bank.questions) == 73
     assert sum(q.practice_ready and q.year == 2009 and q.book_slug == 'gate-cse' for q in bank.questions) == 57
     assert sum(q.practice_ready and q.year == 2010 and q.book_slug == 'gate-cse' for q in bank.questions) == 64
+    assert sum(q.practice_ready and q.year == 2001 and q.book_slug == 'gate-cse' for q in bank.questions) == 44
+    refiled = question_payload(bank.by_uid['es:gate-cse:Wq4bvmwOGBzGdJis'])
+    assert (refiled['bookSlug'], refiled['paperLabel'], refiled['number']) == ('gate-cross-math', 'GATE CE 2001', '1.2')
+    assert (refiled['answer'], refiled['marks'], refiled['wrongAnswerPenaltyThirds']) == ('A', 1, 0)
+    relocation = question_payload(bank.by_uid['es:gate-cse:QLXk6o3rDR5I8HYS'])
+    assert (relocation['number'], relocation['answer'], relocation['practiceReady']) == ('1.17', 'C', True)
+    assert not bank.by_uid['es:gate-cse:dz6IpID2jG8YtJBH'].practice_ready
     assert sum(q.practice_ready and q.year == 2002 and q.book_slug == 'gate-cse' for q in bank.questions) == 46
     recurrence = question_payload(bank.by_uid['go:807'])
     assert (recurrence['number'], recurrence['answer'], recurrence['marks']) == ('1.3', 'B', 1)
@@ -165,7 +172,7 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     determinant = question_payload(bank.by_uid['es:gate-me:IqPbiLWeg50SFOFM'])
     assert (determinant['number'], determinant['type'], determinant['answer'], determinant['marks']) == ('36', 'MCQ', 'A', 2)
     assert not bank.by_uid['es:gate-ece:q1vzhKkRnjPtk5NA'].practice_ready
-    assert book_counts['gate-cross-math'] + book_counts['gate-cross-digital'] == 564
+    assert book_counts['gate-cross-math'] + book_counts['gate-cross-digital'] == 574
     ee_matrix = bank.by_uid['es:gate-ee:C0GxK2gdOWzw3qhw']
     assert question_payload(ee_matrix)['answer'] == ['A', 'C']
     assert evaluate_answer(ee_matrix, 'A') and evaluate_answer(ee_matrix, 'C')
@@ -196,4 +203,4 @@ def test_every_admitted_paper_has_all_slots_and_marks(monkeypatch):
     for questions in papers.values():
         assert len(questions) == 65
         assert sum(q.marks for q in questions) == 100
-    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 3546
+    assert sum(q.practice_ready and q.answer_status == 'available' for q in bank.questions) == 3600

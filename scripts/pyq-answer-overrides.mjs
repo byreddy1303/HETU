@@ -60,7 +60,10 @@ function answerOverrides({ papers, retrievedOn }, independent = false) {
                   ? options[0]
                   : options,
           ...(answerAlternatives ? { answerAlternatives } : {}),
-          ...(row.paperLabel ? { paperIdentity: { year: paper.year, set: paper.set, paperLabel: row.paperLabel } } : {}),
+          ...(row.paperLabel ? { paperIdentity: {
+            year: paper.year, set: paper.set, paperLabel: row.paperLabel,
+            ...(row.archiveBookSlug ? { bookSlug: paper.bookSlug } : {})
+          } } : {}),
           tolerance: ranges
             ? { ranges }
             : numeric

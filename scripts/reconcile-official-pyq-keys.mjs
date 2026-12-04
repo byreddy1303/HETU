@@ -22,6 +22,9 @@ const payloads = manifest.subjects.map((s) => ({
   data: read(`public${s.file}`)
 }));
 const byId = new Map(payloads.flatMap(({ data }) => data.questions.map((q) => [q.id, q])));
+const refiled = new Map(INDEPENDENT_KEY_REVIEW.papers.flatMap((paper) =>
+  paper.rows.filter((row) => row.archiveBookSlug).map((row) => [row.id, paper.bookSlug])
+));
 const changes = [];
 const officialChanges = [];
 for (const paper of [...OFFICIAL_KEY_REVIEW.papers, ...INDEPENDENT_KEY_REVIEW.papers]) {
@@ -30,9 +33,15 @@ for (const paper of [...OFFICIAL_KEY_REVIEW.papers, ...INDEPENDENT_KEY_REVIEW.pa
   const maxSlot = bookSlug === 'gate-cse' ? originalQuestionCount : 100;
   const coverage = [...paper.rows, ...(paper.withheld ?? [])];
   const archiveSubset = paper.coverage === 'archived-subset';
+  const paperSlots = coverage.filter((row) => {
+    if (!archiveSubset || !row.duplicateOf) return true;
+    const canonical = paper.rows.find((entry) => entry.id === row.duplicateOf);
+    if (canonical && canonical.number === row.number) return false;
+    return !(row.number == null && byId.has(row.duplicateOf) && row.supportingSourceUrl?.startsWith('https://'));
+  });
   if (archiveSubset) {
     const archiveUids = [...byId.values()].filter((q) =>
-      q.bookSlug === bookSlug && q.year === paper.year && q.set === paper.set
+      (refiled.get(q.id) ?? q.bookSlug) === bookSlug && q.year === paper.year && q.set === paper.set
     ).map((q) => q.id);
     const reviewedUids = new Set(coverage.map((row) => row.id));
     if (reviewedUids.size !== archiveUids.length || archiveUids.some((uid) => !reviewedUids.has(uid)))
@@ -40,8 +49,8 @@ for (const paper of [...OFFICIAL_KEY_REVIEW.papers, ...INDEPENDENT_KEY_REVIEW.pa
   }
   if (
     !paper.rows.length ||
-    new Set(coverage.map((r) => r.number)).size !== coverage.length ||
-    coverage.some((r) => !Number.isInteger(r.number) || r.number < 1 || r.number > maxSlot) ||
+    new Set(paperSlots.map((r) => r.number)).size !== paperSlots.length ||
+    paperSlots.some((r) => !Number.isInteger(r.number) || r.number < 1 || r.number > maxSlot) ||
     (bookSlug === 'gate-cse' && !archiveSubset &&
       (coverage.length !== originalQuestionCount ||
         coverage.reduce((sum, r) => sum + r.marks, 0) !== (paper.totalMarks ?? 100)))
@@ -54,7 +63,7 @@ for (const paper of [...OFFICIAL_KEY_REVIEW.papers, ...INDEPENDENT_KEY_REVIEW.pa
       q?.year === (row.archiveYear ?? paper.year) && q?.set === row.archiveSet;
     if (
       !q ||
-      q.bookSlug !== bookSlug ||
+      (q.bookSlug !== bookSlug && q.bookSlug !== row.archiveBookSlug) ||
       (!matchesSourcePaper && !matchesArchivedPaper) ||
       q.number !== row.archiveNumber ||
       createHash('sha256').update(q.html).digest('hex') !== row.contentSha256

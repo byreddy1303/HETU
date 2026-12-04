@@ -1303,5 +1303,20 @@
     "subjectSlug": "databases",
     "topicSlug": "integrity-constraints",
     "reason": "Uses a relation instance as a counterexample to a functional dependency."
+  },
+  "es:gate-cse:QLXk6o3rDR5I8HYS": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Identifies relocation during loading."
+  },
+  "es:gate-cse:Qc7KJnqQFAIyykhM": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "runtime-environment",
+    "reason": "Distinguishes dynamic scoping and parameter binding."
+  },
+  "es:gate-cse:C7oNdZhNqUAg3wxs": {
+    "subjectSlug": "theory-of-computation",
+    "topicSlug": "undecidability",
+    "reason": "Reduces halting to a finite-state reachability event within a Turing machine computation."
   }
 }

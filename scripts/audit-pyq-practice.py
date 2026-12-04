@@ -61,7 +61,12 @@ def main():
     awaiting_review = pending - withheld.keys()
     for uid, (paper, row) in withheld.items():
         question = questions[uid]
-        assert row.get('reason') and row.get('questionPage'), uid
+        assert row.get('reason'), uid
+        if row.get('number') is None:
+            assert paper.get('coverage') == 'archived-subset' and row.get('duplicateOf') in questions, uid
+            assert row.get('supportingSourceUrl', '').startswith('https://'), uid
+        else:
+            assert row.get('questionPage'), uid
         assert question['year'] == paper['year'] and question['bookSlug'] == paper['bookSlug'], uid
     paper_orders = defaultdict(list)
     cse_paper_sizes = {(p['year'], p['set']): p.get('questionCount', 65)
@@ -194,7 +199,10 @@ def main():
                 combined.save(target, 'WEBP', lossless=True)
                 assert digest(target) == review['imageSha256'], f'Render differs: {uid}'
     for paper, row in withheld.values():
-        paper_orders[(paper['bookSlug'], paper['year'], paper['set'], paper.get('sourcePaperCode'))].append(row['number'])
+        if (canonical := keys.get(row.get('duplicateOf'))) and canonical[0] is paper:
+            assert canonical[1]['number'] == row.get('number'), row['id']
+        elif row.get('number') is not None:
+            paper_orders[(paper['bookSlug'], paper['year'], paper['set'], paper.get('sourcePaperCode'))].append(row['number'])
     for paper, order in paper_orders.items():
         max_slot = cse_paper_sizes[(paper[1], paper[2])] if paper[0] == 'gate-cse' else 100
         assert len(order) == len(set(order)) and all(1 <= n <= max_slot for n in order), paper

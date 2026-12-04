@@ -85,6 +85,7 @@ for (const paper of [...OFFICIAL_KEY_REVIEW.papers, ...INDEPENDENT_KEY_REVIEW.pa
       marks: row.marks,
       answerStatus: override.answerStatus,
       answerAlternatives: override.answerAlternatives,
+      ...(override.choices ? { choices: override.choices } : {}),
       ...(override.source.kind === 'independent_paper_review' && { answerSource: override.source }),
       ...override.paperIdentity
     };

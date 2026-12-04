@@ -25,6 +25,7 @@ function answerOverrides({ papers, retrievedOn }, independent = false) {
         ? []
         : row.key.split(/\s+or\s+/i).map((part) => part.split(/[;,]/).map((value) => value.trim()));
       const options = row.type === 'MCQ' ? sets.flat() : (sets[0] ?? []);
+      const choices = row.choices;
       const answerAlternatives = row.type === 'MSQ' && sets.length > 1 ? sets : undefined;
       if (!['MCQ', 'MSQ', 'NAT'].includes(row.type) || !hasVerifiedMarkScheme(row.marks, row.wrongAnswerPenaltyThirds))
         throw new Error(`Invalid reviewed type/marks: ${row.id}`);
@@ -38,6 +39,13 @@ function answerOverrides({ papers, retrievedOn }, independent = false) {
           sets.some((set) => !set.length || set.some((option) => !/^[A-E]$/.test(option))))
       )
         throw new Error(`Invalid official options: ${row.id}`);
+      if (
+        choices !== undefined &&
+        (numeric || bonus || !Array.isArray(choices) || choices.length < 2 || choices.length > 5 ||
+          choices.some((choice, index) => choice !== String.fromCharCode(65 + index)) ||
+          sets.some((set) => set.some((choice) => !choices.includes(choice))))
+      )
+        throw new Error(`Invalid reviewed choices: ${row.id}`);
       if (
         numeric &&
         !(ranges ?? [[row.minimum, row.maximum]]).every(
@@ -59,6 +67,7 @@ function answerOverrides({ papers, retrievedOn }, independent = false) {
                 : row.type === 'MCQ' && options.length === 1
                   ? options[0]
                   : options,
+          ...(choices ? { choices } : {}),
           ...(answerAlternatives ? { answerAlternatives } : {}),
           ...(row.paperLabel ? { paperIdentity: {
             year: paper.year, set: paper.set, paperLabel: row.paperLabel,

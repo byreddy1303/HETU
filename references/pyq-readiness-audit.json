@@ -1,6 +1,6 @@
 {
   "auditedOn": "2026-12-03",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v56-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v57-checked-practice",
   "counts": {
     "questions": 4334,
     "books": 11,
@@ -8,12 +8,12 @@
     "csePapers": 47,
     "missingCsePaperLabels": [],
     "locallyPresentImages": 706,
-    "availableObjectiveKeys": 4208,
-    "standardScorableQuestions": 4182,
+    "availableObjectiveKeys": 4210,
+    "standardScorableQuestions": 4184,
     "missingMarks": 7,
     "quarantinedRows": 2,
     "officialKeysReviewedThisAudit": 2435,
-    "independentlyWorkedKeys": 1522
+    "independentlyWorkedKeys": 1550
   },
   "errors": [],
   "papers": [
@@ -317,7 +317,7 @@
       "year": 1993,
       "set": null,
       "questionCount": 6,
-      "marksRepresented": 19,
+      "marksRepresented": 21,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -330,7 +330,7 @@
       ],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 3
     },
     {
       "book": "gate-cross-digital",
@@ -4391,12 +4391,10 @@
       "coverage": "legacy-coverage-unverified",
       "missingSlots": null,
       "duplicateSlots": null,
-      "availableObjectiveKeys": 29,
-      "standardScorableQuestions": 27,
+      "availableObjectiveKeys": 31,
+      "standardScorableQuestions": 29,
       "unavailableObjectiveKeyIds": [
-        "go:598",
         "go:607",
-        "go:610",
         "go:613",
         "go:614",
         "go:2291",
@@ -4404,7 +4402,7 @@
       ],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 25
     },
     {
       "book": "gate-cse",

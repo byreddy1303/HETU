@@ -245,7 +245,9 @@ describe('bundled PYQ bank integrity', () => {
     ) as PyqManifest;
     const ids = new Set<string>();
     const questionsById = new Map<string, PyqQuestion>();
-    const statuses: Record<string, number> = {};
+    const statuses: Record<string, number> = Object.fromEntries(
+      Object.keys(manifest.answerStatuses).map((status) => [status, 0])
+    );
     let questionCount = 0;
     let topicCount = 0;
     const repairedQuestions: PyqQuestion[] = [];
@@ -318,8 +320,8 @@ describe('bundled PYQ bank integrity', () => {
     expect(new Set(repairedQuestions.map((row) => row.topicSlug)).size).toBe(91);
     expect(statuses).toEqual(manifest.answerStatuses);
     expect(statuses).toEqual({
-      available: 4230,
-      ambiguous: 1,
+      available: 4231,
+      ambiguous: 0,
       'marks-to-all': 13,
       unsupported: 90
     });
@@ -335,9 +337,9 @@ describe('bundled PYQ bank integrity', () => {
       unclassifiedCount: 0,
       subjectCount: 14,
       topicCount: 100,
-      manualCorrectionCount: 444
+      manualCorrectionCount: 447
     });
-    expect(taxonomyAudit.classificationBasis['manual-content-audit']).toBe(444);
+    expect(taxonomyAudit.classificationBasis['manual-content-audit']).toBe(447);
 
     for (const book of manifest.books) {
       const rows = [...questionsById.values()].filter((row) => row.bookSlug === book.slug);
@@ -354,8 +356,8 @@ describe('bundled PYQ bank integrity', () => {
 
     const allQuestions = [...questionsById.values()];
     const variableChoiceQuestions = allQuestions.filter((row) => row.choices !== undefined);
-    expect(variableChoiceQuestions).toHaveLength(261);
-    expect(variableChoiceQuestions.filter((row) => row.choices?.length === 5)).toHaveLength(73);
+    expect(variableChoiceQuestions).toHaveLength(273);
+    expect(variableChoiceQuestions.filter((row) => row.choices?.length === 5)).toHaveLength(84);
     expect(
       variableChoiceQuestions.every((row) => {
         if (row.answerStatus !== 'available' || row.type === 'NAT') return true;

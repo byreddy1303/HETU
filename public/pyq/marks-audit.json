@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-12-03T08:21:32.388Z",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v56-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v57-checked-practice",
   "policyVersion": "gate-paper-allocation-marks-v2",
   "scope": "Every GATE-derived row shipped in the bank (CSE, IT, DA/AI overlap, ECE/EE Digital Logic, and cross-branch Engineering Mathematics). Non-GATE collections are reported but not modified.",
   "result": {
@@ -9,14 +9,14 @@
     "gateQuestionCount": 4043,
     "gateMissingBefore": 2722,
     "gateNewlyAssigned": 2722,
-    "gateCorrectedExisting": 184,
+    "gateCorrectedExisting": 186,
     "gateAssignedAfter": 4043,
     "gateMissingAfter": 0,
     "nonGateMissingUnchanged": 7
   },
   "markDistributionAfter": {
-    "1": 1682,
-    "2": 2291,
+    "1": 1680,
+    "2": 2293,
     "4": 1,
     "5": 61,
     "6": 1,
@@ -24,11 +24,11 @@
     "10": 5
   },
   "evidenceCounts": {
-    "archive-canonical-url": 63,
+    "archive-canonical-url": 60,
     "archive-structured-metadata": 91,
     "legacy-question-page-and-paper-section": 16,
     "official-pdf-answer-key": 2187,
-    "original-question-paper": 1354,
+    "original-question-paper": 1357,
     "published-paper-numbering-rule": 332
   },
   "modernCompletePaperChecks": [
@@ -85,8 +85,8 @@
       "assignedCount": 259,
       "missingCount": 0,
       "markDistribution": {
-        "1": 109,
-        "2": 126,
+        "1": 107,
+        "2": 128,
         "4": 1,
         "5": 16,
         "8": 2,
@@ -234,9 +234,10 @@
       "questionCount": 6,
       "assignedCount": 6,
       "missingCount": 0,
-      "representedMarkSum": 19,
+      "representedMarkSum": 21,
       "markDistribution": {
-        "1": 4,
+        "1": 2,
+        "2": 2,
         "5": 1,
         "10": 1
       }
@@ -4568,7 +4569,7 @@
     "es:gate-ece:LaY6FGbswi8tpEfG": "original-question-paper",
     "es:gate-ece:LEPM7IVAgesvBakO": "official-pdf-answer-key",
     "es:gate-ece:lGDK4Epm0WVGm57Y": "official-pdf-answer-key",
-    "es:gate-ece:lISSJDNnygveSOvJ": "archive-canonical-url",
+    "es:gate-ece:lISSJDNnygveSOvJ": "original-question-paper",
     "es:gate-ece:lNesEMpLYp9iOnIi": "official-pdf-answer-key",
     "es:gate-ece:lolw2yU9o7DzhIVG": "official-pdf-answer-key",
     "es:gate-ece:LT0ukg2vCTsyyIic": "official-pdf-answer-key",
@@ -4656,7 +4657,7 @@
     "es:gate-ece:sTQ96OT2NnknxbGF": "official-pdf-answer-key",
     "es:gate-ece:SZVZSJsCm7nsO36K": "official-pdf-answer-key",
     "es:gate-ece:T2AUnpWqUl6C8pK8": "official-pdf-answer-key",
-    "es:gate-ece:t7lx8jCOcg6NpvJh": "archive-canonical-url",
+    "es:gate-ece:t7lx8jCOcg6NpvJh": "original-question-paper",
     "es:gate-ece:TD38yq2T8hG9vOOZ": "official-pdf-answer-key",
     "es:gate-ece:TeQM8HYis0OvdZdx": "official-pdf-answer-key",
     "es:gate-ece:Tjb1yyXptsUNhfMt": "original-question-paper",
@@ -4678,7 +4679,7 @@
     "es:gate-ece:VuDlQA86GLmPIeWn": "archive-canonical-url",
     "es:gate-ece:vvo9ZQ8i9y9AWtMB": "archive-canonical-url",
     "es:gate-ece:W5Gyg7IbNIyikTdy": "original-question-paper",
-    "es:gate-ece:w88phGjiaAEaRuzu": "archive-canonical-url",
+    "es:gate-ece:w88phGjiaAEaRuzu": "original-question-paper",
     "es:gate-ece:WA0pCBUpZyrtbPGr": "original-question-paper",
     "es:gate-ece:wACgi2RUR9zOmACd": "original-question-paper",
     "es:gate-ece:WaFJzy1vKDICRqyR": "original-question-paper",
@@ -45864,6 +45865,32 @@
       "marks": 2,
       "evidence": "original-question-paper",
       "sourceUrl": "https://questions.examside.com/past-years/gate/question/the-eigen-values-of-left-matrix-1-1-1-cr-1-1-1-cr-1-1-1-cr-r-gate-me-1996-marks-1-6ru8dkjygfv6b3xs.htm"
+    },
+    {
+      "id": "es:gate-ece:lISSJDNnygveSOvJ",
+      "bookSlug": "gate-cross-digital",
+      "paperLabel": "GATE ECE 1993",
+      "year": 1993,
+      "set": null,
+      "number": "33",
+      "subjectSlug": "digital-logic",
+      "previousMarks": 1,
+      "marks": 2,
+      "evidence": "original-question-paper",
+      "sourceUrl": "https://questions.examside.com/past-years/gate/question/boolean-expression-for-the-output-of-xnor-equivalence-logic-gate-ece-1993-marks-1-lissjdnnygvesovj.htm"
+    },
+    {
+      "id": "es:gate-ece:t7lx8jCOcg6NpvJh",
+      "bookSlug": "gate-cross-digital",
+      "paperLabel": "GATE ECE 1993",
+      "year": 1993,
+      "set": null,
+      "number": "69",
+      "subjectSlug": "digital-logic",
+      "previousMarks": 1,
+      "marks": 2,
+      "evidence": "original-question-paper",
+      "sourceUrl": "https://questions.examside.com/past-years/gate/question/a-pulse-train-with-a-frequency-of-1-mhz-is-counted-using-a-m-gate-ece-1993-marks-1-t7lx8jcocg6npvjh.htm"
     }
   ],
   "unresolvedGateQuestions": [],

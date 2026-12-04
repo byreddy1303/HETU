@@ -115352,6 +115352,839 @@
       "sourcePaperCode": "EE",
       "paperOrder": 13,
       "printedPart": ".13"
+    },
+    {
+      "id": "go:2299",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 36,
+      "printedNumber": 8,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1993.pdf",
+      "paperSha256": "a135723c0f8ceb62bd660e357870887b3ad2e0f2f293c0668e9df9bce27a3146",
+      "paperFile": "cs-1993/gateexam.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            77,
+            587.44287109375,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-8-1.webp",
+      "imageSha256": "0a3186d60492ecdedd7aaf94f5ddf152165cdc38d002521a176d1ee9d2542dd8",
+      "width": 1056,
+      "height": 261,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 36,
+      "printedPart": ".1"
+    },
+    {
+      "id": "go:2300",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 37,
+      "printedNumber": 8,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            86,
+            86,
+            550,
+            166
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-8-2.webp",
+      "imageSha256": "03214b8fdb0e02e7a86ec27b7e997aebb3265d1fbd5a58a1f3e9704f63eb7eb4",
+      "width": 991,
+      "height": 183,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 37,
+      "printedPart": ".2"
+    },
+    {
+      "id": "go:2301",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 38,
+      "printedNumber": 8,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            86,
+            171,
+            550,
+            294
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-8-3.webp",
+      "imageSha256": "48e4ce7d48e74a9c8e092190f57ea59797941b8b66a33c9d965192b708d4298b",
+      "width": 1055,
+      "height": 267,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 38,
+      "printedPart": ".3"
+    },
+    {
+      "id": "go:2302",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 39,
+      "printedNumber": 8,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            86,
+            304,
+            551,
+            382
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-8-4.webp",
+      "imageSha256": "eefd93873aa8ca4b1bfaf4f42df28bf5c0fbf77a68ea734ebadb1ad2bcffded2",
+      "width": 1060,
+      "height": 188,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 39,
+      "printedPart": ".4"
+    },
+    {
+      "id": "go:2304",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 41,
+      "printedNumber": 8,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            86,
+            504,
+            551,
+            573
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-8-6.webp",
+      "imageSha256": "23c23e1bf767b2559a8c14f042cc20acca791f7d2b488e40adb7e567f5e4ac04",
+      "width": 1058,
+      "height": 167,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 41,
+      "printedPart": ".6"
+    },
+    {
+      "id": "go:2294",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 31,
+      "printedNumber": 7,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            86,
+            584,
+            551,
+            693
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-7-6.webp",
+      "imageSha256": "fceba28a39a79fe72ac2954e7f86f4bb631d954a47b550dffb759618bcd6cd3a",
+      "width": 899,
+      "height": 235,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 31,
+      "printedPart": ".6"
+    },
+    {
+      "id": "go:2288",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 18,
+      "printedNumber": 6,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            87,
+            217,
+            550,
+            393
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-6-1.webp",
+      "imageSha256": "9549367b4021019e4bde39a5fce526b3380b4cda3273f9e2c44da3cf6ba4b5d2",
+      "width": 943,
+      "height": 400,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 18,
+      "printedPart": ".1"
+    },
+    {
+      "id": "go:17237",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 20,
+      "printedNumber": 6,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            87,
+            482,
+            550,
+            661
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-6-3.webp",
+      "imageSha256": "cac8e0285b1a134cdfd0d5d16d3de57303bf9d5e486560cf8928425d00318523",
+      "width": 1059,
+      "height": 410,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 20,
+      "printedPart": ".3"
+    },
+    {
+      "id": "go:2292",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 29,
+      "printedNumber": 7,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            86,
+            85,
+            551,
+            253
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-7-4.webp",
+      "imageSha256": "12e9c20ed861a854b66b52a064d86861f0f9201f3fee1cb888fa40bfa9eb1e32",
+      "width": 971,
+      "height": 383,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 29,
+      "printedPart": ".4",
+      "clarification": "Assume the integer operations do not overflow."
+    },
+    {
+      "id": "go:2290",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 25,
+      "printedNumber": 6,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            86,
+            469,
+            550,
+            715
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-6-8.webp",
+      "imageSha256": "f25b97df5105b6022ce36033faea28478c065d2a477acf42d43a8b4bedf7f164",
+      "width": 1058,
+      "height": 559,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 25,
+      "printedPart": ".8"
+    },
+    {
+      "id": "go:2298",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 35,
+      "printedNumber": 7,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            87,
+            333,
+            550,
+            578
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-7-10.webp",
+      "imageSha256": "4f3f029e3e368eb4a93bbd0717e692122d1d8ecb1f885d7cc35777989d2e9734",
+      "width": 1058,
+      "height": 559,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 35,
+      "printedPart": ".10"
+    },
+    {
+      "id": "go:596",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 1,
+      "printedNumber": 1,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            88,
+            176,
+            550,
+            266
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-1-1.webp",
+      "imageSha256": "2a9043420c8dda7e29fbad4f7ec5e132e4049cccfa7215656b4e9bc3e8c041af",
+      "width": 977,
+      "height": 206,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 1,
+      "printedPart": ".1"
+    },
+    {
+      "id": "go:597",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 2,
+      "printedNumber": 1,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            88,
+            278,
+            550,
+            351
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-1-2.webp",
+      "imageSha256": "10a216f6189532d4c27f4fe7144289c3658d94e3bf8434a1c61aaf9d0a6312cf",
+      "width": 1051,
+      "height": 160,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 2,
+      "printedPart": ".2"
+    },
+    {
+      "id": "go:598",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 3,
+      "printedNumber": 1,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            88,
+            361,
+            550,
+            415
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-1-3.webp",
+      "imageSha256": "81445342f21c8f99540619bffdfb834016b2daa2ba67e9fbf7b876149b4617d4",
+      "width": 1058,
+      "height": 124,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 3,
+      "printedPart": ".3"
+    },
+    {
+      "id": "go:262",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 5,
+      "printedNumber": 1,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            88,
+            491,
+            550,
+            665
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-1-5.webp",
+      "imageSha256": "2d57322eaeb65a53207b1ca7a45f39c585b97651acd636170571318250641f0c",
+      "width": 926,
+      "height": 390,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 5,
+      "printedPart": ".5",
+      "clarification": "Read the first branch as 0 for −π < x < 0 and the second as x for 0 < x < π. Evaluate the final displayed sum."
+    },
+    {
+      "id": "go:601",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 6,
+      "printedNumber": 1,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            88,
+            690,
+            550,
+            712
+          ]
+        },
+        {
+          "page": 2,
+          "box": [
+            122,
+            87,
+            552,
+            134
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-1-6.webp",
+      "imageSha256": "ac559625f04b967782a0dd053f21dce12b970fc74136cc258b3b0ec0f44701a9",
+      "width": 969,
+      "height": 170,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 6,
+      "printedPart": ".6",
+      "clarification": "Consider ordinary convergence, including conditional convergence."
+    },
+    {
+      "id": "go:602",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 7,
+      "printedNumber": 1,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            88,
+            135,
+            550,
+            222
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-1-7.webp",
+      "imageSha256": "37be3b2d0c462a493afea6e3173a4ea017126c8e565808e070796d4cd1854e0d",
+      "width": 657,
+      "height": 207,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 7,
+      "printedPart": ".7"
+    },
+    {
+      "id": "go:605",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 8,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            88,
+            287,
+            550,
+            332
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-2-1.webp",
+      "imageSha256": "54517a779f9a7f8d7093a5d49d507f7b3bff797f4a27ecf3b3150c0f3363d01e",
+      "width": 550,
+      "height": 94,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 8,
+      "printedPart": ".1"
+    },
+    {
+      "id": "go:606",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 9,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            88,
+            344,
+            550,
+            402
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-2-2.webp",
+      "imageSha256": "320b78bad24c6b8b66d983a6037d316d0fdb3f02f1090adced134c86c0ec8df0",
+      "width": 761,
+      "height": 131,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 9,
+      "printedPart": ".2",
+      "clarification": "Enter the radius rounded to six decimal places."
+    },
+    {
+      "id": "go:608",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            88,
+            493,
+            550,
+            549
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-2-4.webp",
+      "imageSha256": "14f74f3722fe50f78b0b2856cebb20630adbf6dc1fa3cc9176cf6bf6feee017c",
+      "width": 1059,
+      "height": 125,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 11,
+      "printedPart": ".4"
+    },
+    {
+      "id": "go:610",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 13,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            88,
+            616,
+            550,
+            657
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-2-6.webp",
+      "imageSha256": "845df470e3ebf80800256f5391d7eb7bc69fd5c94682f65854d71708ef6ff625",
+      "width": 795,
+      "height": 84,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 13,
+      "printedPart": ".6",
+      "clarification": "Read the differentials as dy dx. The outer integration variable is x."
+    },
+    {
+      "id": "go:612",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 15,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            88,
+            179,
+            550,
+            260
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-2-8.webp",
+      "imageSha256": "66ee0fd58efd2b6207b14e63adb57ee8519948af66b6762912c5f57a0d57f22b",
+      "width": 1061,
+      "height": 173,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 15,
+      "printedPart": ".8"
+    },
+    {
+      "id": "go:2287",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 21,
+      "printedNumber": 6,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            86,
+            85,
+            550,
+            164
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-6-4.webp",
+      "imageSha256": "c7ad9a31350bf092327020404f7b2d1eecfd7ca9fc9566b70a5bdc3ff3995d3a",
+      "width": 1059,
+      "height": 177,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 21,
+      "printedPart": ".4",
+      "clarification": "Assume one start bit and no parity bit. Count complete characters."
+    },
+    {
+      "id": "go:599",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 4,
+      "printedNumber": 1,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            88,
+            425,
+            550,
+            484
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-1-4.webp",
+      "imageSha256": "89f1f8854e98462d572aaeafdf0374ff380ea02b23fb144c8a411c143e7c5ea0",
+      "width": 842,
+      "height": 122,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 4,
+      "printedPart": ".4",
+      "clarification": "Interpret the statements in fixed-form FORTRAN 77."
+    },
+    {
+      "id": "go:609",
+      "bookSlug": "gate-cse",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 12,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204139/GATE1993.pdf",
+      "paperSha256": "976a255ec8518394f8d20bd63bf3b5cbd83adfad5e1cdb5cf79441448f53fd29",
+      "paperFile": "cs-1993/alternate.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            88,
+            557,
+            550,
+            605
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-cse-2-5.webp",
+      "imageSha256": "00d51e22a95c3ec8b0d211973ab6b4dd0db82c1fff5d4ba46a5d2712ca91180e",
+      "width": 1059,
+      "height": 106,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 12,
+      "printedPart": ".5",
+      "clarification": "Use standard implicit typing in FORTRAN 77, so I is an integer."
+    },
+    {
+      "id": "es:gate-ece:w88phGjiaAEaRuzu",
+      "bookSlug": "gate-cross-digital",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 44,
+      "printedNumber": 4,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EC-1993.pdf",
+      "paperSha256": "f65eb878cd22538e54205b9358226f9477540a45d98f46066dfc7ad9bce6871d",
+      "paperFile": "cross-1993/gateforum.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            78,
+            393,
+            557,
+            585
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-ec-4-8.webp",
+      "imageSha256": "38634230d5298449588eb274f81312c1ada01025d6f9c60565a12c2bf129b772",
+      "width": 894,
+      "height": 423,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 44,
+      "printedPart": ".8",
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:lISSJDNnygveSOvJ",
+      "bookSlug": "gate-cross-digital",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 66,
+      "printedNumber": 6,
+      "paperUrl": "https://www.gateexam.info/docs/papers/EC/EC-1993.pdf",
+      "paperSha256": "8e47c3ed797aedb854d07f183a7c3891b8ce8f295532de86269154a828c245c3",
+      "paperFile": "cross-1993/ec.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            41.445121154785156,
+            299.84641235351563,
+            237.1046466064453,
+            358.51201477050785
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-ec-6-13.webp",
+      "imageSha256": "efa5c69953055fec8763baaa9c08a7cec3078a5cdca5e8cfe01f58d8c0335e7b",
+      "width": 453,
+      "height": 151,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 66,
+      "printedPart": ".13",
+      "sourcePaperCode": "EC"
+    },
+    {
+      "id": "es:gate-ece:t7lx8jCOcg6NpvJh",
+      "bookSlug": "gate-cross-digital",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 68,
+      "printedNumber": 6,
+      "paperUrl": "https://www.gateexam.info/docs/papers/EC/EC-1993.pdf",
+      "paperSha256": "8e47c3ed797aedb854d07f183a7c3891b8ce8f295532de86269154a828c245c3",
+      "paperFile": "cross-1993/ec.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            40.96320114135742,
+            505.17602081298827,
+            236.62272659301757,
+            598.3891446533204
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-ec-6-15.webp",
+      "imageSha256": "b03d4fba81799e0f3621b67ec7959b79a36f6be628c907399478e71dcf80d7bb",
+      "width": 453,
+      "height": 148,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 68,
+      "printedPart": ".15",
+      "sourcePaperCode": "EC",
+      "clarification": "Enter the delay in nanoseconds. Ignore timing overhead other than flip-flop propagation."
     }
   ]
 }

@@ -190,7 +190,7 @@ async def test_catalog_http_contract_reads_bundled_json_without_catalog_database
             response = await client.get("/v1/pyq/manifest")
             assert response.status_code == 200
             manifest = response.json()
-            assert manifest["questionCount"] == 3957
+            assert manifest["questionCount"] == 3985
             for subject in manifest["subjects"]:
                 response = await client.get(
                     f"/v1/pyq/subjects/{subject['slug']}",
@@ -206,7 +206,7 @@ async def test_catalog_http_contract_reads_bundled_json_without_catalog_database
             assert response.json() == question
             response = await client.get("/v1/pyq/search", params={"limit": 1})
             assert response.status_code == 200
-            assert response.json()["total_matches"] == 3957
+            assert response.json()["total_matches"] == 3985
             assert "answer" not in response.json()["items"][0]
             assert (
                 await client.get("/v1/pyq/subjects/algorithms?bank_version=stale")

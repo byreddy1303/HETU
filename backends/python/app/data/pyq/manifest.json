@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v56-checked-practice",
-  "generatedAt": "2026-12-04T15:18:45.868Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v57-checked-practice",
+  "generatedAt": "2026-12-04T15:25:51.032Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -9,8 +9,8 @@
   "questionCount": 4334,
   "imageCount": 706,
   "answerStatuses": {
-    "available": 4230,
-    "ambiguous": 1,
+    "available": 4231,
+    "ambiguous": 0,
     "marks-to-all": 13,
     "unsupported": 90
   },
@@ -295,7 +295,7 @@
     {
       "slug": "coa",
       "label": "Computer Organization",
-      "count": 293,
+      "count": 294,
       "file": "/pyq/subjects/coa.json",
       "topics": [
         {
@@ -321,7 +321,7 @@
         {
           "slug": "interrupt",
           "label": "Interrupt",
-          "count": 16
+          "count": 17
         },
         {
           "slug": "pipeline-processor",
@@ -348,13 +348,13 @@
     {
       "slug": "c-programming",
       "label": "C Programming",
-      "count": 153,
+      "count": 154,
       "file": "/pyq/subjects/c-programming.json",
       "topics": [
         {
           "slug": "arithmetic-operation",
           "label": "Arithmetic Operation",
-          "count": 11
+          "count": 12
         },
         {
           "slug": "conditional-statement",
@@ -444,13 +444,13 @@
     {
       "slug": "algorithms",
       "label": "Algorithms",
-      "count": 369,
+      "count": 368,
       "file": "/pyq/subjects/algorithms.json",
       "topics": [
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 85
+          "count": 84
         },
         {
           "slug": "recurrence-relation",
@@ -581,7 +581,7 @@
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 78
+          "count": 77
         },
         {
           "slug": "syntax-directed-translation",
@@ -601,7 +601,7 @@
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 22
+          "count": 23
         },
         {
           "slug": "code-optimization",
@@ -618,13 +618,13 @@
     {
       "slug": "operating-systems",
       "label": "Operating Systems",
-      "count": 319,
+      "count": 318,
       "file": "/pyq/subjects/operating-systems.json",
       "topics": [
         {
           "slug": "process",
           "label": "Process",
-          "count": 32
+          "count": 31
         },
         {
           "slug": "cpu-scheduling",
@@ -792,8 +792,8 @@
       "firstYear": 1990,
       "lastYear": 2026,
       "answerStatuses": {
-        "available": 2839,
-        "ambiguous": 1,
+        "available": 2840,
+        "ambiguous": 0,
         "marks-to-all": 10,
         "unsupported": 60
       },
@@ -1078,7 +1078,7 @@
         {
           "slug": "coa",
           "label": "Computer Organization",
-          "count": 225,
+          "count": 226,
           "file": "/pyq/subjects/coa.json",
           "topics": [
             {
@@ -1104,7 +1104,7 @@
             {
               "slug": "interrupt",
               "label": "Interrupt",
-              "count": 14
+              "count": 15
             },
             {
               "slug": "pipeline-processor",
@@ -1131,13 +1131,13 @@
         {
           "slug": "c-programming",
           "label": "C Programming",
-          "count": 120,
+          "count": 121,
           "file": "/pyq/subjects/c-programming.json",
           "topics": [
             {
               "slug": "arithmetic-operation",
               "label": "Arithmetic Operation",
-              "count": 10
+              "count": 11
             },
             {
               "slug": "conditional-statement",
@@ -1227,13 +1227,13 @@
         {
           "slug": "algorithms",
           "label": "Algorithms",
-          "count": 272,
+          "count": 271,
           "file": "/pyq/subjects/algorithms.json",
           "topics": [
             {
               "slug": "asymptotic-notation",
               "label": "Asymptotic Notation",
-              "count": 64
+              "count": 63
             },
             {
               "slug": "recurrence-relation",
@@ -1364,7 +1364,7 @@
             {
               "slug": "parsing",
               "label": "Parsing",
-              "count": 73
+              "count": 72
             },
             {
               "slug": "syntax-directed-translation",
@@ -1384,7 +1384,7 @@
             {
               "slug": "compiler-phases",
               "label": "Compiler Phases and Symbol Tables",
-              "count": 22
+              "count": 23
             },
             {
               "slug": "code-optimization",
@@ -1401,13 +1401,13 @@
         {
           "slug": "operating-systems",
           "label": "Operating Systems",
-          "count": 272,
+          "count": 271,
           "file": "/pyq/subjects/operating-systems.json",
           "topics": [
             {
               "slug": "process",
               "label": "Process",
-              "count": 27
+              "count": 26
             },
             {
               "slug": "cpu-scheduling",
@@ -3986,10 +3986,10 @@
     "assignedCount": 4043,
     "missingCount": 0,
     "newlyAssignedCount": 2722,
-    "correctedExistingCount": 184,
+    "correctedExistingCount": 186,
     "distribution": {
-      "1": 1682,
-      "2": 2291,
+      "1": 1680,
+      "2": 2293,
       "4": 1,
       "5": 61,
       "6": 1,

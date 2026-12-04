@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v56-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v57-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -9,12 +9,12 @@
     "audited-source-scope": 1217,
     "broad-topic-tag": 8,
     "content-rule": 90,
-    "manual-content-audit": 444,
-    "ordered-topic-tag": 2045,
+    "manual-content-audit": 447,
+    "ordered-topic-tag": 2044,
     "subject-rule": 267,
-    "topic-rule": 263
+    "topic-rule": 261
   },
-  "manualCorrectionCount": 444,
+  "manualCorrectionCount": 447,
   "manualCorrections": [
     {
       "id": "es:gate-cse:0jQbt9gXXZhW7gNR",
@@ -1518,6 +1518,33 @@
       "subjectSlug": "compiler-design",
       "topicSlug": "runtime-environment",
       "reason": "Resolves shadowed declarations by lexical scope."
+    },
+    {
+      "id": "go:2290",
+      "year": 1993,
+      "set": null,
+      "number": "6.8",
+      "subjectSlug": "coa",
+      "topicSlug": "interrupt",
+      "reason": "Uses the processor overhead of saving state, executing an interrupt handler and restoring state."
+    },
+    {
+      "id": "go:2292",
+      "year": 1993,
+      "set": null,
+      "number": "7.4",
+      "subjectSlug": "c-programming",
+      "topicSlug": "arithmetic-operation",
+      "reason": "Traces three arithmetic assignments that exchange two variables."
+    },
+    {
+      "id": "go:2294",
+      "year": 1993,
+      "set": null,
+      "number": "7.6",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "compiler-phases",
+      "reason": "Identifies symbol-table construction and location counting in an assembler’s first pass."
     },
     {
       "id": "go:2336",
@@ -4135,7 +4162,7 @@
     },
     {
       "slug": "coa",
-      "count": 293,
+      "count": 294,
       "topics": [
         {
           "slug": "machine-instruction",
@@ -4160,7 +4187,7 @@
         {
           "slug": "interrupt",
           "label": "Interrupt",
-          "count": 16
+          "count": 17
         },
         {
           "slug": "pipeline-processor",
@@ -4186,12 +4213,12 @@
     },
     {
       "slug": "c-programming",
-      "count": 153,
+      "count": 154,
       "topics": [
         {
           "slug": "arithmetic-operation",
           "label": "Arithmetic Operation",
-          "count": 11
+          "count": 12
         },
         {
           "slug": "conditional-statement",
@@ -4278,12 +4305,12 @@
     },
     {
       "slug": "algorithms",
-      "count": 369,
+      "count": 368,
       "topics": [
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 85
+          "count": 84
         },
         {
           "slug": "recurrence-relation",
@@ -4410,7 +4437,7 @@
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 78
+          "count": 77
         },
         {
           "slug": "syntax-directed-translation",
@@ -4430,7 +4457,7 @@
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 22
+          "count": 23
         },
         {
           "slug": "code-optimization",
@@ -4446,12 +4473,12 @@
     },
     {
       "slug": "operating-systems",
-      "count": 319,
+      "count": 318,
       "topics": [
         {
           "slug": "process",
           "label": "Process",
-          "count": 32
+          "count": 31
         },
         {
           "slug": "cpu-scheduling",

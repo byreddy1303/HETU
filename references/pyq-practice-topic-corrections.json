@@ -1488,5 +1488,20 @@
     "subjectSlug": "compiler-design",
     "topicSlug": "runtime-environment",
     "reason": "Counts simultaneously live recursive stack frames."
+  },
+  "go:2294": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Identifies symbol-table construction and location counting in an assembler’s first pass."
+  },
+  "go:2292": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "arithmetic-operation",
+    "reason": "Traces three arithmetic assignments that exchange two variables."
+  },
+  "go:2290": {
+    "subjectSlug": "coa",
+    "topicSlug": "interrupt",
+    "reason": "Uses the processor overhead of saving state, executing an interrupt handler and restoring state."
   }
 }

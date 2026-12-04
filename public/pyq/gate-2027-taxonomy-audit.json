@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v56-checked-practice",
-  "bankGeneratedAt": "2026-12-04T15:18:45.868Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v57-checked-practice",
+  "bankGeneratedAt": "2026-12-04T15:25:51.032Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -44,34 +44,33 @@
       "discrete-mathematics": 399,
       "engineering-mathematics": 755,
       "digital-logic": 513,
-      "coa": 293,
-      "programming-data-structures": 382,
-      "algorithms": 369,
+      "coa": 294,
+      "programming-data-structures": 383,
+      "algorithms": 368,
       "theory-of-computation": 305,
       "compiler-design": 185,
-      "operating-systems": 319,
+      "operating-systems": 318,
       "databases": 249,
       "computer-networks": 257,
       "general-aptitude": 270
     },
     "questionScopeCounts": {
-      "current": 4112,
-      "supporting": 132,
+      "current": 4111,
+      "supporting": 133,
       "historical": 49,
       "review-required": 41
     },
     "questionTypes": {
-      "AMBIGUOUS": 1,
       "MARKS_TO_ALL": 13,
-      "MCQ": 3318,
-      "MSQ": 241,
-      "NAT": 651,
-      "SUBJECTIVE": 20,
+      "MCQ": 3305,
+      "MSQ": 255,
+      "NAT": 652,
+      "SUBJECTIVE": 19,
       "UNSUPPORTED": 90
     },
     "marks": {
-      "1": 1738,
-      "2": 2332,
+      "1": 1736,
+      "2": 2334,
       "3": 122,
       "4": 66,
       "5": 61,
@@ -81,18 +80,17 @@
       "unknown": 7
     },
     "answerStatuses": {
-      "ambiguous": 1,
-      "available": 4230,
+      "available": 4231,
       "marks-to-all": 13,
       "unsupported": 90
     },
     "answerProvenanceKinds": {
-      "examside-key": 170,
-      "gateoverflow_top_answer": 13,
-      "independent_paper_review": 1522,
+      "examside-key": 167,
+      "gateoverflow_top_answer": 6,
+      "independent_paper_review": 1550,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
-      "legacy-structured": 153,
+      "legacy-structured": 135,
       "missing": 3,
       "official_key": 1,
       "official-answer-key": 5,
@@ -189,17 +187,17 @@
       }
     ],
     "scoringMetadata": {
-      "standardQuestionCount": 4210,
-      "answerAvailableStandardQuestionCount": 4210,
-      "standardRuleEvaluableQuestionCount": 4184,
+      "standardQuestionCount": 4212,
+      "answerAvailableStandardQuestionCount": 4212,
+      "standardRuleEvaluableQuestionCount": 4186,
       "standardRuleEvaluablePercentOfAnswerAvailableStandard": 99.4,
       "marksToAllQuestionCount": 13,
       "ruleEvaluableMarksToAllQuestionCount": 13,
-      "totalRuleEvaluableQuestionCount": 4197,
+      "totalRuleEvaluableQuestionCount": 4199,
       "officialKeyVerifiedExactQuestionCount": 2435,
       "officialKeyVerifiedOneMarkCount": 1069,
       "officialKeyVerifiedTwoMarkCount": 1179,
-      "unverifiedMarkProvenanceRuleEvaluableCount": 1762,
+      "unverifiedMarkProvenanceRuleEvaluableCount": 1764,
       "pdfMarkConflicts": [],
       "policy": "Stored MCQ/MSQ/NAT rows with a valid answer, answer provenance, and a supported mark scheme are rule-evaluable rows. MARKS_TO_ALL rows are counted separately and require supported marks and provenance. Only matching structured PDF-answer-key marks are labelled official-key verified exact; tag-only marks are not promoted to verified provenance."
     }
@@ -972,7 +970,7 @@
       "canonicalSubjectId": "coa",
       "topicSlug": "interrupt",
       "status": "current",
-      "questionCount": 16
+      "questionCount": 17
     },
     {
       "bankSubjectSlug": "coa",
@@ -1007,7 +1005,7 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "arithmetic-operation",
       "status": "current",
-      "questionCount": 11
+      "questionCount": 12
     },
     {
       "bankSubjectSlug": "c-programming",
@@ -1119,7 +1117,7 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "asymptotic-notation",
       "status": "current",
-      "questionCount": 85
+      "questionCount": 84
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1280,7 +1278,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "parsing",
       "status": "current",
-      "questionCount": 78
+      "questionCount": 77
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1308,7 +1306,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "compiler-phases",
       "status": "supporting",
-      "questionCount": 22
+      "questionCount": 23
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1329,7 +1327,7 @@
       "canonicalSubjectId": "operating-systems",
       "topicSlug": "process",
       "status": "current",
-      "questionCount": 32
+      "questionCount": 31
     },
     {
       "bankSubjectSlug": "operating-systems",
@@ -1519,7 +1517,7 @@
     "Historical and supporting questions remain available but are excluded from current-syllabus coverage evidence.",
     "Broad and review-required leaves are visible gaps, not claims of verified row-level coverage.",
     "Book sourceClass and difficultyFloor describe a source collection; row-level answer and mark authority remains explicit in answerSource.",
-    "4,184 standard rows and 13 marks-to-all rows are rule-evaluable from stored metadata; only 2,435 rows have official PDF-key-verified marks.",
+    "4,186 standard rows and 13 marks-to-all rows are rule-evaluable from stored metadata; only 2,435 rows have official PDF-key-verified marks.",
     "Structured PDF-answer-key marks are authoritative over contradictory archive tags; the 2026 split is locked at 60 one-mark and 70 two-mark questions."
   ]
 }

@@ -1510,6 +1510,7 @@ async function main() {
         ...official.paperIdentity
       });
     }
+    if (official?.choices) question.choices = official.choices;
     const classification = classifyPyqQuestion(question);
     question.subject = classification.subject;
     question.subjectSlug = classification.subjectSlug;

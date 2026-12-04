@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v54-checked-practice",
-  "generatedAt": "2026-12-04T15:07:18.822Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v55-checked-practice",
+  "generatedAt": "2026-12-04T15:13:32.929Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -250,12 +250,12 @@
         {
           "slug": "linear-algebra",
           "label": "Linear Algebra",
-          "count": 352
+          "count": 353
         },
         {
           "slug": "calculus",
           "label": "Calculus",
-          "count": 100
+          "count": 99
         },
         {
           "slug": "probability-statistics",
@@ -278,7 +278,7 @@
         {
           "slug": "boolean-algebra",
           "label": "Boolean Algebra",
-          "count": 163
+          "count": 162
         },
         {
           "slug": "combinational-circuit",
@@ -288,14 +288,14 @@
         {
           "slug": "sequential-circuit",
           "label": "Sequential Circuit",
-          "count": 141
+          "count": 142
         }
       ]
     },
     {
       "slug": "coa",
       "label": "Computer Organization",
-      "count": 292,
+      "count": 293,
       "file": "/pyq/subjects/coa.json",
       "topics": [
         {
@@ -341,14 +341,14 @@
         {
           "slug": "memory-chip-design",
           "label": "Memory Chip Design",
-          "count": 16
+          "count": 17
         }
       ]
     },
     {
       "slug": "c-programming",
       "label": "C Programming",
-      "count": 152,
+      "count": 155,
       "file": "/pyq/subjects/c-programming.json",
       "topics": [
         {
@@ -359,12 +359,12 @@
         {
           "slug": "conditional-statement",
           "label": "Conditional Statement",
-          "count": 3
+          "count": 4
         },
         {
           "slug": "loops",
           "label": "Loops",
-          "count": 22
+          "count": 23
         },
         {
           "slug": "array-and-pointer",
@@ -374,7 +374,7 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 69
+          "count": 70
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "slug": "linked-list",
           "label": "Linked List",
-          "count": 18
+          "count": 17
         },
         {
           "slug": "stack",
@@ -437,25 +437,25 @@
         {
           "slug": "hashing",
           "label": "Hashing",
-          "count": 24
+          "count": 25
         }
       ]
     },
     {
       "slug": "algorithms",
       "label": "Algorithms",
-      "count": 371,
+      "count": 368,
       "file": "/pyq/subjects/algorithms.json",
       "topics": [
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 87
+          "count": 85
         },
         {
           "slug": "recurrence-relation",
           "label": "Recurrence Relation",
-          "count": 50
+          "count": 49
         },
         {
           "slug": "algorithm-design",
@@ -512,7 +512,7 @@
     {
       "slug": "theory-of-computation",
       "label": "Theory of Computation",
-      "count": 306,
+      "count": 305,
       "file": "/pyq/subjects/theory-of-computation.json",
       "topics": [
         {
@@ -533,7 +533,7 @@
         {
           "slug": "finite-automata",
           "label": "Finite Automata",
-          "count": 68
+          "count": 67
         },
         {
           "slug": "context-free-grammar",
@@ -570,18 +570,18 @@
     {
       "slug": "compiler-design",
       "label": "Compiler Design",
-      "count": 181,
+      "count": 183,
       "file": "/pyq/subjects/compiler-design.json",
       "topics": [
         {
           "slug": "lexical-analysis",
           "label": "Lexical Analysis",
-          "count": 7
+          "count": 8
         },
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 80
+          "count": 79
         },
         {
           "slug": "syntax-directed-translation",
@@ -601,7 +601,7 @@
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 19
+          "count": 21
         },
         {
           "slug": "code-optimization",
@@ -767,13 +767,13 @@
     {
       "slug": "other-optional",
       "label": "Other / Optional",
-      "count": 40,
+      "count": 38,
       "file": "/pyq/subjects/other-optional.json",
       "topics": [
         {
           "slug": "software-engineering",
           "label": "Software Engineering",
-          "count": 40
+          "count": 38
         }
       ]
     }
@@ -1033,12 +1033,12 @@
             {
               "slug": "linear-algebra",
               "label": "Linear Algebra",
-              "count": 75
+              "count": 76
             },
             {
               "slug": "calculus",
               "label": "Calculus",
-              "count": 86
+              "count": 85
             },
             {
               "slug": "probability-statistics",
@@ -1061,7 +1061,7 @@
             {
               "slug": "boolean-algebra",
               "label": "Boolean Algebra",
-              "count": 69
+              "count": 68
             },
             {
               "slug": "combinational-circuit",
@@ -1071,14 +1071,14 @@
             {
               "slug": "sequential-circuit",
               "label": "Sequential Circuit",
-              "count": 36
+              "count": 37
             }
           ]
         },
         {
           "slug": "coa",
           "label": "Computer Organization",
-          "count": 224,
+          "count": 225,
           "file": "/pyq/subjects/coa.json",
           "topics": [
             {
@@ -1124,14 +1124,14 @@
             {
               "slug": "memory-chip-design",
               "label": "Memory Chip Design",
-              "count": 9
+              "count": 10
             }
           ]
         },
         {
           "slug": "c-programming",
           "label": "C Programming",
-          "count": 119,
+          "count": 122,
           "file": "/pyq/subjects/c-programming.json",
           "topics": [
             {
@@ -1142,12 +1142,12 @@
             {
               "slug": "conditional-statement",
               "label": "Conditional Statement",
-              "count": 3
+              "count": 4
             },
             {
               "slug": "loops",
               "label": "Loops",
-              "count": 15
+              "count": 16
             },
             {
               "slug": "array-and-pointer",
@@ -1157,7 +1157,7 @@
             {
               "slug": "function",
               "label": "Function",
-              "count": 55
+              "count": 56
             }
           ]
         },
@@ -1175,7 +1175,7 @@
             {
               "slug": "linked-list",
               "label": "Linked List",
-              "count": 16
+              "count": 15
             },
             {
               "slug": "stack",
@@ -1220,25 +1220,25 @@
             {
               "slug": "hashing",
               "label": "Hashing",
-              "count": 17
+              "count": 18
             }
           ]
         },
         {
           "slug": "algorithms",
           "label": "Algorithms",
-          "count": 274,
+          "count": 271,
           "file": "/pyq/subjects/algorithms.json",
           "topics": [
             {
               "slug": "asymptotic-notation",
               "label": "Asymptotic Notation",
-              "count": 66
+              "count": 64
             },
             {
               "slug": "recurrence-relation",
               "label": "Recurrence Relation",
-              "count": 36
+              "count": 35
             },
             {
               "slug": "algorithm-design",
@@ -1295,7 +1295,7 @@
         {
           "slug": "theory-of-computation",
           "label": "Theory of Computation",
-          "count": 235,
+          "count": 234,
           "file": "/pyq/subjects/theory-of-computation.json",
           "topics": [
             {
@@ -1316,7 +1316,7 @@
             {
               "slug": "finite-automata",
               "label": "Finite Automata",
-              "count": 55
+              "count": 54
             },
             {
               "slug": "context-free-grammar",
@@ -1353,18 +1353,18 @@
         {
           "slug": "compiler-design",
           "label": "Compiler Design",
-          "count": 172,
+          "count": 174,
           "file": "/pyq/subjects/compiler-design.json",
           "topics": [
             {
               "slug": "lexical-analysis",
               "label": "Lexical Analysis",
-              "count": 7
+              "count": 8
             },
             {
               "slug": "parsing",
               "label": "Parsing",
-              "count": 75
+              "count": 74
             },
             {
               "slug": "syntax-directed-translation",
@@ -1384,7 +1384,7 @@
             {
               "slug": "compiler-phases",
               "label": "Compiler Phases and Symbol Tables",
-              "count": 19
+              "count": 21
             },
             {
               "slug": "code-optimization",
@@ -1550,13 +1550,13 @@
         {
           "slug": "other-optional",
           "label": "Other / Optional",
-          "count": 40,
+          "count": 38,
           "file": "/pyq/subjects/other-optional.json",
           "topics": [
             {
               "slug": "software-engineering",
               "label": "Software Engineering",
-              "count": 40
+              "count": 38
             }
           ]
         }

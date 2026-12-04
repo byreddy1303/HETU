@@ -1403,5 +1403,60 @@
     "subjectSlug": "digital-logic",
     "topicSlug": "sequential-circuit",
     "reason": "Minimizes the state table of a sequential machine with per-transition outputs."
+  },
+  "go:2591": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "conditional-statement",
+    "reason": "Traces a nested if statement."
+  },
+  "go:2598": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Identifies formal arguments in a macro definition."
+  },
+  "go:2600": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "lexical-analysis",
+    "reason": "Identifies where a Pascal lexer can recognize a token without lookahead."
+  },
+  "go:2601": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Checks required information in a relocatable object module."
+  },
+  "go:2614": {
+    "subjectSlug": "coa",
+    "topicSlug": "memory-chip-design",
+    "reason": "Derives address and data widths from a memory organization."
+  },
+  "go:2615": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "loops",
+    "reason": "Traces a loop implementing Euclid’s subtraction algorithm."
+  },
+  "go:2620": {
+    "subjectSlug": "engineering-mathematics",
+    "topicSlug": "linear-algebra",
+    "reason": "Uses the roots of unity to solve a polynomial over the complex numbers."
+  },
+  "go:2621": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "function",
+    "reason": "Evaluates nested string operations."
+  },
+  "go:2623": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "runtime-environment",
+    "reason": "Computes storage used by a variant record."
+  },
+  "go:2634": {
+    "subjectSlug": "data-structure",
+    "topicSlug": "hashing",
+    "reason": "Compares collision behavior with three algorithm claims."
+  },
+  "go:2636": {
+    "subjectSlug": "digital-logic",
+    "topicSlug": "sequential-circuit",
+    "reason": "Finds an input word that synchronizes the states of a sequential circuit."
   }
 }

@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v54-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v55-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -9,12 +9,12 @@
     "audited-source-scope": 1217,
     "broad-topic-tag": 8,
     "content-rule": 91,
-    "manual-content-audit": 427,
-    "ordered-topic-tag": 2055,
+    "manual-content-audit": 438,
+    "ordered-topic-tag": 2048,
     "subject-rule": 267,
-    "topic-rule": 269
+    "topic-rule": 265
   },
-  "manualCorrectionCount": 427,
+  "manualCorrectionCount": 438,
   "manualCorrections": [
     {
       "id": "es:gate-cse:0jQbt9gXXZhW7gNR",
@@ -1536,6 +1536,105 @@
       "subjectSlug": "compiler-design",
       "topicSlug": "code-optimization",
       "reason": "Find peak live-variable demand for register allocation."
+    },
+    {
+      "id": "go:2591",
+      "year": 1995,
+      "set": null,
+      "number": "1.4",
+      "subjectSlug": "c-programming",
+      "topicSlug": "conditional-statement",
+      "reason": "Traces a nested if statement."
+    },
+    {
+      "id": "go:2598",
+      "year": 1995,
+      "set": null,
+      "number": "1.11",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "compiler-phases",
+      "reason": "Identifies formal arguments in a macro definition."
+    },
+    {
+      "id": "go:2600",
+      "year": 1995,
+      "set": null,
+      "number": "1.13",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "lexical-analysis",
+      "reason": "Identifies where a Pascal lexer can recognize a token without lookahead."
+    },
+    {
+      "id": "go:2601",
+      "year": 1995,
+      "set": null,
+      "number": "1.14",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "compiler-phases",
+      "reason": "Checks required information in a relocatable object module."
+    },
+    {
+      "id": "go:2614",
+      "year": 1995,
+      "set": null,
+      "number": "2.2",
+      "subjectSlug": "coa",
+      "topicSlug": "memory-chip-design",
+      "reason": "Derives address and data widths from a memory organization."
+    },
+    {
+      "id": "go:2615",
+      "year": 1995,
+      "set": null,
+      "number": "2.3",
+      "subjectSlug": "c-programming",
+      "topicSlug": "loops",
+      "reason": "Traces a loop implementing Euclid’s subtraction algorithm."
+    },
+    {
+      "id": "go:2620",
+      "year": 1995,
+      "set": null,
+      "number": "2.8",
+      "subjectSlug": "engineering-mathematics",
+      "topicSlug": "linear-algebra",
+      "reason": "Uses the roots of unity to solve a polynomial over the complex numbers."
+    },
+    {
+      "id": "go:2621",
+      "year": 1995,
+      "set": null,
+      "number": "2.9",
+      "subjectSlug": "c-programming",
+      "topicSlug": "function",
+      "reason": "Evaluates nested string operations."
+    },
+    {
+      "id": "go:2623",
+      "year": 1995,
+      "set": null,
+      "number": "2.11",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "runtime-environment",
+      "reason": "Computes storage used by a variant record."
+    },
+    {
+      "id": "go:2634",
+      "year": 1995,
+      "set": null,
+      "number": "2.22",
+      "subjectSlug": "data-structure",
+      "topicSlug": "hashing",
+      "reason": "Compares collision behavior with three algorithm claims."
+    },
+    {
+      "id": "go:2636",
+      "year": 1995,
+      "set": null,
+      "number": "2.23",
+      "subjectSlug": "digital-logic",
+      "topicSlug": "sequential-circuit",
+      "reason": "Finds an input word that synchronizes the states of a sequential circuit."
     },
     {
       "id": "go:264",
@@ -3940,12 +4039,12 @@
         {
           "slug": "linear-algebra",
           "label": "Linear Algebra",
-          "count": 352
+          "count": 353
         },
         {
           "slug": "calculus",
           "label": "Calculus",
-          "count": 100
+          "count": 99
         },
         {
           "slug": "probability-statistics",
@@ -3966,7 +4065,7 @@
         {
           "slug": "boolean-algebra",
           "label": "Boolean Algebra",
-          "count": 163
+          "count": 162
         },
         {
           "slug": "combinational-circuit",
@@ -3976,13 +4075,13 @@
         {
           "slug": "sequential-circuit",
           "label": "Sequential Circuit",
-          "count": 141
+          "count": 142
         }
       ]
     },
     {
       "slug": "coa",
-      "count": 292,
+      "count": 293,
       "topics": [
         {
           "slug": "machine-instruction",
@@ -4027,13 +4126,13 @@
         {
           "slug": "memory-chip-design",
           "label": "Memory Chip Design",
-          "count": 16
+          "count": 17
         }
       ]
     },
     {
       "slug": "c-programming",
-      "count": 152,
+      "count": 155,
       "topics": [
         {
           "slug": "arithmetic-operation",
@@ -4043,12 +4142,12 @@
         {
           "slug": "conditional-statement",
           "label": "Conditional Statement",
-          "count": 3
+          "count": 4
         },
         {
           "slug": "loops",
           "label": "Loops",
-          "count": 22
+          "count": 23
         },
         {
           "slug": "array-and-pointer",
@@ -4058,7 +4157,7 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 69
+          "count": 70
         }
       ]
     },
@@ -4074,7 +4173,7 @@
         {
           "slug": "linked-list",
           "label": "Linked List",
-          "count": 18
+          "count": 17
         },
         {
           "slug": "stack",
@@ -4119,23 +4218,23 @@
         {
           "slug": "hashing",
           "label": "Hashing",
-          "count": 24
+          "count": 25
         }
       ]
     },
     {
       "slug": "algorithms",
-      "count": 371,
+      "count": 368,
       "topics": [
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 87
+          "count": 85
         },
         {
           "slug": "recurrence-relation",
           "label": "Recurrence Relation",
-          "count": 50
+          "count": 49
         },
         {
           "slug": "algorithm-design",
@@ -4191,7 +4290,7 @@
     },
     {
       "slug": "theory-of-computation",
-      "count": 306,
+      "count": 305,
       "topics": [
         {
           "slug": "regular-expression",
@@ -4211,7 +4310,7 @@
         {
           "slug": "finite-automata",
           "label": "Finite Automata",
-          "count": 68
+          "count": 67
         },
         {
           "slug": "context-free-grammar",
@@ -4247,17 +4346,17 @@
     },
     {
       "slug": "compiler-design",
-      "count": 181,
+      "count": 183,
       "topics": [
         {
           "slug": "lexical-analysis",
           "label": "Lexical Analysis",
-          "count": 7
+          "count": 8
         },
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 80
+          "count": 79
         },
         {
           "slug": "syntax-directed-translation",
@@ -4277,7 +4376,7 @@
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 19
+          "count": 21
         },
         {
           "slug": "code-optimization",
@@ -4436,12 +4535,12 @@
     },
     {
       "slug": "other-optional",
-      "count": 40,
+      "count": 38,
       "topics": [
         {
           "slug": "software-engineering",
           "label": "Software Engineering",
-          "count": 40
+          "count": 38
         }
       ]
     }

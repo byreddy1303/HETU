@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v54-checked-practice",
-  "bankGeneratedAt": "2026-12-04T15:07:18.822Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v55-checked-practice",
+  "bankGeneratedAt": "2026-12-04T15:13:32.929Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -44,11 +44,11 @@
       "discrete-mathematics": 399,
       "engineering-mathematics": 755,
       "digital-logic": 513,
-      "coa": 292,
-      "programming-data-structures": 382,
-      "algorithms": 371,
-      "theory-of-computation": 306,
-      "compiler-design": 181,
+      "coa": 293,
+      "programming-data-structures": 385,
+      "algorithms": 368,
+      "theory-of-computation": 305,
+      "compiler-design": 183,
       "operating-systems": 319,
       "databases": 249,
       "computer-networks": 257,
@@ -56,16 +56,16 @@
     },
     "questionScopeCounts": {
       "current": 4113,
-      "supporting": 130,
-      "historical": 51,
-      "review-required": 40
+      "supporting": 131,
+      "historical": 49,
+      "review-required": 41
     },
     "questionTypes": {
       "AMBIGUOUS": 1,
       "MARKS_TO_ALL": 13,
-      "MCQ": 3315,
+      "MCQ": 3316,
       "MSQ": 242,
-      "NAT": 653,
+      "NAT": 652,
       "SUBJECTIVE": 20,
       "UNSUPPORTED": 90
     },
@@ -87,12 +87,12 @@
       "unsupported": 90
     },
     "answerProvenanceKinds": {
-      "examside-key": 179,
-      "gateoverflow_top_answer": 16,
-      "independent_paper_review": 1443,
+      "examside-key": 172,
+      "gateoverflow_top_answer": 13,
+      "independent_paper_review": 1494,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
-      "legacy-structured": 220,
+      "legacy-structured": 179,
       "missing": 3,
       "official_key": 1,
       "official-answer-key": 5,
@@ -895,14 +895,14 @@
       "canonicalSubjectId": "engineering-mathematics",
       "topicSlug": "linear-algebra",
       "status": "current",
-      "questionCount": 352
+      "questionCount": 353
     },
     {
       "bankSubjectSlug": "engineering-mathematics",
       "canonicalSubjectId": "engineering-mathematics",
       "topicSlug": "calculus",
       "status": "current",
-      "questionCount": 100
+      "questionCount": 99
     },
     {
       "bankSubjectSlug": "engineering-mathematics",
@@ -923,7 +923,7 @@
       "canonicalSubjectId": "digital-logic",
       "topicSlug": "boolean-algebra",
       "status": "current",
-      "questionCount": 163
+      "questionCount": 162
     },
     {
       "bankSubjectSlug": "digital-logic",
@@ -937,7 +937,7 @@
       "canonicalSubjectId": "digital-logic",
       "topicSlug": "sequential-circuit",
       "status": "current",
-      "questionCount": 141
+      "questionCount": 142
     },
     {
       "bankSubjectSlug": "coa",
@@ -1000,7 +1000,7 @@
       "canonicalSubjectId": "coa",
       "topicSlug": "memory-chip-design",
       "status": "current",
-      "questionCount": 16
+      "questionCount": 17
     },
     {
       "bankSubjectSlug": "c-programming",
@@ -1014,14 +1014,14 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "conditional-statement",
       "status": "current",
-      "questionCount": 3
+      "questionCount": 4
     },
     {
       "bankSubjectSlug": "c-programming",
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "loops",
       "status": "current",
-      "questionCount": 22
+      "questionCount": 23
     },
     {
       "bankSubjectSlug": "c-programming",
@@ -1035,7 +1035,7 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "function",
       "status": "current",
-      "questionCount": 69
+      "questionCount": 70
     },
     {
       "bankSubjectSlug": "data-structure",
@@ -1049,7 +1049,7 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "linked-list",
       "status": "current",
-      "questionCount": 18
+      "questionCount": 17
     },
     {
       "bankSubjectSlug": "data-structure",
@@ -1112,21 +1112,21 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "hashing",
       "status": "review-required",
-      "questionCount": 24
+      "questionCount": 25
     },
     {
       "bankSubjectSlug": "algorithms",
       "canonicalSubjectId": "algorithms",
       "topicSlug": "asymptotic-notation",
       "status": "current",
-      "questionCount": 87
+      "questionCount": 85
     },
     {
       "bankSubjectSlug": "algorithms",
       "canonicalSubjectId": "algorithms",
       "topicSlug": "recurrence-relation",
       "status": "supporting",
-      "questionCount": 50
+      "questionCount": 49
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1224,7 +1224,7 @@
       "canonicalSubjectId": "theory-of-computation",
       "topicSlug": "finite-automata",
       "status": "current",
-      "questionCount": 68
+      "questionCount": 67
     },
     {
       "bankSubjectSlug": "theory-of-computation",
@@ -1273,14 +1273,14 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "lexical-analysis",
       "status": "current",
-      "questionCount": 7
+      "questionCount": 8
     },
     {
       "bankSubjectSlug": "compiler-design",
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "parsing",
       "status": "current",
-      "questionCount": 80
+      "questionCount": 79
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1308,7 +1308,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "compiler-phases",
       "status": "supporting",
-      "questionCount": 19
+      "questionCount": 21
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1504,7 +1504,7 @@
       "canonicalSubjectId": null,
       "topicSlug": "software-engineering",
       "status": "historical",
-      "questionCount": 40
+      "questionCount": 38
     }
   ],
   "policies": {

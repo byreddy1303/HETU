@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v53-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v54-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -9,12 +9,12 @@
     "audited-source-scope": 1217,
     "broad-topic-tag": 8,
     "content-rule": 91,
-    "manual-content-audit": 420,
-    "ordered-topic-tag": 2057,
+    "manual-content-audit": 427,
+    "ordered-topic-tag": 2055,
     "subject-rule": 267,
-    "topic-rule": 274
+    "topic-rule": 269
   },
-  "manualCorrectionCount": 420,
+  "manualCorrectionCount": 427,
   "manualCorrections": [
     {
       "id": "es:gate-cse:0jQbt9gXXZhW7gNR",
@@ -1545,6 +1545,69 @@
       "subjectSlug": "digital-logic",
       "topicSlug": "sequential-circuit",
       "reason": "Evaluates a clocked D flip-flop timing diagram."
+    },
+    {
+      "id": "go:2721",
+      "year": 1996,
+      "set": null,
+      "number": "1.17",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "compiler-phases",
+      "reason": "Tests the work performed in the two passes of an assembler."
+    },
+    {
+      "id": "go:2725",
+      "year": 1996,
+      "set": null,
+      "number": "1.21",
+      "subjectSlug": "coa",
+      "topicSlug": "memory-chip-design",
+      "reason": "Computes the number and width of words in a ROM lookup table."
+    },
+    {
+      "id": "go:2727",
+      "year": 1996,
+      "set": null,
+      "number": "1.23",
+      "subjectSlug": "coa",
+      "topicSlug": "alu-data-path-and-control-unit",
+      "reason": "Analyzes the number of additions and subtractions in Booth multiplication."
+    },
+    {
+      "id": "go:2733",
+      "year": 1996,
+      "set": null,
+      "number": "2.4",
+      "subjectSlug": "discrete-mathematics",
+      "topicSlug": "group-theory",
+      "reason": "Checks whether the stated operations satisfy the group axioms."
+    },
+    {
+      "id": "go:2742",
+      "year": 1996,
+      "set": null,
+      "number": "2.13, ISRO2016-28",
+      "subjectSlug": "algorithms",
+      "topicSlug": "searching",
+      "reason": "Counts comparisons in a successful linear search."
+    },
+    {
+      "id": "go:2745",
+      "year": 1996,
+      "set": null,
+      "number": "2.16",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "compiler-phases",
+      "reason": "Traces recursive conditional macro expansion at assembly time."
+    },
+    {
+      "id": "go:2752",
+      "year": 1996,
+      "set": null,
+      "number": "2.23",
+      "subjectSlug": "digital-logic",
+      "topicSlug": "sequential-circuit",
+      "reason": "Minimizes the state table of a sequential machine with per-transition outputs."
     },
     {
       "id": "go:29098",
@@ -3821,7 +3884,7 @@
         {
           "slug": "set-theory",
           "label": "Set Theory",
-          "count": 33
+          "count": 32
         },
         {
           "slug": "relation",
@@ -3841,7 +3904,7 @@
         {
           "slug": "group-theory",
           "label": "Group Theory",
-          "count": 31
+          "count": 32
         },
         {
           "slug": "modular-arithmetic",
@@ -3893,7 +3956,7 @@
     },
     {
       "slug": "digital-logic",
-      "count": 514,
+      "count": 513,
       "topics": [
         {
           "slug": "number-system",
@@ -3903,7 +3966,7 @@
         {
           "slug": "boolean-algebra",
           "label": "Boolean Algebra",
-          "count": 165
+          "count": 163
         },
         {
           "slug": "combinational-circuit",
@@ -3913,13 +3976,13 @@
         {
           "slug": "sequential-circuit",
           "label": "Sequential Circuit",
-          "count": 140
+          "count": 141
         }
       ]
     },
     {
       "slug": "coa",
-      "count": 290,
+      "count": 292,
       "topics": [
         {
           "slug": "machine-instruction",
@@ -3934,7 +3997,7 @@
         {
           "slug": "alu-data-path-and-control-unit",
           "label": "ALU Data Path and Control Unit",
-          "count": 27
+          "count": 28
         },
         {
           "slug": "io-interface",
@@ -3964,7 +4027,7 @@
         {
           "slug": "memory-chip-design",
           "label": "Memory Chip Design",
-          "count": 15
+          "count": 16
         }
       ]
     },
@@ -4067,7 +4130,7 @@
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 88
+          "count": 87
         },
         {
           "slug": "recurrence-relation",
@@ -4092,7 +4155,7 @@
         {
           "slug": "searching",
           "label": "Searching",
-          "count": 12
+          "count": 13
         },
         {
           "slug": "sorting",
@@ -4128,7 +4191,7 @@
     },
     {
       "slug": "theory-of-computation",
-      "count": 307,
+      "count": 306,
       "topics": [
         {
           "slug": "regular-expression",
@@ -4148,7 +4211,7 @@
         {
           "slug": "finite-automata",
           "label": "Finite Automata",
-          "count": 69
+          "count": 68
         },
         {
           "slug": "context-free-grammar",
@@ -4194,7 +4257,7 @@
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 82
+          "count": 80
         },
         {
           "slug": "syntax-directed-translation",
@@ -4214,7 +4277,7 @@
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 17
+          "count": 19
         },
         {
           "slug": "code-optimization",

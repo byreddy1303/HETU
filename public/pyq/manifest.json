@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v53-checked-practice",
-  "generatedAt": "2026-12-04T13:58:31.017Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v54-checked-practice",
+  "generatedAt": "2026-12-04T15:07:18.822Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -192,7 +192,7 @@
         {
           "slug": "set-theory",
           "label": "Set Theory",
-          "count": 33
+          "count": 32
         },
         {
           "slug": "relation",
@@ -212,7 +212,7 @@
         {
           "slug": "group-theory",
           "label": "Group Theory",
-          "count": 31
+          "count": 32
         },
         {
           "slug": "modular-arithmetic",
@@ -267,7 +267,7 @@
     {
       "slug": "digital-logic",
       "label": "Digital Logic",
-      "count": 514,
+      "count": 513,
       "file": "/pyq/subjects/digital-logic.json",
       "topics": [
         {
@@ -278,7 +278,7 @@
         {
           "slug": "boolean-algebra",
           "label": "Boolean Algebra",
-          "count": 165
+          "count": 163
         },
         {
           "slug": "combinational-circuit",
@@ -288,14 +288,14 @@
         {
           "slug": "sequential-circuit",
           "label": "Sequential Circuit",
-          "count": 140
+          "count": 141
         }
       ]
     },
     {
       "slug": "coa",
       "label": "Computer Organization",
-      "count": 290,
+      "count": 292,
       "file": "/pyq/subjects/coa.json",
       "topics": [
         {
@@ -311,7 +311,7 @@
         {
           "slug": "alu-data-path-and-control-unit",
           "label": "ALU Data Path and Control Unit",
-          "count": 27
+          "count": 28
         },
         {
           "slug": "io-interface",
@@ -341,7 +341,7 @@
         {
           "slug": "memory-chip-design",
           "label": "Memory Chip Design",
-          "count": 15
+          "count": 16
         }
       ]
     },
@@ -450,7 +450,7 @@
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 88
+          "count": 87
         },
         {
           "slug": "recurrence-relation",
@@ -475,7 +475,7 @@
         {
           "slug": "searching",
           "label": "Searching",
-          "count": 12
+          "count": 13
         },
         {
           "slug": "sorting",
@@ -512,7 +512,7 @@
     {
       "slug": "theory-of-computation",
       "label": "Theory of Computation",
-      "count": 307,
+      "count": 306,
       "file": "/pyq/subjects/theory-of-computation.json",
       "topics": [
         {
@@ -533,7 +533,7 @@
         {
           "slug": "finite-automata",
           "label": "Finite Automata",
-          "count": 69
+          "count": 68
         },
         {
           "slug": "context-free-grammar",
@@ -581,7 +581,7 @@
         {
           "slug": "parsing",
           "label": "Parsing",
-          "count": 82
+          "count": 80
         },
         {
           "slug": "syntax-directed-translation",
@@ -601,7 +601,7 @@
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 17
+          "count": 19
         },
         {
           "slug": "code-optimization",
@@ -975,7 +975,7 @@
             {
               "slug": "set-theory",
               "label": "Set Theory",
-              "count": 24
+              "count": 23
             },
             {
               "slug": "relation",
@@ -995,7 +995,7 @@
             {
               "slug": "group-theory",
               "label": "Group Theory",
-              "count": 30
+              "count": 31
             },
             {
               "slug": "modular-arithmetic",
@@ -1050,7 +1050,7 @@
         {
           "slug": "digital-logic",
           "label": "Digital Logic",
-          "count": 215,
+          "count": 214,
           "file": "/pyq/subjects/digital-logic.json",
           "topics": [
             {
@@ -1061,7 +1061,7 @@
             {
               "slug": "boolean-algebra",
               "label": "Boolean Algebra",
-              "count": 71
+              "count": 69
             },
             {
               "slug": "combinational-circuit",
@@ -1071,14 +1071,14 @@
             {
               "slug": "sequential-circuit",
               "label": "Sequential Circuit",
-              "count": 35
+              "count": 36
             }
           ]
         },
         {
           "slug": "coa",
           "label": "Computer Organization",
-          "count": 222,
+          "count": 224,
           "file": "/pyq/subjects/coa.json",
           "topics": [
             {
@@ -1094,7 +1094,7 @@
             {
               "slug": "alu-data-path-and-control-unit",
               "label": "ALU Data Path and Control Unit",
-              "count": 14
+              "count": 15
             },
             {
               "slug": "io-interface",
@@ -1124,7 +1124,7 @@
             {
               "slug": "memory-chip-design",
               "label": "Memory Chip Design",
-              "count": 8
+              "count": 9
             }
           ]
         },
@@ -1233,7 +1233,7 @@
             {
               "slug": "asymptotic-notation",
               "label": "Asymptotic Notation",
-              "count": 67
+              "count": 66
             },
             {
               "slug": "recurrence-relation",
@@ -1258,7 +1258,7 @@
             {
               "slug": "searching",
               "label": "Searching",
-              "count": 8
+              "count": 9
             },
             {
               "slug": "sorting",
@@ -1295,7 +1295,7 @@
         {
           "slug": "theory-of-computation",
           "label": "Theory of Computation",
-          "count": 236,
+          "count": 235,
           "file": "/pyq/subjects/theory-of-computation.json",
           "topics": [
             {
@@ -1316,7 +1316,7 @@
             {
               "slug": "finite-automata",
               "label": "Finite Automata",
-              "count": 56
+              "count": 55
             },
             {
               "slug": "context-free-grammar",
@@ -1364,7 +1364,7 @@
             {
               "slug": "parsing",
               "label": "Parsing",
-              "count": 77
+              "count": 75
             },
             {
               "slug": "syntax-directed-translation",
@@ -1384,7 +1384,7 @@
             {
               "slug": "compiler-phases",
               "label": "Compiler Phases and Symbol Tables",
-              "count": 17
+              "count": 19
             },
             {
               "slug": "code-optimization",
@@ -3986,10 +3986,10 @@
     "assignedCount": 4043,
     "missingCount": 0,
     "newlyAssignedCount": 2722,
-    "correctedExistingCount": 183,
+    "correctedExistingCount": 184,
     "distribution": {
-      "1": 1683,
-      "2": 2290,
+      "1": 1682,
+      "2": 2291,
       "4": 1,
       "5": 61,
       "6": 1,

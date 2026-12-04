@@ -1368,5 +1368,40 @@
     "subjectSlug": "compiler-design",
     "topicSlug": "runtime-environment",
     "reason": "Resolves shadowed declarations by lexical scope."
+  },
+  "go:2721": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Tests the work performed in the two passes of an assembler."
+  },
+  "go:2725": {
+    "subjectSlug": "coa",
+    "topicSlug": "memory-chip-design",
+    "reason": "Computes the number and width of words in a ROM lookup table."
+  },
+  "go:2727": {
+    "subjectSlug": "coa",
+    "topicSlug": "alu-data-path-and-control-unit",
+    "reason": "Analyzes the number of additions and subtractions in Booth multiplication."
+  },
+  "go:2733": {
+    "subjectSlug": "discrete-mathematics",
+    "topicSlug": "group-theory",
+    "reason": "Checks whether the stated operations satisfy the group axioms."
+  },
+  "go:2742": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "searching",
+    "reason": "Counts comparisons in a successful linear search."
+  },
+  "go:2745": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Traces recursive conditional macro expansion at assembly time."
+  },
+  "go:2752": {
+    "subjectSlug": "digital-logic",
+    "topicSlug": "sequential-circuit",
+    "reason": "Minimizes the state table of a sequential machine with per-transition outputs."
   }
 }

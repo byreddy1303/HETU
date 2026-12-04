@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v53-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v54-checked-practice",
   "questionCount": 4334,
   "uniqueIdCount": 4334,
   "missingMarksByBook": {
@@ -14,8 +14,8 @@
   },
   "provenance": {
     "pdfMappingsChecked": 2435,
-    "uidMappingsChecked": 18,
-    "archiveUrlMappingsChecked": 181,
+    "uidMappingsChecked": 16,
+    "archiveUrlMappingsChecked": 179,
     "mismatches": []
   },
   "duplicateContentGroups": [

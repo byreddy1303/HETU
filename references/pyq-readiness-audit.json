@@ -1,6 +1,6 @@
 {
   "auditedOn": "2026-12-03",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v53-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v54-checked-practice",
   "counts": {
     "questions": 4334,
     "books": 11,
@@ -13,7 +13,7 @@
     "missingMarks": 7,
     "quarantinedRows": 2,
     "officialKeysReviewedThisAudit": 2435,
-    "independentlyWorkedKeys": 1392
+    "independentlyWorkedKeys": 1443
   },
   "errors": [],
   "papers": [
@@ -1765,7 +1765,7 @@
       "year": 1996,
       "set": null,
       "questionCount": 2,
-      "marksRepresented": 2,
+      "marksRepresented": 3,
       "expected": null,
       "coverage": "supplemental-or-filtered",
       "missingSlots": null,
@@ -1775,7 +1775,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 2
     },
     {
       "book": "gate-cross-math",
@@ -4468,7 +4468,7 @@
       ],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 49
     },
     {
       "book": "gate-cse",

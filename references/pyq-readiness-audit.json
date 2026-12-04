@@ -1,6 +1,6 @@
 {
   "auditedOn": "2026-12-03",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v52-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v53-checked-practice",
   "counts": {
     "questions": 4334,
     "books": 11,
@@ -9,11 +9,11 @@
     "missingCsePaperLabels": [],
     "locallyPresentImages": 706,
     "availableObjectiveKeys": 4208,
-    "standardScorableQuestions": 4181,
+    "standardScorableQuestions": 4182,
     "missingMarks": 7,
     "quarantinedRows": 2,
     "officialKeysReviewedThisAudit": 2435,
-    "independentlyWorkedKeys": 1339
+    "independentlyWorkedKeys": 1392
   },
   "errors": [],
   "papers": [
@@ -451,7 +451,7 @@
       ],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 2
     },
     {
       "book": "gate-cross-digital",
@@ -1793,7 +1793,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 1
     },
     {
       "book": "gate-cross-math",
@@ -1811,7 +1811,7 @@
       "unavailableObjectiveKeyIds": [],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 2
     },
     {
       "book": "gate-cross-math",
@@ -4476,13 +4476,13 @@
       "year": 1997,
       "set": null,
       "questionCount": 57,
-      "marksRepresented": 117,
+      "marksRepresented": 114,
       "expected": null,
       "coverage": "legacy-coverage-unverified",
       "missingSlots": null,
       "duplicateSlots": null,
       "availableObjectiveKeys": 52,
-      "standardScorableQuestions": 48,
+      "standardScorableQuestions": 49,
       "unavailableObjectiveKeyIds": [
         "go:2267",
         "go:2270",
@@ -4492,7 +4492,7 @@
       ],
       "missingMarkIds": [],
       "officialKeysReviewedThisAudit": 0,
-      "independentlyWorkedKeys": 0
+      "independentlyWorkedKeys": 48
     },
     {
       "book": "gate-cse",

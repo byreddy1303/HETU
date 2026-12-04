@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v52-checked-practice",
-  "generatedAt": "2026-12-04T13:49:27.637Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v53-checked-practice",
+  "generatedAt": "2026-12-04T13:58:31.017Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -570,7 +570,7 @@
     {
       "slug": "compiler-design",
       "label": "Compiler Design",
-      "count": 180,
+      "count": 181,
       "file": "/pyq/subjects/compiler-design.json",
       "topics": [
         {
@@ -596,7 +596,7 @@
         {
           "slug": "runtime-environment",
           "label": "Runtime Environment",
-          "count": 20
+          "count": 21
         },
         {
           "slug": "compiler-phases",
@@ -767,13 +767,13 @@
     {
       "slug": "other-optional",
       "label": "Other / Optional",
-      "count": 41,
+      "count": 40,
       "file": "/pyq/subjects/other-optional.json",
       "topics": [
         {
           "slug": "software-engineering",
           "label": "Software Engineering",
-          "count": 41
+          "count": 40
         }
       ]
     }
@@ -1353,7 +1353,7 @@
         {
           "slug": "compiler-design",
           "label": "Compiler Design",
-          "count": 171,
+          "count": 172,
           "file": "/pyq/subjects/compiler-design.json",
           "topics": [
             {
@@ -1379,7 +1379,7 @@
             {
               "slug": "runtime-environment",
               "label": "Runtime Environment",
-              "count": 17
+              "count": 18
             },
             {
               "slug": "compiler-phases",
@@ -1550,13 +1550,13 @@
         {
           "slug": "other-optional",
           "label": "Other / Optional",
-          "count": 41,
+          "count": 40,
           "file": "/pyq/subjects/other-optional.json",
           "topics": [
             {
               "slug": "software-engineering",
               "label": "Software Engineering",
-              "count": 41
+              "count": 40
             }
           ]
         }
@@ -3989,9 +3989,9 @@
     "correctedExistingCount": 183,
     "distribution": {
       "1": 1683,
-      "2": 2289,
+      "2": 2290,
       "4": 1,
-      "5": 62,
+      "5": 61,
       "6": 1,
       "8": 2,
       "10": 5

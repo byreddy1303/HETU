@@ -1363,5 +1363,10 @@
     "subjectSlug": "compiler-design",
     "topicSlug": "runtime-environment",
     "reason": "Explains a display used to locate nonlocal variables."
+  },
+  "go:2249": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "runtime-environment",
+    "reason": "Resolves shadowed declarations by lexical scope."
   }
 }

@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v52-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v53-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -9,12 +9,12 @@
     "audited-source-scope": 1217,
     "broad-topic-tag": 8,
     "content-rule": 91,
-    "manual-content-audit": 419,
+    "manual-content-audit": 420,
     "ordered-topic-tag": 2057,
     "subject-rule": 267,
-    "topic-rule": 275
+    "topic-rule": 274
   },
-  "manualCorrectionCount": 419,
+  "manualCorrectionCount": 420,
   "manualCorrections": [
     {
       "id": "es:gate-cse:0jQbt9gXXZhW7gNR",
@@ -1509,6 +1509,15 @@
       "subjectSlug": "digital-logic",
       "topicSlug": "sequential-circuit",
       "reason": "Asks for the state sequence of a sequential circuit."
+    },
+    {
+      "id": "go:2249",
+      "year": 1997,
+      "set": null,
+      "number": "4.8",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "runtime-environment",
+      "reason": "Resolves shadowed declarations by lexical scope."
     },
     {
       "id": "go:2336",
@@ -4175,7 +4184,7 @@
     },
     {
       "slug": "compiler-design",
-      "count": 180,
+      "count": 181,
       "topics": [
         {
           "slug": "lexical-analysis",
@@ -4200,7 +4209,7 @@
         {
           "slug": "runtime-environment",
           "label": "Runtime Environment",
-          "count": 20
+          "count": 21
         },
         {
           "slug": "compiler-phases",
@@ -4364,12 +4373,12 @@
     },
     {
       "slug": "other-optional",
-      "count": 41,
+      "count": 40,
       "topics": [
         {
           "slug": "software-engineering",
           "label": "Software Engineering",
-          "count": 41
+          "count": 40
         }
       ]
     }

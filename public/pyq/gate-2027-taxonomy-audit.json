@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v52-checked-practice",
-  "bankGeneratedAt": "2026-12-04T13:49:27.637Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v53-checked-practice",
+  "bankGeneratedAt": "2026-12-04T13:58:31.017Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -48,16 +48,16 @@
       "programming-data-structures": 382,
       "algorithms": 371,
       "theory-of-computation": 307,
-      "compiler-design": 180,
+      "compiler-design": 181,
       "operating-systems": 319,
       "databases": 249,
       "computer-networks": 257,
       "general-aptitude": 270
     },
     "questionScopeCounts": {
-      "current": 4114,
+      "current": 4115,
       "supporting": 128,
-      "historical": 52,
+      "historical": 51,
       "review-required": 40
     },
     "questionTypes": {
@@ -71,10 +71,10 @@
     },
     "marks": {
       "1": 1739,
-      "2": 2330,
+      "2": 2331,
       "3": 122,
       "4": 66,
-      "5": 62,
+      "5": 61,
       "6": 1,
       "8": 2,
       "10": 5,
@@ -87,12 +87,12 @@
       "unsupported": 90
     },
     "answerProvenanceKinds": {
-      "examside-key": 186,
-      "gateoverflow_top_answer": 20,
-      "independent_paper_review": 1339,
+      "examside-key": 181,
+      "gateoverflow_top_answer": 18,
+      "independent_paper_review": 1392,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
-      "legacy-structured": 313,
+      "legacy-structured": 267,
       "missing": 3,
       "official_key": 1,
       "official-answer-key": 5,
@@ -191,15 +191,15 @@
     "scoringMetadata": {
       "standardQuestionCount": 4210,
       "answerAvailableStandardQuestionCount": 4210,
-      "standardRuleEvaluableQuestionCount": 4183,
+      "standardRuleEvaluableQuestionCount": 4184,
       "standardRuleEvaluablePercentOfAnswerAvailableStandard": 99.4,
       "marksToAllQuestionCount": 13,
       "ruleEvaluableMarksToAllQuestionCount": 13,
-      "totalRuleEvaluableQuestionCount": 4196,
+      "totalRuleEvaluableQuestionCount": 4197,
       "officialKeyVerifiedExactQuestionCount": 2435,
       "officialKeyVerifiedOneMarkCount": 1069,
       "officialKeyVerifiedTwoMarkCount": 1179,
-      "unverifiedMarkProvenanceRuleEvaluableCount": 1761,
+      "unverifiedMarkProvenanceRuleEvaluableCount": 1762,
       "pdfMarkConflicts": [],
       "policy": "Stored MCQ/MSQ/NAT rows with a valid answer, answer provenance, and a supported mark scheme are rule-evaluable rows. MARKS_TO_ALL rows are counted separately and require supported marks and provenance. Only matching structured PDF-answer-key marks are labelled official-key verified exact; tag-only marks are not promoted to verified provenance."
     }
@@ -1301,7 +1301,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "runtime-environment",
       "status": "current",
-      "questionCount": 20
+      "questionCount": 21
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1504,7 +1504,7 @@
       "canonicalSubjectId": null,
       "topicSlug": "software-engineering",
       "status": "historical",
-      "questionCount": 41
+      "questionCount": 40
     }
   ],
   "policies": {
@@ -1519,7 +1519,7 @@
     "Historical and supporting questions remain available but are excluded from current-syllabus coverage evidence.",
     "Broad and review-required leaves are visible gaps, not claims of verified row-level coverage.",
     "Book sourceClass and difficultyFloor describe a source collection; row-level answer and mark authority remains explicit in answerSource.",
-    "4,183 standard rows and 13 marks-to-all rows are rule-evaluable from stored metadata; only 2,435 rows have official PDF-key-verified marks.",
+    "4,184 standard rows and 13 marks-to-all rows are rule-evaluable from stored metadata; only 2,435 rows have official PDF-key-verified marks.",
     "Structured PDF-answer-key marks are authoritative over contradictory archive tags; the 2026 split is locked at 60 one-mark and 70 two-mark questions."
   ]
 }

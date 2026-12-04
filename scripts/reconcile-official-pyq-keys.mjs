@@ -31,14 +31,16 @@ for (const paper of [...OFFICIAL_KEY_REVIEW.papers, ...INDEPENDENT_KEY_REVIEW.pa
   const bookSlug = paper.bookSlug ?? 'gate-cse';
   const originalQuestionCount = paper.questionCount ?? 65;
   const maxSlot = bookSlug === 'gate-cse' ? originalQuestionCount : 100;
-  const coverage = [...paper.rows, ...(paper.withheld ?? [])];
+  const withheld = paper.withheld ?? [];
+  const coverage = [...paper.rows, ...withheld];
   const archiveSubset = paper.coverage === 'archived-subset';
-  const paperSlots = coverage.filter((row) => {
-    if (!archiveSubset || !row.duplicateOf) return true;
+  const paperSlots = [...paper.rows, ...withheld.filter((row) => {
     const canonical = paper.rows.find((entry) => entry.id === row.duplicateOf);
     if (canonical && canonical.number === row.number) return false;
-    return !(row.number == null && byId.has(row.duplicateOf) && row.supportingSourceUrl?.startsWith('https://'));
-  });
+    if (row.number != null || !row.supportingSourceUrl?.startsWith('https://')) return true;
+    if (row.sourceMatch === 'unmatched' && row.archiveNumber === byId.get(row.id)?.number) return false;
+    return !(archiveSubset && byId.has(row.duplicateOf));
+  })];
   if (archiveSubset) {
     const archiveUids = [...byId.values()].filter((q) =>
       (refiled.get(q.id) ?? q.bookSlug) === bookSlug && q.year === paper.year && q.set === paper.set
@@ -48,7 +50,9 @@ for (const paper of [...OFFICIAL_KEY_REVIEW.papers, ...INDEPENDENT_KEY_REVIEW.pa
       throw new Error(`Incomplete archive review: ${bookSlug}/${paper.year}/${paper.set}`);
   }
   if (
-    !paper.rows.length ||
+    (!paper.rows.length &&
+      (!withheld.length || !paper.questionPaperUrl?.startsWith('https://') ||
+        !/^[0-9a-f]{64}$/.test(paper.questionPaperSha256))) ||
     new Set(paperSlots.map((r) => r.number)).size !== paperSlots.length ||
     paperSlots.some((r) => !Number.isInteger(r.number) || r.number < 1 || r.number > maxSlot) ||
     (bookSlug === 'gate-cse' && !archiveSubset &&

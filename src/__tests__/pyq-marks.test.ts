@@ -179,7 +179,7 @@ describe('PYQ source mark tags', () => {
       gateQuestionCount: 4043,
       gateMissingBefore: 2722,
       gateNewlyAssigned: 2722,
-      gateCorrectedExisting: 179,
+      gateCorrectedExisting: 180,
       gateMissingAfter: 0
     });
     expect(audit.modernCompletePaperChecks).toHaveLength(6);

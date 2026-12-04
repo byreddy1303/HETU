@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v50-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v51-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -9,12 +9,12 @@
     "audited-source-scope": 1222,
     "broad-topic-tag": 8,
     "content-rule": 91,
-    "manual-content-audit": 411,
-    "ordered-topic-tag": 2059,
+    "manual-content-audit": 414,
+    "ordered-topic-tag": 2057,
     "subject-rule": 267,
-    "topic-rule": 276
+    "topic-rule": 275
   },
-  "manualCorrectionCount": 411,
+  "manualCorrectionCount": 414,
   "manualCorrections": [
     {
       "id": "es:gate-cse:C7oNdZhNqUAg3wxs",
@@ -888,6 +888,33 @@
       "subjectSlug": "algorithms",
       "topicSlug": "complexity-theory",
       "reason": "Distinguish P, NP and nondeterministic polynomial time."
+    },
+    {
+      "id": "go:1481",
+      "year": 1999,
+      "set": null,
+      "number": "2.3",
+      "subjectSlug": "discrete-mathematics",
+      "topicSlug": "lattice",
+      "reason": "Recognizes a lattice by ordering, join, and meet."
+    },
+    {
+      "id": "go:1486",
+      "year": 1999,
+      "set": null,
+      "number": "2.8",
+      "subjectSlug": "digital-logic",
+      "topicSlug": "sequential-circuit",
+      "reason": "Finds a stable state of a logic circuit with positive feedback."
+    },
+    {
+      "id": "go:1492",
+      "year": 1999,
+      "set": null,
+      "number": "2.14",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "lexical-analysis",
+      "reason": "Tokenizes a fixed-form FORTRAN statement."
     },
     {
       "id": "go:1537",
@@ -3745,7 +3772,7 @@
         {
           "slug": "relation",
           "label": "Relation",
-          "count": 31
+          "count": 30
         },
         {
           "slug": "functions",
@@ -3755,7 +3782,7 @@
         {
           "slug": "lattice",
           "label": "Lattice",
-          "count": 13
+          "count": 14
         },
         {
           "slug": "group-theory",
@@ -3827,12 +3854,12 @@
         {
           "slug": "combinational-circuit",
           "label": "Combinational Circuit",
-          "count": 120
+          "count": 119
         },
         {
           "slug": "sequential-circuit",
           "label": "Sequential Circuit",
-          "count": 139
+          "count": 140
         }
       ]
     },
@@ -3889,12 +3916,12 @@
     },
     {
       "slug": "c-programming",
-      "count": 154,
+      "count": 153,
       "topics": [
         {
           "slug": "arithmetic-operation",
           "label": "Arithmetic Operation",
-          "count": 13
+          "count": 12
         },
         {
           "slug": "conditional-statement",
@@ -4103,12 +4130,12 @@
     },
     {
       "slug": "compiler-design",
-      "count": 178,
+      "count": 179,
       "topics": [
         {
           "slug": "lexical-analysis",
           "label": "Lexical Analysis",
-          "count": 7
+          "count": 8
         },
         {
           "slug": "parsing",

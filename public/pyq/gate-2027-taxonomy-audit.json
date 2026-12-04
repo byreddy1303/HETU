@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v50-checked-practice",
-  "bankGeneratedAt": "2026-12-04T10:08:59.157Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v51-checked-practice",
+  "bankGeneratedAt": "2026-12-04T10:16:43.937Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -45,10 +45,10 @@
       "engineering-mathematics": 755,
       "digital-logic": 514,
       "coa": 289,
-      "programming-data-structures": 384,
+      "programming-data-structures": 383,
       "algorithms": 371,
       "theory-of-computation": 307,
-      "compiler-design": 178,
+      "compiler-design": 179,
       "operating-systems": 320,
       "databases": 249,
       "computer-networks": 257,
@@ -70,8 +70,8 @@
       "UNSUPPORTED": 90
     },
     "marks": {
-      "1": 1741,
-      "2": 2328,
+      "1": 1740,
+      "2": 2329,
       "3": 122,
       "4": 66,
       "5": 62,
@@ -87,12 +87,12 @@
       "unsupported": 90
     },
     "answerProvenanceKinds": {
-      "examside-key": 249,
-      "gateoverflow_top_answer": 23,
-      "independent_paper_review": 1228,
+      "examside-key": 239,
+      "gateoverflow_top_answer": 20,
+      "independent_paper_review": 1286,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
-      "legacy-structured": 358,
+      "legacy-structured": 313,
       "missing": 3,
       "official_key": 1,
       "official-answer-key": 5,
@@ -832,7 +832,7 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "relation",
       "status": "current",
-      "questionCount": 31
+      "questionCount": 30
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -846,7 +846,7 @@
       "canonicalSubjectId": "discrete-mathematics",
       "topicSlug": "lattice",
       "status": "current",
-      "questionCount": 13
+      "questionCount": 14
     },
     {
       "bankSubjectSlug": "discrete-mathematics",
@@ -930,14 +930,14 @@
       "canonicalSubjectId": "digital-logic",
       "topicSlug": "combinational-circuit",
       "status": "current",
-      "questionCount": 120
+      "questionCount": 119
     },
     {
       "bankSubjectSlug": "digital-logic",
       "canonicalSubjectId": "digital-logic",
       "topicSlug": "sequential-circuit",
       "status": "current",
-      "questionCount": 139
+      "questionCount": 140
     },
     {
       "bankSubjectSlug": "coa",
@@ -1007,7 +1007,7 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "arithmetic-operation",
       "status": "current",
-      "questionCount": 13
+      "questionCount": 12
     },
     {
       "bankSubjectSlug": "c-programming",
@@ -1273,7 +1273,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "lexical-analysis",
       "status": "current",
-      "questionCount": 7
+      "questionCount": 8
     },
     {
       "bankSubjectSlug": "compiler-design",

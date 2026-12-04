@@ -1323,5 +1323,20 @@
     "subjectSlug": "digital-logic",
     "topicSlug": "sequential-circuit",
     "reason": "Traces two clocked flip-flops across three active edges."
+  },
+  "go:1481": {
+    "subjectSlug": "discrete-mathematics",
+    "topicSlug": "lattice",
+    "reason": "Recognizes a lattice by ordering, join, and meet."
+  },
+  "go:1486": {
+    "subjectSlug": "digital-logic",
+    "topicSlug": "sequential-circuit",
+    "reason": "Finds a stable state of a logic circuit with positive feedback."
+  },
+  "go:1492": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "lexical-analysis",
+    "reason": "Tokenizes a fixed-form FORTRAN statement."
   }
 }

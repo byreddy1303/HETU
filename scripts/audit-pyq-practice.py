@@ -39,6 +39,7 @@ def main():
     independent_keys = {r['id'] for p in independent['papers'] for r in p['rows']}
     withheld = {r['id']: (p, r) for p in independent['papers'] for r in p.get('withheld', [])}
     keys = {r['id']: (p, r) for p in papers for r in p['rows']}
+    assert len(withheld) == sum(len(p.get('withheld', [])) for p in independent['papers'])
     reviews = json.loads((ROOT / 'public/pyq/practice-verification.json').read_text())['questions']
     layouts = json.loads((ROOT / 'references/pyq-source-layouts.json').read_text())
     by_id = {q['id']: q for q in layouts['records']}
@@ -63,8 +64,12 @@ def main():
         question = questions[uid]
         assert row.get('reason'), uid
         if row.get('number') is None:
-            assert paper.get('coverage') == 'archived-subset' and row.get('duplicateOf') in questions, uid
             assert row.get('supportingSourceUrl', '').startswith('https://'), uid
+            if row.get('sourceMatch') == 'unmatched':
+                assert row.get('archiveNumber') == question['number'] and not row.get('duplicateOf'), uid
+                assert 'questionPage' not in row and 'marks' not in row, uid
+            else:
+                assert paper.get('coverage') == 'archived-subset' and row.get('duplicateOf') in questions, uid
         else:
             assert row.get('questionPage'), uid
         assert question['year'] == paper['year'] and question['bookSlug'] == paper['bookSlug'], uid

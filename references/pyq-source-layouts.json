@@ -106630,6 +106630,1727 @@
       "paperOrder": 29,
       "printedPart": ".4",
       "clarification": "Assume the bolts are produced independently with the stated probability of a defect."
+    },
+    {
+      "id": "go:1455",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 1,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            77,
+            159.04302978515625,
+            555,
+            269.12310791015625
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-1.webp",
+      "imageSha256": "85c0e7b640dacb2a072f88da623c3a6e8f1b92556aecc01477ddd50aebce9c45",
+      "width": 1055,
+      "height": 224,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 1,
+      "printedPart": ".1"
+    },
+    {
+      "id": "go:1456",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 2,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            77,
+            268.12310791015625,
+            555,
+            340.6429748535156
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-2.webp",
+      "imageSha256": "85e37039cc00a4086c1f6d4518a1f32a67b898e1a6d2672fa28fa189e4f27b19",
+      "width": 879,
+      "height": 137,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 2,
+      "printedPart": ".2"
+    },
+    {
+      "id": "go:1457",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 3,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            77,
+            339.6429748535156,
+            555,
+            429.08294677734375
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-3.webp",
+      "imageSha256": "050b5b5c615b2367b5fd9bc06a47a41ce6ddab54f2d5db9b5edd4e1ef6149d40",
+      "width": 1055,
+      "height": 172,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 3,
+      "printedPart": ".3"
+    },
+    {
+      "id": "go:1458",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 4,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            77,
+            428.08294677734375,
+            555,
+            518.0028686523438
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-4.webp",
+      "imageSha256": "9e3d0bb71330adae49b51122b6b496b17158909f413dbed8b205b665b3b93fcc",
+      "width": 1057,
+      "height": 177,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 4,
+      "printedPart": ".4",
+      "clarification": "Finite automata may omit transitions that reject. A complete deterministic automaton would also need a dead state."
+    },
+    {
+      "id": "go:1459",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 5,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            77,
+            517.0028686523438,
+            555,
+            582.682861328125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-5.webp",
+      "imageSha256": "1605ffe59ab4ee6719aaf647e66902e55fa9977cbe527840dbbaba866e193f9a",
+      "width": 997,
+      "height": 122,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 5,
+      "printedPart": ".5"
+    },
+    {
+      "id": "go:377",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 6,
+      "printedNumber": 1,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203805/GATE1999.pdf",
+      "paperSha256": "3e96cc35d279eb23b69a4d923d0bc1017b67c6a5281c97fee282810b5feb8be3",
+      "paperFile": "cs-1999/alternate.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            298.368,
+            158.40824999999998,
+            527.04,
+            281.53125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-6.webp",
+      "imageSha256": "3964730ca6ad2b2d0612722646ebde8aab210edcf89ef3e8baf6d2592dfb6969",
+      "width": 545,
+      "height": 308,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 6,
+      "printedPart": ".6",
+      "clarification": "A PDA may be nondeterministic. The companion scan labels this Q6."
+    },
+    {
+      "id": "go:1460",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 7,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            77,
+            658.4827880859375,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-7.webp",
+      "imageSha256": "ee3be5b98122215ff8e19d6c6cc1facad699fd2be8b861c490858dc339a59339",
+      "width": 984,
+      "height": 84,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 7,
+      "printedPart": ".7"
+    },
+    {
+      "id": "go:1461",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 8,
+      "printedNumber": 1,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203805/GATE1999.pdf",
+      "paperSha256": "3e96cc35d279eb23b69a4d923d0bc1017b67c6a5281c97fee282810b5feb8be3",
+      "paperFile": "cs-1999/alternate.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            297.216,
+            368.61825,
+            536.2560000000001,
+            572.82225
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-8.webp",
+      "imageSha256": "8d778d5705b015d62f42d7c64fee0a60372093fecb65556e21b442e7658cbd31",
+      "width": 556,
+      "height": 495,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 8,
+      "printedPart": ".8",
+      "clarification": "The companion scan labels this Q8 and restores the Gray-code column labels."
+    },
+    {
+      "id": "go:1462",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 9,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            77,
+            303.6429748535156,
+            555,
+            480.3228759765625
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-9.webp",
+      "imageSha256": "5c4b2cd9a4ce0f0a647610b0fd92cb4bf73ed0ecffff34b384a67b8814a860a6",
+      "width": 1055,
+      "height": 376,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 9,
+      "printedPart": ".9"
+    },
+    {
+      "id": "go:1463",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 10,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            77,
+            479.3228759765625,
+            555,
+            557.0028686523438
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-10.webp",
+      "imageSha256": "08900c0582d36dcc6bdd27b361784b0bdd6a09edf24d8c3907e2c66062fa5580",
+      "width": 1054,
+      "height": 149,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 10,
+      "printedPart": ".10",
+      "clarification": "Use the standard seek-time heuristic and assume that seek time dominates the disk service time."
+    },
+    {
+      "id": "go:1464",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 11,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            77,
+            556.0028686523438,
+            555,
+            621.6828002929688
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-11.webp",
+      "imageSha256": "c4520b8db654293198b8b5278555d444ca188870292b189670da249c362eeeea",
+      "width": 930,
+      "height": 122,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 11,
+      "printedPart": ".11"
+    },
+    {
+      "id": "go:1465",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 12,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            77,
+            620.6828002929688,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-12.webp",
+      "imageSha256": "101426961e33220f83ffc6108a443d846ad07dc325d891f79e354bdea7b58c6e",
+      "width": 952,
+      "height": 191,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 12,
+      "printedPart": ".12"
+    },
+    {
+      "id": "go:1466",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 13,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            77,
+            86.32312774658203,
+            555,
+            176.24310302734375
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-13.webp",
+      "imageSha256": "6b94cd5c3f4ce9cb64e5fb76dcd80059f87ba75018ab23ba53da78377956d156",
+      "width": 1055,
+      "height": 177,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 13,
+      "printedPart": ".13",
+      "clarification": "Assume every entry is nonzero and an exchange may swap any two positions."
+    },
+    {
+      "id": "go:1467",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 14,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            77,
+            175.24310302734375,
+            555,
+            317.6031188964844
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-14.webp",
+      "imageSha256": "17ef54444a4eb44d31e126f66e2b324b3bf468ade0910b60bfea513bc9d10420",
+      "width": 1055,
+      "height": 298,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 14,
+      "printedPart": ".14"
+    },
+    {
+      "id": "go:1468",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 15,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            77,
+            316.6031188964844,
+            555,
+            495.3230895996094
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-15.webp",
+      "imageSha256": "68f981d29413ebb966ed3eb42898aa7af4bf712ea03fb6f86efacc7103c68756",
+      "width": 904,
+      "height": 382,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 15,
+      "printedPart": ".15"
+    },
+    {
+      "id": "go:1469",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 16,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            77,
+            494.3230895996094,
+            555,
+            555.682861328125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-16.webp",
+      "imageSha256": "e435bc14de36b1b536369c2026d906517281c52953467d6a2815d25e535881fb",
+      "width": 1055,
+      "height": 119,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 16,
+      "printedPart": ".16",
+      "clarification": "Start from a and use multiplication to form powers of a."
+    },
+    {
+      "id": "go:1470",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 17,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            77,
+            554.682861328125,
+            555,
+            603.2028198242188
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-17.webp",
+      "imageSha256": "4b9d95cbd193db2388e09369bc1d96c44ca8706bebd671d7e08d8587e79db43f",
+      "width": 948,
+      "height": 84,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 17,
+      "printedPart": ".17"
+    },
+    {
+      "id": "go:1471",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 18,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            77,
+            602.2028198242188,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-18.webp",
+      "imageSha256": "b058777906a01b2e45d838b2b25d8209c4cd373f8ade096445b39665392f2c7c",
+      "width": 1054,
+      "height": 145,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 18,
+      "printedPart": ".18"
+    },
+    {
+      "id": "go:1472",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 19,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            77,
+            70.24311065673828,
+            555,
+            191.60305786132812
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-19.webp",
+      "imageSha256": "189de3279af71b2c1ae2805e9ed63c2e9bfde400dc7ee4c694976b8619546927",
+      "width": 1056,
+      "height": 242,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 19,
+      "printedPart": ".19"
+    },
+    {
+      "id": "go:1473",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 20,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            77,
+            190.60305786132812,
+            555,
+            252.32308959960938
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-20.webp",
+      "imageSha256": "982b21572851b892f20fed04e6934d47399063259f47b299bd1bbe97ef2672f2",
+      "width": 882,
+      "height": 121,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 20,
+      "printedPart": ".20",
+      "clarification": "Encoding uses radix-two Booth recoding. Read each signed digit as −1, 0, or +1."
+    },
+    {
+      "id": "go:1474",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 21,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            77,
+            251.32308959960938,
+            555,
+            323.60296630859375
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-21.webp",
+      "imageSha256": "e86343cabd42c97633d33f7d0fe59519ab8c04b38f69303eebf82d21e69d54e5",
+      "width": 1057,
+      "height": 129,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 21,
+      "printedPart": ".21",
+      "clarification": "Use the conventional carry-propagating array with constant-delay adder cells."
+    },
+    {
+      "id": "go:1475",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 22,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            77,
+            322.60296630859375,
+            555,
+            412.5229187011719
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-22.webp",
+      "imageSha256": "9fcecc16c9b90b159708855edd47a21aa5ad967a1d7e6d84186b8efc83bb8368",
+      "width": 1054,
+      "height": 177,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 22,
+      "printedPart": ".22"
+    },
+    {
+      "id": "go:1476",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 23,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            77,
+            411.5229187011719,
+            555,
+            509.242919921875
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-23.webp",
+      "imageSha256": "1fa30bdb563023118bd83dbd2f9e35092512f13041c2d811d30c3d571e710265",
+      "width": 1055,
+      "height": 189,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 23,
+      "printedPart": ".23"
+    },
+    {
+      "id": "go:1477",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 24,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            77,
+            508.242919921875,
+            555,
+            569.8428955078125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-24.webp",
+      "imageSha256": "595b1c8492f901f4f96d53e877c99b8934eaa4949e7436c8fbeb6cdd43381d3b",
+      "width": 1055,
+      "height": 112,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 24,
+      "printedPart": ".24"
+    },
+    {
+      "id": "go:1478",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 25,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            77,
+            568.8428955078125,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-1-25.webp",
+      "imageSha256": "f22021d286462148925c2f5f8d110add60e245b54581b4cd0ad1e608093dc6e4",
+      "width": 987,
+      "height": 195,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 25,
+      "printedPart": ".25",
+      "clarification": "Use the conventional B⁺-tree with linked leaves wherever entries are scanned."
+    },
+    {
+      "id": "go:1479",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 26,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            77,
+            129.76300048828125,
+            555,
+            312.44293212890625
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-1.webp",
+      "imageSha256": "a14b40a827f792f6d905ee54787cffdfd54e73e65a1ceafeff1c4b82d316a182",
+      "width": 1058,
+      "height": 395,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 26,
+      "printedPart": ".1"
+    },
+    {
+      "id": "go:1480",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 27,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            77,
+            311.44293212890625,
+            555,
+            389.1229248046875
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-2.webp",
+      "imageSha256": "02b95f9490d47440c8a29514f389fcae2527d466f44108617daf15e280cb39cb",
+      "width": 1057,
+      "height": 183,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 27,
+      "printedPart": ".2",
+      "clarification": "Use the displayed 15 daffodils and treat flowers of each kind as interchangeable. A companion scan has 14 and would give 2640."
+    },
+    {
+      "id": "go:1481",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 28,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005203805/GATE1999.pdf",
+      "paperSha256": "3e96cc35d279eb23b69a4d923d0bc1017b67c6a5281c97fee282810b5feb8be3",
+      "paperFile": "cs-1999/alternate.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            296.064,
+            360.822,
+            536.2560000000001,
+            492.03000000000003
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-3.webp",
+      "imageSha256": "cbaacd0cac8e77a2f1c5991eefc9842b3a847e65e3dc7296470ebea089838568",
+      "width": 558,
+      "height": 327,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 28,
+      "printedPart": ".3",
+      "clarification": "Select all true statements. The companion scan labels this Q28."
+    },
+    {
+      "id": "go:1482",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 29,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            77,
+            477.16290283203125,
+            555,
+            555.0829467773438
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-4.webp",
+      "imageSha256": "903dbcb9679a4493df5e8997e855eb08524062c9598debf89d121fe81f2ab8e7",
+      "width": 1057,
+      "height": 149,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 29,
+      "printedPart": ".4",
+      "clarification": "Select all false statements. A tilde means language complement over the common alphabet."
+    },
+    {
+      "id": "go:1483",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 30,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            77,
+            554.0829467773438,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-5.webp",
+      "imageSha256": "dd46bc6e30a7b193532c65b42733bb06079156908bde7a3fe2cf2da3b2df86dc",
+      "width": 1057,
+      "height": 335,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 30,
+      "printedPart": ".5",
+      "clarification": "Read the terminates function as a termination decision procedure for every program in the same language."
+    },
+    {
+      "id": "go:1485",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 32,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            77,
+            324.6431579589844,
+            555,
+            415.4029235839844
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-7.webp",
+      "imageSha256": "24db3e95ecf5bc79984ba95af00c50aa983e2a6eee31183d09282166cabd7de8",
+      "width": 1051,
+      "height": 179,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 32,
+      "printedPart": ".7"
+    },
+    {
+      "id": "go:1486",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 33,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            77,
+            414.4029235839844,
+            555,
+            605.2428588867188
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-8.webp",
+      "imageSha256": "e80dba9490ee9894997124aab40f1ca5f6095be6e308d2198c6dab5e62de00bd",
+      "width": 1055,
+      "height": 410,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 33,
+      "printedPart": ".8",
+      "clarification": "The first two gates are NAND gates and the final gate is AND. Choose any listed input assignment that permits the stated steady state."
+    },
+    {
+      "id": "go:1487",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 34,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            77,
+            604.2428588867188,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-9.webp",
+      "imageSha256": "d800a6e250baa8c1eb07215199e01f9708eb93a70d33ba7999e9c503f5b8addd",
+      "width": 1057,
+      "height": 224,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 34,
+      "printedPart": ".9",
+      "clarification": "Select all sufficient component sets. Logic constants 0 and 1 are available."
+    },
+    {
+      "id": "go:1488",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 35,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            77,
+            86.32312774658203,
+            555,
+            196.40313720703125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-10.webp",
+      "imageSha256": "39959265d0a9bfac867bb5a9b7b5c08f04d481c554260f211f803efee721ea9b",
+      "width": 1056,
+      "height": 223,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 35,
+      "printedPart": ".10",
+      "clarification": "Assume a conventional OS running untrusted native code in distinct virtual address spaces and enforcing a privileged kernel."
+    },
+    {
+      "id": "go:1489",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 36,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            77,
+            195.40313720703125,
+            555,
+            305.483154296875
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-11.webp",
+      "imageSha256": "0d4232508b03eaadb76b5683c62f0c6db03774c03cb458cb97a721e094a69277",
+      "width": 1056,
+      "height": 223,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 36,
+      "printedPart": ".11",
+      "clarification": "Select all advantages of giving each process a virtual address space."
+    },
+    {
+      "id": "go:1490",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 37,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            77,
+            304.483154296875,
+            555,
+            426.68310546875
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-12.webp",
+      "imageSha256": "d228e484da986ebb001b7e4b69b7cb6c12056e11c7616d1a3981afc193694478",
+      "width": 1058,
+      "height": 251,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 37,
+      "printedPart": ".12",
+      "clarification": "Use an untagged translation cache in a resident-process context switch."
+    },
+    {
+      "id": "go:1491",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 38,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            77,
+            425.68310546875,
+            555,
+            636.6830444335938
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-13.webp",
+      "imageSha256": "a7e5d7de2c7b2d8ad323d97719bdb5f52691a6fe0e109c57349601bf08476c13",
+      "width": 1018,
+      "height": 456,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 38,
+      "printedPart": ".13"
+    },
+    {
+      "id": "go:1492",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 39,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            77,
+            635.6830444335938,
+            555,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-14.webp",
+      "imageSha256": "f054c481a43a08f6f3f64e84b50d6f99e6297b4421ec2de92cde7e200f2c0d74",
+      "width": 881,
+      "height": 122,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 39,
+      "printedPart": ".14",
+      "clarification": "Use the traditional fixed-form FORTRAN lexical rules."
+    },
+    {
+      "id": "go:1493",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 40,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            77,
+            70.24311065673828,
+            555,
+            159.0830078125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-15.webp",
+      "imageSha256": "6d1a96779334662336d8d06432882f6dc6dd4cad6cd672e63b04a155efa7f393",
+      "width": 1058,
+      "height": 179,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 40,
+      "printedPart": ".15"
+    },
+    {
+      "id": "go:1494",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 41,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            77,
+            158.0830078125,
+            555,
+            219.6829833984375
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-16.webp",
+      "imageSha256": "ae5604da8918b00bf05d31e253aaf43b939f2c9cc0a40ad9a8220ff1435a3117",
+      "width": 1000,
+      "height": 117,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 41,
+      "printedPart": ".16",
+      "clarification": "Use an ordinary ripple-carry adder with no external carry-in."
+    },
+    {
+      "id": "go:1495",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 42,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            77,
+            218.6829833984375,
+            555,
+            280.4029235839844
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-17.webp",
+      "imageSha256": "8fec134a493d68895ccdff112513ddb52c01e309c86441e804c87ab2325a3be8",
+      "width": 881,
+      "height": 117,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 42,
+      "printedPart": ".17",
+      "clarification": "Select all representations that have two encodings of zero."
+    },
+    {
+      "id": "go:1496",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 43,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            77,
+            279.4029235839844,
+            555,
+            341.00286865234375
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-18.webp",
+      "imageSha256": "7d00874d8612f66a359202fd59c2d03742b4e346f9ae63e7bb7cdfd6d0052c56",
+      "width": 881,
+      "height": 116,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 43,
+      "printedPart": ".18",
+      "clarification": "Choose any listed purpose that a RAID level can provide."
+    },
+    {
+      "id": "go:1497",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 44,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            77,
+            340.00286865234375,
+            555,
+            504.802734375
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-19.webp",
+      "imageSha256": "b41bf742ebb37132437caf9bb7fb238230b9578876be7b52ea29300fdf54a0e1",
+      "width": 1057,
+      "height": 352,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 44,
+      "printedPart": ".19",
+      "clarification": "Use comparable technology and the conventional implementations of the three control designs."
+    },
+    {
+      "id": "go:466",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 45,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 8,
+          "box": [
+            77,
+            503.802734375,
+            555,
+            573.5626831054688
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-20.webp",
+      "imageSha256": "b9c44f9bb247d18aae1df54d4ab9d33a84201ed8594eb1e63be8cfa57f616f3f",
+      "width": 1057,
+      "height": 138,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 45,
+      "printedPart": ".20",
+      "clarification": "Each two-way merge writes all records from its two input runs once."
+    },
+    {
+      "id": "go:1499",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 47,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            77,
+            118.60315704345703,
+            555,
+            212.483154296875
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-22.webp",
+      "imageSha256": "38c920732040c340776e482d40537964735cd1825310b7f61dfa7bdff06d60bd",
+      "width": 1057,
+      "height": 186,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 47,
+      "printedPart": ".22",
+      "clarification": "Select all properties of the classic textbook RISC design."
+    },
+    {
+      "id": "go:1501",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 49,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            77,
+            316.6031188964844,
+            555,
+            495.3230895996094
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-24.webp",
+      "imageSha256": "ae1302c45e2bbb659f73784c37c555147150bea313bee76a9661440ca8812746",
+      "width": 1045,
+      "height": 382,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 49,
+      "printedPart": ".24"
+    },
+    {
+      "id": "go:1502",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 50,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 9,
+          "box": [
+            77,
+            494.3230895996094,
+            555,
+            574
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-2-25.webp",
+      "imageSha256": "784c9df4db0cd63e0b4db4397b5d643c85d841869db990ec0ee2b268d7956edf",
+      "width": 930,
+      "height": 196,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 50,
+      "printedPart": ".25",
+      "clarification": "“Same relation” means the same declared SQL base table."
+    },
+    {
+      "id": "go:1512",
+      "bookSlug": "gate-cse",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 61,
+      "printedNumber": 13,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1999.pdf",
+      "paperSha256": "efc07d57e0dc5d84e4409cd63fdaf842c930407fb62149c1ff737e63f2a33437",
+      "paperFile": "cs-1999/gateexam.pdf",
+      "parts": [
+        {
+          "page": 12,
+          "box": [
+            77,
+            70.12311553955078,
+            555,
+            303.0830078125
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-cse-13.webp",
+      "imageSha256": "f1e23e12706a5b101e3d20d32850db20348e4db3bc6b5b16d5cd41fe1d822560",
+      "width": 1056,
+      "height": 506,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 61,
+      "clarification": "Assume an in-order pipeline with one instruction per stage at a time and no extra crossing or hazard cycles. Enter the total number of cycles."
+    },
+    {
+      "id": "es:gate-ce:fgYrFZbVmbZ5iKpx",
+      "bookSlug": "gate-cross-math",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 3,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CE/CE-1999.pdf",
+      "paperSha256": "5fbc8c30a194b5bfbf3de5dbd34e41868a6849354455e97858b5fecc7ec1a56c",
+      "paperFile": "cross-1999/ce.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            17.428320190429687,
+            299.2507130126953,
+            215.39616235351562,
+            342.5385520019532
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-ce-1-3.webp",
+      "imageSha256": "2ce7f2517493d4706f173a38dc41d1e0aac27e2e4761599c3bf58800d5834668",
+      "width": 457,
+      "height": 113,
+      "wrongAnswerPenaltyThirds": 0,
+      "sourcePaperCode": "CE",
+      "paperOrder": 3,
+      "printedPart": ".3"
+    },
+    {
+      "id": "es:gate-ce:KP5IVjMNk9vvjDt0",
+      "bookSlug": "gate-cross-math",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 6,
+      "printedNumber": 1,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CE/CE-1999.pdf",
+      "paperSha256": "5fbc8c30a194b5bfbf3de5dbd34e41868a6849354455e97858b5fecc7ec1a56c",
+      "paperFile": "cross-1999/ce.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            14.747040161132814,
+            443.54350964355467,
+            218.97120239257814,
+            491.22286853027344
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-ce-1-6.webp",
+      "imageSha256": "b250a0e17984ebdf41cd2ef955778b1992781b4a2c7893bcc7098edcaef093ac",
+      "width": 462,
+      "height": 113,
+      "wrongAnswerPenaltyThirds": 0,
+      "sourcePaperCode": "CE",
+      "paperOrder": 6,
+      "printedPart": ".6",
+      "clarification": "Count terms before any values are substituted or terms collected."
+    },
+    {
+      "id": "es:gate-ce:aBp4rbZXEsoxRT6v",
+      "bookSlug": "gate-cross-math",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 37,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CE/CE-1999.pdf",
+      "paperSha256": "5fbc8c30a194b5bfbf3de5dbd34e41868a6849354455e97858b5fecc7ec1a56c",
+      "paperFile": "cross-1999/ce.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            228.09599395751954,
+            179.1206406860352,
+            439.1423883666992,
+            242.8646409301758
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-ce-2-2.webp",
+      "imageSha256": "b5e405107eb9d5f3c49773b190b6de4c77a7f85697d344c67ba111fbefacabda",
+      "width": 431,
+      "height": 171,
+      "wrongAnswerPenaltyThirds": 0,
+      "sourcePaperCode": "CE",
+      "paperOrder": 37,
+      "printedPart": ".2"
+    },
+    {
+      "id": "es:gate-ece:AHRXLsxKCqwKFEgH",
+      "bookSlug": "gate-cross-digital",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 10,
+      "printedNumber": 1,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EC-1999.pdf",
+      "paperSha256": "678efcd2c4eb1b14893daa731663d72e2221f2b5aa765258494ac7b441938b64",
+      "paperFile": "cross-1999/ec-forum.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            85,
+            468,
+            551,
+            515
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-ec-1-10.webp",
+      "imageSha256": "4cde6142fa20227d253d4e3ddb6841baea80d770e9fe3fdcff3e9a8655764441",
+      "width": 997,
+      "height": 101,
+      "wrongAnswerPenaltyThirds": 0,
+      "sourcePaperCode": "EC",
+      "paperOrder": 10,
+      "printedPart": ".10"
+    },
+    {
+      "id": "es:gate-ece:XpNRDaF9FUb1xuFF",
+      "bookSlug": "gate-cross-digital",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 35,
+      "printedNumber": 2,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EC-1999.pdf",
+      "paperSha256": "678efcd2c4eb1b14893daa731663d72e2221f2b5aa765258494ac7b441938b64",
+      "paperFile": "cross-1999/ec-forum.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            85,
+            545,
+            551,
+            619
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-ec-2-10.webp",
+      "imageSha256": "45fc45800bb7d9783f7d41c36acaaaad6705ad6fb6b36c914fd8791373c4b783",
+      "width": 978,
+      "height": 152,
+      "wrongAnswerPenaltyThirds": 0,
+      "sourcePaperCode": "EC",
+      "paperOrder": 35,
+      "printedPart": ".10"
+    },
+    {
+      "id": "es:gate-ece:btw1Je5YVlu0vbTb",
+      "bookSlug": "gate-cross-digital",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 36,
+      "printedNumber": 2,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EC-1999.pdf",
+      "paperSha256": "678efcd2c4eb1b14893daa731663d72e2221f2b5aa765258494ac7b441938b64",
+      "paperFile": "cross-1999/ec-forum.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            85,
+            624,
+            551,
+            697
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-ec-2-11.webp",
+      "imageSha256": "47a62294a0b4c5423da95264c5b661e705ee1db531e1315519674a59df43f6c9",
+      "width": 1056,
+      "height": 162,
+      "wrongAnswerPenaltyThirds": 0,
+      "sourcePaperCode": "EC",
+      "paperOrder": 36,
+      "printedPart": ".11"
+    },
+    {
+      "id": "es:gate-ece:hY4K9vWj9B6XVz93",
+      "bookSlug": "gate-cross-digital",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 37,
+      "printedNumber": 2,
+      "paperUrl": "https://gateforum.com/wp-content/uploads/2013/01/EC-1999.pdf",
+      "paperSha256": "678efcd2c4eb1b14893daa731663d72e2221f2b5aa765258494ac7b441938b64",
+      "paperFile": "cross-1999/ec-forum.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            85,
+            68,
+            551,
+            286
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-ec-2-12.webp",
+      "imageSha256": "f5ef413752e116e9dca6cc89eaf04d11e7da2a7648d7ae593f24d0c4a0024d8c",
+      "width": 990,
+      "height": 493,
+      "wrongAnswerPenaltyThirds": 0,
+      "sourcePaperCode": "EC",
+      "paperOrder": 37,
+      "printedPart": ".12",
+      "clarification": "Preset is asynchronous and active high. The lower output of each stage is complemented, and A is the least significant bit."
+    },
+    {
+      "id": "es:gate-ee:kcqRiXeOvgtGgoSl",
+      "bookSlug": "gate-cross-digital",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 30,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/EE/EE-1999.pdf",
+      "paperSha256": "8f1af829bb10bbc10a19178af54527fd4765b09a58fe41521ef824bbd7fe133f",
+      "paperFile": "cross-1999/ee.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            85,
+            579,
+            552,
+            694
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-ee-2-5.webp",
+      "imageSha256": "e7806a0b8231913054006137dfc781d0a997729a69d96f684af031ec5ef0ac80",
+      "width": 1027,
+      "height": 268,
+      "wrongAnswerPenaltyThirds": 0,
+      "sourcePaperCode": "EE",
+      "paperOrder": 30,
+      "printedPart": ".5"
+    },
+    {
+      "id": "es:gate-ee:AG3j6xkPuaqW07Ur",
+      "bookSlug": "gate-cross-digital",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 31,
+      "printedNumber": 2,
+      "paperUrl": "https://s3.amazonaws.com/media.careerlauncher.com/acads_download_section/gate/GATE%20EE%201999%20Actual%20Paper.pdf",
+      "paperSha256": "3b4de4e16dc96a56dfaa305588dd634a4b3817168fa999dc4302020529317132",
+      "paperFile": "cross-1999/ee-cl.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            31,
+            231,
+            496,
+            291
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-ee-2-6.webp",
+      "imageSha256": "fef06ffc464a73b62d123ca7384c4dec8fa2f4bbae7eb078ab92320c9a9ca82d",
+      "width": 1026,
+      "height": 163,
+      "wrongAnswerPenaltyThirds": 0,
+      "sourcePaperCode": "EE",
+      "paperOrder": 31,
+      "printedPart": ".6"
+    },
+    {
+      "id": "es:gate-me:u59lgZgUUVxGsMgd",
+      "bookSlug": "gate-cross-math",
+      "year": 1999,
+      "set": null,
+      "masterNumber": 31,
+      "printedNumber": 2,
+      "paperUrl": "https://www.gateexam.info/docs/papers/ME/ME-1999.pdf",
+      "paperSha256": "533cd8c1efbeae48789d38ff506d24c73812af30ba02da82f9a5f01b74d71d19",
+      "paperFile": "cross-1999/me.pdf",
+      "parts": [
+        {
+          "page": 6,
+          "box": [
+            85,
+            409,
+            551,
+            547
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1999-me-2-6.webp",
+      "imageSha256": "dedb9e37c7bb935bb8e624efefeea672f167a71c8578a840841ff882b9c16101",
+      "width": 1057,
+      "height": 321,
+      "wrongAnswerPenaltyThirds": 0,
+      "sourcePaperCode": "ME",
+      "paperOrder": 31,
+      "printedPart": ".6",
+      "clarification": "Assume both coordinates have positive sample variance. Choose any listed statement that holds in general or correctly describes a possible case."
     }
   ]
 }

@@ -15,6 +15,13 @@ const questions = manifest.subjects.flatMap(
   (subject) => JSON.parse(readFileSync(`public${subject.file}`, 'utf8')).questions
 ) as PyqQuestion[];
 
+const practiceReviews = JSON.parse(
+  readFileSync('public/pyq/practice-verification.json', 'utf8')
+) as { questions: Array<{ id: string; status: string }> };
+const sourceVerifiedIds = new Set(
+  practiceReviews.questions.filter((review) => review.status === 'source-verified').map((review) => review.id)
+);
+
 describe('bundled practice integrity', () => {
   it('does not admit newly introduced conflicting duplicate keys', () => {
     const groups = new Map<string, PyqQuestion[]>();
@@ -29,8 +36,13 @@ describe('bundled practice integrity', () => {
         )
       );
       if (keys.size <= 1) continue;
-      for (const question of group)
-        expect(PYQ_CONFLICTING_KEY_IDS.has(question.id), question.id).toBe(true);
+      const canonical = group.filter((question) => sourceVerifiedIds.has(question.id));
+      expect(canonical.length, group.map((question) => question.id).join(', ')).toBeLessThanOrEqual(1);
+      for (const question of group) {
+        expect(PYQ_CONFLICTING_KEY_IDS.has(question.id), question.id).toBe(
+          !sourceVerifiedIds.has(question.id)
+        );
+      }
     }
   });
 
@@ -48,7 +60,7 @@ describe('bundled practice integrity', () => {
       }
     }
   });
-  it('quarantines both sides of conflicting keys, including in saved sessions', () => {
+  it('quarantines conflicting archive copies, including in saved sessions', () => {
     for (const id of PYQ_CONFLICTING_KEY_IDS) {
       const question = questions.find((row) => row.id === id)!;
       expect(question).toBeDefined();

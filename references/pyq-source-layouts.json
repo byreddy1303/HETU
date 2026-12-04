@@ -116863,6 +116863,305 @@
       "wrongAnswerPenaltyThirds": 0,
       "paperOrder": 32,
       "printedPart": ".13"
+    },
+    {
+      "id": "es:gate-cse:oi4Zvq8mvW6pAaSF",
+      "bookSlug": "gate-cse",
+      "year": 1990,
+      "set": null,
+      "masterNumber": 31,
+      "printedNumber": 3,
+      "paperUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume1.pdf",
+      "paperSha256": "e42a70646bdbc4f86edff44b97555a94c866deda508c761da40c20d95b493a2d",
+      "paperFile": "cs-1990/volume-1.pdf",
+      "parts": [
+        {
+          "page": 53,
+          "box": [
+            35,
+            296,
+            525,
+            380
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1990-cse-3-11.webp",
+      "imageSha256": "a15ed482e43d6690d080824fa3f0b47c6689b31d1fb6480d12dabf5d68bfedf3",
+      "width": 1108,
+      "height": 189,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 31,
+      "printedPart": ".11"
+    },
+    {
+      "id": "es:gate-cse:iyBjl5Di8z769T0w",
+      "bookSlug": "gate-cse",
+      "year": 1990,
+      "set": null,
+      "masterNumber": 30,
+      "printedNumber": 3,
+      "paperUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume1.pdf",
+      "paperSha256": "e42a70646bdbc4f86edff44b97555a94c866deda508c761da40c20d95b493a2d",
+      "paperFile": "cs-1990/volume-1.pdf",
+      "parts": [
+        {
+          "page": 73,
+          "box": [
+            35,
+            550,
+            522,
+            635
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1990-cse-3-10.webp",
+      "imageSha256": "926e4c4f0a7cccbdeed6b94668360da5e9d984d20ed049e02cce559063194b41",
+      "width": 632,
+      "height": 188,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 30,
+      "printedPart": ".10"
+    },
+    {
+      "id": "es:gate-cse:XD7yFvea5NWQTFJe",
+      "bookSlug": "gate-cse",
+      "year": 1990,
+      "set": null,
+      "masterNumber": 21,
+      "printedNumber": 3,
+      "paperUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume3.pdf",
+      "paperSha256": "5c552941136eb96612fabec8a5b2cb67fc07c17023ce15628408ca27d6640c24",
+      "paperFile": "cs-1990/volume-3.pdf",
+      "parts": [
+        {
+          "page": 302,
+          "box": [
+            34,
+            52,
+            555,
+            212
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1990-cse-3-1.webp",
+      "imageSha256": "e17b624f2f7d25ec16d2a5f0b51e92bcc617ebfde2fa90a4a73e6c69b12bc593",
+      "width": 921,
+      "height": 373,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 21,
+      "printedPart": ".1"
+    },
+    {
+      "id": "es:gate-cse:s8Nb6ioCh7J0Sbv1",
+      "bookSlug": "gate-cse",
+      "year": 1990,
+      "set": null,
+      "masterNumber": 27,
+      "printedNumber": 3,
+      "paperUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume2.pdf",
+      "paperSha256": "457f9e583b943b3c41e78d8431b09e322123b0d80765396af36ee2100196714f",
+      "paperFile": "cs-1990/volume-2.pdf",
+      "parts": [
+        {
+          "page": 342,
+          "box": [
+            35,
+            673,
+            522,
+            752
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1990-cse-3-7.webp",
+      "imageSha256": "58ad4e77ee9cf8d7393ae1e2c8133a380e17d5bc7cd4ca7ce276c0c14e7ebe6f",
+      "width": 624,
+      "height": 172,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 27,
+      "printedPart": ".7",
+      "clarification": "Use the wording “undecidable” in this reprint. Option C is about the behavior of a given machine on every pair of inputs."
+    },
+    {
+      "id": "es:gate-cse:30IfTFyBfdAaiZWD",
+      "bookSlug": "gate-cse",
+      "year": 1990,
+      "set": null,
+      "masterNumber": 26,
+      "printedNumber": 3,
+      "paperUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume2.pdf",
+      "paperSha256": "457f9e583b943b3c41e78d8431b09e322123b0d80765396af36ee2100196714f",
+      "paperFile": "cs-1990/volume-2.pdf",
+      "parts": [
+        {
+          "page": 383,
+          "box": [
+            35,
+            446,
+            522,
+            504
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1990-cse-3-6.webp",
+      "imageSha256": "f2fc358b565e8905df489891523e7b8cb63ca0f42b395a4a2966abd481e7e6bb",
+      "width": 934,
+      "height": 143,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 26,
+      "printedPart": ".6"
+    },
+    {
+      "id": "es:gate-cse:NL3sja7M5D0BErBz",
+      "bookSlug": "gate-cse",
+      "year": 1990,
+      "set": null,
+      "masterNumber": 28,
+      "printedNumber": 3,
+      "paperUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume2.pdf",
+      "paperSha256": "457f9e583b943b3c41e78d8431b09e322123b0d80765396af36ee2100196714f",
+      "paperFile": "cs-1990/volume-2.pdf",
+      "parts": [
+        {
+          "page": 394,
+          "box": [
+            35,
+            595,
+            522,
+            645
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1990-cse-3-8.webp",
+      "imageSha256": "914638ed045ada20ec4e2aaa8c4195f7a7e3a75605e1f55125d9c4195a8f82d7",
+      "width": 791,
+      "height": 124,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 28,
+      "printedPart": ".8"
+    },
+    {
+      "id": "es:gate-ece:bUnvcfo0A8yU7nMw",
+      "bookSlug": "gate-cross-digital",
+      "year": 1990,
+      "set": null,
+      "masterNumber": 33,
+      "printedNumber": 2,
+      "paperUrl": "https://www.madeeasy.in/uploads/files/1429purl_ec-gate_pyq_1987-1994.pdf",
+      "paperSha256": "2772690c620df5b60d60df33609571609c270ae94d7a4f4c8c083871e021d4da",
+      "paperFile": "cross-1990/madeeasy.pdf",
+      "parts": [
+        {
+          "page": 56,
+          "box": [
+            46.332,
+            439.56000000000006,
+            288.68399999999997,
+            509.25600000000003
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1990-ec-2-1.webp",
+      "imageSha256": "7eefbcc8184c4f8accafac979363e74211eb0fe0886b1c7249ad2355231bab6f",
+      "width": 567,
+      "height": 153,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 33,
+      "printedPart": ".1",
+      "sourcePaperCode": "EC",
+      "clarification": "The label shown is the question number in the topic reprint."
+    },
+    {
+      "id": "es:gate-ece:5o7wMo95YqfUMRPO",
+      "bookSlug": "gate-cross-digital",
+      "year": 1990,
+      "set": null,
+      "masterNumber": 43,
+      "printedNumber": 4,
+      "paperUrl": "https://www.madeeasy.in/uploads/files/1429purl_ec-gate_pyq_1987-1994.pdf",
+      "paperSha256": "2772690c620df5b60d60df33609571609c270ae94d7a4f4c8c083871e021d4da",
+      "paperFile": "cross-1990/madeeasy.pdf",
+      "parts": [
+        {
+          "page": 57,
+          "box": [
+            44.55,
+            100.584,
+            290.466,
+            262.152
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1990-ec-4-1.webp",
+      "imageSha256": "b41b3f84778a3558977e651e2064da7a3770b3af42d6a6656efb6ebe0a67cfcf",
+      "width": 567,
+      "height": 368,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 43,
+      "printedPart": ".1",
+      "sourcePaperCode": "EC",
+      "clarification": "Count zero as a multiple of three. Only valid 8421 BCD digits need the correct output."
+    },
+    {
+      "id": "es:gate-ece:gtWsDfIAUb7JE1Do",
+      "bookSlug": "gate-cross-digital",
+      "year": 1990,
+      "set": null,
+      "masterNumber": 73,
+      "printedNumber": 5,
+      "paperUrl": "https://www.madeeasy.in/uploads/files/1429purl_ec-gate_pyq_1987-1994.pdf",
+      "paperSha256": "2772690c620df5b60d60df33609571609c270ae94d7a4f4c8c083871e021d4da",
+      "paperFile": "cross-1990/madeeasy.pdf",
+      "parts": [
+        {
+          "page": 57,
+          "box": [
+            305.91,
+            430.05600000000004,
+            549.45,
+            531.432
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1990-ec-5-4.webp",
+      "imageSha256": "d1e68ba7a3c34598d53452487957e283d6e775432b22dc65ee52d392f0f66676",
+      "width": 570,
+      "height": 225,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 73,
+      "printedPart": ".4",
+      "sourcePaperCode": "EC",
+      "clarification": "Ignore timing overhead other than the four flip-flop propagation delays."
+    },
+    {
+      "id": "es:gate-ece:5a1038cfc8227",
+      "bookSlug": "gate-cross-digital",
+      "year": 1993,
+      "set": null,
+      "masterNumber": 65,
+      "printedNumber": 6,
+      "paperUrl": "https://www.madeeasy.in/uploads/files/1429purl_ec-gate_pyq_1987-1994.pdf",
+      "paperSha256": "2772690c620df5b60d60df33609571609c270ae94d7a4f4c8c083871e021d4da",
+      "paperFile": "restoration-1993/madeeasy.pdf",
+      "parts": [
+        {
+          "page": 56,
+          "box": [
+            45.144,
+            312.048,
+            291.654,
+            384.912
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1993-ec-6-12.webp",
+      "imageSha256": "4f14a062b903c37505d4d7cc7336286e85aefbd0c835e5bed44cd7cff3888fb0",
+      "width": 566,
+      "height": 174,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 65,
+      "printedPart": ".12",
+      "sourcePaperCode": "EC",
+      "clarification": "Use FFFF, as printed in the corrected reprint. The numbered paper assigns two marks to each subquestion in group 6."
     }
   ]
 }

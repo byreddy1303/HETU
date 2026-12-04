@@ -30935,9 +30935,7 @@
             "sha256": "8e47c3ed797aedb854d07f183a7c3891b8ce8f295532de86269154a828c245c3"
           },
           "clarification": "Enter the delay in nanoseconds. Ignore timing overhead other than flip-flop propagation."
-        }
-      ],
-      "withheld": [
+        },
         {
           "id": "es:gate-ece:5a1038cfc8227",
           "number": 65,
@@ -30945,9 +30943,25 @@
           "archiveNumber": "16",
           "printedPart": ".12",
           "marks": 2,
-          "questionPage": 14,
-          "reason": "Both paper reprints give FFFI, which is not hexadecimal. FFF1 would have magnitude 15 and FFFF would have magnitude 1. Only 1 appears in the choices."
-        },
+          "type": "MSQ",
+          "key": "B",
+          "questionPage": 56,
+          "gradingNote": "The topic edition supplies FFFF. That bit pattern represents −1 in 16-bit two’s complement, so its magnitude is 1.",
+          "contentSha256": "8cfb285d9dbbae4c12e5a9c80e527e7b4328c54117cf01f8e3dca77a11167995",
+          "archiveMarks": 1,
+          "archiveAnswer": "B",
+          "section": "Technical",
+          "examSession": "EC paper",
+          "wrongAnswerPenaltyThirds": 0,
+          "marksSourceUrl": "https://gateforum.com/wp-content/uploads/2013/01/EC-1993.pdf#page=12",
+          "questionPaper": {
+            "url": "https://www.madeeasy.in/uploads/files/1429purl_ec-gate_pyq_1987-1994.pdf",
+            "sha256": "2772690c620df5b60d60df33609571609c270ae94d7a4f4c8c083871e021d4da"
+          },
+          "clarification": "Use FFFF, as printed in the corrected reprint. The numbered paper assigns two marks to each subquestion in group 6."
+        }
+      ],
+      "withheld": [
         {
           "id": "es:gate-ece:E5HO35KsmzMlOJaZ",
           "number": 52,
@@ -31785,6 +31799,513 @@
         }
       ],
       "sourcePaperCode": "EC"
+    },
+    {
+      "year": 1990,
+      "set": null,
+      "bookSlug": "gate-cse",
+      "numbering": "printed",
+      "questionPaperUrl": "https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1990/en.pdf",
+      "questionPaperSha256": "09a90927a2559c54e7111e5a68dbb3d7b78c28561f7e2511c3d3accca31234cb",
+      "retrievedOn": "2026-12-04",
+      "rows": [
+        {
+          "id": "es:gate-cse:oi4Zvq8mvW6pAaSF",
+          "number": 31,
+          "printedNumber": 3,
+          "archiveNumber": "14",
+          "printedPart": ".11",
+          "marks": 2,
+          "type": "MSQ",
+          "key": "D",
+          "questionPage": 53,
+          "gradingNote": "Kuratowski’s theorem excludes a subgraph that is a subdivision of either K5 or K3,3. Requiring an isomorphic rather than subdivided copy is too weak.",
+          "contentSha256": "38ca46c1a655e4aacef4a04cd7d3bf8589176fb831bbded1c2af25950c1c4ca0",
+          "archiveMarks": 2,
+          "archiveAnswer": "D",
+          "section": "Technical",
+          "examSession": "CS paper",
+          "wrongAnswerPenaltyThirds": 0,
+          "marksSourceUrl": "https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1990/oi4Zvq8mvW6pAaSF",
+          "questionPaper": {
+            "url": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume1.pdf",
+            "sha256": "e42a70646bdbc4f86edff44b97555a94c866deda508c761da40c20d95b493a2d"
+          }
+        },
+        {
+          "id": "es:gate-cse:iyBjl5Di8z769T0w",
+          "number": 30,
+          "printedNumber": 3,
+          "archiveNumber": "15",
+          "printedPart": ".10",
+          "marks": 2,
+          "type": "MSQ",
+          "key": "A",
+          "questionPage": 73,
+          "gradingNote": "Implication chaining in A is valid. In B take P=false and Q=true. In C take P=true and Q=false. In D take P=true, Q=false and R=false.",
+          "contentSha256": "ca782a02b44ad4c039f729e417f82d51c1a4d2460069a2376d33c4c861c23f81",
+          "archiveMarks": 2,
+          "archiveAnswer": "A",
+          "section": "Technical",
+          "examSession": "CS paper",
+          "wrongAnswerPenaltyThirds": 0,
+          "marksSourceUrl": "https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1990/iyBjl5Di8z769T0w",
+          "questionPaper": {
+            "url": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume1.pdf",
+            "sha256": "e42a70646bdbc4f86edff44b97555a94c866deda508c761da40c20d95b493a2d"
+          }
+        },
+        {
+          "id": "es:gate-cse:XD7yFvea5NWQTFJe",
+          "number": 21,
+          "printedNumber": 3,
+          "archiveNumber": "10",
+          "printedPart": ".1",
+          "marks": 2,
+          "type": "MSQ",
+          "key": "B",
+          "questionPage": 302,
+          "gradingNote": "The two open-collector NAND outputs share a wired-AND node. De Morgan gives the negation of ABC plus DE, which appears as B in this source.",
+          "contentSha256": "bfce850127018db4d1a8f383ab15ffd975f88901784be91d5f4e27db8c630bd7",
+          "archiveMarks": 2,
+          "archiveAnswer": "C",
+          "section": "Technical",
+          "examSession": "CS paper",
+          "wrongAnswerPenaltyThirds": 0,
+          "marksSourceUrl": "https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1990/XD7yFvea5NWQTFJe",
+          "questionPaper": {
+            "url": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume3.pdf",
+            "sha256": "5c552941136eb96612fabec8a5b2cb67fc07c17023ce15628408ca27d6640c24"
+          }
+        },
+        {
+          "id": "es:gate-cse:s8Nb6ioCh7J0Sbv1",
+          "number": 27,
+          "printedNumber": 3,
+          "archiveNumber": "28",
+          "printedPart": ".7",
+          "marks": 2,
+          "type": "MSQ",
+          "key": "B,C",
+          "questionPage": 342,
+          "gradingNote": "Running for exactly 100 steps decides A. A machine can be made to print the designated character only if a simulated machine halts, so B is undecidable. Agreement with multiplication on every input is a nontrivial semantic property, so C is undecidable.",
+          "contentSha256": "dd3650e8b144c304a9b25a9e12c1aab89986bd957ec8e1f76100544228957211",
+          "archiveMarks": 2,
+          "archiveAnswer": [
+            "A",
+            "C"
+          ],
+          "section": "Technical",
+          "examSession": "CS paper",
+          "wrongAnswerPenaltyThirds": 0,
+          "marksSourceUrl": "https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1990/s8Nb6ioCh7J0Sbv1",
+          "questionPaper": {
+            "url": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume2.pdf",
+            "sha256": "457f9e583b943b3c41e78d8431b09e322123b0d80765396af36ee2100196714f"
+          },
+          "clarification": "Use the wording “undecidable” in this reprint. Option C is about the behavior of a given machine on every pair of inputs."
+        },
+        {
+          "id": "es:gate-cse:30IfTFyBfdAaiZWD",
+          "number": 26,
+          "printedNumber": 3,
+          "archiveNumber": "29",
+          "printedPart": ".6",
+          "marks": 2,
+          "type": "MSQ",
+          "key": "A,D",
+          "questionPage": 383,
+          "gradingNote": "Recursive languages properly contain the context-free languages and all have Turing machine deciders, which also recognize them. They are not exactly the type-zero languages.",
+          "contentSha256": "acee0832dc21f32f0140f44688770478ff3b83d449e71738a2de3ebfa5991176",
+          "archiveMarks": 2,
+          "archiveAnswer": "D",
+          "section": "Technical",
+          "examSession": "CS paper",
+          "wrongAnswerPenaltyThirds": 0,
+          "marksSourceUrl": "https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1990/30IfTFyBfdAaiZWD",
+          "questionPaper": {
+            "url": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume2.pdf",
+            "sha256": "457f9e583b943b3c41e78d8431b09e322123b0d80765396af36ee2100196714f"
+          }
+        },
+        {
+          "id": "es:gate-cse:NL3sja7M5D0BErBz",
+          "number": 28,
+          "printedNumber": 3,
+          "archiveNumber": "30",
+          "printedPart": ".8",
+          "marks": 2,
+          "type": "MSQ",
+          "key": "B,C",
+          "questionPage": 394,
+          "gradingNote": "Regular languages are closed under union and complement. The negative claims about intersection and complement are therefore false.",
+          "contentSha256": "d2a1b0fe9d2c0dc8d333c12abafde160f75be3914cf41d6d5ece5d8414fd7818",
+          "archiveMarks": 2,
+          "archiveAnswer": "C",
+          "section": "Technical",
+          "examSession": "CS paper",
+          "wrongAnswerPenaltyThirds": 0,
+          "marksSourceUrl": "https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1990/NL3sja7M5D0BErBz",
+          "questionPaper": {
+            "url": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume2.pdf",
+            "sha256": "457f9e583b943b3c41e78d8431b09e322123b0d80765396af36ee2100196714f"
+          }
+        }
+      ],
+      "withheld": [
+        {
+          "id": "es:gate-cse:LTCJWROm3HvFEPO8",
+          "number": 19,
+          "printedNumber": 2,
+          "archiveNumber": "4",
+          "printedPart": ".9",
+          "questionPage": 3,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume2.pdf#page=174",
+          "reason": "The surviving matching prompt has no printed choices for the complete mapping. The archived key is for publisher-added full-answer alternatives."
+        },
+        {
+          "id": "es:gate-cse:I4drgFbnv9dB0NrC",
+          "number": 14,
+          "printedNumber": 2,
+          "archiveNumber": "5",
+          "printedPart": ".5",
+          "questionPage": 3,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume2.pdf#page=174",
+          "reason": "This repeats the pointer/activation-record/repeat/coercion matching task in archive item 26. The two archive records disagree on marks and the standalone original has no list of complete matches."
+        },
+        {
+          "id": "es:gate-cse:14KtvvsRBMG830KM",
+          "number": 15,
+          "printedNumber": 2,
+          "archiveNumber": "26",
+          "printedPart": ".5",
+          "questionPage": 9,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume2.pdf#page=174",
+          "reason": "The source asks for four direct matches, without the complete alternatives added by the archive. The repeat-until association without a programming-language context is also ambiguous."
+        },
+        {
+          "id": "es:gate-cse:yiZKZFu2fm85Gur5",
+          "archiveNumber": "27",
+          "sourceMatch": "unmatched",
+          "supportingSourceUrl": "https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1990/en.pdf#page=10",
+          "reason": "The editorial reprint includes a language-to-paradigm matching exercise with added whole-answer choices. It does not establish a numbered original prompt."
+        },
+        {
+          "id": "es:gate-cse:ipVXFmDrZvoP7sci",
+          "number": 18,
+          "printedNumber": 2,
+          "archiveNumber": "3",
+          "printedPart": ".8",
+          "questionPage": 2,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume2.pdf#page=202",
+          "reason": "The source presents four separate construction and complexity pairings. The archive adds whole-answer choices and changes the notation for the trie cost."
+        },
+        {
+          "id": "es:gate-cse:gO3CGJqL4A0nFK9k",
+          "number": 45,
+          "printedNumber": 8,
+          "archiveNumber": "7",
+          "printedPart": "b",
+          "questionPage": 3,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume3.pdf#page=296",
+          "reason": "The prompt requests a description and a block diagram for Booth multiplication. The response requires manual grading."
+        },
+        {
+          "id": "es:gate-cse:u7gK8TTjUFJAXx1U",
+          "number": 1,
+          "printedNumber": 1,
+          "archiveNumber": "8",
+          "printedPart": ".1",
+          "questionPage": 6,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume3.pdf#page=288",
+          "reason": "The source asks for the subtraction operand order and arithmetic convention, not the numeric position of the switch. The archived numeric key cannot score the task."
+        },
+        {
+          "id": "es:gate-cse:QgJSAcgXRgIN4A0L",
+          "number": 36,
+          "printedNumber": 5,
+          "archiveNumber": "9",
+          "printedPart": "c",
+          "questionPage": 6,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume3.pdf#page=319",
+          "reason": "The source requests a full truth table, state sequence and modulus. The archive grades only the modulus."
+        },
+        {
+          "id": "es:gate-cse:BxMU2xEsPpt5J8X8",
+          "archiveNumber": "11",
+          "sourceMatch": "unmatched",
+          "supportingSourceUrl": "https://www.gateexam.info/docs/papers/CS/CS-1991.pdf#page=1",
+          "reason": "The identical hexadecimal-place-value expression is in the 1991 CSE paper as Q1(iii), with nine set bits. The 1990 edition provides no corroborated original identity."
+        },
+        {
+          "id": "es:gate-cse:Or6OKb5AWMqwbI4p",
+          "number": 35,
+          "printedNumber": 5,
+          "archiveNumber": "12",
+          "printedPart": "b",
+          "questionPage": 5,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume3.pdf#page=345",
+          "reason": "The original asks for a multiplexer block diagram for the majority function. There are no printed objective choices."
+        },
+        {
+          "id": "es:gate-cse:l0ZFTJkAgkwNbneH",
+          "number": 34,
+          "printedNumber": 5,
+          "archiveNumber": "13",
+          "printedPart": "a",
+          "questionPage": 5,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume3.pdf#page=341",
+          "reason": "The original asks for a symbolic minimum product of sums. The grader has no Boolean-expression equivalence mode."
+        },
+        {
+          "id": "es:gate-cse:HrtedFLbuc8l3hkP",
+          "number": 57,
+          "printedNumber": 17,
+          "archiveNumber": "1",
+          "printedPart": "a",
+          "questionPage": 2,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume2.pdf#page=85",
+          "reason": "The prompt asks for a harmonic-number expression and asymptotic behavior for a recurrence. The original answer requires both symbolic results."
+        },
+        {
+          "id": "es:gate-cse:0cBIjGlVkCyng33F",
+          "number": 17,
+          "printedNumber": 2,
+          "archiveNumber": "2",
+          "printedPart": ".7",
+          "questionPage": 2,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume2.pdf#page=25",
+          "reason": "The matching prompt asks for all four algorithm and paradigm pairings. The full-answer alternatives in the archive are editorial."
+        },
+        {
+          "id": "es:gate-cse:hrfk6oHxJZ5wtC7b",
+          "number": 42,
+          "printedNumber": 7,
+          "archiveNumber": "16",
+          "printedPart": "b",
+          "questionPage": 8,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume3.pdf#page=459",
+          "reason": "The reprint says efficiency should be “within 80 percent” of maximum. Meeting 80 percent and being within an 80 percent deviation give distinct thresholds. The access-cost convention also affects the exact answer."
+        },
+        {
+          "id": "es:gate-cse:biBPV8ITk8BevBor",
+          "number": 13,
+          "printedNumber": 2,
+          "archiveNumber": "17",
+          "printedPart": ".3",
+          "questionPage": 8,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume3.pdf#page=423",
+          "reason": "The reprint contains four separate matching pairs. A single numeric or letter response does not grade the complete matching."
+        },
+        {
+          "id": "es:gate-cse:SJV9fjw3eqBX5KDh",
+          "number": 32,
+          "printedNumber": 4,
+          "archiveNumber": "18",
+          "printedPart": ".4",
+          "questionPage": 8,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume3.pdf#page=75",
+          "reason": "The prompt requires a truth value and a reason about block access and interleaving. Its publisher-added true/false buttons omit the explanation."
+        },
+        {
+          "id": "es:gate-cse:aNMRUsM97EZk7WLn",
+          "number": 5,
+          "printedNumber": 1,
+          "archiveNumber": "19",
+          "printedPart": ".5",
+          "questionPage": 7,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume3.pdf#page=459",
+          "reason": "The missing phrase identifies a class of processors. The original format has no printed alternatives and cannot be scored as a number."
+        },
+        {
+          "id": "es:gate-cse:FXoYCwk0vretKVfx",
+          "number": 33,
+          "printedNumber": 4,
+          "archiveNumber": "20",
+          "printedPart": ".5",
+          "questionPage": 8,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume2.pdf#page=174",
+          "reason": "The source asks for a truth value with a reason about the storage needs of two loaders. The editorial two-way key scores only the verdict."
+        },
+        {
+          "id": "es:gate-cse:FmEuHgO6ZFcwrv10",
+          "number": 37,
+          "printedNumber": 4,
+          "archiveNumber": "21",
+          "printedPart": ".2",
+          "questionPage": 8,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume3.pdf#page=59",
+          "reason": "The source asks for a verdict and a reason. The relative timing of programmed and interrupt-driven I/O depends on the model and device."
+        },
+        {
+          "id": "es:gate-cse:COvhSoTdYU0y44Gr",
+          "number": 43,
+          "printedNumber": 7,
+          "archiveNumber": "22",
+          "printedPart": "c",
+          "questionPage": 9,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume3.pdf#page=381",
+          "reason": "The disk geometry prompt asks for latency, capacity and transfer rate. All three have different units and the original uses one written answer."
+        },
+        {
+          "id": "es:gate-cse:SwBmnsYecjGyFLm2",
+          "number": 48,
+          "printedNumber": 9,
+          "archiveNumber": "23",
+          "printedPart": "b",
+          "questionPage": 9,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume3.pdf#page=387",
+          "reason": "The two disk algorithms require two complete service sequences. The prompt does not fix the initial elevator scan direction."
+        },
+        {
+          "id": "es:gate-cse:BykXP1ytLAOX0X5d",
+          "number": 6,
+          "printedNumber": 1,
+          "archiveNumber": "24",
+          "printedPart": ".6",
+          "questionPage": 7,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume3.pdf#page=410",
+          "reason": "The response must fill both symbolic job categories. No complete alternatives were printed."
+        },
+        {
+          "id": "es:gate-cse:ClBXSLSBRHMU01yG",
+          "number": 7,
+          "printedNumber": 1,
+          "archiveNumber": "25",
+          "printedPart": ".7",
+          "questionPage": 7,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume3.pdf#page=451",
+          "reason": "The answer is a missing operating-system term, not a number or printed option. Atomicity also requires an implementation guarantee."
+        },
+        {
+          "id": "es:gate-cse:3qaf9vFR0Z4Y3VTv",
+          "number": 41,
+          "printedNumber": 7,
+          "archiveNumber": "6",
+          "printedPart": "a",
+          "questionPage": 4,
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume3.pdf#page=35",
+          "reason": "The prompt requires the main-memory address width plus separate tag, set and word widths. It is a multipart answer."
+        },
+        {
+          "id": "es:gate-cse:rHjEq5qsK8ph2LtE",
+          "archiveNumber": "31",
+          "sourceMatch": "unmatched",
+          "supportingSourceUrl": "https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1990/en.pdf#page=10",
+          "reason": "The editorial reprint shows NFDA and “modes” and gives no original question identity. An n-state NFA has at most 2ⁿ subset states, not always that many."
+        },
+        {
+          "id": "es:gate-cse:IA5yqU1SMkNyf9sm",
+          "archiveNumber": "32",
+          "sourceMatch": "unmatched",
+          "supportingSourceUrl": "https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1990/en.pdf#page=10",
+          "reason": "Reversal preserves regularity, but the editorial reprint grades this statement false and supplies no traceable original question number."
+        },
+        {
+          "id": "es:gate-cse:S0i956VDb7n3TFs4",
+          "archiveNumber": "33",
+          "sourceMatch": "unmatched",
+          "supportingSourceUrl": "https://github.com/GATEOverflow/GO-PDFs/releases/download/gatecse-2027/filter1_volume2.pdf#page=394",
+          "reason": "The 1990 editorial reprint includes the statement, but the GATE Overflow compilation attributes an identical standalone prompt to 1987 Q2(i). The 1990 identity could not be established."
+        },
+        {
+          "id": "es:gate-cse:nIkPAY203QwC2fQ3",
+          "archiveNumber": "34",
+          "sourceMatch": "unmatched",
+          "supportingSourceUrl": "https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1990/en.pdf#page=11",
+          "reason": "The editorial true-or-false prompt lacks an original identifier or an independent 1990 match. The general intersection claim is false."
+        },
+        {
+          "id": "es:gate-cse:nXNjZJxEB2PTcZLR",
+          "archiveNumber": "35",
+          "sourceMatch": "unmatched",
+          "supportingSourceUrl": "https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1990/en.pdf#page=11",
+          "reason": "The editorial wording conflates one machine with separate recognizers for a language and its complement. The earlier text and original question identity could not be established."
+        },
+        {
+          "id": "es:gate-cse:dXdqXw1tGXlo3u0M",
+          "archiveNumber": "36",
+          "sourceMatch": "unmatched",
+          "supportingSourceUrl": "https://pdf.questions.examgoal.com/download/paper/gate/gate-cse/gate-cse-1990/en.pdf#page=11",
+          "reason": "The editorial statement conflates the undecidable acceptance decision problem with whether a particular run accepts. An independently numbered 1990 source was not located."
+        }
+      ],
+      "coverage": "archived-subset",
+      "marksBasis": "archive-structured-metadata"
+    },
+    {
+      "year": 1990,
+      "set": null,
+      "bookSlug": "gate-cross-digital",
+      "numbering": "printed",
+      "questionPaperUrl": "https://www.madeeasy.in/uploads/files/1429purl_ec-gate_pyq_1987-1994.pdf",
+      "questionPaperSha256": "2772690c620df5b60d60df33609571609c270ae94d7a4f4c8c083871e021d4da",
+      "retrievedOn": "2026-12-04",
+      "rows": [
+        {
+          "id": "es:gate-ece:bUnvcfo0A8yU7nMw",
+          "number": 33,
+          "printedNumber": 2,
+          "archiveNumber": "33",
+          "printedPart": ".1",
+          "marks": 1,
+          "type": "MCQ",
+          "key": "B",
+          "questionPage": 56,
+          "gradingNote": "There are 2ⁿ input patterns and two independent choices for the result on each pattern. That gives two to the power 2ⁿ possible functions.",
+          "contentSha256": "f7e84e70036d265cff566529c29d1117d73646c0a7223b7ce6ed74e542e7e251",
+          "archiveMarks": 1,
+          "archiveAnswer": "B",
+          "section": "Technical",
+          "examSession": "EC paper",
+          "wrongAnswerPenaltyThirds": 0,
+          "marksSourceUrl": "https://www.madeeasy.in/uploads/files/1429purl_ec-gate_pyq_1987-1994.pdf#page=56",
+          "clarification": "The label shown is the question number in the topic reprint."
+        },
+        {
+          "id": "es:gate-ece:5o7wMo95YqfUMRPO",
+          "number": 43,
+          "printedNumber": 4,
+          "archiveNumber": "43",
+          "printedPart": ".1",
+          "marks": 1,
+          "type": "MCQ",
+          "key": "B",
+          "questionPage": 57,
+          "gradingNote": "The valid BCD inputs divisible by three are 0000, 0011, 0110 and 1001. B covers exactly those inputs and uses the invalid BCD codes as don’t-cares.",
+          "contentSha256": "d9ffab81932c047e4ec54c4ac3bbab12d520591472a1943f61d28d5c83a7e025",
+          "archiveMarks": 1,
+          "archiveAnswer": "B",
+          "section": "Technical",
+          "examSession": "EC paper",
+          "wrongAnswerPenaltyThirds": 0,
+          "marksSourceUrl": "https://www.madeeasy.in/uploads/files/1429purl_ec-gate_pyq_1987-1994.pdf#page=57",
+          "clarification": "Count zero as a multiple of three. Only valid 8421 BCD digits need the correct output."
+        },
+        {
+          "id": "es:gate-ece:gtWsDfIAUb7JE1Do",
+          "number": 73,
+          "printedNumber": 5,
+          "archiveNumber": "73",
+          "printedPart": ".4",
+          "marks": 1,
+          "type": "MCQ",
+          "key": "C",
+          "questionPage": 57,
+          "gradingNote": "The four ripple stages can take 4×50 ns to settle. The reciprocal of that 200 ns clock period is 5 MHz.",
+          "contentSha256": "a0ad85b9e0e2deb08da62181f81f8a40bfef6b8f7f0f42b55777c1fa4ca5fe6e",
+          "archiveMarks": 1,
+          "archiveAnswer": "C",
+          "section": "Technical",
+          "examSession": "EC paper",
+          "wrongAnswerPenaltyThirds": 0,
+          "marksSourceUrl": "https://www.madeeasy.in/uploads/files/1429purl_ec-gate_pyq_1987-1994.pdf#page=57",
+          "clarification": "Ignore timing overhead other than the four flip-flop propagation delays."
+        }
+      ],
+      "withheld": [],
+      "sourcePaperCode": "EC",
+      "marksBasis": "published-topic-reprint"
     }
   ]
 }

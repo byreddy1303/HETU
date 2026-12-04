@@ -1518,5 +1518,10 @@
     "subjectSlug": "compiler-design",
     "topicSlug": "compiler-phases",
     "reason": "Identifies inter-module external symbol resolution performed by the linker."
+  },
+  "es:gate-cse:XD7yFvea5NWQTFJe": {
+    "subjectSlug": "digital-logic",
+    "topicSlug": "combinational-circuit",
+    "reason": "Derives the logic function of two open-collector gates joined at a common output."
   }
 }

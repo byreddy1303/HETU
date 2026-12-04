@@ -1,20 +1,20 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v59-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v60-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
   "subjectCount": 14,
   "topicCount": 100,
   "classificationBasis": {
-    "audited-source-scope": 1214,
+    "audited-source-scope": 1213,
     "broad-topic-tag": 8,
     "content-rule": 90,
-    "manual-content-audit": 450,
+    "manual-content-audit": 451,
     "ordered-topic-tag": 2044,
     "subject-rule": 267,
     "topic-rule": 261
   },
-  "manualCorrectionCount": 450,
+  "manualCorrectionCount": 451,
   "manualCorrections": [
     {
       "id": "es:gate-cse:0jQbt9gXXZhW7gNR",
@@ -114,6 +114,15 @@
       "subjectSlug": "computer-networks",
       "topicSlug": "physical-layer",
       "reason": "Tests the purpose of start and stop bits in asynchronous serial transmission."
+    },
+    {
+      "id": "es:gate-cse:XD7yFvea5NWQTFJe",
+      "year": 1990,
+      "set": null,
+      "number": "10",
+      "subjectSlug": "digital-logic",
+      "topicSlug": "combinational-circuit",
+      "reason": "Derives the logic function of two open-collector gates joined at a common output."
     },
     {
       "id": "es:gate-da:mdj6jatk",
@@ -4173,12 +4182,12 @@
         {
           "slug": "boolean-algebra",
           "label": "Boolean Algebra",
-          "count": 162
+          "count": 161
         },
         {
           "slug": "combinational-circuit",
           "label": "Combinational Circuit",
-          "count": 119
+          "count": 120
         },
         {
           "slug": "sequential-circuit",

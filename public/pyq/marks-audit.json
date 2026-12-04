@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-12-03T08:21:32.388Z",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v59-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v60-checked-practice",
   "policyVersion": "gate-paper-allocation-marks-v2",
   "scope": "Every GATE-derived row shipped in the bank (CSE, IT, DA/AI overlap, ECE/EE Digital Logic, and cross-branch Engineering Mathematics). Non-GATE collections are reported but not modified.",
   "result": {
@@ -9,14 +9,14 @@
     "gateQuestionCount": 4043,
     "gateMissingBefore": 2722,
     "gateNewlyAssigned": 2722,
-    "gateCorrectedExisting": 189,
+    "gateCorrectedExisting": 190,
     "gateAssignedAfter": 4043,
     "gateMissingAfter": 0,
     "nonGateMissingUnchanged": 7
   },
   "markDistributionAfter": {
-    "1": 1677,
-    "2": 2296,
+    "1": 1676,
+    "2": 2297,
     "4": 1,
     "5": 61,
     "6": 1,
@@ -24,11 +24,11 @@
     "10": 5
   },
   "evidenceCounts": {
-    "archive-canonical-url": 58,
+    "archive-canonical-url": 57,
     "archive-structured-metadata": 83,
     "legacy-question-page-and-paper-section": 16,
     "official-pdf-answer-key": 2187,
-    "original-question-paper": 1367,
+    "original-question-paper": 1368,
     "published-paper-numbering-rule": 332
   },
   "modernCompletePaperChecks": [
@@ -85,8 +85,8 @@
       "assignedCount": 259,
       "missingCount": 0,
       "markDistribution": {
-        "1": 105,
-        "2": 130,
+        "1": 104,
+        "2": 131,
         "4": 1,
         "5": 16,
         "8": 2,
@@ -234,10 +234,10 @@
       "questionCount": 6,
       "assignedCount": 6,
       "missingCount": 0,
-      "representedMarkSum": 21,
+      "representedMarkSum": 22,
       "markDistribution": {
-        "1": 2,
-        "2": 2,
+        "1": 1,
+        "2": 3,
         "5": 1,
         "10": 1
       }
@@ -4450,7 +4450,7 @@
     "es:gate-ece:3JEpgXTKFgs05DXW": "official-pdf-answer-key",
     "es:gate-ece:43IcVn4Gh7Q4Tfa3": "official-pdf-answer-key",
     "es:gate-ece:4nOM4m9JpaiIVgiu": "original-question-paper",
-    "es:gate-ece:5a1038cfc8227": "archive-canonical-url",
+    "es:gate-ece:5a1038cfc8227": "original-question-paper",
     "es:gate-ece:5a103ae0adfeb": "original-question-paper",
     "es:gate-ece:5a103bd04b9da": "original-question-paper",
     "es:gate-ece:5a103bd4e3b2b": "archive-canonical-url",
@@ -45930,6 +45930,19 @@
       "marks": 2,
       "evidence": "original-question-paper",
       "sourceUrl": "https://questions.examside.com/past-years/gate/question/the-initial-contents-of-the-4-bit-serial-in-parallel-out-rig-gate-ece-1992-marks-1-pw65pwwu1yr7q4kk.htm"
+    },
+    {
+      "id": "es:gate-ece:5a1038cfc8227",
+      "bookSlug": "gate-cross-digital",
+      "paperLabel": "GATE ECE 1993",
+      "year": 1993,
+      "set": null,
+      "number": "16",
+      "subjectSlug": "digital-logic",
+      "previousMarks": 1,
+      "marks": 2,
+      "evidence": "original-question-paper",
+      "sourceUrl": "https://questions.examside.com/past-years/gate/question/2s-complement-representation-of-a-16-bit-number-one-sign-bit-gate-ece-1993-marks-1-5a1038cfc8227.htm"
     }
   ],
   "unresolvedGateQuestions": [],

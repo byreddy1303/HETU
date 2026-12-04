@@ -1,20 +1,20 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v57-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v58-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
   "subjectCount": 14,
   "topicCount": 100,
   "classificationBasis": {
-    "audited-source-scope": 1217,
+    "audited-source-scope": 1216,
     "broad-topic-tag": 8,
     "content-rule": 90,
-    "manual-content-audit": 447,
+    "manual-content-audit": 448,
     "ordered-topic-tag": 2044,
     "subject-rule": 267,
     "topic-rule": 261
   },
-  "manualCorrectionCount": 447,
+  "manualCorrectionCount": 448,
   "manualCorrections": [
     {
       "id": "es:gate-cse:0jQbt9gXXZhW7gNR",
@@ -87,6 +87,15 @@
       "subjectSlug": "coa",
       "topicSlug": "interrupt",
       "reason": "Checks ordinary processor instruction-boundary interrupt behavior."
+    },
+    {
+      "id": "es:gate-cse:vyDyvaDm7fEBd6sn",
+      "year": 1992,
+      "set": null,
+      "number": "6",
+      "subjectSlug": "computer-networks",
+      "topicSlug": "physical-layer",
+      "reason": "Tests the purpose of start and stop bits in asynchronous serial transmission."
     },
     {
       "id": "es:gate-da:mdj6jatk",
@@ -4162,7 +4171,7 @@
     },
     {
       "slug": "coa",
-      "count": 294,
+      "count": 293,
       "topics": [
         {
           "slug": "machine-instruction",
@@ -4182,7 +4191,7 @@
         {
           "slug": "io-interface",
           "label": "IO Interface",
-          "count": 14
+          "count": 13
         },
         {
           "slug": "interrupt",
@@ -4575,7 +4584,7 @@
     },
     {
       "slug": "computer-networks",
-      "count": 257,
+      "count": 258,
       "topics": [
         {
           "slug": "osi-layer",
@@ -4585,7 +4594,7 @@
         {
           "slug": "physical-layer",
           "label": "Physical Layer",
-          "count": 8
+          "count": 9
         },
         {
           "slug": "data-link-layer",

@@ -1503,5 +1503,10 @@
     "subjectSlug": "coa",
     "topicSlug": "interrupt",
     "reason": "Uses the processor overhead of saving state, executing an interrupt handler and restoring state."
+  },
+  "es:gate-cse:vyDyvaDm7fEBd6sn": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "physical-layer",
+    "reason": "Tests the purpose of start and stop bits in asynchronous serial transmission."
   }
 }

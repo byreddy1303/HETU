@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v57-checked-practice",
-  "bankGeneratedAt": "2026-12-04T15:25:51.032Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v58-checked-practice",
+  "bankGeneratedAt": "2026-12-04T15:39:30.000Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -44,33 +44,33 @@
       "discrete-mathematics": 399,
       "engineering-mathematics": 755,
       "digital-logic": 513,
-      "coa": 294,
+      "coa": 293,
       "programming-data-structures": 383,
       "algorithms": 368,
       "theory-of-computation": 305,
       "compiler-design": 185,
       "operating-systems": 318,
       "databases": 249,
-      "computer-networks": 257,
+      "computer-networks": 258,
       "general-aptitude": 270
     },
     "questionScopeCounts": {
-      "current": 4111,
-      "supporting": 133,
+      "current": 4110,
+      "supporting": 134,
       "historical": 49,
       "review-required": 41
     },
     "questionTypes": {
       "MARKS_TO_ALL": 13,
-      "MCQ": 3305,
-      "MSQ": 255,
+      "MCQ": 3294,
+      "MSQ": 266,
       "NAT": 652,
       "SUBJECTIVE": 19,
       "UNSUPPORTED": 90
     },
     "marks": {
-      "1": 1736,
-      "2": 2334,
+      "1": 1733,
+      "2": 2337,
       "3": 122,
       "4": 66,
       "5": 61,
@@ -85,9 +85,9 @@
       "unsupported": 90
     },
     "answerProvenanceKinds": {
-      "examside-key": 167,
+      "examside-key": 152,
       "gateoverflow_top_answer": 6,
-      "independent_paper_review": 1550,
+      "independent_paper_review": 1565,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
       "legacy-structured": 135,
@@ -963,7 +963,7 @@
       "canonicalSubjectId": "coa",
       "topicSlug": "io-interface",
       "status": "current",
-      "questionCount": 14
+      "questionCount": 13
     },
     {
       "bankSubjectSlug": "coa",
@@ -1460,7 +1460,7 @@
       "canonicalSubjectId": "computer-networks",
       "topicSlug": "physical-layer",
       "status": "supporting",
-      "questionCount": 8
+      "questionCount": 9
     },
     {
       "bankSubjectSlug": "computer-networks",

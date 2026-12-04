@@ -4,7 +4,7 @@ const practiceTopicCorrections = JSON.parse(
   readFileSync(new URL('../references/pyq-practice-topic-corrections.json', import.meta.url), 'utf8')
 );
 
-export const PYQ_BANK_VERSION = 'gate-and-cs-exams-1990-2026-v57-checked-practice';
+export const PYQ_BANK_VERSION = 'gate-and-cs-exams-1990-2026-v58-checked-practice';
 export const PYQ_BANK_QUESTION_COUNT = 4334;
 
 export const PYQ_TAXONOMY = [

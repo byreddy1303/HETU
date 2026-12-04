@@ -116185,6 +116185,448 @@
       "printedPart": ".15",
       "sourcePaperCode": "EC",
       "clarification": "Enter the delay in nanoseconds. Ignore timing overhead other than flip-flop propagation."
+    },
+    {
+      "id": "es:gate-cse:iGPFiZTAxVtH1bt6",
+      "bookSlug": "gate-cse",
+      "year": 1992,
+      "set": null,
+      "masterNumber": 25,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204205/GATE1992.pdf",
+      "paperSha256": "bb288b8bc04eea34c2affc1daea8dab143253157250ca34cb5dae776b9479d5a",
+      "paperFile": "cs-1992/alternate.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            119,
+            594,
+            550,
+            707
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1992-cse-2-15.webp",
+      "imageSha256": "e537862e0208b3818fc13e386337a21a56038e67cd6b11be43769e6a444b502a",
+      "width": 827,
+      "height": 254,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 25,
+      "printedPart": ".15"
+    },
+    {
+      "id": "es:gate-cse:GqETdCzeGD4BknzQ",
+      "bookSlug": "gate-cse",
+      "year": 1992,
+      "set": null,
+      "masterNumber": 26,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204205/GATE1992.pdf",
+      "paperSha256": "bb288b8bc04eea34c2affc1daea8dab143253157250ca34cb5dae776b9479d5a",
+      "paperFile": "cs-1992/alternate.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            119,
+            82,
+            550,
+            140
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1992-cse-2-16.webp",
+      "imageSha256": "7c46ee6aff16238ba48ab4c97435fefd06b98aa62696b582c55324a34acd5100",
+      "width": 777,
+      "height": 138,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 26,
+      "printedPart": ".16"
+    },
+    {
+      "id": "es:gate-cse:zlNbDKN7QAJU3bMD",
+      "bookSlug": "gate-cse",
+      "year": 1992,
+      "set": null,
+      "masterNumber": 18,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204205/GATE1992.pdf",
+      "paperSha256": "bb288b8bc04eea34c2affc1daea8dab143253157250ca34cb5dae776b9479d5a",
+      "paperFile": "cs-1992/alternate.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            119,
+            578,
+            550,
+            637
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1992-cse-2-8.webp",
+      "imageSha256": "e79ae93d04de45329e2fc5f74e810826711362b1ada6f9ccbca731cf043f53ba",
+      "width": 808,
+      "height": 122,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 18,
+      "printedPart": ".8"
+    },
+    {
+      "id": "es:gate-cse:Ung4Yypi8vt3LGgd",
+      "bookSlug": "gate-cse",
+      "year": 1992,
+      "set": null,
+      "masterNumber": 24,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204205/GATE1992.pdf",
+      "paperSha256": "bb288b8bc04eea34c2affc1daea8dab143253157250ca34cb5dae776b9479d5a",
+      "paperFile": "cs-1992/alternate.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            121,
+            485,
+            550,
+            585
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1992-cse-2-14.webp",
+      "imageSha256": "74a6ce8f79a652cc6e7107419c58fffbe0ba667ef6fa3b59ea6acd795aa399ec",
+      "width": 976,
+      "height": 234,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 24,
+      "printedPart": ".14",
+      "clarification": "Compare the generated entries before any conflict-resolution policy is applied."
+    },
+    {
+      "id": "es:gate-cse:NfYnN320qO6XLfDV",
+      "bookSlug": "gate-cse",
+      "year": 1992,
+      "set": null,
+      "masterNumber": 16,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204205/GATE1992.pdf",
+      "paperSha256": "bb288b8bc04eea34c2affc1daea8dab143253157250ca34cb5dae776b9479d5a",
+      "paperFile": "cs-1992/alternate.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            120,
+            384,
+            551,
+            473
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1992-cse-2-6.webp",
+      "imageSha256": "6c2642bdfc40ec1830819413bc1550aa01e228f3079610139b08752ca62ae741",
+      "width": 631,
+      "height": 214,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 16,
+      "printedPart": ".6"
+    },
+    {
+      "id": "es:gate-cse:YWMoo4fbGTNoZfdE",
+      "bookSlug": "gate-cse",
+      "year": 1992,
+      "set": null,
+      "masterNumber": 19,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204205/GATE1992.pdf",
+      "paperSha256": "bb288b8bc04eea34c2affc1daea8dab143253157250ca34cb5dae776b9479d5a",
+      "paperFile": "cs-1992/alternate.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            119,
+            646,
+            550,
+            704
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1992-cse-2-9.webp",
+      "imageSha256": "94e322ed3ff948152d301a796534aeaaa9a599713eb3edaa8593752212f956d2",
+      "width": 976,
+      "height": 132,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 19,
+      "printedPart": ".9"
+    },
+    {
+      "id": "es:gate-cse:0BrAsshuZYXjyJ8Z",
+      "bookSlug": "gate-cse",
+      "year": 1992,
+      "set": null,
+      "masterNumber": 21,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204205/GATE1992.pdf",
+      "paperSha256": "bb288b8bc04eea34c2affc1daea8dab143253157250ca34cb5dae776b9479d5a",
+      "paperFile": "cs-1992/alternate.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            118,
+            155,
+            550,
+            217
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1992-cse-2-11.webp",
+      "imageSha256": "9fd10d51f55417e51f9b097a2467e65f27b6b3d32dffdb9278d7203396b6e2ef",
+      "width": 976,
+      "height": 145,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 21,
+      "printedPart": ".11"
+    },
+    {
+      "id": "es:gate-cse:wJD0mJ1BIjNYkcfr",
+      "bookSlug": "gate-cse",
+      "year": 1992,
+      "set": null,
+      "masterNumber": 20,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204205/GATE1992.pdf",
+      "paperSha256": "bb288b8bc04eea34c2affc1daea8dab143253157250ca34cb5dae776b9479d5a",
+      "paperFile": "cs-1992/alternate.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            120,
+            81,
+            550,
+            143
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1992-cse-2-10.webp",
+      "imageSha256": "64815713d825f1697f963b707da7c687d4a797f14587f8aae9b98e185461735f",
+      "width": 976,
+      "height": 145,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 20,
+      "printedPart": ".10"
+    },
+    {
+      "id": "es:gate-cse:ewEEqz5pvOg5r2mx",
+      "bookSlug": "gate-cse",
+      "year": 1992,
+      "set": null,
+      "masterNumber": 22,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204205/GATE1992.pdf",
+      "paperSha256": "bb288b8bc04eea34c2affc1daea8dab143253157250ca34cb5dae776b9479d5a",
+      "paperFile": "cs-1992/alternate.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            120,
+            228,
+            550,
+            314
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1992-cse-2-12.webp",
+      "imageSha256": "197bfab063585ddf1ff802b221ac777130daf56c59adb22197221fae3ec8542f",
+      "width": 844,
+      "height": 199,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 22,
+      "printedPart": ".12"
+    },
+    {
+      "id": "es:gate-cse:vyDyvaDm7fEBd6sn",
+      "bookSlug": "gate-cse",
+      "year": 1992,
+      "set": null,
+      "masterNumber": 15,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204205/GATE1992.pdf",
+      "paperSha256": "bb288b8bc04eea34c2affc1daea8dab143253157250ca34cb5dae776b9479d5a",
+      "paperFile": "cs-1992/alternate.pdf",
+      "parts": [
+        {
+          "page": 2,
+          "box": [
+            120,
+            290,
+            550,
+            376
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1992-cse-2-5.webp",
+      "imageSha256": "24e81b7c2970f3bfd39411d3e486f62b4eda67dfe57c3df95530d4e36c7fc7f6",
+      "width": 976,
+      "height": 205,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 15,
+      "printedPart": ".5"
+    },
+    {
+      "id": "es:gate-cse:MLjgBXFlIUjrljVT",
+      "bookSlug": "gate-cse",
+      "year": 1992,
+      "set": null,
+      "masterNumber": 30,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204205/GATE1992.pdf",
+      "paperSha256": "bb288b8bc04eea34c2affc1daea8dab143253157250ca34cb5dae776b9479d5a",
+      "paperFile": "cs-1992/alternate.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            120,
+            344,
+            550,
+            474
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1992-cse-2-20.webp",
+      "imageSha256": "6d8bf77f3ca4adb1e2b1e6c9f73d2ba2dcc47700d27635cb1d5ab55624d26230",
+      "width": 977,
+      "height": 298,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 30,
+      "printedPart": ".20",
+      "clarification": "Compare machines of the same class in each alternative."
+    },
+    {
+      "id": "es:gate-cse:HRGvMycVjawI3SVT",
+      "bookSlug": "gate-cse",
+      "year": 1992,
+      "set": null,
+      "masterNumber": 29,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204205/GATE1992.pdf",
+      "paperSha256": "bb288b8bc04eea34c2affc1daea8dab143253157250ca34cb5dae776b9479d5a",
+      "paperFile": "cs-1992/alternate.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            120,
+            279,
+            550,
+            334
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1992-cse-2-19.webp",
+      "imageSha256": "60c948c84c52d0e297b4288f6a5348d8ff914033b5d3e7e89e8417a441d02074",
+      "width": 941,
+      "height": 122,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 29,
+      "printedPart": ".19"
+    },
+    {
+      "id": "es:gate-cse:2BpUnwcsbYQRC7zM",
+      "bookSlug": "gate-cse",
+      "year": 1992,
+      "set": null,
+      "masterNumber": 28,
+      "printedNumber": 2,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204205/GATE1992.pdf",
+      "paperSha256": "bb288b8bc04eea34c2affc1daea8dab143253157250ca34cb5dae776b9479d5a",
+      "paperFile": "cs-1992/alternate.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            120,
+            222,
+            550,
+            271
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1992-cse-2-18.webp",
+      "imageSha256": "8cb0cc73314919de898e1c4b24684c43e1d8abffb30a233fe815bee63227c3df",
+      "width": 976,
+      "height": 112,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 28,
+      "printedPart": ".18",
+      "clarification": "Assume ℓ is positive. Count individual production applications."
+    },
+    {
+      "id": "es:gate-ece:bV40PtUdhKWZEyt1",
+      "bookSlug": "gate-cross-digital",
+      "year": 1992,
+      "set": null,
+      "masterNumber": 22,
+      "printedNumber": 1,
+      "paperUrl": "https://www.madeeasy.in/uploads/files/1429purl_ec-gate_pyq_1987-1994.pdf",
+      "paperSha256": "2772690c620df5b60d60df33609571609c270ae94d7a4f4c8c083871e021d4da",
+      "paperFile": "cross-1992/madeeasy.pdf",
+      "parts": [
+        {
+          "page": 57,
+          "box": [
+            45.738,
+            262.944,
+            289.278,
+            407.088
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1992-ec-1-22.webp",
+      "imageSha256": "c129320537ce891b626558ff126477e3f7bec4d4921f819f0fbe73f3e31cb1c1",
+      "width": 567,
+      "height": 345,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 22,
+      "printedPart": ".22",
+      "sourcePaperCode": "EC",
+      "clarification": "This corrected reprint uses ⊙ for XNOR and ⊕ for XOR. Part A of the numbered paper assigns two marks to this question."
+    },
+    {
+      "id": "es:gate-ece:PW65pwwU1Yr7q4kk",
+      "bookSlug": "gate-cross-digital",
+      "year": 1992,
+      "set": null,
+      "masterNumber": 25,
+      "printedNumber": 1,
+      "paperUrl": "https://www.madeeasy.in/uploads/files/1429purl_ec-gate_pyq_1987-1994.pdf",
+      "paperSha256": "2772690c620df5b60d60df33609571609c270ae94d7a4f4c8c083871e021d4da",
+      "paperFile": "cross-1992/madeeasy.pdf",
+      "parts": [
+        {
+          "page": 57,
+          "box": [
+            305.31600000000003,
+            584.496,
+            550.044,
+            738.144
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1992-ec-1-25.webp",
+      "imageSha256": "7bce5859019d2f80687871015661701686c4230a9756d47ecf32e09b52585049",
+      "width": 567,
+      "height": 366,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 25,
+      "printedPart": ".25",
+      "sourcePaperCode": "EC",
+      "clarification": "The numbered paper assigns two marks to each Part A question. The companion drawing shows the two separate XOR inputs."
     }
   ]
 }

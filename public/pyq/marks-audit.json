@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-12-03T08:21:32.388Z",
-  "bankVersion": "gate-and-cs-exams-1990-2026-v57-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v58-checked-practice",
   "policyVersion": "gate-paper-allocation-marks-v2",
   "scope": "Every GATE-derived row shipped in the bank (CSE, IT, DA/AI overlap, ECE/EE Digital Logic, and cross-branch Engineering Mathematics). Non-GATE collections are reported but not modified.",
   "result": {
@@ -9,14 +9,14 @@
     "gateQuestionCount": 4043,
     "gateMissingBefore": 2722,
     "gateNewlyAssigned": 2722,
-    "gateCorrectedExisting": 186,
+    "gateCorrectedExisting": 189,
     "gateAssignedAfter": 4043,
     "gateMissingAfter": 0,
     "nonGateMissingUnchanged": 7
   },
   "markDistributionAfter": {
-    "1": 1680,
-    "2": 2293,
+    "1": 1677,
+    "2": 2296,
     "4": 1,
     "5": 61,
     "6": 1,
@@ -24,11 +24,11 @@
     "10": 5
   },
   "evidenceCounts": {
-    "archive-canonical-url": 60,
+    "archive-canonical-url": 58,
     "archive-structured-metadata": 91,
     "legacy-question-page-and-paper-section": 16,
     "official-pdf-answer-key": 2187,
-    "original-question-paper": 1357,
+    "original-question-paper": 1359,
     "published-paper-numbering-rule": 332
   },
   "modernCompletePaperChecks": [
@@ -85,8 +85,8 @@
       "assignedCount": 259,
       "missingCount": 0,
       "markDistribution": {
-        "1": 107,
-        "2": 128,
+        "1": 105,
+        "2": 130,
         "4": 1,
         "5": 16,
         "8": 2,
@@ -109,8 +109,8 @@
       "assignedCount": 2910,
       "missingCount": 0,
       "markDistribution": {
-        "1": 1217,
-        "2": 1647,
+        "1": 1216,
+        "2": 1648,
         "5": 45,
         "6": 1
       }
@@ -220,9 +220,9 @@
       "questionCount": 4,
       "assignedCount": 4,
       "missingCount": 0,
-      "representedMarkSum": 18,
+      "representedMarkSum": 20,
       "markDistribution": {
-        "1": 2,
+        "2": 2,
         "8": 2
       }
     },
@@ -3257,10 +3257,10 @@
       "questionCount": 24,
       "assignedCount": 24,
       "missingCount": 0,
-      "representedMarkSum": 49,
+      "representedMarkSum": 50,
       "markDistribution": {
-        "1": 8,
-        "2": 13,
+        "1": 7,
+        "2": 14,
         "5": 3
       }
     },
@@ -4493,7 +4493,7 @@
     "es:gate-ece:bTUNUWjZBtCIxnnK": "archive-canonical-url",
     "es:gate-ece:btw1Je5YVlu0vbTb": "original-question-paper",
     "es:gate-ece:bUnvcfo0A8yU7nMw": "archive-canonical-url",
-    "es:gate-ece:bV40PtUdhKWZEyt1": "archive-canonical-url",
+    "es:gate-ece:bV40PtUdhKWZEyt1": "original-question-paper",
     "es:gate-ece:BXAnDF8YERNBGGqU": "official-pdf-answer-key",
     "es:gate-ece:bytwbLbs0YLjtniP": "official-pdf-answer-key",
     "es:gate-ece:C8n3q7rrNqrappuq": "official-pdf-answer-key",
@@ -4629,7 +4629,7 @@
     "es:gate-ece:pFpxHa0B5mOtsKcg": "archive-canonical-url",
     "es:gate-ece:PK1s5sB5moV47Ado": "original-question-paper",
     "es:gate-ece:PVxHrxlI65rkvN9j": "official-pdf-answer-key",
-    "es:gate-ece:PW65pwwU1Yr7q4kk": "archive-canonical-url",
+    "es:gate-ece:PW65pwwU1Yr7q4kk": "original-question-paper",
     "es:gate-ece:PyI763ws9pV9rwSh": "archive-canonical-url",
     "es:gate-ece:q1vzhKkRnjPtk5NA": "archive-canonical-url",
     "es:gate-ece:q2Fp440oyvT58oGp": "official-pdf-answer-key",
@@ -45891,6 +45891,45 @@
       "marks": 2,
       "evidence": "original-question-paper",
       "sourceUrl": "https://questions.examside.com/past-years/gate/question/a-pulse-train-with-a-frequency-of-1-mhz-is-counted-using-a-m-gate-ece-1993-marks-1-t7lx8jcocg6npvjh.htm"
+    },
+    {
+      "id": "es:gate-cse:zlNbDKN7QAJU3bMD",
+      "bookSlug": "gate-cse",
+      "paperLabel": "GATE CSE 1992",
+      "year": 1992,
+      "set": null,
+      "number": "11",
+      "subjectSlug": "discrete-mathematics",
+      "previousMarks": 1,
+      "marks": 2,
+      "evidence": "archive-structured-metadata",
+      "sourceUrl": "https://questions.examside.com/past-years/year-wise/gate/gate-cse/gate-cse-1992/zlNbDKN7QAJU3bMD"
+    },
+    {
+      "id": "es:gate-ece:bV40PtUdhKWZEyt1",
+      "bookSlug": "gate-cross-digital",
+      "paperLabel": "GATE ECE 1992",
+      "year": 1992,
+      "set": null,
+      "number": "42",
+      "subjectSlug": "digital-logic",
+      "previousMarks": 1,
+      "marks": 2,
+      "evidence": "original-question-paper",
+      "sourceUrl": "https://questions.examside.com/past-years/gate/question/the-logic-realized-by-the-circuit-shown-in-figure-is-gate-ece-1992-marks-1-bv40ptudhkwzeyt1.htm"
+    },
+    {
+      "id": "es:gate-ece:PW65pwwU1Yr7q4kk",
+      "bookSlug": "gate-cross-digital",
+      "paperLabel": "GATE ECE 1992",
+      "year": 1992,
+      "set": null,
+      "number": "71",
+      "subjectSlug": "digital-logic",
+      "previousMarks": 1,
+      "marks": 2,
+      "evidence": "original-question-paper",
+      "sourceUrl": "https://questions.examside.com/past-years/gate/question/the-initial-contents-of-the-4-bit-serial-in-parallel-out-rig-gate-ece-1992-marks-1-pw65pwwu1yr7q4kk.htm"
     }
   ],
   "unresolvedGateQuestions": [],

@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v57-checked-practice",
-  "generatedAt": "2026-12-04T15:25:51.032Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v58-checked-practice",
+  "generatedAt": "2026-12-04T15:39:30.000Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -295,7 +295,7 @@
     {
       "slug": "coa",
       "label": "Computer Organization",
-      "count": 294,
+      "count": 293,
       "file": "/pyq/subjects/coa.json",
       "topics": [
         {
@@ -316,7 +316,7 @@
         {
           "slug": "io-interface",
           "label": "IO Interface",
-          "count": 14
+          "count": 13
         },
         {
           "slug": "interrupt",
@@ -724,7 +724,7 @@
     {
       "slug": "computer-networks",
       "label": "Computer Network",
-      "count": 257,
+      "count": 258,
       "file": "/pyq/subjects/computer-networks.json",
       "topics": [
         {
@@ -735,7 +735,7 @@
         {
           "slug": "physical-layer",
           "label": "Physical Layer",
-          "count": 8
+          "count": 9
         },
         {
           "slug": "data-link-layer",
@@ -1078,7 +1078,7 @@
         {
           "slug": "coa",
           "label": "Computer Organization",
-          "count": 226,
+          "count": 225,
           "file": "/pyq/subjects/coa.json",
           "topics": [
             {
@@ -1099,7 +1099,7 @@
             {
               "slug": "io-interface",
               "label": "IO Interface",
-              "count": 12
+              "count": 11
             },
             {
               "slug": "interrupt",
@@ -1507,7 +1507,7 @@
         {
           "slug": "computer-networks",
           "label": "Computer Network",
-          "count": 194,
+          "count": 195,
           "file": "/pyq/subjects/computer-networks.json",
           "topics": [
             {
@@ -1518,7 +1518,7 @@
             {
               "slug": "physical-layer",
               "label": "Physical Layer",
-              "count": 6
+              "count": 7
             },
             {
               "slug": "data-link-layer",
@@ -3986,10 +3986,10 @@
     "assignedCount": 4043,
     "missingCount": 0,
     "newlyAssignedCount": 2722,
-    "correctedExistingCount": 186,
+    "correctedExistingCount": 189,
     "distribution": {
-      "1": 1680,
-      "2": 2293,
+      "1": 1677,
+      "2": 2296,
       "4": 1,
       "5": 61,
       "6": 1,

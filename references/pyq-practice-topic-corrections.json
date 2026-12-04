@@ -1233,5 +1233,55 @@
     "subjectSlug": "digital-logic",
     "topicSlug": "combinational-circuit",
     "reason": "Traces the output of a four-bit combinational equality comparator."
+  },
+  "go:892": {
+    "subjectSlug": "engineering-mathematics",
+    "topicSlug": "calculus",
+    "reason": "Identifies a Taylor series by tracing its terms."
+  },
+  "go:903": {
+    "subjectSlug": "algorithms",
+    "topicSlug": "complexity-theory",
+    "reason": "Uses two reductions to establish NP-completeness."
+  },
+  "go:918": {
+    "subjectSlug": "computer-networks",
+    "topicSlug": "transport-layer-protocol",
+    "reason": "Identifies the endpoint service of the transport layer."
+  },
+  "go:937": {
+    "subjectSlug": "coa",
+    "topicSlug": "alu-data-path-and-control-unit",
+    "reason": "Analyzes the operation selected by ALU control inputs."
+  },
+  "go:947": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "intermediate-code-generation",
+    "reason": "Follows semantic actions to generate three-address code."
+  },
+  "go:949": {
+    "subjectSlug": "engineering-mathematics",
+    "topicSlug": "probability-statistics",
+    "reason": "Computes an expectation with pairwise indicator variables."
+  },
+  "go:958": {
+    "subjectSlug": "discrete-mathematics",
+    "topicSlug": "propositional-logic",
+    "reason": "Translates logic-program clauses into predicate formulas."
+  },
+  "go:961": {
+    "subjectSlug": "other-optional",
+    "topicSlug": "software-engineering",
+    "reason": "Traces dynamic method dispatch through typed references."
+  },
+  "go:962": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Compares static and dynamic linking."
+  },
+  "go:971": {
+    "subjectSlug": "c-programming",
+    "topicSlug": "loops",
+    "reason": "Characterizes the output of a nested loop with divisibility tests."
   }
 }

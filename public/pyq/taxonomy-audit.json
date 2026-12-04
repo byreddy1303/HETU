@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v46-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v47-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -9,12 +9,12 @@
     "audited-source-scope": 1225,
     "broad-topic-tag": 8,
     "content-rule": 91,
-    "manual-content-audit": 396,
-    "ordered-topic-tag": 2069,
+    "manual-content-audit": 405,
+    "ordered-topic-tag": 2061,
     "subject-rule": 267,
-    "topic-rule": 278
+    "topic-rule": 277
   },
-  "manualCorrectionCount": 396,
+  "manualCorrectionCount": 405,
   "manualCorrections": [
     {
       "id": "es:gate-da:mdj6jatk",
@@ -3365,6 +3365,24 @@
       "reason": "Uses clocked D flip-flops to delay a waveform."
     },
     {
+      "id": "go:892",
+      "year": 2003,
+      "set": null,
+      "number": "1",
+      "subjectSlug": "engineering-mathematics",
+      "topicSlug": "calculus",
+      "reason": "Identifies a Taylor series by tracing its terms."
+    },
+    {
+      "id": "go:903",
+      "year": 2003,
+      "set": null,
+      "number": "12",
+      "subjectSlug": "algorithms",
+      "topicSlug": "complexity-theory",
+      "reason": "Uses two reductions to establish NP-completeness."
+    },
+    {
       "id": "go:914",
       "year": 2003,
       "set": null,
@@ -3383,6 +3401,15 @@
       "reason": "Tests block-size tradeoffs in a fixed-block file system."
     },
     {
+      "id": "go:918",
+      "year": 2003,
+      "set": null,
+      "number": "28",
+      "subjectSlug": "computer-networks",
+      "topicSlug": "transport-layer-protocol",
+      "reason": "Identifies the endpoint service of the transport layer."
+    },
+    {
       "id": "go:925",
       "year": 2003,
       "set": null,
@@ -3390,6 +3417,15 @@
       "subjectSlug": "algorithms",
       "topicSlug": "recurrence-relation",
       "reason": "Evaluates a sequence given by an explicit recurrence relation."
+    },
+    {
+      "id": "go:937",
+      "year": 2003,
+      "set": null,
+      "number": "46",
+      "subjectSlug": "coa",
+      "topicSlug": "alu-data-path-and-control-unit",
+      "reason": "Analyzes the operation selected by ALU control inputs."
     },
     {
       "id": "go:946",
@@ -3401,13 +3437,58 @@
       "reason": "Traces a syntax-directed postfix translation scheme."
     },
     {
+      "id": "go:947",
+      "year": 2003,
+      "set": null,
+      "number": "59",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "intermediate-code-generation",
+      "reason": "Follows semantic actions to generate three-address code."
+    },
+    {
+      "id": "go:949",
+      "year": 2003,
+      "set": null,
+      "number": "61",
+      "subjectSlug": "engineering-mathematics",
+      "topicSlug": "probability-statistics",
+      "reason": "Computes an expectation with pairwise indicator variables."
+    },
+    {
+      "id": "go:958",
+      "year": 2003,
+      "set": null,
+      "number": "71",
+      "subjectSlug": "discrete-mathematics",
+      "topicSlug": "propositional-logic",
+      "reason": "Translates logic-program clauses into predicate formulas."
+    },
+    {
       "id": "go:961",
       "year": 2003,
       "set": null,
       "number": "75",
+      "subjectSlug": "other-optional",
+      "topicSlug": "software-engineering",
+      "reason": "Traces dynamic method dispatch through typed references."
+    },
+    {
+      "id": "go:962",
+      "year": 2003,
+      "set": null,
+      "number": "76",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "compiler-phases",
+      "reason": "Compares static and dynamic linking."
+    },
+    {
+      "id": "go:971",
+      "year": 2003,
+      "set": null,
+      "number": "88",
       "subjectSlug": "c-programming",
-      "topicSlug": "function",
-      "reason": "Tests method dispatch and dynamic binding."
+      "topicSlug": "loops",
+      "reason": "Characterizes the output of a nested loop with divisibility tests."
     },
     {
       "id": "go:977",
@@ -3595,12 +3676,12 @@
     },
     {
       "slug": "discrete-mathematics",
-      "count": 398,
+      "count": 399,
       "topics": [
         {
           "slug": "propositional-logic",
           "label": "Propositional and Predicate Logic",
-          "count": 92
+          "count": 93
         },
         {
           "slug": "set-theory",
@@ -3656,7 +3737,7 @@
     },
     {
       "slug": "engineering-mathematics",
-      "count": 752,
+      "count": 754,
       "topics": [
         {
           "slug": "linear-algebra",
@@ -3666,18 +3747,18 @@
         {
           "slug": "calculus",
           "label": "Calculus",
-          "count": 99
+          "count": 100
         },
         {
           "slug": "probability-statistics",
           "label": "Probability & Statistics",
-          "count": 301
+          "count": 302
         }
       ]
     },
     {
       "slug": "digital-logic",
-      "count": 515,
+      "count": 514,
       "topics": [
         {
           "slug": "number-system",
@@ -3692,7 +3773,7 @@
         {
           "slug": "combinational-circuit",
           "label": "Combinational Circuit",
-          "count": 122
+          "count": 121
         },
         {
           "slug": "sequential-circuit",
@@ -3703,7 +3784,7 @@
     },
     {
       "slug": "coa",
-      "count": 288,
+      "count": 289,
       "topics": [
         {
           "slug": "machine-instruction",
@@ -3718,7 +3799,7 @@
         {
           "slug": "alu-data-path-and-control-unit",
           "label": "ALU Data Path and Control Unit",
-          "count": 26
+          "count": 27
         },
         {
           "slug": "io-interface",
@@ -3754,7 +3835,7 @@
     },
     {
       "slug": "c-programming",
-      "count": 157,
+      "count": 156,
       "topics": [
         {
           "slug": "arithmetic-operation",
@@ -3769,17 +3850,17 @@
         {
           "slug": "loops",
           "label": "Loops",
-          "count": 21
+          "count": 22
         },
         {
           "slug": "array-and-pointer",
           "label": "Array and Pointer",
-          "count": 47
+          "count": 46
         },
         {
           "slug": "function",
           "label": "Function",
-          "count": 73
+          "count": 72
         }
       ]
     },
@@ -3846,12 +3927,12 @@
     },
     {
       "slug": "algorithms",
-      "count": 375,
+      "count": 372,
       "topics": [
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 92
+          "count": 89
         },
         {
           "slug": "recurrence-relation",
@@ -3866,7 +3947,7 @@
         {
           "slug": "complexity-theory",
           "label": "Complexity Classes and Reductions",
-          "count": 16
+          "count": 17
         },
         {
           "slug": "divide-and-conquer",
@@ -3881,7 +3962,7 @@
         {
           "slug": "sorting",
           "label": "Sorting",
-          "count": 49
+          "count": 48
         },
         {
           "slug": "greedy-technique",
@@ -3988,17 +4069,17 @@
         {
           "slug": "intermediate-code-generation",
           "label": "Intermediate Code Generation",
-          "count": 14
+          "count": 15
         },
         {
           "slug": "runtime-environment",
           "label": "Runtime Environment",
-          "count": 18
+          "count": 17
         },
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 14
+          "count": 15
         },
         {
           "slug": "code-optimization",
@@ -4008,7 +4089,7 @@
         {
           "slug": "matching",
           "label": "Matching",
-          "count": 4
+          "count": 3
         }
       ]
     },
@@ -4121,7 +4202,7 @@
         {
           "slug": "osi-layer",
           "label": "OSI Layer",
-          "count": 18
+          "count": 17
         },
         {
           "slug": "physical-layer",
@@ -4141,7 +4222,7 @@
         {
           "slug": "transport-layer-protocol",
           "label": "Transport Layer Protocol",
-          "count": 37
+          "count": 38
         },
         {
           "slug": "application-layer-protocols",
@@ -4157,12 +4238,12 @@
     },
     {
       "slug": "other-optional",
-      "count": 40,
+      "count": 41,
       "topics": [
         {
           "slug": "software-engineering",
           "label": "Software Engineering",
-          "count": 40
+          "count": 41
         }
       ]
     }

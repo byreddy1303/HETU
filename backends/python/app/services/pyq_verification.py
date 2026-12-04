@@ -6,6 +6,7 @@ import hashlib
 from html import escape
 import json
 import os
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -59,7 +60,10 @@ def reviewed_practice_content(question: dict, review: dict | None, static_dir: P
         if key in review and (type(review.get(key)) is not int or not 1 <= review[key] <= max_slot):
             return None
     printed_part = review.get("printedPart", "")
-    if "printedPart" in review and (printed_part not in ("a", "b") or "printedNumber" not in review):
+    if "printedPart" in review and (
+        "printedNumber" not in review or not isinstance(printed_part, str)
+        or not re.fullmatch(r"[ab]|\.[1-9][0-9]?", printed_part)
+    ):
         return None
     penalty = review.get("wrongAnswerPenaltyThirds")
     if "wrongAnswerPenaltyThirds" in review and penalty is None:

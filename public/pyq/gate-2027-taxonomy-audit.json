@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v47-checked-practice",
-  "bankGeneratedAt": "2026-12-04T04:33:21.687Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v48-checked-practice",
+  "bankGeneratedAt": "2026-12-04T04:39:46.303Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -42,21 +42,21 @@
     "bankTopicCount": 100,
     "canonicalSubjectQuestionCounts": {
       "discrete-mathematics": 399,
-      "engineering-mathematics": 754,
+      "engineering-mathematics": 755,
       "digital-logic": 514,
       "coa": 289,
-      "programming-data-structures": 386,
-      "algorithms": 372,
+      "programming-data-structures": 385,
+      "algorithms": 371,
       "theory-of-computation": 307,
-      "compiler-design": 174,
-      "operating-systems": 322,
+      "compiler-design": 176,
+      "operating-systems": 321,
       "databases": 249,
       "computer-networks": 257,
       "general-aptitude": 270
     },
     "questionScopeCounts": {
-      "current": 4116,
-      "supporting": 126,
+      "current": 4115,
+      "supporting": 127,
       "historical": 52,
       "review-required": 40
     },
@@ -87,12 +87,12 @@
       "unsupported": 90
     },
     "answerProvenanceKinds": {
-      "examside-key": 319,
-      "gateoverflow_top_answer": 25,
-      "independent_paper_review": 1070,
+      "examside-key": 311,
+      "gateoverflow_top_answer": 23,
+      "independent_paper_review": 1124,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
-      "legacy-structured": 444,
+      "legacy-structured": 400,
       "missing": 3,
       "official_key": 1,
       "official-answer-key": 5,
@@ -909,7 +909,7 @@
       "canonicalSubjectId": "engineering-mathematics",
       "topicSlug": "probability-statistics",
       "status": "current",
-      "questionCount": 302
+      "questionCount": 303
     },
     {
       "bankSubjectSlug": "digital-logic",
@@ -1035,7 +1035,7 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "function",
       "status": "current",
-      "questionCount": 72
+      "questionCount": 71
     },
     {
       "bankSubjectSlug": "data-structure",
@@ -1119,7 +1119,7 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "asymptotic-notation",
       "status": "current",
-      "questionCount": 89
+      "questionCount": 88
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1301,14 +1301,14 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "runtime-environment",
       "status": "current",
-      "questionCount": 17
+      "questionCount": 18
     },
     {
       "bankSubjectSlug": "compiler-design",
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "compiler-phases",
       "status": "supporting",
-      "questionCount": 15
+      "questionCount": 16
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1378,7 +1378,7 @@
       "canonicalSubjectId": "operating-systems",
       "topicSlug": "system-call",
       "status": "current",
-      "questionCount": 16
+      "questionCount": 15
     },
     {
       "bankSubjectSlug": "operating-systems",
@@ -1413,7 +1413,7 @@
       "canonicalSubjectId": "databases",
       "topicSlug": "normal-form",
       "status": "current",
-      "questionCount": 55
+      "questionCount": 54
     },
     {
       "bankSubjectSlug": "databases",
@@ -1427,7 +1427,7 @@
       "canonicalSubjectId": "databases",
       "topicSlug": "integrity-constraints",
       "status": "current",
-      "questionCount": 14
+      "questionCount": 15
     },
     {
       "bankSubjectSlug": "databases",

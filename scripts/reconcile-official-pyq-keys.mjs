@@ -29,11 +29,20 @@ for (const paper of [...OFFICIAL_KEY_REVIEW.papers, ...INDEPENDENT_KEY_REVIEW.pa
   const originalQuestionCount = paper.questionCount ?? 65;
   const maxSlot = bookSlug === 'gate-cse' ? originalQuestionCount : 100;
   const coverage = [...paper.rows, ...(paper.withheld ?? [])];
+  const archiveSubset = paper.coverage === 'archived-subset';
+  if (archiveSubset) {
+    const archiveUids = [...byId.values()].filter((q) =>
+      q.bookSlug === bookSlug && q.year === paper.year && q.set === paper.set
+    ).map((q) => q.id);
+    const reviewedUids = new Set(coverage.map((row) => row.id));
+    if (reviewedUids.size !== archiveUids.length || archiveUids.some((uid) => !reviewedUids.has(uid)))
+      throw new Error(`Incomplete archive review: ${bookSlug}/${paper.year}/${paper.set}`);
+  }
   if (
     !paper.rows.length ||
     new Set(coverage.map((r) => r.number)).size !== coverage.length ||
     coverage.some((r) => !Number.isInteger(r.number) || r.number < 1 || r.number > maxSlot) ||
-    (bookSlug === 'gate-cse' &&
+    (bookSlug === 'gate-cse' && !archiveSubset &&
       (coverage.length !== originalQuestionCount ||
         coverage.reduce((sum, r) => sum + r.marks, 0) !== (paper.totalMarks ?? 100)))
   )

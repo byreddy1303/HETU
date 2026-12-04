@@ -1283,5 +1283,25 @@
     "subjectSlug": "c-programming",
     "topicSlug": "loops",
     "reason": "Characterizes the output of a nested loop with divisibility tests."
+  },
+  "go:822": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "runtime-environment",
+    "reason": "Relates activation records to the dynamic call stack."
+  },
+  "go:840": {
+    "subjectSlug": "engineering-mathematics",
+    "topicSlug": "probability-statistics",
+    "reason": "Uses the geometric distribution to compute an expected comparison count."
+  },
+  "go:850": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Examines how dynamic linking resolves library symbols."
+  },
+  "go:855": {
+    "subjectSlug": "databases",
+    "topicSlug": "integrity-constraints",
+    "reason": "Uses a relation instance as a counterexample to a functional dependency."
   }
 }

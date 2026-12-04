@@ -66,6 +66,18 @@ def main():
     paper_orders = defaultdict(list)
     cse_paper_sizes = {(p['year'], p['set']): p.get('questionCount', 65)
                        for p in papers if p.get('bookSlug', 'gate-cse') == 'gate-cse'}
+    partial_cse_papers = set()
+    for paper in independent['papers']:
+        if paper.get('coverage') != 'archived-subset':
+            continue
+        book = paper.get('bookSlug', 'gate-cse')
+        year, set_number = paper['year'], paper['set']
+        archived = {q['id'] for q in questions.values()
+                    if (q['bookSlug'], q['year'], q['set']) == (book, year, set_number)}
+        reviewed = {r['id'] for r in paper['rows'] + paper.get('withheld', [])}
+        assert archived == reviewed, (book, year, set_number)
+        if book == 'gate-cse':
+            partial_cse_papers.add((year, set_number))
     documents = {}
     # Reproduce embedded source images in the original render order.
     render_order = sorted(
@@ -186,7 +198,7 @@ def main():
     for paper, order in paper_orders.items():
         max_slot = cse_paper_sizes[(paper[1], paper[2])] if paper[0] == 'gate-cse' else 100
         assert len(order) == len(set(order)) and all(1 <= n <= max_slot for n in order), paper
-        if paper[0] == 'gate-cse':
+        if paper[0] == 'gate-cse' and paper[1:3] not in partial_cse_papers:
             assert sorted(order) == list(range(1, max_slot + 1)), f'Invalid question order: {paper}'
     print(json.dumps({'verifiedQuestions': len(reviews),
                       'officialCsePapers': sum(p.get('bookSlug', 'gate-cse') == 'gate-cse' for p in evidence['papers']),

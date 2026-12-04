@@ -1,5 +1,5 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v47-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v48-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
@@ -9,12 +9,12 @@
     "audited-source-scope": 1225,
     "broad-topic-tag": 8,
     "content-rule": 91,
-    "manual-content-audit": 405,
-    "ordered-topic-tag": 2061,
+    "manual-content-audit": 407,
+    "ordered-topic-tag": 2060,
     "subject-rule": 267,
-    "topic-rule": 277
+    "topic-rule": 276
   },
-  "manualCorrectionCount": 405,
+  "manualCorrectionCount": 407,
   "manualCorrections": [
     {
       "id": "es:gate-da:mdj6jatk",
@@ -3162,9 +3162,9 @@
       "year": 2002,
       "set": null,
       "number": "1.17",
-      "subjectSlug": "c-programming",
-      "topicSlug": "function",
-      "reason": "Tests activation records and recursive function calls."
+      "subjectSlug": "compiler-design",
+      "topicSlug": "runtime-environment",
+      "reason": "Relates activation records to the dynamic call stack."
     },
     {
       "id": "go:8243",
@@ -3266,6 +3266,15 @@
       "reason": "Tests associativity and commutativity of a Boolean operator."
     },
     {
+      "id": "go:840",
+      "year": 2002,
+      "set": null,
+      "number": "2.10",
+      "subjectSlug": "engineering-mathematics",
+      "topicSlug": "probability-statistics",
+      "reason": "Uses the geometric distribution to compute an expected comparison count."
+    },
+    {
       "id": "go:8400",
       "year": 2015,
       "set": 3,
@@ -3315,9 +3324,18 @@
       "year": 2002,
       "set": null,
       "number": "2.20",
-      "subjectSlug": "operating-systems",
-      "topicSlug": "system-call",
-      "reason": "Tests a dynamic-linking security concern at load time."
+      "subjectSlug": "compiler-design",
+      "topicSlug": "compiler-phases",
+      "reason": "Examines how dynamic linking resolves library symbols."
+    },
+    {
+      "id": "go:855",
+      "year": 2002,
+      "set": null,
+      "number": "2.25",
+      "subjectSlug": "databases",
+      "topicSlug": "integrity-constraints",
+      "reason": "Uses a relation instance as a counterexample to a functional dependency."
     },
     {
       "id": "go:8555",
@@ -3737,7 +3755,7 @@
     },
     {
       "slug": "engineering-mathematics",
-      "count": 754,
+      "count": 755,
       "topics": [
         {
           "slug": "linear-algebra",
@@ -3752,7 +3770,7 @@
         {
           "slug": "probability-statistics",
           "label": "Probability & Statistics",
-          "count": 302
+          "count": 303
         }
       ]
     },
@@ -3835,7 +3853,7 @@
     },
     {
       "slug": "c-programming",
-      "count": 156,
+      "count": 155,
       "topics": [
         {
           "slug": "arithmetic-operation",
@@ -3860,7 +3878,7 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 72
+          "count": 71
         }
       ]
     },
@@ -3927,12 +3945,12 @@
     },
     {
       "slug": "algorithms",
-      "count": 372,
+      "count": 371,
       "topics": [
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 89
+          "count": 88
         },
         {
           "slug": "recurrence-relation",
@@ -4049,7 +4067,7 @@
     },
     {
       "slug": "compiler-design",
-      "count": 174,
+      "count": 176,
       "topics": [
         {
           "slug": "lexical-analysis",
@@ -4074,12 +4092,12 @@
         {
           "slug": "runtime-environment",
           "label": "Runtime Environment",
-          "count": 17
+          "count": 18
         },
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 15
+          "count": 16
         },
         {
           "slug": "code-optimization",
@@ -4095,7 +4113,7 @@
     },
     {
       "slug": "operating-systems",
-      "count": 322,
+      "count": 321,
       "topics": [
         {
           "slug": "process",
@@ -4135,7 +4153,7 @@
         {
           "slug": "system-call",
           "label": "System Call",
-          "count": 16
+          "count": 15
         },
         {
           "slug": "thread",
@@ -4166,7 +4184,7 @@
         {
           "slug": "normal-form",
           "label": "Normal Form",
-          "count": 55
+          "count": 54
         },
         {
           "slug": "transactions",
@@ -4176,7 +4194,7 @@
         {
           "slug": "integrity-constraints",
           "label": "Integrity Constraints",
-          "count": 14
+          "count": 15
         },
         {
           "slug": "sql",

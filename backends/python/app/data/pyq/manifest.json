@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v47-checked-practice",
-  "generatedAt": "2026-12-04T04:33:21.687Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v48-checked-practice",
+  "generatedAt": "2026-12-04T04:39:46.303Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -244,7 +244,7 @@
     {
       "slug": "engineering-mathematics",
       "label": "Engineering Mathematics",
-      "count": 754,
+      "count": 755,
       "file": "/pyq/subjects/engineering-mathematics.json",
       "topics": [
         {
@@ -260,7 +260,7 @@
         {
           "slug": "probability-statistics",
           "label": "Probability & Statistics",
-          "count": 302
+          "count": 303
         }
       ]
     },
@@ -348,7 +348,7 @@
     {
       "slug": "c-programming",
       "label": "C Programming",
-      "count": 156,
+      "count": 155,
       "file": "/pyq/subjects/c-programming.json",
       "topics": [
         {
@@ -374,7 +374,7 @@
         {
           "slug": "function",
           "label": "Function",
-          "count": 72
+          "count": 71
         }
       ]
     },
@@ -444,13 +444,13 @@
     {
       "slug": "algorithms",
       "label": "Algorithms",
-      "count": 372,
+      "count": 371,
       "file": "/pyq/subjects/algorithms.json",
       "topics": [
         {
           "slug": "asymptotic-notation",
           "label": "Asymptotic Notation",
-          "count": 89
+          "count": 88
         },
         {
           "slug": "recurrence-relation",
@@ -570,7 +570,7 @@
     {
       "slug": "compiler-design",
       "label": "Compiler Design",
-      "count": 174,
+      "count": 176,
       "file": "/pyq/subjects/compiler-design.json",
       "topics": [
         {
@@ -596,12 +596,12 @@
         {
           "slug": "runtime-environment",
           "label": "Runtime Environment",
-          "count": 17
+          "count": 18
         },
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 15
+          "count": 16
         },
         {
           "slug": "code-optimization",
@@ -618,7 +618,7 @@
     {
       "slug": "operating-systems",
       "label": "Operating Systems",
-      "count": 322,
+      "count": 321,
       "file": "/pyq/subjects/operating-systems.json",
       "topics": [
         {
@@ -659,7 +659,7 @@
         {
           "slug": "system-call",
           "label": "System Call",
-          "count": 16
+          "count": 15
         },
         {
           "slug": "thread",
@@ -692,7 +692,7 @@
         {
           "slug": "normal-form",
           "label": "Normal Form",
-          "count": 55
+          "count": 54
         },
         {
           "slug": "transactions",
@@ -702,7 +702,7 @@
         {
           "slug": "integrity-constraints",
           "label": "Integrity Constraints",
-          "count": 14
+          "count": 15
         },
         {
           "slug": "sql",
@@ -1027,7 +1027,7 @@
         {
           "slug": "engineering-mathematics",
           "label": "Engineering Mathematics",
-          "count": 242,
+          "count": 243,
           "file": "/pyq/subjects/engineering-mathematics.json",
           "topics": [
             {
@@ -1043,7 +1043,7 @@
             {
               "slug": "probability-statistics",
               "label": "Probability & Statistics",
-              "count": 80
+              "count": 81
             }
           ]
         },
@@ -1131,7 +1131,7 @@
         {
           "slug": "c-programming",
           "label": "C Programming",
-          "count": 123,
+          "count": 122,
           "file": "/pyq/subjects/c-programming.json",
           "topics": [
             {
@@ -1157,7 +1157,7 @@
             {
               "slug": "function",
               "label": "Function",
-              "count": 58
+              "count": 57
             }
           ]
         },
@@ -1227,13 +1227,13 @@
         {
           "slug": "algorithms",
           "label": "Algorithms",
-          "count": 275,
+          "count": 274,
           "file": "/pyq/subjects/algorithms.json",
           "topics": [
             {
               "slug": "asymptotic-notation",
               "label": "Asymptotic Notation",
-              "count": 68
+              "count": 67
             },
             {
               "slug": "recurrence-relation",
@@ -1353,7 +1353,7 @@
         {
           "slug": "compiler-design",
           "label": "Compiler Design",
-          "count": 165,
+          "count": 167,
           "file": "/pyq/subjects/compiler-design.json",
           "topics": [
             {
@@ -1379,12 +1379,12 @@
             {
               "slug": "runtime-environment",
               "label": "Runtime Environment",
-              "count": 14
+              "count": 15
             },
             {
               "slug": "compiler-phases",
               "label": "Compiler Phases and Symbol Tables",
-              "count": 15
+              "count": 16
             },
             {
               "slug": "code-optimization",
@@ -1401,7 +1401,7 @@
         {
           "slug": "operating-systems",
           "label": "Operating Systems",
-          "count": 275,
+          "count": 274,
           "file": "/pyq/subjects/operating-systems.json",
           "topics": [
             {
@@ -1442,7 +1442,7 @@
             {
               "slug": "system-call",
               "label": "System Call",
-              "count": 15
+              "count": 14
             },
             {
               "slug": "thread",
@@ -1475,7 +1475,7 @@
             {
               "slug": "normal-form",
               "label": "Normal Form",
-              "count": 44
+              "count": 43
             },
             {
               "slug": "transactions",
@@ -1485,7 +1485,7 @@
             {
               "slug": "integrity-constraints",
               "label": "Integrity Constraints",
-              "count": 11
+              "count": 12
             },
             {
               "slug": "sql",

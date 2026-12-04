@@ -1,20 +1,20 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v58-checked-practice",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v59-checked-practice",
   "questionCount": 4334,
   "uniqueQuestionCount": 4334,
   "unclassifiedCount": 0,
   "subjectCount": 14,
   "topicCount": 100,
   "classificationBasis": {
-    "audited-source-scope": 1216,
+    "audited-source-scope": 1214,
     "broad-topic-tag": 8,
     "content-rule": 90,
-    "manual-content-audit": 448,
+    "manual-content-audit": 450,
     "ordered-topic-tag": 2044,
     "subject-rule": 267,
     "topic-rule": 261
   },
-  "manualCorrectionCount": 448,
+  "manualCorrectionCount": 450,
   "manualCorrections": [
     {
       "id": "es:gate-cse:0jQbt9gXXZhW7gNR",
@@ -24,6 +24,15 @@
       "subjectSlug": "compiler-design",
       "topicSlug": "runtime-environment",
       "reason": "Explains a display used to locate nonlocal variables."
+    },
+    {
+      "id": "es:gate-cse:6GFzAjHgXljmRc80",
+      "year": 1991,
+      "set": null,
+      "number": "15",
+      "subjectSlug": "compiler-design",
+      "topicSlug": "compiler-phases",
+      "reason": "Identifies inter-module external symbol resolution performed by the linker."
     },
     {
       "id": "es:gate-cse:C7oNdZhNqUAg3wxs",
@@ -42,6 +51,15 @@
       "subjectSlug": "operating-systems",
       "topicSlug": "disk-scheduling",
       "reason": "Identifies low-level disk formatting and sector identification."
+    },
+    {
+      "id": "es:gate-cse:Jgnyu8zMGjlPtjZ4",
+      "year": 1991,
+      "set": null,
+      "number": "1",
+      "subjectSlug": "data-structure",
+      "topicSlug": "binary-tree",
+      "reason": "Computes a weighted external path length directly from the given binary tree."
     },
     {
       "id": "es:gate-cse:mhObGiyPYxso3jog",
@@ -4253,7 +4271,7 @@
     },
     {
       "slug": "data-structure",
-      "count": 229,
+      "count": 230,
       "topics": [
         {
           "slug": "array",
@@ -4278,7 +4296,7 @@
         {
           "slug": "binary-tree",
           "label": "Binary Tree",
-          "count": 42
+          "count": 43
         },
         {
           "slug": "binary-search-tree",
@@ -4314,7 +4332,7 @@
     },
     {
       "slug": "algorithms",
-      "count": 368,
+      "count": 367,
       "topics": [
         {
           "slug": "asymptotic-notation",
@@ -4354,7 +4372,7 @@
         {
           "slug": "greedy-technique",
           "label": "Greedy Technique",
-          "count": 14
+          "count": 13
         },
         {
           "slug": "minimum-spanning-tree",
@@ -4436,7 +4454,7 @@
     },
     {
       "slug": "compiler-design",
-      "count": 185,
+      "count": 186,
       "topics": [
         {
           "slug": "lexical-analysis",
@@ -4466,7 +4484,7 @@
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 23
+          "count": 24
         },
         {
           "slug": "code-optimization",
@@ -4482,7 +4500,7 @@
     },
     {
       "slug": "operating-systems",
-      "count": 318,
+      "count": 317,
       "topics": [
         {
           "slug": "process",
@@ -4522,7 +4540,7 @@
         {
           "slug": "system-call",
           "label": "System Call",
-          "count": 15
+          "count": 14
         },
         {
           "slug": "thread",

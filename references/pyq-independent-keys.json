@@ -31420,6 +31420,371 @@
         }
       ],
       "sourcePaperCode": "EC"
+    },
+    {
+      "year": 1991,
+      "set": null,
+      "bookSlug": "gate-cse",
+      "numbering": "printed",
+      "questionPaperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204230/GATE1991.pdf",
+      "questionPaperSha256": "f23e896a84ef380107c5bd0ac9dcdeb2bc614ae45d7b3fe8dbbfba1a94bd7ebd",
+      "retrievedOn": "2026-12-04",
+      "rows": [
+        {
+          "id": "es:gate-cse:2m7lQ61Ded9cCuIP",
+          "number": 26,
+          "printedNumber": 3,
+          "archiveNumber": "6",
+          "printedPart": ".7",
+          "marks": 2,
+          "type": "MSQ",
+          "key": "B",
+          "questionPage": 3,
+          "gradingNote": "LIFO removal gives 20,20,10,10,20 in that order.",
+          "contentSha256": "4ec715bdce791b44395bb677c4fb0d798397bec60831b156de57429121a7cf26",
+          "archiveMarks": 2,
+          "archiveAnswer": "B",
+          "section": "Technical",
+          "examSession": "CS paper",
+          "wrongAnswerPenaltyThirds": 0,
+          "choices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        {
+          "id": "es:gate-cse:v3US8I0nLZZLCRRo",
+          "number": 35,
+          "printedNumber": 5,
+          "archiveNumber": "7",
+          "printedPart": "c",
+          "marks": 2,
+          "type": "NAT",
+          "key": "25",
+          "questionPage": 5,
+          "gradingNote": "The final carry may traverse the first flip-flop and all three AND gates, giving a 40 ns period and 25 MHz. The feedback path to the third flip-flop alone takes 30 ns.",
+          "contentSha256": "fa1d7346aeb8a609ecfad2c238a0664903e1212d21bb55e5fc219c109e2b315a",
+          "archiveMarks": 2,
+          "archiveAnswer": 25,
+          "section": "Technical",
+          "examSession": "CS paper",
+          "wrongAnswerPenaltyThirds": 0,
+          "minimum": 25,
+          "maximum": 25,
+          "clarification": "Include the terminal carry on the right in the timing requirement. Enter the frequency in MHz."
+        },
+        {
+          "id": "es:gate-cse:Jgnyu8zMGjlPtjZ4",
+          "number": 8,
+          "printedNumber": 1,
+          "archiveNumber": "1",
+          "printedPart": ".8",
+          "marks": 2,
+          "type": "NAT",
+          "key": "144",
+          "questionPage": 1,
+          "gradingNote": "With root depth zero, the leaves 2,4,5,7 are at depth four, 9,10 at depth three and 15 at depth one. The weighted sum is 144.",
+          "contentSha256": "91d106f76883803fc4586c026c16a16bc4648771ec3a6d7fa9902e9182eb88b1",
+          "archiveMarks": 2,
+          "archiveAnswer": 144,
+          "section": "Technical",
+          "examSession": "CS paper",
+          "wrongAnswerPenaltyThirds": 0,
+          "minimum": 144,
+          "maximum": 144,
+          "clarification": "Take the root to have depth zero."
+        },
+        {
+          "id": "es:gate-cse:uv4m111yHzFlA0My",
+          "number": 25,
+          "printedNumber": 3,
+          "archiveNumber": "3",
+          "printedPart": ".6",
+          "marks": 2,
+          "type": "MSQ",
+          "key": "B,D,E",
+          "questionPage": 3,
+          "gradingNote": "Comparison sorting and disjoint-set operations take O(m log n) in a connected simple graph. Both O(mn) and O(m²) are also valid upper bounds. Comparing dense inputs rules out O(n²) and O(m+n).",
+          "contentSha256": "8d2b106e428db16fce5f7e207f01cb4afc140e4e51ab463ce82d3af76df7b7a3",
+          "archiveMarks": 2,
+          "archiveAnswer": [
+            "B",
+            "C",
+            "D"
+          ],
+          "section": "Technical",
+          "examSession": "CS paper",
+          "wrongAnswerPenaltyThirds": 0,
+          "choices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "clarification": "Use a connected simple graph. Select all valid worst-case asymptotic upper bounds for Kruskal’s algorithm with comparison sorting and disjoint sets."
+        },
+        {
+          "id": "es:gate-cse:xW9FkT7CDusoKYBh",
+          "number": 7,
+          "printedNumber": 1,
+          "archiveNumber": "4",
+          "printedPart": ".7",
+          "marks": 2,
+          "type": "NAT",
+          "key": "7",
+          "questionPage": 1,
+          "gradingNote": "There are 5! orderings, so six binary comparisons do not suffice. Two pair comparisons and one comparison of pair maxima establish a chain of three. Inserting the odd element and the remaining paired element takes two comparisons each.",
+          "contentSha256": "fdc5dfb8ea682b35337795afc07865ce4384e623834944e42d1a40d73c187a83",
+          "archiveMarks": 2,
+          "archiveAnswer": 7,
+          "section": "Technical",
+          "examSession": "CS paper",
+          "wrongAnswerPenaltyThirds": 0,
+          "minimum": 7,
+          "maximum": 7,
+          "clarification": "Assume five distinct elements and minimize the worst-case comparison count."
+        },
+        {
+          "id": "es:gate-cse:6GFzAjHgXljmRc80",
+          "number": 28,
+          "printedNumber": 3,
+          "archiveNumber": "15",
+          "printedPart": ".9",
+          "marks": 2,
+          "type": "MSQ",
+          "key": "B",
+          "questionPage": 4,
+          "gradingNote": "A link editor resolves external symbol names to definitions and addresses across program modules.",
+          "contentSha256": "3b83f11d8c6e9cbbb3aa17bb1858fefc6133683c8bfb88b579cb0aabf81acbfe",
+          "archiveMarks": 2,
+          "archiveAnswer": "B",
+          "section": "Technical",
+          "examSession": "CS paper",
+          "wrongAnswerPenaltyThirds": 0,
+          "choices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        {
+          "id": "es:gate-cse:8131U7rPhU8zPROH",
+          "number": 33,
+          "printedNumber": 3,
+          "archiveNumber": "20",
+          "printedPart": ".14",
+          "marks": 2,
+          "type": "MCQ",
+          "key": "D",
+          "questionPage": 7,
+          "gradingNote": "Every finite language is a finite union of singleton languages, all of which are regular. Being regular is the strongest listed property.",
+          "contentSha256": "39fa510dabe462f4304340cb1e004d65bb05eb0bcbc78ef14aa245bf0ec1a876",
+          "archiveMarks": 2,
+          "archiveAnswer": "C",
+          "section": "Technical",
+          "examSession": "CS paper",
+          "wrongAnswerPenaltyThirds": 0,
+          "choices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "questionPaper": {
+            "url": "https://www.gateexam.info/docs/papers/CS/CS-1991.pdf",
+            "sha256": "d397ad86b5ad4dc923691f8be0ad09efcfc7ee60b5783fb8542767fcd7303fed"
+          }
+        },
+        {
+          "id": "es:gate-cse:FHTDF1WVnfUtb7nI",
+          "number": 32,
+          "printedNumber": 3,
+          "archiveNumber": "21",
+          "printedPart": ".13",
+          "marks": 2,
+          "type": "MCQ",
+          "key": "A",
+          "questionPage": 4,
+          "gradingNote": "Members of L(s) consist of one or more 1s followed by 0. They start with 1, so they are in L(r), and are also in L(t). The string 0 witnesses that L(t) is strictly larger than L(s).",
+          "contentSha256": "3ea1209fcd4d11d43e726f3adae7929f76f9cc1cb397eadbf28b526e2f152699",
+          "archiveMarks": 2,
+          "archiveAnswer": "A",
+          "section": "Technical",
+          "examSession": "CS paper",
+          "wrongAnswerPenaltyThirds": 0,
+          "choices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        }
+      ],
+      "withheld": [
+        {
+          "id": "es:gate-cse:o4A0SQlzR4vkUXLZ",
+          "number": 15,
+          "printedNumber": 1,
+          "archiveNumber": "9",
+          "printedPart": ".15",
+          "marks": 2,
+          "questionPage": 2,
+          "reason": "The maximum is the symbolic binomial expression choosing two vertices out of n−k+1. The source supplies no numerical parameters or lettered choices."
+        },
+        {
+          "id": "es:gate-cse:AxoKeDW5AhGcBjvK",
+          "number": 62,
+          "printedNumber": 3,
+          "archiveNumber": "18",
+          "printedPart": ".10",
+          "questionPage": 4,
+          "reason": "The call-by-name statement is option D in a two-mark question asking for all true statements. It does not have a separate allocation."
+        },
+        {
+          "id": "es:gate-cse:RfHqSxG3lK8o3FS3",
+          "number": 63,
+          "printedNumber": 3,
+          "archiveNumber": "19",
+          "printedPart": ".10",
+          "questionPage": 4,
+          "reason": "The dynamic-allocation statement is option C in a group asking for all true statements. The original scores the whole group only."
+        },
+        {
+          "id": "es:gate-cse:sHTBp18mPN4bOZqk",
+          "number": 9,
+          "printedNumber": 1,
+          "archiveNumber": "5",
+          "printedPart": ".9",
+          "marks": 2,
+          "questionPage": 1,
+          "reason": "The numbered paper asks for the full sequence of node labels visited in inorder. It cannot be entered as one numeric response."
+        },
+        {
+          "id": "es:gate-cse:8lbfoY5iyMxBDAH2",
+          "number": 34,
+          "printedNumber": 5,
+          "archiveNumber": "8",
+          "printedPart": "b",
+          "marks": 4,
+          "questionPage": 5,
+          "reason": "The source assigns four marks and shows both minterms and don’t-cares. The archive drops the minterm list; the repaired question still requires a symbolic SOP expression."
+        },
+        {
+          "id": "es:gate-cse:B25uuIu5irUtDHVP",
+          "number": 37,
+          "printedNumber": 4,
+          "archiveNumber": "2",
+          "printedPart": ".3",
+          "marks": 2,
+          "questionPage": 5,
+          "reason": "The source requests construction of an optimal binary search tree for three identifiers. It does not print objective alternatives."
+        },
+        {
+          "id": "es:gate-cse:kPypOIZQvzq7SxHh",
+          "number": 54,
+          "printedNumber": 3,
+          "archiveNumber": "10",
+          "printedPart": ".11",
+          "questionPage": 4,
+          "reason": "This statement is printed as option A of one question asking for all false statements. The paper assigns two marks to the complete choice set and gives no mark for this extracted item."
+        },
+        {
+          "id": "es:gate-cse:pT3zpmqJIYwQGcVB",
+          "number": 55,
+          "printedNumber": 3,
+          "archiveNumber": "11",
+          "printedPart": ".11",
+          "questionPage": 4,
+          "reason": "The LRU statement is option D of one question asking for all false statements. The original uses a single two-mark choice set and gives no standalone grade."
+        },
+        {
+          "id": "es:gate-cse:7ZbppnjWclPDk09S",
+          "number": 56,
+          "printedNumber": 3,
+          "archiveNumber": "12",
+          "printedPart": ".11",
+          "questionPage": 4,
+          "reason": "The monitor statement is option C of one two-mark multi-select question. The source does not allocate a separate true-or-false mark."
+        },
+        {
+          "id": "es:gate-cse:FMRVORuWZlUbMzhJ",
+          "number": 57,
+          "printedNumber": 3,
+          "archiveNumber": "13",
+          "printedPart": ".11",
+          "questionPage": 4,
+          "reason": "The best-fit statement is option E of the paper’s question asking for all false statements. There is no original standalone item or allocation."
+        },
+        {
+          "id": "es:gate-cse:zGFKWzz2N5qODOEH",
+          "number": 22,
+          "printedNumber": 3,
+          "archiveNumber": "14",
+          "printedPart": ".3",
+          "marks": 2,
+          "questionPage": 3,
+          "reason": "No architecture is specified for the MAR. Secondary storage limits backing capacity rather than the address-space size, and the MAR option depends on whether it carries virtual or physical addresses."
+        },
+        {
+          "id": "es:gate-cse:lsBwgM8mmuBGAL2q",
+          "number": 60,
+          "printedNumber": 3,
+          "archiveNumber": "16",
+          "printedPart": ".11",
+          "questionPage": 4,
+          "reason": "The critical-section statement is option B of a single multiple-select question. It has no independent original mark or response."
+        },
+        {
+          "id": "es:gate-cse:6iYYSZS26XolR1pV",
+          "number": 16,
+          "printedNumber": 2,
+          "archiveNumber": "17",
+          "printedPart": ".1",
+          "marks": 2,
+          "questionPage": 2,
+          "reason": "The original requires matching four interface standards to definitions, without a printed list of possible complete mappings."
+        }
+      ],
+      "coverage": "archived-subset"
+    },
+    {
+      "year": 1991,
+      "set": null,
+      "bookSlug": "gate-cross-digital",
+      "numbering": "printed",
+      "questionPaperUrl": "https://www.gateexam.info/docs/papers/EC/EC-1991.pdf",
+      "questionPaperSha256": "6c3632f94a21cf2e55510a360a2ebca3d5f2eb6401767b00badfd9a2fd7554cb",
+      "retrievedOn": "2026-12-04",
+      "rows": [],
+      "withheld": [
+        {
+          "id": "es:gate-ece:zVM9kPwaBSQKa1NB",
+          "number": 68,
+          "printedNumber": 9,
+          "archiveNumber": "32",
+          "marks": 10,
+          "questionPage": 12,
+          "reason": "Q9 asks for Karnaugh-map simplification and a drawn realization with only two-input NAND gates. The symbolic expression and schematic have no machine-scored format."
+        },
+        {
+          "id": "es:gate-ece:S1fB8kb0aOTyYAyz",
+          "number": 29,
+          "printedNumber": 1,
+          "archiveNumber": "72",
+          "printedPart": ".29",
+          "questionPage": 7,
+          "reason": "Q1.29 requires identifying the input connected to each output of an S-R device. Both blanks are symbolic and the original has no choices for a complete assignment."
+        }
+      ],
+      "sourcePaperCode": "EC"
     }
   ]
 }

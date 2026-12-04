@@ -32,8 +32,8 @@
       "msqPartialCredit": false
     }
   },
-  "bankVersion": "gate-and-cs-exams-1990-2026-v58-checked-practice",
-  "bankGeneratedAt": "2026-12-04T15:39:30.000Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v59-checked-practice",
+  "bankGeneratedAt": "2026-12-04T15:43:06.775Z",
   "auditKind": "independent-official-scope-audit",
   "scopeLimit": "This registry audits taxonomy scope, not the correctness of every individual question classification.",
   "bank": {
@@ -45,25 +45,25 @@
       "engineering-mathematics": 755,
       "digital-logic": 513,
       "coa": 293,
-      "programming-data-structures": 383,
-      "algorithms": 368,
+      "programming-data-structures": 384,
+      "algorithms": 367,
       "theory-of-computation": 305,
-      "compiler-design": 185,
-      "operating-systems": 318,
+      "compiler-design": 186,
+      "operating-systems": 317,
       "databases": 249,
       "computer-networks": 258,
       "general-aptitude": 270
     },
     "questionScopeCounts": {
-      "current": 4110,
-      "supporting": 134,
+      "current": 4109,
+      "supporting": 135,
       "historical": 49,
       "review-required": 41
     },
     "questionTypes": {
       "MARKS_TO_ALL": 13,
-      "MCQ": 3294,
-      "MSQ": 266,
+      "MCQ": 3292,
+      "MSQ": 268,
       "NAT": 652,
       "SUBJECTIVE": 19,
       "UNSUPPORTED": 90
@@ -85,9 +85,9 @@
       "unsupported": 90
     },
     "answerProvenanceKinds": {
-      "examside-key": 152,
+      "examside-key": 144,
       "gateoverflow_top_answer": 6,
-      "independent_paper_review": 1565,
+      "independent_paper_review": 1573,
       "independent-audit": 2,
       "learner-provided-screenshot": 30,
       "legacy-structured": 135,
@@ -1068,7 +1068,7 @@
       "canonicalSubjectId": "programming-data-structures",
       "topicSlug": "binary-tree",
       "status": "current",
-      "questionCount": 42
+      "questionCount": 43
     },
     {
       "bankSubjectSlug": "data-structure",
@@ -1166,7 +1166,7 @@
       "canonicalSubjectId": "algorithms",
       "topicSlug": "greedy-technique",
       "status": "current",
-      "questionCount": 14
+      "questionCount": 13
     },
     {
       "bankSubjectSlug": "algorithms",
@@ -1306,7 +1306,7 @@
       "canonicalSubjectId": "compiler-design",
       "topicSlug": "compiler-phases",
       "status": "supporting",
-      "questionCount": 23
+      "questionCount": 24
     },
     {
       "bankSubjectSlug": "compiler-design",
@@ -1376,7 +1376,7 @@
       "canonicalSubjectId": "operating-systems",
       "topicSlug": "system-call",
       "status": "current",
-      "questionCount": 15
+      "questionCount": 14
     },
     {
       "bankSubjectSlug": "operating-systems",

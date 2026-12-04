@@ -62,7 +62,7 @@ def reviewed_practice_content(question: dict, review: dict | None, static_dir: P
     printed_part = review.get("printedPart", "")
     if "printedPart" in review and (
         "printedNumber" not in review or not isinstance(printed_part, str)
-        or not re.fullmatch(r"[ab]|\.[1-9][0-9]?", printed_part)
+        or not re.fullmatch(r"[a-z]|\.[1-9][0-9]?", printed_part)
     ):
         return None
     penalty = review.get("wrongAnswerPenaltyThirds")

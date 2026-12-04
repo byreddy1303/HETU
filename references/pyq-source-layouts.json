@@ -116627,6 +116627,242 @@
       "printedPart": ".25",
       "sourcePaperCode": "EC",
       "clarification": "The numbered paper assigns two marks to each Part A question. The companion drawing shows the two separate XOR inputs."
+    },
+    {
+      "id": "es:gate-cse:2m7lQ61Ded9cCuIP",
+      "bookSlug": "gate-cse",
+      "year": 1991,
+      "set": null,
+      "masterNumber": 26,
+      "printedNumber": 3,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204230/GATE1991.pdf",
+      "paperSha256": "f23e896a84ef380107c5bd0ac9dcdeb2bc614ae45d7b3fe8dbbfba1a94bd7ebd",
+      "paperFile": "cs-1991/alternate.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            324.28799999999995,
+            283.29,
+            524.16,
+            468.174
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1991-cse-3-7.webp",
+      "imageSha256": "afe5f1bf602ac7dbe388585052dc623c77c99122cf5564439eb68a38bb951ba8",
+      "width": 472,
+      "height": 450,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 26,
+      "printedPart": ".7"
+    },
+    {
+      "id": "es:gate-cse:v3US8I0nLZZLCRRo",
+      "bookSlug": "gate-cse",
+      "year": 1991,
+      "set": null,
+      "masterNumber": 35,
+      "printedNumber": 5,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204230/GATE1991.pdf",
+      "paperSha256": "f23e896a84ef380107c5bd0ac9dcdeb2bc614ae45d7b3fe8dbbfba1a94bd7ebd",
+      "paperFile": "cs-1991/alternate.pdf",
+      "parts": [
+        {
+          "page": 5,
+          "box": [
+            331.2,
+            104.04150000000001,
+            525.888,
+            275.448
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1991-cse-5c.webp",
+      "imageSha256": "7e8e083c2d43a8468ec6b02ef411618cb3e303e7b4c81073221560e0e4b29467",
+      "width": 465,
+      "height": 413,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 35,
+      "printedPart": "c",
+      "clarification": "Include the terminal carry on the right in the timing requirement. Enter the frequency in MHz."
+    },
+    {
+      "id": "es:gate-cse:Jgnyu8zMGjlPtjZ4",
+      "bookSlug": "gate-cse",
+      "year": 1991,
+      "set": null,
+      "masterNumber": 8,
+      "printedNumber": 1,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204230/GATE1991.pdf",
+      "paperSha256": "f23e896a84ef380107c5bd0ac9dcdeb2bc614ae45d7b3fe8dbbfba1a94bd7ebd",
+      "paperFile": "cs-1991/alternate.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            328.32,
+            153.54225,
+            524.16,
+            290.02425
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1991-cse-1-8.webp",
+      "imageSha256": "883e345cce3c7698f5002de75e301c6a2d879e50a62f51785cbcba749b075221",
+      "width": 453,
+      "height": 329,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 8,
+      "printedPart": ".8",
+      "clarification": "Take the root to have depth zero."
+    },
+    {
+      "id": "es:gate-cse:uv4m111yHzFlA0My",
+      "bookSlug": "gate-cse",
+      "year": 1991,
+      "set": null,
+      "masterNumber": 25,
+      "printedNumber": 3,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204230/GATE1991.pdf",
+      "paperSha256": "f23e896a84ef380107c5bd0ac9dcdeb2bc614ae45d7b3fe8dbbfba1a94bd7ebd",
+      "paperFile": "cs-1991/alternate.pdf",
+      "parts": [
+        {
+          "page": 3,
+          "box": [
+            327.16799999999995,
+            128.226,
+            524.16,
+            280.308
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1991-cse-3-6.webp",
+      "imageSha256": "89ab772755a6621b1eb5c3b8ac7f019de7e118fa21c3a32466bfbde4a5813ed2",
+      "width": 467,
+      "height": 375,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 25,
+      "printedPart": ".6",
+      "clarification": "Use a connected simple graph. Select all valid worst-case asymptotic upper bounds for Kruskal’s algorithm with comparison sorting and disjoint sets."
+    },
+    {
+      "id": "es:gate-cse:xW9FkT7CDusoKYBh",
+      "bookSlug": "gate-cse",
+      "year": 1991,
+      "set": null,
+      "masterNumber": 7,
+      "printedNumber": 1,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204230/GATE1991.pdf",
+      "paperSha256": "f23e896a84ef380107c5bd0ac9dcdeb2bc614ae45d7b3fe8dbbfba1a94bd7ebd",
+      "paperFile": "cs-1991/alternate.pdf",
+      "parts": [
+        {
+          "page": 1,
+          "box": [
+            331.2,
+            109.779,
+            524.16,
+            151.31699999999998
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1991-cse-1-7.webp",
+      "imageSha256": "2e66c2fe528813f4f52386f8587d82d14760cb9c1fd7681bb928af94a433f9be",
+      "width": 454,
+      "height": 107,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 7,
+      "printedPart": ".7",
+      "clarification": "Assume five distinct elements and minimize the worst-case comparison count."
+    },
+    {
+      "id": "es:gate-cse:6GFzAjHgXljmRc80",
+      "bookSlug": "gate-cse",
+      "year": 1991,
+      "set": null,
+      "masterNumber": 28,
+      "printedNumber": 3,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204230/GATE1991.pdf",
+      "paperSha256": "f23e896a84ef380107c5bd0ac9dcdeb2bc614ae45d7b3fe8dbbfba1a94bd7ebd",
+      "paperFile": "cs-1991/alternate.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            76.608,
+            60.3855,
+            283.968,
+            294.4725
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1991-cse-3-9.webp",
+      "imageSha256": "dea739c84b0b6feb9b42a68e15b18944d0f6ea997c100a8bd96c4e2547199fe5",
+      "width": 481,
+      "height": 559,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 28,
+      "printedPart": ".9"
+    },
+    {
+      "id": "es:gate-cse:8131U7rPhU8zPROH",
+      "bookSlug": "gate-cse",
+      "year": 1991,
+      "set": null,
+      "masterNumber": 33,
+      "printedNumber": 3,
+      "paperUrl": "https://www.gateexam.info/docs/papers/CS/CS-1991.pdf",
+      "paperSha256": "d397ad86b5ad4dc923691f8be0ad09efcfc7ee60b5783fb8542767fcd7303fed",
+      "paperFile": "cs-1991/gateexam.pdf",
+      "parts": [
+        {
+          "page": 7,
+          "box": [
+            118,
+            146,
+            551,
+            260
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1991-cse-3-14.webp",
+      "imageSha256": "1ac83924d94ea89da224ae8c1a9fe9297999f86ee9f55544e2de1a9084bf4822",
+      "width": 975,
+      "height": 263,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 33,
+      "printedPart": ".14"
+    },
+    {
+      "id": "es:gate-cse:FHTDF1WVnfUtb7nI",
+      "bookSlug": "gate-cse",
+      "year": 1991,
+      "set": null,
+      "masterNumber": 32,
+      "printedNumber": 3,
+      "paperUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20211005204230/GATE1991.pdf",
+      "paperSha256": "f23e896a84ef380107c5bd0ac9dcdeb2bc614ae45d7b3fe8dbbfba1a94bd7ebd",
+      "paperFile": "cs-1991/alternate.pdf",
+      "parts": [
+        {
+          "page": 4,
+          "box": [
+            325.43999999999994,
+            376.4775,
+            526.464,
+            512.904
+          ]
+        }
+      ],
+      "image": "/pyq/images/official/gate-1991-cse-3-13.webp",
+      "imageSha256": "30135cf17c41a92ad636ab5ba2edaabf4c039a97b0bcb26ab5266798f98d478d",
+      "width": 475,
+      "height": 331,
+      "wrongAnswerPenaltyThirds": 0,
+      "paperOrder": 32,
+      "printedPart": ".13"
     }
   ]
 }

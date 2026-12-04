@@ -337,9 +337,9 @@ describe('bundled PYQ bank integrity', () => {
       unclassifiedCount: 0,
       subjectCount: 14,
       topicCount: 100,
-      manualCorrectionCount: 448
+      manualCorrectionCount: 450
     });
-    expect(taxonomyAudit.classificationBasis['manual-content-audit']).toBe(448);
+    expect(taxonomyAudit.classificationBasis['manual-content-audit']).toBe(450);
 
     for (const book of manifest.books) {
       const rows = [...questionsById.values()].filter((row) => row.bookSlug === book.slug);
@@ -356,8 +356,8 @@ describe('bundled PYQ bank integrity', () => {
 
     const allQuestions = [...questionsById.values()];
     const variableChoiceQuestions = allQuestions.filter((row) => row.choices !== undefined);
-    expect(variableChoiceQuestions).toHaveLength(273);
-    expect(variableChoiceQuestions.filter((row) => row.choices?.length === 5)).toHaveLength(84);
+    expect(variableChoiceQuestions).toHaveLength(278);
+    expect(variableChoiceQuestions.filter((row) => row.choices?.length === 5)).toHaveLength(89);
     expect(
       variableChoiceQuestions.every((row) => {
         if (row.answerStatus !== 'available' || row.type === 'NAT') return true;

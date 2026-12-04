@@ -1508,5 +1508,15 @@
     "subjectSlug": "computer-networks",
     "topicSlug": "physical-layer",
     "reason": "Tests the purpose of start and stop bits in asynchronous serial transmission."
+  },
+  "es:gate-cse:Jgnyu8zMGjlPtjZ4": {
+    "subjectSlug": "data-structure",
+    "topicSlug": "binary-tree",
+    "reason": "Computes a weighted external path length directly from the given binary tree."
+  },
+  "es:gate-cse:6GFzAjHgXljmRc80": {
+    "subjectSlug": "compiler-design",
+    "topicSlug": "compiler-phases",
+    "reason": "Identifies inter-module external symbol resolution performed by the linker."
   }
 }

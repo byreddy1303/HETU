@@ -1,6 +1,6 @@
 {
-  "bankVersion": "gate-and-cs-exams-1990-2026-v58-checked-practice",
-  "generatedAt": "2026-12-04T15:39:30.000Z",
+  "bankVersion": "gate-and-cs-exams-1990-2026-v59-checked-practice",
+  "generatedAt": "2026-12-04T15:43:06.775Z",
   "source": "Audited GATE, ISRO, IIIT-H PGEE sample, TIFR GS, CMI and UGC NET Computer Science archives plus GO Classes COA topic tests",
   "sourceUrl": "https://gateqa.in",
   "defaultBookSlug": "gate-cse",
@@ -381,7 +381,7 @@
     {
       "slug": "data-structure",
       "label": "Data Structure",
-      "count": 229,
+      "count": 230,
       "file": "/pyq/subjects/data-structure.json",
       "topics": [
         {
@@ -407,7 +407,7 @@
         {
           "slug": "binary-tree",
           "label": "Binary Tree",
-          "count": 42
+          "count": 43
         },
         {
           "slug": "binary-search-tree",
@@ -444,7 +444,7 @@
     {
       "slug": "algorithms",
       "label": "Algorithms",
-      "count": 368,
+      "count": 367,
       "file": "/pyq/subjects/algorithms.json",
       "topics": [
         {
@@ -485,7 +485,7 @@
         {
           "slug": "greedy-technique",
           "label": "Greedy Technique",
-          "count": 14
+          "count": 13
         },
         {
           "slug": "minimum-spanning-tree",
@@ -570,7 +570,7 @@
     {
       "slug": "compiler-design",
       "label": "Compiler Design",
-      "count": 185,
+      "count": 186,
       "file": "/pyq/subjects/compiler-design.json",
       "topics": [
         {
@@ -601,7 +601,7 @@
         {
           "slug": "compiler-phases",
           "label": "Compiler Phases and Symbol Tables",
-          "count": 23
+          "count": 24
         },
         {
           "slug": "code-optimization",
@@ -618,7 +618,7 @@
     {
       "slug": "operating-systems",
       "label": "Operating Systems",
-      "count": 318,
+      "count": 317,
       "file": "/pyq/subjects/operating-systems.json",
       "topics": [
         {
@@ -659,7 +659,7 @@
         {
           "slug": "system-call",
           "label": "System Call",
-          "count": 15
+          "count": 14
         },
         {
           "slug": "thread",
@@ -1164,7 +1164,7 @@
         {
           "slug": "data-structure",
           "label": "Data Structure",
-          "count": 175,
+          "count": 176,
           "file": "/pyq/subjects/data-structure.json",
           "topics": [
             {
@@ -1190,7 +1190,7 @@
             {
               "slug": "binary-tree",
               "label": "Binary Tree",
-              "count": 30
+              "count": 31
             },
             {
               "slug": "binary-search-tree",
@@ -1227,7 +1227,7 @@
         {
           "slug": "algorithms",
           "label": "Algorithms",
-          "count": 271,
+          "count": 270,
           "file": "/pyq/subjects/algorithms.json",
           "topics": [
             {
@@ -1268,7 +1268,7 @@
             {
               "slug": "greedy-technique",
               "label": "Greedy Technique",
-              "count": 11
+              "count": 10
             },
             {
               "slug": "minimum-spanning-tree",
@@ -1353,7 +1353,7 @@
         {
           "slug": "compiler-design",
           "label": "Compiler Design",
-          "count": 176,
+          "count": 177,
           "file": "/pyq/subjects/compiler-design.json",
           "topics": [
             {
@@ -1384,7 +1384,7 @@
             {
               "slug": "compiler-phases",
               "label": "Compiler Phases and Symbol Tables",
-              "count": 23
+              "count": 24
             },
             {
               "slug": "code-optimization",
@@ -1401,7 +1401,7 @@
         {
           "slug": "operating-systems",
           "label": "Operating Systems",
-          "count": 271,
+          "count": 270,
           "file": "/pyq/subjects/operating-systems.json",
           "topics": [
             {
@@ -1442,7 +1442,7 @@
             {
               "slug": "system-call",
               "label": "System Call",
-              "count": 14
+              "count": 13
             },
             {
               "slug": "thread",

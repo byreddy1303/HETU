@@ -60,4 +60,40 @@ describe('Journal question list', () => {
     expect(screen.getByRole('button', { name: 'View photo' })).toBeInTheDocument();
     expect(screen.getByText('1 of 1 entry')).toBeInTheDocument();
   });
+
+  it.each([
+    ['S', null],
+    ['U', 'SKIP']
+  ] as const)('renders a skipped import with outcome %s', async (outcome, decision) => {
+    await db.questions.put({
+      id: 'skipped-import',
+      user_id: USER,
+      session_id: null,
+      subject: 'Operating Systems',
+      subtopic: 'CPU Scheduling',
+      source_year: null,
+      source_ref: 'Mock · Q2',
+      question_text: 'When does the last process finish?',
+      answer_text: 'B',
+      image_url: null,
+      time_spent_sec: 0,
+      target_time_sec: 120,
+      outcome: outcome as QuestionRow['outcome'],
+      pattern_name: null,
+      trigger_sentence: null,
+      root_cause: null,
+      mark_decision: decision,
+      mark_correct: null,
+      created_at: '2026-08-13T06:30:00.000Z',
+      sync_status: 'synced'
+    });
+
+    render(
+      <MemoryRouter>
+        <Journal />
+      </MemoryRouter>
+    );
+
+    expect(await screen.findByTitle('Skipped')).toHaveTextContent('Skipped');
+  });
 });

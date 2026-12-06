@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import { apiRequest } from '@/lib/fastapi-client';
 import type { TestArtifact, TestQuestion } from '@/lib/test-analysis';
 import AnswerReveal from '@/components/shared/AnswerReveal';
+import OutcomeBadge from '@/components/shared/OutcomeBadge';
 import { Badge } from '@/components/ui/Badge';
 
 export default function TestQuestionCapture({
@@ -48,7 +49,11 @@ export default function TestQuestionCapture({
         {q.subject}
         {q.topic ? ` / ${q.topic}` : ''}
         <span className="ml-2">
-          <Badge tone={q.outcome ? 'neutral' : 'warn'}>{q.outcome ?? 'Outcome to confirm'}</Badge>
+          {q.outcome || record?.mark_decision === 'SKIP' ? (
+            <OutcomeBadge outcome={q.outcome} decision={record?.mark_decision} />
+          ) : (
+            <Badge tone="warn">Outcome to confirm</Badge>
+          )}
         </span>
       </summary>
       {open && (

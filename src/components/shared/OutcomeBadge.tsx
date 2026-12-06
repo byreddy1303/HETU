@@ -1,32 +1,28 @@
-import type { Outcome } from '@/types';
-import { OUTCOME_BY_CODE, type OutcomeSpec } from '@/lib/constants';
-import { cn } from '@/lib/utils';
+import type { MarkDecision } from '@/types';
+import { getLoggedOutcome } from '@/lib/constants';
+import { Badge } from '@/components/ui/Badge';
 
-const toneClasses: Record<OutcomeSpec['tone'], string> = {
-  ok: 'border-success/40 text-success',
-  slow: 'border-warn/40 text-warn',
-  guess: 'border-accent/40 text-accent-hover',
-  wrong: 'border-danger/40 text-danger'
-};
+const tones = {
+  ok: 'success',
+  slow: 'warn',
+  guess: 'guess',
+  wrong: 'danger',
+  neutral: 'neutral'
+} as const;
 
 export default function OutcomeBadge({
   outcome,
+  decision,
   className
 }: {
-  outcome: Outcome;
+  outcome: string | null;
+  decision?: MarkDecision | null;
   className?: string;
 }) {
-  const spec = OUTCOME_BY_CODE[outcome];
+  const spec = getLoggedOutcome(outcome, decision);
   return (
-    <span
-      title={spec.label}
-      className={cn(
-        'inline-flex items-center rounded-sm border px-1.5 py-px font-mono text-[11px] tracking-wider',
-        toneClasses[spec.tone],
-        className
-      )}
-    >
-      {outcome}
-    </span>
+    <Badge title={spec.label} tone={tones[spec.tone]} className={className}>
+      {spec.code === 'S' ? spec.label : spec.code}
+    </Badge>
   );
 }

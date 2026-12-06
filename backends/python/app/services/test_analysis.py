@@ -603,15 +603,17 @@ async def save_test_analysis(
         follow_up_receipts.append({"action": result["action"], "href": result["href"]})
 
     unresolved = list(dict.fromkeys([*old.get("unresolved", []), *draft.unresolved]))
-    missing = [
-        f"{q['ref']}: confirm its original test outcome; it is already saved for re-attempts."
-        for q in snapshots.values()
-        if q["outcome"] is None
-    ]
+    missing = []
+    missing_images = []
     for ref, question_id in maps["questions"].items():
         question = await _row(db, owner_id, "questions", question_id)
+        if snapshots[ref]["outcome"] is None and question.data.get("mark_decision") != "SKIP":
+            missing.append(
+                f"{ref}: confirm its original test outcome; it is already saved for re-attempts."
+            )
         if not question.data.get("image_url"):
-            missing.append(f"{ref}: add a question-only screenshot; text practice is available.")
+            missing_images.append(f"{ref}: add a question-only screenshot; text practice is available.")
+    missing.extend(missing_images)
     if not mock_id:
         missing.append("Add the test score and correct/wrong/skipped totals when available.")
     next_steps = list(dict.fromkeys([*old.get("next_steps", []), *draft.next_steps]))

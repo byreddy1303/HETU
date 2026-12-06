@@ -45,7 +45,7 @@ import {
   type ReattemptAnswerEvidence
 } from '@/lib/reattempt';
 import { writeLocal } from '@/lib/sync';
-import { OUTCOME_BY_CODE, targetTimeSecForMarks, type QuestionFormat } from '@/lib/constants';
+import { targetTimeSecForMarks, type QuestionFormat } from '@/lib/constants';
 import { cn, formatDate, plural, secondsToClock, todayISOInTimeZone } from '@/lib/utils';
 import {
   answerFreePyqImageUrl,
@@ -101,6 +101,7 @@ import { ImagePreview } from '@/components/shared/ImagePreview';
 import Timer from '@/components/shared/Timer';
 import { Card, CardBody, CardHeader } from '@/components/ui/Card';
 import { Badge } from '@/components/ui/Badge';
+import OutcomeBadge from '@/components/shared/OutcomeBadge';
 import { Button } from '@/components/ui/Button';
 import MathText from '@/components/shared/MathText';
 import {
@@ -110,16 +111,6 @@ import {
 import { Empty } from '@/components/ui/Empty';
 import { Textarea } from '@/components/ui/Textarea';
 import '@/reattempt.css';
-
-const TONE_BADGE: Record<
-  'ok' | 'slow' | 'guess' | 'wrong',
-  'success' | 'warn' | 'guess' | 'danger'
-> = {
-  ok: 'success',
-  slow: 'warn',
-  guess: 'guess',
-  wrong: 'danger'
-};
 
 const RUNGS: ReattemptStage[] = ['D3', 'D10', 'D30'];
 const DEFAULT_PYQ_CHOICES = ['A', 'B', 'C', 'D'] as const;
@@ -341,9 +332,7 @@ function QueueCard({
             </span>
           ) : null}
           {question ? (
-            <Badge tone={TONE_BADGE[OUTCOME_BY_CODE[question.outcome].tone]}>
-              {question.outcome}
-            </Badge>
+            <OutcomeBadge outcome={question.outcome} decision={question.mark_decision} />
           ) : null}
           {carriedForward ? <Badge tone="warn">carried forward</Badge> : null}
           {currentAttempt ? <Badge tone="accent">session open</Badge> : null}
@@ -2135,9 +2124,7 @@ function ReattemptSession({
             <div className="flex flex-wrap gap-1.5">
               {question ? <Badge tone="accent">{question.subject}</Badge> : null}
               {question ? (
-                <Badge tone={TONE_BADGE[OUTCOME_BY_CODE[question.outcome].tone]}>
-                  {question.outcome}
-                </Badge>
+                <OutcomeBadge outcome={question.outcome} decision={question.mark_decision} />
               ) : null}
               {carriedForward ? <Badge tone="warn">carried forward</Badge> : null}
             </div>

@@ -1,3 +1,5 @@
+import type { MarkDecision } from '@/types';
+
 export type TestAnalysisSummary = {
   id: string;
   name: string;
@@ -55,6 +57,7 @@ export type TestArtifact = {
   evidence_status?: string;
   image_url?: string | null;
   has_image?: boolean;
+  mark_decision?: MarkDecision | null;
   question_id?: string;
 };
 

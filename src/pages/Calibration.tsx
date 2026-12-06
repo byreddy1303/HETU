@@ -26,6 +26,7 @@ import PageHeader from '@/components/layout/PageHeader';
 import { Card, CardBody, CardHeader } from '@/components/ui/Card';
 import { Empty } from '@/components/ui/Empty';
 import { Badge } from '@/components/ui/Badge';
+import OutcomeBadge from '@/components/shared/OutcomeBadge';
 import { Button } from '@/components/ui/Button';
 import { db } from '@/lib/db';
 import { writeLocal } from '@/lib/sync';
@@ -34,7 +35,6 @@ import { calibrationByEvidence, calibrationOverall, type CalibrationRow } from '
 import { normalizeAttemptEvidence } from '@/lib/attempt-evidence';
 import { cn, formatDate, plural } from '@/lib/utils';
 import { subjectInk } from '@/lib/subjectInk';
-import { OUTCOME_BY_CODE } from '@/lib/constants';
 import type { MarkDecision } from '@/types';
 
 function fmtPct(v: number | null): string {
@@ -474,7 +474,6 @@ function MissingRow({
 }) {
   const [open, setOpen] = useState(false);
   const [decision, setDecision] = useState<MarkDecision | null>(null);
-  const spec = OUTCOME_BY_CODE[q.outcome];
 
   function pickDecision(v: MarkDecision) {
     // SKIP has no correctness follow-up — persist immediately and collapse.
@@ -510,19 +509,7 @@ function MissingRow({
           <span className={cn('h-1.5 w-1.5 rounded-full', subjectInk(q.subject).dot)} />
           <span className="truncate text-[12px] text-text-muted">{q.subject}</span>
         </span>
-        <Badge
-          tone={
-            spec.tone === 'ok'
-              ? 'success'
-              : spec.tone === 'slow'
-                ? 'warn'
-                : spec.tone === 'guess'
-                  ? 'guess'
-                  : 'danger'
-          }
-        >
-          {q.outcome}
-        </Badge>
+        <OutcomeBadge outcome={q.outcome} decision={q.mark_decision} />
         <span className="min-w-0 flex-1 truncate text-[13px]">
           {q.pattern_name ?? <span className="text-text-faint">no pattern</span>}
         </span>

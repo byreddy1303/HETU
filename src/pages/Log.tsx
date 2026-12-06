@@ -19,14 +19,13 @@ import PageHeader from '@/components/layout/PageHeader';
 import { Card, CardBody, CardHeader } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { Empty } from '@/components/ui/Empty';
-import { Badge } from '@/components/ui/Badge';
+import OutcomeBadge from '@/components/shared/OutcomeBadge';
 import { Dialog } from '@/components/ui/Dialog';
 import { db } from '@/lib/db';
 import { writeLocal, deleteLocal } from '@/lib/sync';
 import { needsReattempt, scheduleReattempt } from '@/lib/reattempt';
 import { useAuth } from '@/hooks/useAuth';
 import { useLogStore } from '@/stores/log';
-import { OUTCOME_BY_CODE } from '@/lib/constants';
 import {
   cn,
   formatDate,
@@ -445,7 +444,6 @@ export default function Log() {
               </thead>
               <tbody className="divide-y divide-border">
                 {recent.map((q) => {
-                  const spec = OUTCOME_BY_CODE[q.outcome];
                   const ink = subjectInk(q.subject);
                   const over = q.time_spent_sec > q.target_time_sec;
                   const inBatch = mode === 'multi' && q.session_id === sessionId;
@@ -479,19 +477,7 @@ export default function Log() {
                         </span>
                       </td>
                       <td data-label="Outcome" className="px-3 py-2">
-                        <Badge
-                          tone={
-                            spec.tone === 'ok'
-                              ? 'success'
-                              : spec.tone === 'slow'
-                                ? 'warn'
-                                : spec.tone === 'guess'
-                                  ? 'guess'
-                                  : 'danger'
-                          }
-                        >
-                          {q.outcome}
-                        </Badge>
+                        <OutcomeBadge outcome={q.outcome} decision={q.mark_decision} />
                       </td>
                       <td
                         data-label="Source"

@@ -75,6 +75,16 @@ export const OUTCOME_BY_CODE: Record<Outcome, OutcomeSpec> = Object.fromEntries(
   OUTCOMES.map((o) => [o.code, o])
 ) as Record<Outcome, OutcomeSpec>;
 
+/** Display persisted outcomes, including older imported skip codes. */
+export function getLoggedOutcome(outcome: string | null | undefined, decision?: MarkDecision | null) {
+  if (decision === 'SKIP' || outcome === 'S' || outcome === 'L') {
+    return { code: 'S', label: 'Skipped', tone: 'neutral' } as const;
+  }
+  return typeof outcome === 'string' && Object.hasOwn(OUTCOME_BY_CODE, outcome)
+    ? OUTCOME_BY_CODE[outcome as Outcome]
+    : OUTCOME_BY_CODE.U;
+}
+
 /** Keyboard mapping for the outcome step. */
 export const OUTCOME_KEYS: Record<string, Outcome> = Object.fromEntries(
   OUTCOMES.map((o) => [o.key, o.code])

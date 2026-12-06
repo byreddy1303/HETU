@@ -14,7 +14,7 @@ from app.db.models import Record, RecordRevision, User
 from app.db.session import get_db
 from app.main import app
 from app.services import recovery
-from app.services.records import upsert_records
+from app.services.records import patch_record, upsert_records
 from app.services.revision_pack import get_saved_pack
 from app.services.test_analysis import TestAnalysisDraft as AnalysisDraft
 from app.services.test_analysis import get_test_analysis, list_test_analyses, save_test_analysis
@@ -261,6 +261,40 @@ async def test_unknown_outcomes_are_preserved_then_added_without_duplicating_pri
         )
     )
     assert len(report_revisions) == 2
+
+
+@pytest.mark.asyncio
+async def test_report_refresh_keeps_confirmed_skip_distinct_from_unknown_outcome(db):
+    await seed(db)
+    initial = analysis()
+    initial["questions"].extend([
+        {"ref": "Q8", "subject": "COA", "question_text": "Skipped in the test."},
+        {"ref": "Q9", "subject": "COA", "question_text": "Review result unavailable."},
+    ])
+    result = await save_test_analysis(
+        db, owner_id="learner-a", draft=AnalysisDraft.model_validate(initial),
+        app_url="https://hetu.test",
+    )
+    await db.commit()
+    detail = await get_test_analysis(db, owner_id="learner-a", report_id=result["test_analysis_id"])
+    await patch_record(
+        db, collection="questions", owner_id="learner-a", expected_version=1,
+        external_id=detail["report"]["artifact_maps"]["questions"]["Q8"],
+        patch={"mark_decision": "SKIP"},
+    )
+    await db.commit()
+    refreshed = await save_test_analysis(
+        db, owner_id="learner-a", app_url="https://hetu.test",
+        draft=AnalysisDraft.model_validate({
+            **initial, "idempotency_key": "refresh-skipped-result", "expected_version": 1,
+            "questions": [], "discussions": [], "formulas": [], "recognition_cues": [],
+            "mock_summary": None, "save_revision_pack": False,
+        }),
+    )
+    missing = refreshed["missing_information"]
+    assert not any(message.startswith("Q8: confirm") for message in missing)
+    assert any(message.startswith("Q9: confirm") for message in missing)
+    assert any(message.startswith("Q8: add a question-only screenshot") for message in missing)
 
 
 @pytest.mark.asyncio

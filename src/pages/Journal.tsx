@@ -16,7 +16,6 @@ import {
 } from '@/lib/sessions';
 import {
   OUTCOMES,
-  OUTCOME_BY_CODE,
   ROOT_CAUSES,
   MARK_DECISIONS,
   SUBJECTS,
@@ -32,6 +31,7 @@ import { useAuth } from '@/hooks/useAuth';
 import PageHeader from '@/components/layout/PageHeader';
 import { Card, CardBody } from '@/components/ui/Card';
 import { Badge } from '@/components/ui/Badge';
+import OutcomeBadge from '@/components/shared/OutcomeBadge';
 import { Button } from '@/components/ui/Button';
 import MathText from '@/components/shared/MathText';
 import { Input } from '@/components/ui/Input';
@@ -48,16 +48,6 @@ import { subtopicsFor } from '@/lib/subtopics';
 import { markLearningAnalysisCompleted } from '@/lib/learning-recovery';
 
 const PAGE_SIZE = 50;
-
-const TONE_BADGE: Record<
-  'ok' | 'slow' | 'guess' | 'wrong',
-  'success' | 'warn' | 'guess' | 'danger'
-> = {
-  ok: 'success',
-  slow: 'warn',
-  guess: 'guess',
-  wrong: 'danger'
-};
 
 /** Substring, or every query word within edit distance 2 of some target word. */
 function fuzzy(query: string, target: string): boolean {
@@ -137,7 +127,6 @@ function Row({
   onEdit: (row: QuestionRow) => void;
 }) {
   const [open, setOpen] = useState(false);
-  const spec = OUTCOME_BY_CODE[q.outcome];
   const ink = subjectInk(q.subject);
   const over = q.time_spent_sec > q.target_time_sec;
   const sourceKind = detectSourceKind(q.source_ref);
@@ -178,7 +167,7 @@ function Row({
           </span>
         </td>
         <td data-label="Outcome" className="hidden px-3 py-2 sm:table-cell">
-          <Badge tone={TONE_BADGE[spec.tone]}>{q.outcome}</Badge>
+          <OutcomeBadge outcome={q.outcome} decision={q.mark_decision} />
         </td>
         <td
           data-label="Source"

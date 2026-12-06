@@ -8,7 +8,7 @@ import { Pencil } from 'lucide-react';
 import type { Outcome, QuestionRow } from '@/types';
 import { db } from '@/lib/db';
 import { writeLocal, deleteLocal } from '@/lib/sync';
-import { OUTCOMES, OUTCOME_BY_CODE } from '@/lib/constants';
+import { OUTCOMES, getLoggedOutcome } from '@/lib/constants';
 import { cn, formatDate, secondsToClock } from '@/lib/utils';
 import { subjectInk } from '@/lib/subjectInk';
 import LoadingScreen from '@/components/shared/LoadingScreen';
@@ -17,7 +17,7 @@ import { Card, CardHeader, CardBody } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { Kbd } from '@/components/ui/Kbd';
-import { Badge } from '@/components/ui/Badge';
+import OutcomeBadge from '@/components/shared/OutcomeBadge';
 import { Empty } from '@/components/ui/Empty';
 import { Dialog } from '@/components/ui/Dialog';
 import QuestionEditor, { DeleteBar } from '@/components/shared/QuestionEditor';
@@ -30,11 +30,12 @@ import { applyDraftToRow, draftFromRow, type EditorDraft } from '@/components/sh
 import { useAuth } from '@/hooks/useAuth';
 import { markLearningAnalysisCompleted } from '@/lib/learning-recovery';
 
-const TONE_BG: Record<'ok' | 'slow' | 'guess' | 'wrong', string> = {
+const TONE_BG: Record<ReturnType<typeof getLoggedOutcome>['tone'], string> = {
   ok: 'bg-success',
   slow: 'bg-warn',
   guess: 'bg-guess',
-  wrong: 'bg-danger'
+  wrong: 'bg-danger',
+  neutral: 'bg-text-faint'
 };
 
 const TONE_TEXT: Record<'ok' | 'slow' | 'guess' | 'wrong', string> = {
@@ -356,7 +357,7 @@ export default function SessionReview() {
                   title={`Q${String(i + 1).padStart(2, '0')} · ${secondsToClock(q.time_spent_sec)} · ${q.outcome}`}
                   className={cn(
                     'max-w-[28px] flex-1 rounded-t',
-                    TONE_BG[OUTCOME_BY_CODE[q.outcome].tone]
+                    TONE_BG[getLoggedOutcome(q.outcome, q.mark_decision).tone]
                   )}
                   initial={{ height: '0%' }}
                   animate={{ height: `${Math.max(8, (q.time_spent_sec / stats.maxSec) * 100)}%` }}
@@ -405,7 +406,6 @@ export default function SessionReview() {
               </thead>
               <tbody className="divide-y divide-border">
                 {questions.map((q, i) => {
-                  const spec = OUTCOME_BY_CODE[q.outcome];
                   const over = q.time_spent_sec > q.target_time_sec;
                   return (
                     <tr key={q.id} className="hover:bg-bg-overlay/40">
@@ -416,19 +416,7 @@ export default function SessionReview() {
                         Q{String(i + 1).padStart(2, '0')}
                       </td>
                       <td data-label="Outcome" className="px-3 py-2">
-                        <Badge
-                          tone={
-                            spec.tone === 'ok'
-                              ? 'success'
-                              : spec.tone === 'slow'
-                                ? 'warn'
-                                : spec.tone === 'guess'
-                                  ? 'guess'
-                                  : 'danger'
-                          }
-                        >
-                          {q.outcome}
-                        </Badge>
+                        <OutcomeBadge outcome={q.outcome} decision={q.mark_decision} />
                       </td>
                       <td data-label="Pattern" data-mobile-primary className="px-3 py-2">
                         <span className="truncate text-text">

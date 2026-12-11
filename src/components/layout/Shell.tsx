@@ -125,7 +125,7 @@ export default function Shell() {
       <a href="#workspace-content" className="workspace-skip">
         Skip to content
       </a>
-      <Nav />
+      <Nav onOpenSearch={() => setSearchOpen(true)} />
       <header className="workspace-topbar">
         <div className="workspace-topbar__context">
           {navCollapsed && (
@@ -151,7 +151,7 @@ export default function Shell() {
             aria-label="Search sections"
           >
             <Search size={15} aria-hidden />
-            <span>Find a section</span>
+            <span>Search sections</span>
             <kbd>⌘ K</kbd>
           </button>
           <TopRightControls />

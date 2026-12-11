@@ -150,10 +150,16 @@ area if the visible shape is smaller).
 **Inputs:** 40 px tall, radius `md`, `surface` fill, 1 px `control-border`, visible label above,
 placeholder only for format hints. Errors appear under the field in wrong-text colour with an icon.
 
-**Sidebar and nav:** `surface` with a 1 px `border` on the right. Five places (Today, Practice,
-Mistakes, Tests, Progress), then Settings at the bottom; everything else is in ⌘K. Items are 44 px,
-radius `md`, `secondary` text with a 16 px Lucide icon; the active item is `sunken` with `text` colour,
-600 weight and an `accent` icon. On phones the same five places sit in a bottom tab bar, plus More.
+**Sidebar and nav:** `surface` with a 1 px `border` on the right (in dark mode the sidebar uses
+`background`). From the top: the brand and a collapse button (Ctrl+B); a 44 px "Search sections"
+button (`sunken`, ⌘K hint) that opens ⌘K; the five places (Today, Practice, Mistakes, Tests,
+Progress); then, at the foot, the exam countdown card (`sunken`, radius `lg`, the exam date in
+`meta` and the days left at `heading` size, linking to the planner) and Settings. Everything else
+is in ⌘K. Items are 44 px, radius `md`, `secondary` text in 500 with a 16 px Lucide icon; the
+active item is `sunken` (dark: `surface` with a `border` ring) with `text` colour, 600 weight and
+an `accent` icon. Hover states change instantly. While the sidebar is open the top bar hides its
+own search and countdown, and shows them again when the sidebar is collapsed. The local app shows
+no account row. On phones the same five places sit in a bottom tab bar, plus More.
 
 **Cards and lists:** one card style (above). Lists are rows inside a card with 1 px `border`
 dividers; the Mistakes and Tests lists may be denser (40 px rows) and move with the arrow keys.

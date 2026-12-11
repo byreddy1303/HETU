@@ -118,113 +118,6 @@
   --shadow-nav: 0 -2px 16px rgb(0 0 0 / 12%);
 }
 
-/* A clean frame with vivid accents for navigation and study actions. */
-:root .workspace-sidebar {
-  width: 216px;
-  color: rgb(var(--color-text-muted));
-  background: rgb(var(--color-bg-raised));
-  border-color: rgb(var(--color-border));
-  box-shadow: none;
-}
-:root .workspace-sidebar::before {
-  display: none;
-}
-:root .workspace-sidebar__brand {
-  padding: 25px 20px 19px;
-}
-:root .workspace-sidebar__brand img {
-  filter: none;
-}
-:root .workspace-sidebar__brand .text-text {
-  color: rgb(var(--color-text));
-}
-:root .workspace-sidebar__intro {
-  padding: 0 22px 25px;
-}
-:root .workspace-sidebar__intro > span {
-  display: none;
-}
-:root .workspace-sidebar__intro p {
-  font-size: 11px;
-}
-:root
-  :is(
-    .workspace-sidebar__intro p,
-    .workspace-nav-group > p,
-    .workspace-nav-group-toggle,
-    .workspace-profile > div > span,
-    .workspace-sidebar__collapse,
-    .workspace-profile button
-  ) {
-  color: rgb(var(--color-text-faint));
-}
-:root .workspace-sidebar__navigation {
-  padding-inline: 12px;
-  scrollbar-color: rgb(var(--color-border-hover)) transparent;
-}
-:root .workspace-nav-link {
-  min-height: 40px;
-  margin-block: 2px;
-  padding-inline: 12px;
-  border-radius: 8px;
-  color: rgb(var(--color-text-muted));
-  font-size: 13px;
-}
-:root
-  :is(
-    .workspace-nav-link:hover,
-    .workspace-sidebar__collapse:hover,
-    .workspace-nav-group-toggle:hover,
-    .workspace-profile button:hover
-  ) {
-  color: rgb(var(--color-text));
-  background: rgb(var(--color-bg-overlay));
-}
-:root .workspace-nav-link.is-active {
-  color: rgb(var(--color-accent));
-  font-weight: 600;
-}
-:root .workspace-nav-indicator {
-  border: 0;
-  background: rgb(var(--color-accent-faint));
-  box-shadow: none;
-}
-:root .workspace-nav-dot {
-  display: none;
-}
-:root .workspace-nav-group {
-  margin-top: 28px;
-}
-:root .workspace-nav-group-toggle {
-  font-size: 11px;
-}
-:root :is(.workspace-nav-group > p::after, .workspace-nav-group-toggle > p::after) {
-  background: transparent;
-}
-:root .workspace-sidebar__footer {
-  padding: 12px 12px 18px;
-  border-color: rgb(var(--color-border));
-  background: transparent;
-}
-:root .workspace-profile {
-  padding-inline: 10px;
-}
-:root .workspace-profile__avatar {
-  border: 0;
-  background: rgb(var(--color-accent-faint));
-  color: rgb(var(--color-accent));
-  border-radius: 50%;
-}
-:root .workspace-profile p {
-  color: rgb(var(--color-text));
-  font-size: 12px;
-}
-:root .workspace-profile > div > span {
-  font-size: 10px;
-}
-:root .workspace-sidebar :is(a, button):focus-visible {
-  outline-color: rgb(var(--color-accent));
-}
 :root .workspace-topbar {
   padding-inline: 32px;
   background: rgb(var(--color-bg) / 96%);
@@ -278,7 +171,7 @@
 
 @media (min-width: 768px) {
   :root:not([data-native]) .workspace-shell {
-    --workspace-rail: 216px;
+    --workspace-rail: 240px;
     --workspace-topbar: 60px;
   }
   :root:not([data-native]) .workspace-shell[data-collapsed='true'] {
@@ -597,12 +490,6 @@
 }
 
 /* Indigo anchors the workspace; violet, blue, and coral distinguish study paths. */
-:root .workspace-nav-link.is-active {
-  color: rgb(var(--color-accent-contrast));
-}
-:root .workspace-nav-indicator {
-  background: rgb(var(--color-accent));
-}
 :root .workspace-countdown {
   background: rgb(var(--color-warn-faint));
   border-color: transparent;
@@ -672,7 +559,7 @@
 }
 /* Keep macOS window controls clear of the brand and collapsed navigation. */
 :root[data-desktop='darwin'] .workspace-sidebar__brand {
-  padding-top: 48px;
+  padding-top: 24px;
 }
 :root[data-desktop='darwin'] .workspace-shell[data-collapsed='true'] .workspace-topbar {
   padding-left: 108px;

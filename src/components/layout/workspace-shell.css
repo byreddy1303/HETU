@@ -1,9 +1,7 @@
-/* The observatory frame: a sculpted dark rail around a quiet working surface. */
+/* The app frame (direction B, DESIGN.md): a white sidebar with one hairline, then the work. */
 .workspace-shell {
-  --workspace-rail: 248px;
+  --workspace-rail: 240px;
   --workspace-topbar: 72px;
-  --workspace-plum: #281c27;
-  --workspace-rose: #efb5af;
   min-height: 100dvh;
 }
 .workspace-shell[data-collapsed='true'] {
@@ -23,224 +21,222 @@
 .workspace-skip:focus {
   transform: translate(-50%, 0);
 }
+
+/* Sidebar: brand, search, five places, then the exam countdown and Settings at the foot. */
 .workspace-sidebar {
   position: fixed;
   z-index: 45;
   inset: 0 auto 0 0;
   display: flex;
   flex-direction: column;
-  width: 248px;
+  width: 240px;
+  padding: 24px 16px;
   overflow: hidden;
-  color: #d9c6d1;
-  background: var(--workspace-plum);
-  border-right: 1px solid rgb(241 194 196 / 10%);
-  box-shadow: 10px 0 36px -24px rgb(29 12 22 / 30%);
+  color: rgb(var(--color-text-muted));
+  background: rgb(var(--color-bg-raised));
+  border-right: 1px solid rgb(var(--color-border));
 }
-.workspace-sidebar::before {
-  position: absolute;
-  z-index: -1;
-  top: -110px;
-  left: -140px;
-  width: 360px;
-  height: 370px;
-  border: 1px solid rgb(239 181 175 / 10%);
-  border-radius: 50%;
-  transform: rotate(-35deg) scaleX(0.55);
-  content: '';
+:root[data-theme='dark'] .workspace-sidebar {
+  background: rgb(var(--color-bg));
 }
 .workspace-sidebar__brand {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 25px 22px 14px;
   gap: 8px;
+  padding: 0 0 12px 8px;
 }
 .workspace-sidebar__brand .text-text {
-  color: #fff3ed;
-}
-.workspace-sidebar__brand img {
-  filter: brightness(1.9) saturate(0.65);
+  color: rgb(var(--color-text));
 }
 .workspace-sidebar__collapse {
   display: grid;
+  width: 44px;
+  height: 44px;
+  margin-right: -8px;
   place-items: center;
-  width: 30px;
-  height: 32px;
-  border-radius: 9px;
-  color: #bfa5b6;
-  transition:
-    background 150ms,
-    color 150ms;
+  border-radius: 10px;
+  color: rgb(var(--color-text-faint));
 }
 .workspace-sidebar__collapse:hover {
-  color: #fff3ed;
-  background: rgb(255 243 237 / 7%);
+  color: rgb(var(--color-text));
+  background: rgb(var(--color-bg-overlay));
 }
-.workspace-sidebar__intro {
+.workspace-sidebar__search {
   display: flex;
+  min-height: 44px;
   align-items: center;
-  gap: 8px;
-  padding: 0 24px 22px;
+  gap: 10px;
+  margin-bottom: 12px;
+  padding: 0 12px;
+  border: 1px solid rgb(var(--color-border));
+  border-radius: 10px;
+  background: rgb(var(--color-bg-overlay));
+  color: rgb(var(--color-text-muted));
+  font-size: 14px;
+  text-align: left;
 }
-.workspace-sidebar__intro > span {
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: #d9ba84;
-  box-shadow: 0 0 0 4px rgb(217 186 132 / 6%);
+.workspace-sidebar__search > span {
+  flex: 1;
 }
-.workspace-sidebar__intro p {
-  margin: 0;
-  color: #b59eac;
-  font-size: 10px;
+.workspace-sidebar__search kbd {
+  color: rgb(var(--color-text-muted));
+  font: 500 12px/16px var(--font-mono);
+}
+.workspace-sidebar__search:hover {
+  border-color: rgb(var(--color-line));
+  color: rgb(var(--color-text));
 }
 .workspace-sidebar__navigation {
   display: flex;
   min-height: 0;
   flex: 1;
   flex-direction: column;
+  gap: 2px;
   overflow-y: auto;
   overscroll-behavior: contain;
-  padding: 0 14px 18px;
+  /* Room for the focus ring, which the scroll area would otherwise clip. */
+  margin: -4px -4px 0;
+  padding: 4px 4px 16px;
   scrollbar-width: thin;
-  scrollbar-color: #63505d transparent;
+  scrollbar-color: rgb(var(--color-line)) transparent;
 }
 .workspace-nav-link {
   position: relative;
   isolation: isolate;
   display: flex;
-  min-height: 35px;
+  min-height: 44px;
   align-items: center;
-  gap: 11px;
-  margin: 1px 0;
-  padding: 7px 12px;
+  gap: 12px;
+  padding: 0 12px;
   border-radius: 10px;
-  color: #c9b4c2;
-  font-size: 12px;
-  font-weight: 450;
-  transition:
-    color 150ms,
-    background 150ms;
+  color: rgb(var(--color-text-muted));
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 22px;
 }
 .workspace-nav-link svg {
   position: relative;
   flex-shrink: 0;
-  opacity: 0.8;
 }
-.workspace-nav-link > span:not(.workspace-nav-indicator):not(.workspace-nav-dot) {
+.workspace-nav-link > span:not(.workspace-nav-indicator) {
   position: relative;
 }
 .workspace-nav-link:hover {
-  color: #fff3ed;
-  background: rgb(255 243 237 / 4%);
+  color: rgb(var(--color-text));
+  background: rgb(var(--color-bg-overlay) / 60%);
 }
 .workspace-nav-link.is-active {
-  color: #ffd1c8;
-  font-weight: 550;
+  color: rgb(var(--color-text));
+  font-weight: 600;
 }
 .workspace-nav-link.is-active svg {
-  opacity: 1;
+  color: rgb(var(--color-accent));
 }
 .workspace-nav-indicator {
   position: absolute;
   z-index: -1;
   inset: 0;
-  border: 1px solid rgb(239 181 175 / 18%);
   border-radius: inherit;
-  background: linear-gradient(112deg, rgb(188 100 123 / 28%), rgb(188 100 123 / 13%));
-  box-shadow:
-    inset 0 1px 0 rgb(255 219 209 / 7%),
-    0 5px 11px rgb(17 8 15 / 8%);
+  background: rgb(var(--color-bg-overlay));
 }
-.workspace-nav-dot {
-  width: 4px;
-  height: 4px;
-  margin-left: auto;
-  border-radius: 50%;
-  background: #efb5af;
+:root[data-theme='dark'] .workspace-nav-indicator {
+  background: rgb(var(--color-bg-raised));
+  box-shadow: inset 0 0 0 1px rgb(var(--color-border));
 }
+
+/* Groups appear only in the hosted workspace; the local app has five places. */
 .workspace-nav-group {
-  margin-top: 18px;
+  margin-top: 20px;
 }
-.workspace-nav-group > p {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin: 0 12px 6px;
-  color: #9f8796;
-  font-size: 10px;
-  font-weight: 500;
-}
-.workspace-nav-group > p::after {
-  height: 1px;
-  flex: 1;
-  background: rgb(213 173 193 / 8%);
-  content: '';
-}
+.workspace-nav-group > p,
 .workspace-nav-group-toggle {
   display: flex;
   align-items: center;
   gap: 10px;
+  margin: 0 12px 4px;
+  color: rgb(var(--color-text-faint));
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+}
+.workspace-nav-group-toggle {
   width: calc(100% - 24px);
-  min-height: 32px;
-  margin: 0 12px 6px;
+  min-height: 44px;
   padding: 0;
   border: 0;
   background: transparent;
-  color: #9f8796;
-  font: inherit;
-  font-size: 10px;
-  font-weight: 500;
+  font-family: inherit;
   text-align: left;
   cursor: pointer;
 }
 .workspace-nav-group-toggle:hover {
-  color: #c9a4b4;
+  color: rgb(var(--color-text));
 }
 .workspace-nav-group-toggle > p {
-  display: flex;
   flex: 1;
-  align-items: center;
-  gap: 10px;
   margin: 0;
 }
-.workspace-nav-group-toggle > p::after {
-  height: 1px;
-  flex: 1;
-  background: rgb(213 173 193 / 8%);
-  content: '';
-}
 .workspace-nav-group-toggle > svg {
-  opacity: 0.65;
   flex: 0 0 auto;
   transition: transform 160ms ease;
 }
 .workspace-nav-group-toggle.is-open > svg {
   transform: rotate(180deg);
 }
+
 .workspace-sidebar__footer {
-  padding: 10px 14px 17px;
-  border-top: 1px solid rgb(230 195 210 / 9%);
-  background: rgb(17 10 16 / 9%);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0 -4px -4px;
+  padding: 12px 4px 4px;
+}
+.workspace-sidebar-countdown {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 8px;
+  padding: 14px;
+  border-radius: 14px;
+  background: rgb(var(--color-bg-overlay));
+  color: rgb(var(--color-text-muted));
+  font-size: 12px;
+  line-height: 16px;
+}
+.workspace-sidebar-countdown strong {
+  color: rgb(var(--color-text));
+  font: 600 24px/30px var(--font-display);
+  letter-spacing: -0.025em;
+  font-variant-numeric: tabular-nums;
+}
+.workspace-sidebar-countdown:hover {
+  box-shadow: inset 0 0 0 1px rgb(var(--color-line));
+}
+:root[data-theme='dark'] .workspace-sidebar-countdown {
+  background: rgb(var(--color-bg-raised));
+  box-shadow: inset 0 0 0 1px rgb(var(--color-border));
+}
+:root[data-theme='dark'] .workspace-sidebar-countdown:hover {
+  box-shadow: inset 0 0 0 1px rgb(var(--color-line));
 }
 .workspace-profile {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin-top: 13px;
-  padding: 0 5px;
+  margin-top: 8px;
+  padding: 0 8px;
 }
 .workspace-profile__avatar {
   display: grid;
   flex: 0 0 32px;
   height: 32px;
   place-items: center;
-  border: 1px solid rgb(239 181 175 / 20%);
-  border-radius: 11px;
-  background: #513440;
-  color: #f2c8bd;
-  font-family: var(--font-display);
-  font-size: 15px;
+  border-radius: 50%;
+  background: rgb(var(--color-accent-faint));
+  color: rgb(var(--color-accent-text));
+  font-size: 14px;
+  font-weight: 600;
 }
 .workspace-profile > div {
   min-width: 0;
@@ -249,35 +245,44 @@
 .workspace-profile p {
   overflow: hidden;
   margin: 0;
-  color: #f1dedf;
-  font-size: 11px;
+  color: rgb(var(--color-text));
+  font-size: 14px;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 .workspace-profile > div > span {
   display: block;
   overflow: hidden;
-  margin-top: 3px;
-  color: #aa91a0;
-  font-size: 9px;
+  color: rgb(var(--color-text-faint));
+  font-size: 12px;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 .workspace-profile button {
   display: grid;
-  flex: 0 0 29px;
-  height: 32px;
+  flex: 0 0 44px;
+  height: 44px;
   place-items: center;
-  border-radius: 8px;
-  color: #bda2b0;
+  border-radius: 10px;
+  color: rgb(var(--color-text-faint));
 }
 .workspace-profile button:hover {
-  color: #fff0e9;
-  background: rgb(239 181 175 / 10%);
+  color: rgb(var(--color-text));
+  background: rgb(var(--color-bg-overlay));
 }
 .workspace-sidebar :is(a, button):focus-visible {
-  outline: 2px solid #d9ba84;
+  outline: 2px solid rgb(var(--color-accent));
   outline-offset: 2px;
+}
+@media (min-width: 768px) {
+  /* With the sidebar open, search and the countdown live in it; the top bar shows them only
+     while the sidebar is collapsed. */
+  :root:not([data-native])
+    .workspace-shell:not([data-collapsed='true'])
+    .workspace-topbar
+    :is(.workspace-search-trigger, .workspace-countdown) {
+    display: none;
+  }
 }
 .workspace-topbar {
   position: fixed;

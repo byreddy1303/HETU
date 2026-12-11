@@ -16,9 +16,10 @@ come before anything here.
   https://claude.ai/artifact/TERw3kvxSKs8ThNHeL8tws (slug `d46da393-969d-4b2d-9403-e81a524f5282`).
   It is made from a type, so read it with `list_files` and `read_file`. `Today.dc.html` is the Today
   screen (props `direction` A/B/C and `mode` light/dark); `TodayB.dc.html` shows it as B, light.
-- Build order steps 1–5 (section 9) are committed: the settings, the five-place menu, the first
-  pass of the word list, Geist with `DESIGN.md`, and the B colours in the theme. The sidebar restyle
-  (step 6) is next.
+- Build order steps 1–6 (section 9) are committed: the settings, the five-place menu, the first
+  pass of the word list, Geist with `DESIGN.md`, the B colours in the theme, and the B sidebar.
+  Rebuilding Today (step 7) is next. `/Applications/rebuild.app` was reinstalled on 2026-12-11
+  with steps 1–5; it does not have the sidebar yet.
 - The old fonts never actually showed: the CSS asked for "Bricolage Grotesque" and the others, but
   Fontsource registers them as "… Variable", so the app fell back to the system font. Geist is now
   named once in `src/index.css` (`--font-display`, `--font-sans`, `--font-mono`) and loads.
@@ -275,6 +276,14 @@ the Mistakes and Tests lists, and the word list in the voice section.
    the daily brief window's own palette, and raw inputs that still use `border-border`.
 6. Restyle the sidebar like the board. Its links are 40 px tall today; make them 44 px (the
    profile's target size).
+   Done: the sidebar is 240 px, white with one hairline (dark: the background colour), with a 44 px
+   "Search sections" button, five 44 px places (active: sunken, 600, accent icon), and the exam
+   countdown card and Settings at the foot. The plum rules and the stacked overrides are gone;
+   the sidebar's styles now live only in `workspace-shell.css`. The top bar hides its search and
+   countdown while the sidebar is open. Left out on purpose: the board's 4 px bar on the countdown
+   card (nothing defines what it measures yet) and the count badge on Mistakes (105 due would
+   alarm more than help; decide with the Mistakes screen). The tagline under the brand is gone (it
+   was 11 px).
 7. Rebuild Today in the B layout with ideas 6 and 7, fixing review findings 1–7. Drop the arrow
    icons on the tile buttons ("Start re-attempts", "Start 10 · …"): the profile bans them.
 8. The practice focus view with ideas 3–5.

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { differenceInCalendarDays, parseISO } from 'date-fns';
+import { differenceInCalendarDays, format, parseISO } from 'date-fns';
 import { CalendarDays } from 'lucide-react';
 import { useAuth } from '@/hooks/useAuth';
 import { usePrefsStore } from '@/stores/prefs';
@@ -9,13 +9,12 @@ import OfflineBadge from '@/components/shared/OfflineBadge';
 import SyncStatusBadge from '@/components/shared/SyncStatusBadge';
 import { cn } from '@/lib/utils';
 
-export function ExamCountdown({ className }: { className?: string }) {
+/** Days to the exam, from the profile's exam date; null when the countdown is turned off. */
+function useExamCountdown() {
   const { profile } = useAuth();
   const showCountdown = usePrefsStore((s) => s.showCountdown);
-  const daysLeft = differenceInCalendarDays(
-    parseISO(profile?.exam_date ?? EXAM_DATE_DEFAULT),
-    new Date()
-  );
+  const examDate = parseISO(profile?.exam_date ?? EXAM_DATE_DEFAULT);
+  const daysLeft = differenceInCalendarDays(examDate, new Date());
   if (!showCountdown) return null;
   const label =
     daysLeft > 0
@@ -23,6 +22,37 @@ export function ExamCountdown({ className }: { className?: string }) {
       : daysLeft === 0
         ? 'GATE exam today'
         : 'Exam date passed';
+  return { daysLeft, examDate, label };
+}
+
+/** The countdown card at the foot of the sidebar. */
+export function SidebarCountdown() {
+  const countdown = useExamCountdown();
+  if (!countdown) return null;
+  const { daysLeft, examDate, label } = countdown;
+  const dateLabel = format(examDate, 'EEE, d MMM');
+  return (
+    <Link
+      to="/planner"
+      className="workspace-sidebar-countdown"
+      aria-label={`${label}, ${dateLabel}. Open planner`}
+    >
+      <span>GATE · {dateLabel}</span>
+      <strong>
+        {daysLeft > 0
+          ? `${daysLeft} ${daysLeft === 1 ? 'day' : 'days'}`
+          : daysLeft === 0
+            ? 'Exam day'
+            : 'Exam passed'}
+      </strong>
+    </Link>
+  );
+}
+
+export function ExamCountdown({ className }: { className?: string }) {
+  const countdown = useExamCountdown();
+  if (!countdown) return null;
+  const { daysLeft, label } = countdown;
   return (
     <Link
       to="/planner"

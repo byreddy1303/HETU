@@ -25,7 +25,8 @@ import {
   BookOpen,
   ClipboardList,
   FileCheck2,
-  PanelLeftClose
+  PanelLeftClose,
+  Search
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { useAuthStore } from '@/stores/auth';
@@ -33,6 +34,7 @@ import { useAuth } from '@/hooks/useAuth';
 import { useUiStore } from '@/stores/ui';
 import { cn } from '@/lib/utils';
 import Brand from '@/components/shared/Brand';
+import { SidebarCountdown } from '@/components/layout/TopRightControls';
 
 type Item = { to: string; label: string; icon: LucideIcon; also?: string[] };
 const REFLECT: Item[] = [
@@ -76,9 +78,8 @@ function NavItem({ item }: { item: Item }) {
           aria-hidden
         />
       )}
-      <Icon size={16} strokeWidth={1.65} aria-hidden />
+      <Icon size={16} strokeWidth={1.75} aria-hidden />
       <span>{item.label}</span>
-      {active && <span className="workspace-nav-dot" aria-hidden />}
     </Link>
   );
 }
@@ -124,7 +125,7 @@ function CollapsibleGroup({ label, items }: { label: string; items: Item[] }) {
   );
 }
 
-export default function Nav() {
+export default function Nav({ onOpenSearch }: { onOpenSearch?: () => void }) {
   const { profile, sandbox } = useAuth();
   const signOut = useAuthStore((s) => s.signOut);
   const navCollapsed = useUiStore((s) => s.navCollapsed);
@@ -179,14 +180,19 @@ export default function Nav() {
           <PanelLeftClose size={17} strokeWidth={1.7} aria-hidden />
         </button>
       </div>
-      <div className="workspace-sidebar__intro">
-        <span aria-hidden />
-        <p>
-          Every mistake.
-          <br />
-          One step higher.
-        </p>
-      </div>
+      {onOpenSearch && (
+        <button
+          type="button"
+          onClick={onOpenSearch}
+          className="workspace-sidebar__search"
+          aria-label="Search sections"
+          aria-keyshortcuts="Meta+K Control+K"
+        >
+          <Search size={16} strokeWidth={1.75} aria-hidden />
+          <span>Search sections</span>
+          <kbd aria-hidden>⌘K</kbd>
+        </button>
+      )}
       <nav className="workspace-sidebar__navigation" aria-label="Main navigation">
         {backendConfig.isLocal ? (
           <>
@@ -205,70 +211,74 @@ export default function Nav() {
         )}
       </nav>
       <div className="workspace-sidebar__footer">
+        <SidebarCountdown />
         <NavItem item={{ to: '/settings', label: 'Settings', icon: Settings }} />
-        <div className="workspace-profile">
-          <span className="workspace-profile__avatar">
-            {(profile?.name?.trim() || 'S')[0].toUpperCase()}
-          </span>
-          <div>
-            <p>{profile?.name ?? 'Your workspace'}</p>
-            <span>
-              {backendConfig.isLocal
-                ? 'Local workspace'
-                : sandbox
-                  ? 'Local sandbox'
-                  : (profile?.email ?? 'GATE preparation')}
+        {/* The local app has one learner and no sign-out, so it shows no account row. */}
+        {!backendConfig.isLocal && (
+          <div className="workspace-profile">
+            <span className="workspace-profile__avatar">
+              {(profile?.name?.trim() || 'S')[0].toUpperCase()}
             </span>
-          </div>
-          {!backendConfig.isLocal &&
-            (forceReady ? (
-              <div className="flex flex-col items-end gap-1.5">
+            <div>
+              <p>{profile?.name ?? 'Your workspace'}</p>
+              <span>
+                {backendConfig.isLocal
+                  ? 'Local workspace'
+                  : sandbox
+                    ? 'Local sandbox'
+                    : (profile?.email ?? 'GATE preparation')}
+              </span>
+            </div>
+            {!backendConfig.isLocal &&
+              (forceReady ? (
+                <div className="flex flex-col items-end gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => setForceReady(false)}
+                    disabled={signingOut}
+                    className="text-[11px] text-text-muted"
+                  >
+                    Cancel
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => void handleSignOut(true)}
+                    disabled={signingOut}
+                    aria-label="Force sign out"
+                    title={
+                      signingOut
+                        ? 'Signing out…'
+                        : 'Force sign out — exit immediately even if pending sync cannot finish'
+                    }
+                    className="flex items-center gap-1.5 text-[11px] font-semibold text-danger"
+                  >
+                    <LogOut
+                      size={14}
+                      strokeWidth={1.7}
+                      aria-hidden
+                      className={signingOut ? 'animate-spin' : undefined}
+                    />
+                    {signingOut ? 'Signing out…' : 'Force sign out'}
+                  </button>
+                </div>
+              ) : (
                 <button
                   type="button"
-                  onClick={() => setForceReady(false)}
+                  onClick={() => void handleSignOut()}
                   disabled={signingOut}
-                  className="text-[11px] text-text-muted"
-                >
-                  Cancel
-                </button>
-                <button
-                  type="button"
-                  onClick={() => void handleSignOut(true)}
-                  disabled={signingOut}
-                  aria-label="Force sign out"
-                  title={
-                    signingOut
-                      ? 'Signing out…'
-                      : 'Force sign out — exit immediately even if pending sync cannot finish'
-                  }
-                  className="flex items-center gap-1.5 text-[11px] font-semibold text-danger"
+                  aria-label="Sign out"
+                  title={signingOut ? 'Signing out…' : 'Sign out'}
                 >
                   <LogOut
-                    size={14}
+                    size={16}
                     strokeWidth={1.7}
                     aria-hidden
                     className={signingOut ? 'animate-spin' : undefined}
                   />
-                  {signingOut ? 'Signing out…' : 'Force sign out'}
                 </button>
-              </div>
-            ) : (
-              <button
-                type="button"
-                onClick={() => void handleSignOut()}
-                disabled={signingOut}
-                aria-label="Sign out"
-                title={signingOut ? 'Signing out…' : 'Sign out'}
-              >
-                <LogOut
-                  size={16}
-                  strokeWidth={1.7}
-                  aria-hidden
-                  className={signingOut ? 'animate-spin' : undefined}
-                />
-              </button>
-            ))}
-        </div>
+              ))}
+          </div>
+        )}
       </div>
     </aside>
   );

@@ -18,8 +18,7 @@ come before anything here.
   screen (props `direction` A/B/C and `mode` light/dark); `TodayB.dc.html` shows it as B, light.
 - Build order steps 1–7 (section 9) are committed: the settings, the five-place menu, the first
   pass of the word list, Geist with `DESIGN.md`, the B colours, the B sidebar, and Today in the B
-  layout. The practice focus view (step 8) is next. `/Applications/rebuild.app` was reinstalled on
-  2026-12-11 with steps 1–6; it does not have the new Today yet.
+  layout. The practice focus view (step 8) is next. `/Applications/rebuild.app` was reinstalled on 2026-12-11 with steps 1–7.
 - The old fonts never actually showed: the CSS asked for "Bricolage Grotesque" and the others, but
   Fontsource registers them as "… Variable", so the app fell back to the system font. Geist is now
   named once in `src/index.css` (`--font-display`, `--font-sans`, `--font-mono`) and loads.

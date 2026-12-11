@@ -4,29 +4,6 @@ import PageHeader from '@/components/layout/PageHeader';
 import ProgressDashboard from '@/components/progress/ProgressDashboard';
 
 const destinations = {
-  review: [
-    [
-      '/practice-lab',
-      'Mistake repairs',
-      'Short original exercises, selective reflection, and dated checks.'
-    ],
-    [
-      '/skills',
-      'Skill repairs',
-      'Contrast checks, targeted practice, and delayed application evidence.'
-    ],
-    ['/reattempts', 'Due retrieval', 'Reattempt your saved questions before revealing answers.'],
-    ['/concept-review', 'Concept recall', 'Retrieve an idea before opening the explanation.'],
-    [
-      '/memory?view=followups',
-      'Practice follow-ups',
-      'Continue prepared work and inspect scheduled checks.'
-    ],
-    ['/mocks', 'Mock debriefs', 'Inspect a test and choose your next priorities.'],
-    ['/weekly-review', 'Weekly focus', 'Choose one upstream difficulty for the week.'],
-    ['/journal', 'Journal', 'Review the reasoning behind individual questions.'],
-    ['/workflows', 'Saved workflows', 'Resume an unfinished learning workflow.']
-  ],
   knowledge: [
     [
       '/practice-lab?tab=traps',
@@ -83,7 +60,7 @@ const destinations = {
   ]
 };
 export default function StudyHub({ kind }: { kind: keyof typeof destinations }) {
-  const title = { review: 'Review', knowledge: 'Knowledge', progress: 'Progress' }[kind];
+  const title = { knowledge: 'Knowledge', progress: 'Progress' }[kind];
   return (
     <div className="space-y-6">
       <PageHeader
@@ -91,7 +68,6 @@ export default function StudyHub({ kind }: { kind: keyof typeof destinations }) 
         title={title}
         description={
           {
-            review: 'Retrieve, repair, and check what changed.',
             knowledge: 'Your sources, explanations, and learning history.',
             progress: 'Coverage, accuracy and the re-attempt ladder, from your own saved work.'
           }[kind]

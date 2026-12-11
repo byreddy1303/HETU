@@ -16,19 +16,19 @@ come before anything here.
   https://claude.ai/artifact/TERw3kvxSKs8ThNHeL8tws (slug `d46da393-969d-4b2d-9403-e81a524f5282`).
   It is made from a type, so read it with `list_files` and `read_file`. `Today.dc.html` is the Today
   screen (props `direction` A/B/C and `mode` light/dark); `TodayB.dc.html` shows it as B, light.
-- `main` is at `bb58e7a` and clean. Nothing for the redesign is committed yet. A Geist install was
-  started and then reverted, so step 3 begins with installing the fonts.
+- The settings, the five-place menu and the first pass of the word list are committed (build order
+  steps 1–3, section 9). The fonts and B colours are next; a Geist install was started once and
+  reverted, so that step begins with installing the fonts.
 - The user added seven design plugins to their account (section 3). They are used as working
   checklists for every step below.
 - Step 2 (a review of the current Today screen) is done; the findings are in section 5.
-- Waiting on the user: their OK on the step 1 settings in section 4. Last question asked:
-  "Should I write these settings into .ux-profile.md and AGENTS.md, add a DESIGN.md for B, and then
-  build the new sidebar and Today screen?"
+- The user approved ideas 1–7 from the second canvas (section 8) and asked to start with the menu
+  and the word list.
 
 ## 2. Rules that matter for this work
 
 - Local HETU only. Never use the hosted site, cloud account or remote connector.
-- Verify UI changes on a **copy** of the data folder (section 7), never the live data.
+- Verify UI changes on a **copy** of the data folder (section 10), never the live data.
 - Never commit paid coaching content (test images, OCR text, `tests.json`, `test-series-bank.json`),
   the local database or private study data. Only code and docs go into git.
 - Mockups, canvases and screenshots shared outside this Mac use synthetic content only: no paid
@@ -44,7 +44,7 @@ come before anything here.
 Enabled on the account: **frontend-design**, **Design**, **UI Design Review**, **Website Design**,
 **VectorLab UI/UX Skills**, **Superdesign** and **Figma**.
 
-In the old chat, only Figma loaded; `/reload-plugins` did not load the other six. First check the new
+In the first chat only Figma loaded; in the next one all seven loaded as skills. First check the new
 chat's skill list (for example `frontend-design:frontend-design` or `ui-design-review:ui-review`). If
 they are listed, call them with the Skill tool. If not, the desktop app keeps a copy of every plugin
 on this Mac, and the `SKILL.md` files can be read and followed directly:
@@ -83,7 +83,7 @@ Points from these skills that apply directly:
 - Words: plain verbs and sentence case; a button says what happens; errors say what happened and how
   to fix it; an empty screen points to the next action.
 
-## 4. Step 1: settings proposed to the user (not yet approved)
+## 4. Step 1: settings (written to `.ux-profile.md` on 2026-12-11)
 
 For VectorLab's setup (it interviews one section at a time and leads with the recommended answer):
 
@@ -219,23 +219,59 @@ on sunken 4.74:1; dark 6.10, 5.88 and 5.50. Validate any new pair before using i
 - About 1,000 `text-[Npx]` classes are spread through the app. A type-scale codemod is a later,
   separate step.
 
-## 8. Build order for the first pass
+## 8. Ideas 1–7, approved 2026-12-11
 
-1. `npm install @fontsource-variable/geist @fontsource-variable/geist-mono`; swap the font imports
-   and Tailwind font families; replace the hard-coded old font names.
-2. Put the B values into `study-theme.css`, `theme.ts` and Tailwind, light and dark.
-3. Restyle the sidebar like the board; keep the current nav items (moving to five items is a later
-   phase; tell the user).
-4. Rebuild Today in the B layout with the real data and actions, fixing findings 1–7.
-5. Check at 375 and 1440 px, light and dark, keyboard only; run `ux-audit` and the accessibility
-   check.
-6. `npm run test`, `npm run lint`, `npm run typecheck`, `npx prettier --check` on changed files.
-7. Commit and `git push origin main`. Then ask about reinstalling.
+In a later chat the design plugins loaded as real skills. Running them on the app (data copy, 1440
+px) and the B boards gave fourteen ranked ideas, drawn on a second canvas:
+https://claude.ai/artifact/KmLw9euoUYrkn1Qu5aJpys (slug `97f5819b-aa95-4fe5-8e28-77bf27514536`;
+boards for Today, the practice focus view and Mistakes). The user approved ideas 1–7 for the build
+plan and asked to start with the menu and the word list:
 
-Later phases: exam hall and result, Practice and Mistakes, Progress, the five-item navigation, the
-type-scale codemod.
+1. **Five places in the menu:** Today, Practice, Mistakes, Tests, Progress. Tools, Knowledge and the
+   Review hub move into ⌘K search and into context.
+2. **One word per idea:** the word list in `.ux-profile.md` (re-attempt, Mistakes, practice set,
+   test, debrief).
+3. **Practice in a focus view:** one question per screen, menu hidden; 1–4 choose, Return checks,
+   S skips, M marks.
+4. **How sure, before the reveal:** one tap, Sure, Unsure or Guess (Q, W, E); guesses stay out of
+   "right first try".
+5. **Why it went wrong, in one key:** Concept, Misread, Calculation, Ran out of time, Guessed; the
+   question arrives in Mistakes already sorted.
+6. **Today answers two questions:** what now (start from "How long do you have?") and can I still
+   finish (needed per day against the last seven days, with "Rebalance my plan").
+7. **A backlog becomes a schedule:** "Spread over N days" as a button that shows the new daily
+   number first.
 
-## 9. Running the preview on a data copy
+The step 1 settings held up against the skills, with two additions: Linear-style density only in
+the Mistakes and Tests lists, and the word list in the voice section.
+
+## 9. Build order
+
+1. Settings: `.ux-profile.md` (with the word list) and the `## UI/UX skills` block in AGENTS.md.
+2. Idea 1: the five-place menu on desktop and phone; everything else reachable from ⌘K.
+3. Idea 2, first pass: the word list in the menu, ⌘K, Today and the Mistakes page. A full copy
+   sweep of the remaining screens follows with each screen's rebuild.
+   Done: `/review` now redirects to `/reattempts` (titled Mistakes). The old Review hub's links
+   (practice packs, skill practice, concept checks, follow-ups) are in ⌘K until the Mistakes split
+   pane (idea 8) brings them back onto that page.
+4. `npm install @fontsource-variable/geist @fontsource-variable/geist-mono`; swap the font imports
+   and Tailwind font families; replace the hard-coded old font names. Write `DESIGN.md` from
+   section 6.
+5. Put the B values into `study-theme.css`, `theme.ts` and Tailwind, light and dark.
+6. Restyle the sidebar like the board. Its links are 40 px tall today; make them 44 px (the
+   profile's target size).
+7. Rebuild Today in the B layout with ideas 6 and 7, fixing review findings 1–7. Drop the arrow
+   icons on the tile buttons ("Start re-attempts", "Start 10 · …"): the profile bans them.
+8. The practice focus view with ideas 3–5.
+9. After each step: check at 375 and 1440 px, light and dark, keyboard only; run `ux-audit` and the
+   accessibility check; `npm run test`, `npm run lint`, `npm run typecheck`, `npx prettier --check`
+   on changed files; commit and `git push origin main`. Ask before any reinstall.
+
+Later: ideas 8–14 from the canvas (Mistakes split pane, Tests as one table, a debrief that starts
+with time, paused sets that close themselves, the exam states as the one bold element, a text size
+setting, phone with five tabs and search), the exam hall and result, the type-scale codemod.
+
+## 10. Running the preview on a data copy
 
 ```bash
 # 1. Copy the live data folder into this chat's scratchpad (read-only access to the live DB).
@@ -260,7 +296,7 @@ env VITE_BACKEND=fastapi VITE_LOCAL_MODE=true VITE_API_URL=http://127.0.0.1:8799
 
 The copy has an open exam, so Today shows the exam hold. Do not resume or submit it there.
 
-## 10. Reinstalling the desktop app (only after the user says yes)
+## 11. Reinstalling the desktop app (only after the user says yes)
 
 1. Check for an active or paused exam in the live database (read-only) and say so to the user.
 2. Back up the live database:

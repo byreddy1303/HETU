@@ -90,10 +90,10 @@ export function buildTodayActions(input: TodayActionsInput) {
     actions.push({
       id: `mistake-pack:${pack.id}`,
       kind: 'repair',
-      title: `Repair: ${pack.title}`,
+      title: `Practice pack: ${pack.title}`,
       reason: pack.done
-        ? 'A scheduled check for one of your repair targets.'
-        : 'One of your repair targets. Complete the short check and use its feedback.',
+        ? 'A scheduled check from one of your practice packs.'
+        : 'A practice pack for one of your mistakes. Complete the short check and use its feedback.',
       href: `/practice-lab?pack=${encodeURIComponent(pack.id)}`,
       estimatedMin: 10,
       dueDate: pack.due_date,
@@ -112,7 +112,7 @@ export function buildTodayActions(input: TodayActionsInput) {
     actions.push({
       id: `resume-recovery:${recoverySession.id}`,
       kind: 'resume',
-      title: 'Resume blind retrieval',
+      title: 'Resume your re-attempts',
       reason: 'Continue the saved question with your answer and guidance history preserved.',
       href: `/reattempts?recoverySession=${encodeURIComponent(recoverySession.id)}`,
       estimatedMin: null,
@@ -150,11 +150,11 @@ export function buildTodayActions(input: TodayActionsInput) {
     actions.push({
       id: 'recovery-sprint',
       kind: 'recovery',
-      title: `Retrieve ${selected.length} due ${selected.length === 1 ? 'question' : 'questions'}`,
+      title: `Re-attempt ${selected.length} due ${selected.length === 1 ? 'question' : 'questions'}`,
       reason:
         input.recovery!.sprint.deferredCount > 0
           ? `A manageable part of your due queue; ${input.recovery!.sprint.deferredCount} other items stay scheduled.`
-          : 'Due blind recall, selected from your saved recovery evidence.',
+          : 'Due today, chosen from your saved mistakes.',
       href: '/reattempts',
       estimatedMin: Math.max(1, Math.ceil(input.recovery!.sprint.estimatedSeconds / 60)),
       recoveryItemIds: selected.map(({ item }) => item.id),
@@ -242,7 +242,7 @@ export function buildTodayActions(input: TodayActionsInput) {
     actions.push({
       id: `concept:${concept.id}`,
       kind: 'concept',
-      title: concept.concept?.topic ? `${concept.concept.topic} recall` : 'Concept recall check',
+      title: concept.concept?.topic ? `${concept.concept.topic} concept check` : 'Concept check',
       reason: 'Answer from memory before opening the explanation.',
       href: `/concept-review/${encodeURIComponent(concept.id)}`,
       estimatedMin: 5,
@@ -300,7 +300,7 @@ function repairAction(entry: StudyMemoryEntry, planned: boolean): TodayAction {
     reason: session
       ? 'Continue the practice already linked to this activity.'
       : planned
-        ? 'A prepared repair in today’s Planner.'
+        ? 'A prepared practice pack in today’s Planner.'
         : 'Attempt the selected questions before reviewing earlier answers or explanations.',
     href: session
       ? `/pyq?resumeSession=${encodeURIComponent(session)}`

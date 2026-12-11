@@ -248,14 +248,14 @@ export default function MissionBoard({
             {reattempts.dueNow > BACKLOG_PER_DAY + 2
               ? `That is a backlog. Re-attempts can spread it to ${BACKLOG_PER_DAY} a day.`
               : reattempts.dueNow > 0
-                ? 'Retrieve before practising new questions.'
+                ? 'Re-attempt these before new questions.'
                 : reattempts.nextDueOn
                   ? `Next due ${formatDate(reattempts.nextDueOn, 'EEE d MMM')}.`
                   : 'Missed questions return on a D3 → D10 → D30 ladder; gaps shrink as the exam nears.'}
           </p>
           {reattempts.dueNow > 0 ? (
             <Link className="target-tile__action target-tile__action--primary" to="/reattempts">
-              Start retrieval <ArrowRight size={14} aria-hidden />
+              Start re-attempts <ArrowRight size={14} aria-hidden />
             </Link>
           ) : reviewTotal > 0 ? (
             <span className="target-tile__done">

@@ -40,25 +40,25 @@ const TODAY_TABLES: readonly SyncedTableName[] = [
 const actionLabels: Record<TodayAction['kind'], string> = {
   resume: 'In progress',
   planned: 'In your plan',
-  recovery: 'Due reattempts',
-  concept: 'Concept revision',
-  repair: 'Focused practice',
+  recovery: 'Due re-attempts',
+  concept: 'Concept check',
+  repair: 'Practice pack',
   evidence: 'From your saved work'
 };
 
 function actionButton(action: TodayAction) {
   if (action.kind === 'resume')
     return action.id.startsWith('resume-recovery:')
-      ? 'Resume retrieval'
+      ? 'Resume re-attempts'
       : action.title.includes('exam')
         ? 'Resume exam'
         : 'Resume practice';
   return (
     {
       planned: 'Start planned work',
-      recovery: 'Start retrieval',
-      concept: 'Start recall',
-      repair: 'Start practice',
+      recovery: 'Start re-attempts',
+      concept: 'Start concept check',
+      repair: 'Start practice pack',
       evidence: 'Open activity'
     } as const
   )[action.kind];
@@ -145,9 +145,9 @@ export default function TodayActions({
       const labels = [
         'Prepared practice',
         'Deferred practice',
-        'Concept reviews',
-        'Recovery sprint',
-        'Repair focus'
+        'Concept checks',
+        'Due re-attempts',
+        'Practice packs'
       ];
       const errors = results.flatMap((result, index) =>
         result.status === 'rejected'
@@ -368,7 +368,7 @@ export default function TodayActions({
       )}
       {(queue?.heldForExam || state?.concepts?.held_for_exam) && (
         <p className="text-sm text-text-muted">
-          An exam is unfinished. Related coaching and recall remain held until it is safe to review.
+          An exam is unfinished. Related coaching and re-attempts wait until it is submitted.
         </p>
       )}
       {!pending && first && (
@@ -431,10 +431,10 @@ export default function TodayActions({
         <details className="study-next__disclosure text-sm text-text-muted">
           <summary className="cursor-pointer py-2">
             {state?.recovery?.complete ? '' : 'At least '}
-            {dueReviews} due retrieval items · queue details
+            {dueReviews} re-attempts due, see how they are counted
           </summary>
           <p className="mt-2">
-            This counts questions and concepts due for retrieval. An activity may contain several
+            This counts questions and concepts due for a re-attempt. An activity may contain several
             items; other activities below are sessions, not additional review counts.
           </p>
           {state?.recovery && (

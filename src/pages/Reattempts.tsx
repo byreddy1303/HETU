@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { useLiveQuery } from '@/lib/db-hooks';
+import { backendConfig } from '@/lib/backend-config';
 import '@/workflow-surfaces.css';
 import {
   ArrowLeft,
@@ -1235,7 +1236,9 @@ function CanonicalRecoverySession({
         sourcePyqAttemptId: null
       });
     } catch (cause) {
-      setError(cause instanceof Error ? cause.message : 'The retrieval result could not be saved.');
+      setError(
+        cause instanceof Error ? cause.message : 'The re-attempt result could not be saved.'
+      );
     } finally {
       setWorking(false);
     }
@@ -1258,7 +1261,7 @@ function CanonicalRecoverySession({
         sourcePyqAttemptId: receipt?.id ?? null
       });
     } catch (cause) {
-      setError(cause instanceof Error ? cause.message : 'The failed recall could not be saved.');
+      setError(cause instanceof Error ? cause.message : 'This re-attempt could not be saved.');
     } finally {
       setWorking(false);
     }
@@ -1357,7 +1360,7 @@ function CanonicalRecoverySession({
               <MathText>
                 {pyqQuestion
                   ? `${pyqQuestion.paperLabel} · Q ${pyqQuestion.number}`
-                  : (question?.source_ref ?? 'Blind retrieval')}
+                  : (question?.source_ref ?? 'Re-attempt')}
               </MathText>
             </span>
           }
@@ -3437,7 +3440,7 @@ export default function Reattempts() {
   return (
     <div className="workflow-page retrieval-workspace reattempt-page native-reattempt-page flex flex-col gap-4">
       <PageHeader
-        title="Re-attempts"
+        title={backendConfig.isLocal ? 'Mistakes' : 'Re-attempts'}
         description={
           reattempts === undefined || learningItems === undefined
             ? 'Loading…'
@@ -3445,7 +3448,7 @@ export default function Reattempts() {
         }
       />
 
-      <section className="retrieval-overview" aria-label="Retrieval overview">
+      <section className="retrieval-overview" aria-label="Re-attempt overview">
         <div className="retrieval-overview__copy">
           <BrainCircuit size={26} strokeWidth={1.5} aria-hidden="true" />
           <h2>Rebuild it from memory.</h2>
@@ -3463,7 +3466,7 @@ export default function Reattempts() {
             {
               label: 'Mastered',
               value: masteredCount,
-              detail: 'Recall demonstrated',
+              detail: 'Right more than once',
               tone: 'mastered'
             }
           ].map((item) => (
@@ -3507,7 +3510,7 @@ export default function Reattempts() {
               </p>
             </div>
             <Button onClick={() => void resumeRecoverySession(resumableRecoverySession)}>
-              <Play size={15} /> Resume blind retrieval
+              <Play size={15} /> Resume your re-attempts
             </Button>
           </CardBody>
         </Card>

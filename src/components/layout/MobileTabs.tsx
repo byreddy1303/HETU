@@ -1,7 +1,7 @@
-import { LOCAL_NAVIGATION } from '@/lib/local-navigation';
+import { LOCAL_NAVIGATION, isLocalNavigationActive } from '@/lib/local-navigation';
 import { backendConfig } from '@/lib/backend-config';
 import { useEffect, useId, useRef, useState } from 'react';
-import { NavLink, useLocation } from 'react-router-dom';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 import { motion, useReducedMotion } from 'motion/react';
 import {
   BookOpen,
@@ -40,7 +40,7 @@ import { useAuthStore } from '@/stores/auth';
 import { useUiStore } from '@/stores/ui';
 import { haptic } from '@/lib/native';
 
-type Item = { to: string; label: string; icon: LucideIcon };
+type Item = { to: string; label: string; icon: LucideIcon; also?: string[] };
 const TABS: Item[] = [
   { to: '/', label: 'Home', icon: Gauge },
   { to: '/log', label: 'Manual logging', icon: PenLine },
@@ -120,21 +120,27 @@ function MobileMenuGroup({
       </h3>
       {(!collapsible || open) && (
         <div id={contentId}>
-          {group.items.map((item) => {
-            const Icon = item.icon;
-            return (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                onClick={onNavigate}
-                className={({ isActive }) => cn('workspace-menu__link', isActive && 'is-active')}
-              >
-                <Icon size={18} strokeWidth={1.7} aria-hidden />
-                <span>{item.label}</span>
-                <ChevronRight size={13} aria-hidden />
-              </NavLink>
-            );
-          })}
+          {group.items
+            // In the local app the tab bar already holds the five places.
+            .filter(
+              (item) =>
+                !(backendConfig.isLocal && LOCAL_NAVIGATION.some(({ to }) => to === item.to))
+            )
+            .map((item) => {
+              const Icon = item.icon;
+              return (
+                <NavLink
+                  key={item.to}
+                  to={item.to}
+                  onClick={onNavigate}
+                  className={({ isActive }) => cn('workspace-menu__link', isActive && 'is-active')}
+                >
+                  <Icon size={18} strokeWidth={1.7} aria-hidden />
+                  <span>{item.label}</span>
+                  <ChevronRight size={13} aria-hidden />
+                </NavLink>
+              );
+            })}
         </div>
       )}
     </section>
@@ -160,9 +166,7 @@ export default function MobileTabs() {
   const fabLabel = liveSessionId ? 'Resume session' : 'Start session';
   const primaryActive =
     backendConfig.isLocal &&
-    LOCAL_NAVIGATION.some(({ to }) =>
-      to === '/' ? pathname === '/' : pathname === to || pathname.startsWith(`${to}/`)
-    );
+    LOCAL_NAVIGATION.some((item) => isLocalNavigationActive(item, pathname));
   const moreActive =
     !primaryActive &&
     MORE_GROUPS.flatMap((group) => group.items)
@@ -223,12 +227,16 @@ export default function MobileTabs() {
   }
   function tab(item: Item) {
     const Icon = item.icon;
-    const active = (backendConfig.isLocal && item.to === '/review' && (pathname === '/skills' || pathname.startsWith('/skills/'))) || (item.to === '/' ? pathname === '/' : pathname.startsWith(item.to));
+    const active = backendConfig.isLocal
+      ? isLocalNavigationActive(item, pathname)
+      : item.to === '/'
+        ? pathname === '/'
+        : pathname.startsWith(item.to);
     return (
-      <NavLink
+      // A plain Link, so aria-current follows the same rule as the highlight.
+      <Link
         key={item.to}
         to={item.to}
-        end={item.to === '/'}
         aria-current={active ? 'page' : undefined}
         onClick={() => haptic('selection')}
         className={cn('workspace-dock-tab native-bottom-tab', active && 'is-active')}
@@ -243,7 +251,7 @@ export default function MobileTabs() {
         )}
         <Icon size={20} strokeWidth={1.7} aria-hidden />
         <span>{item.label}</span>
-      </NavLink>
+      </Link>
     );
   }
   return (

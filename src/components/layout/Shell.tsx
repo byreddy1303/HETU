@@ -21,8 +21,7 @@ import './workspace-shell.css';
 
 const ROUTE_CONTEXT: Record<string, [string, string]> = {
   '/': backendConfig.isLocal ? ['Study', 'Today'] : ['Overview', 'Dashboard'],
-  '/skills': ['Review', 'Skill practice'],
-  '/review': ['Study', 'Review'],
+  '/skills': ['Mistakes', 'Skill practice'],
   '/knowledge': ['Study', 'Knowledge'],
   '/progress': ['Evidence', 'Progress'],
   '/today': ['Study', 'Do now'],
@@ -36,7 +35,7 @@ const ROUTE_CONTEXT: Record<string, [string, string]> = {
   '/buddy': ['Study', 'Buddy'],
   '/journal': ['Reflect', 'Journal'],
   '/patterns': ['Reflect', 'Patterns'],
-  '/reattempts': ['Reflect', 'Re-attempts'],
+  '/reattempts': backendConfig.isLocal ? ['Study', 'Mistakes'] : ['Reflect', 'Re-attempts'],
   '/weekly-review': ['Reflect', 'Weekly review'],
   '/heatmap': ['Reflect', 'Heatmap'],
   '/calibration': ['Reflect', 'Calibration'],

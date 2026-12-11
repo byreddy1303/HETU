@@ -1,5 +1,5 @@
 import { Suspense } from 'react';
-import { createBrowserRouter, createHashRouter } from 'react-router-dom';
+import { Navigate, createBrowserRouter, createHashRouter } from 'react-router-dom';
 import RequireAuth from '@/components/shared/RequireAuth';
 import LoadingScreen from '@/components/shared/LoadingScreen';
 import Shell from '@/components/layout/Shell';
@@ -95,7 +95,8 @@ export const router = routerFactory([
       { path: 'skills', element: <SkillStudio /> },
       { path: 'practice-lab', element: <PracticeLab /> },
       { path: 'skills/diagnoses/:diagnosisId', element: <SkillStudio /> },
-      { path: 'review', element: <StudyHub kind="review" /> },
+      // Review became Mistakes; keep old links working.
+      { path: 'review', element: <Navigate to="/reattempts" replace /> },
       { path: 'knowledge', element: <StudyHub kind="knowledge" /> },
       { path: 'progress', element: <StudyHub kind="progress" /> },
       { path: 'progress/overview', element: <LegacyDashboard /> },

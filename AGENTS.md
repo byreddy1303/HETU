@@ -18,6 +18,15 @@ Every AI agent must read this file before making or pushing any change to this r
 - Before pushing, run `git status` and confirm `main` is current with `origin/main`; push using `git push origin main`.
 - Never include unrelated pre-existing or user-authored changes in that commit. If committing or pushing fails, preserve the work and clearly report the exact blocker.
 
+## UI/UX skills
+
+Taste, a11y, bans, voice, and icon library for this project live in `.ux-profile.md`.
+Run `setup-ui-ux-skills` again only to change those defaults.
+Before UI or microcopy work, read `.ux-profile.md`, then the matching domain skill (page-patterns, viewports, forms, surfaces, loaders, empty-states, copy, motion).
+Before creating a new page, read `page-patterns` and name the pattern. Do not write page markup until the pattern is named.
+Layouts must pass `viewports` at 375px and 1280px.
+Before finishing UI, run `ux-audit`.
+
 ## Standing request: each HETU chat visit
 
 The user explicitly requested on 2026-11-15 that future HETU visits review the local

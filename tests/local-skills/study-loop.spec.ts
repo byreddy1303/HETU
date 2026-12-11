@@ -65,11 +65,11 @@ test('local navigation remains usable at narrow widths', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('combobox', { name: 'Time available' })).toBeEnabled();
   const navigation = page.getByRole('navigation', { name: 'Primary navigation' });
-  for (const name of ['Today', 'Practice', 'Review', 'Knowledge', 'Progress']) {
+  for (const name of ['Today', 'Practice', 'Mistakes', 'Tests', 'Progress']) {
     await expect(navigation.getByRole('link', { name, exact: true })).toBeVisible();
   }
-  await navigation.getByRole('link', { name: 'Review', exact: true }).click();
-  await expect(page.getByRole('heading', { name: 'Review', exact: true })).toBeVisible();
+  await navigation.getByRole('link', { name: 'Mistakes', exact: true }).click();
+  await expect(page.getByRole('heading', { name: 'Mistakes', exact: true })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(
     true
   );
@@ -87,7 +87,8 @@ test('study screens fit narrow and desktop layouts in both themes', async ({ pag
     await page.setViewportSize({ width, height: 844 });
     for (const [route, title] of [
       ['/', 'Today'],
-      ['/review', 'Review'],
+      ['/reattempts', 'Mistakes'],
+      ['/tests', 'Tests'],
       ['/knowledge', 'Knowledge'],
       ['/progress', 'Progress'],
       ['/skills', 'Skill practice and evidence'],
@@ -97,9 +98,14 @@ test('study screens fit narrow and desktop layouts in both themes', async ({ pag
       const navigation = page.getByRole('navigation', {
         name: width < 768 ? 'Primary navigation' : 'Main navigation'
       });
-      if (route === '/skills') {
-        await navigation.getByRole('link', { name: 'Review', exact: true }).click();
-        await page.getByRole('link', { name: /^Skill repairs/ }).click();
+      if (route === '/skills' || route === '/knowledge') {
+        // Outside the five places: reached through ⌘K search.
+        await page
+          .getByRole('button', { name: 'Search sections' })
+          .filter({ visible: true })
+          .click();
+        await page.getByRole('textbox', { name: 'Search sections' }).fill(title);
+        await page.keyboard.press('Enter');
       } else if (route === '/settings' && width < 768) {
         await page.getByRole('button', { name: 'More' }).click();
         await page.getByRole('link', { name: 'Settings', exact: true }).click();

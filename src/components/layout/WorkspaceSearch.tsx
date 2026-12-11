@@ -3,26 +3,108 @@ import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ArrowUpRight, Search, X } from 'lucide-react';
 
-const SECTIONS = [
+// Local mode shows five places in the menu; everything else is found here.
+const SECTIONS: {
+  to: string;
+  label: string;
+  group: string;
+  keywords: string;
+  localOnly?: boolean;
+}[] = [
+  {
+    to: '/',
+    label: backendConfig.isLocal ? 'Today' : 'Dashboard',
+    group: 'Overview',
+    keywords: 'home progress plan'
+  },
+  {
+    to: '/pyq',
+    label: backendConfig.isLocal ? 'Practice' : 'PYQ practice',
+    group: 'Study',
+    keywords: 'pyq questions previous year gate practice set'
+  },
+  {
+    to: '/reattempts',
+    label: backendConfig.isLocal ? 'Mistakes' : 'Re-attempts',
+    group: backendConfig.isLocal ? 'Study' : 'Reflect',
+    keywords: 're-attempts reattempt due wrong ladder review retrieval recall'
+  },
+  {
+    to: '/tests',
+    label: 'Tests',
+    group: 'Study',
+    keywords: 'test series mock coaching timed exam hall',
+    localOnly: true
+  },
+  {
+    to: '/progress',
+    label: 'Progress',
+    group: 'Evidence',
+    keywords: 'learning results marks coverage',
+    localOnly: true
+  },
+  {
+    to: '/practice-lab',
+    label: 'Practice packs',
+    group: 'Mistakes',
+    keywords: 'mistake repairs original exercises checks',
+    localOnly: true
+  },
   {
     to: '/skills',
     label: 'Skill practice and evidence',
-    group: 'Review',
-    keywords: 'contrast diagnosis repair transfer delayed'
+    group: 'Mistakes',
+    keywords: 'skill repairs contrast diagnosis transfer delayed',
+    localOnly: true
   },
-  { to: '/review', label: 'Review', group: 'Study', keywords: 'recall repair' },
-  { to: '/knowledge', label: 'Knowledge', group: 'Library', keywords: 'sources concepts' },
-  { to: '/progress', label: 'Progress', group: 'Evidence', keywords: 'learning results' },
+  {
+    to: '/concept-review',
+    label: 'Concept checks',
+    group: 'Mistakes',
+    keywords: 'concept recall explanation memory',
+    localOnly: true
+  },
+  {
+    to: '/mocks',
+    label: 'Mock tests',
+    group: 'Study',
+    keywords: 'exam test mock debrief analysis'
+  },
+  {
+    to: '/weekly-review',
+    label: 'Weekly focus',
+    group: 'Reflect',
+    keywords: 'weekly review reflection upstream'
+  },
+  {
+    to: '/journal',
+    label: 'Journal',
+    group: 'Reflect',
+    keywords: 'history sessions notes reasoning'
+  },
+  {
+    to: '/workflows',
+    label: 'Saved workflows',
+    group: 'Reflect',
+    keywords: 'resume unfinished workflow',
+    localOnly: true
+  },
   {
     to: '/memory',
     label: 'Learning Memory',
     group: 'Reflect',
-    keywords: 'history search evidence'
+    keywords: 'history search evidence follow-ups'
   },
-  { to: '/', label: backendConfig.isLocal ? 'Today' : 'Dashboard', group: 'Overview', keywords: 'home progress' },
+  { to: '/patterns', label: 'Patterns', group: 'Reflect', keywords: 'mistakes analysis recurring' },
+  { to: '/heatmap', label: 'Heatmap', group: 'Reflect', keywords: 'topics coverage weakness' },
+  {
+    to: '/calibration',
+    label: 'Calibration',
+    group: 'Reflect',
+    keywords: 'confidence accuracy sure guess'
+  },
+  { to: '/readiness', label: 'Readiness', group: 'Reflect', keywords: 'exam prepare progress' },
   { to: '/today', label: 'Do now', group: 'Study', keywords: 'queue next due' },
-  { to: '/pyq', label: 'PYQ practice', group: 'Study', keywords: 'questions previous year gate' },
-  { to: '/tests', label: 'Tests', group: 'Study', keywords: 'test series mock coaching timed' },
   {
     to: '/log',
     label: 'Manual logging',
@@ -30,25 +112,14 @@ const SECTIONS = [
     keywords: 'record track practice session timer focus solve'
   },
   { to: '/planner', label: 'Planner', group: 'Study', keywords: 'calendar schedule plan' },
-  { to: '/mocks', label: 'Mock tests', group: 'Study', keywords: 'exam test practice' },
   { to: '/buddy', label: 'Buddy', group: 'Study', keywords: 'community friends study chat' },
-  { to: '/journal', label: 'Journal', group: 'Reflect', keywords: 'history sessions notes' },
-  { to: '/patterns', label: 'Patterns', group: 'Reflect', keywords: 'mistakes analysis' },
   {
-    to: '/reattempts',
-    label: 'Re-attempts',
-    group: 'Reflect',
-    keywords: 'review due revision spaced repeat'
+    to: '/knowledge',
+    label: 'Knowledge',
+    group: 'Library',
+    keywords: 'sources concepts notes',
+    localOnly: true
   },
-  {
-    to: '/weekly-review',
-    label: 'Weekly review',
-    group: 'Reflect',
-    keywords: 'weekly reflection progress'
-  },
-  { to: '/heatmap', label: 'Heatmap', group: 'Reflect', keywords: 'topics coverage weakness' },
-  { to: '/calibration', label: 'Calibration', group: 'Reflect', keywords: 'confidence accuracy' },
-  { to: '/readiness', label: 'Readiness', group: 'Reflect', keywords: 'exam prepare progress' },
   {
     to: '/learning-library',
     label: 'Saved discussions',
@@ -72,14 +143,28 @@ const SECTIONS = [
     to: '/trigger-drill',
     label: 'Trigger drill',
     group: 'Library',
-    keywords: 'recall recognition practice'
+    keywords: 'recall recognition cues practice'
   },
   { to: '/formulas', label: 'Formulas', group: 'Library', keywords: 'equations recall revision' },
+  {
+    to: '/capture',
+    label: 'Capture a question',
+    group: 'Library',
+    keywords: 'screenshot add import',
+    localOnly: true
+  },
+  {
+    to: '/linear-algebra-lab',
+    label: 'Linear algebra lab',
+    group: 'Library',
+    keywords: 'matrix vectors visual',
+    localOnly: true
+  },
   {
     to: '/settings',
     label: 'Settings',
     group: 'Workspace',
-    keywords: 'profile account theme countdown preferences'
+    keywords: 'profile account theme countdown preferences text size'
   }
 ];
 
@@ -88,10 +173,11 @@ export default function WorkspaceSearch({ open, onClose }: { open: boolean; onCl
   const inputRef = useRef<HTMLInputElement>(null);
   const [query, setQuery] = useState('');
   const navigate = useNavigate();
-  const results = SECTIONS.filter((section) => backendConfig.isLocal || !['/skills', '/review', '/knowledge', '/progress', '/tests'].includes(section.to)).filter((section) =>
-    `${section.label} ${section.group} ${section.keywords}`
-      .toLowerCase()
-      .includes(query.trim().toLowerCase())
+  const results = SECTIONS.filter((section) => backendConfig.isLocal || !section.localOnly).filter(
+    (section) =>
+      `${section.label} ${section.group} ${section.keywords}`
+        .toLowerCase()
+        .includes(query.trim().toLowerCase())
   );
 
   useEffect(() => {
@@ -162,7 +248,7 @@ export default function WorkspaceSearch({ open, onClose }: { open: boolean; onCl
             ref={inputRef}
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="Try “review”, “formulas”, or “planner”"
+            placeholder="Try “mistakes”, “formulas” or “planner”"
             aria-label="Search sections"
             onKeyDown={(event) => {
               if (event.key === 'Enter' && results[0]) {

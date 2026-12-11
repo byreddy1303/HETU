@@ -1,7 +1,7 @@
-import { LOCAL_NAVIGATION } from '@/lib/local-navigation';
+import { LOCAL_NAVIGATION, isLocalNavigationActive } from '@/lib/local-navigation';
 import { backendConfig } from '@/lib/backend-config';
 import { useEffect, useId, useRef, useState } from 'react';
-import { NavLink, useLocation } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { motion, useReducedMotion } from 'motion/react';
 import {
   Gauge,
@@ -34,7 +34,7 @@ import { useUiStore } from '@/stores/ui';
 import { cn } from '@/lib/utils';
 import Brand from '@/components/shared/Brand';
 
-type Item = { to: string; label: string; icon: LucideIcon };
+type Item = { to: string; label: string; icon: LucideIcon; also?: string[] };
 const REFLECT: Item[] = [
   { to: '/memory', label: 'Learning Memory', icon: NotebookText },
   { to: '/workflows', label: 'Workflows', icon: ListChecks },
@@ -59,37 +59,27 @@ function NavItem({ item }: { item: Item }) {
   const Icon = item.icon;
   const reduced = useReducedMotion();
   const { pathname } = useLocation();
-  const skillSection =
-    backendConfig.isLocal &&
-    item.to === '/review' &&
-    (pathname === '/skills' || pathname.startsWith('/skills/'));
+  // A place stays selected on the routes that belong to it (Mistakes on /skills, for example),
+  // and the highlight and aria-current always agree.
+  const active = isLocalNavigationActive(item, pathname);
   return (
-    <NavLink
+    <Link
       to={item.to}
-      end={item.to === '/'}
-      aria-current={skillSection ? 'page' : undefined}
-      className={({ isActive }) =>
-        cn('workspace-nav-link', (isActive || skillSection) && 'is-active')
-      }
+      aria-current={active ? 'page' : undefined}
+      className={cn('workspace-nav-link', active && 'is-active')}
     >
-      {({ isActive }) => (
-        <>
-          {(isActive || skillSection) && (
-            <motion.span
-              className="workspace-nav-indicator"
-              layoutId={reduced ? undefined : 'workspace-nav-active'}
-              transition={
-                reduced ? { duration: 0 } : { type: 'spring', stiffness: 430, damping: 37 }
-              }
-              aria-hidden
-            />
-          )}
-          <Icon size={16} strokeWidth={1.65} aria-hidden />
-          <span>{item.label}</span>
-          {(isActive || skillSection) && <span className="workspace-nav-dot" aria-hidden />}
-        </>
+      {active && (
+        <motion.span
+          className="workspace-nav-indicator"
+          layoutId={reduced ? undefined : 'workspace-nav-active'}
+          transition={reduced ? { duration: 0 } : { type: 'spring', stiffness: 430, damping: 37 }}
+          aria-hidden
+        />
       )}
-    </NavLink>
+      <Icon size={16} strokeWidth={1.65} aria-hidden />
+      <span>{item.label}</span>
+      {active && <span className="workspace-nav-dot" aria-hidden />}
+    </Link>
   );
 }
 function Group({ label, items }: { label: string; items: Item[] }) {
@@ -200,17 +190,10 @@ export default function Nav() {
       <nav className="workspace-sidebar__navigation" aria-label="Main navigation">
         {backendConfig.isLocal ? (
           <>
+            {/* Five places; every other section lives in ⌘K search. */}
             {LOCAL_NAVIGATION.map((item) => (
               <NavItem key={item.to} item={item} />
             ))}
-            <CollapsibleGroup
-              label="Tools"
-              items={[
-                ...study.filter((item) => !['/today', '/pyq'].includes(item.to)),
-                ...REFLECT,
-                ...LIBRARY
-              ]}
-            />
           </>
         ) : (
           <>

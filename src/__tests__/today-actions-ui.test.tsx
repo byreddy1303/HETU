@@ -95,9 +95,9 @@ beforeEach(() => {
 describe('local daily queue states and launch', () => {
   it('never claims clear while concept work is pending', async () => {
     mount();
-    await screen.findByRole('heading', { name: 'Memory Management recall' });
+    await screen.findByRole('heading', { name: 'Memory Management concept check' });
     expect(screen.queryByText(/The queue is clear/)).not.toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Start recall' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Start concept check' }));
     expect(fixture.navigate).toHaveBeenCalledWith('/concept-review/recall');
   });
 
@@ -108,7 +108,7 @@ describe('local daily queue states and launch', () => {
     expect(screen.queryByText(/The queue is clear/)).not.toBeInTheDocument();
     responses();
     fireEvent.click(screen.getByRole('button', { name: 'Refresh queue' }));
-    await screen.findByRole('heading', { name: 'Memory Management recall' });
+    await screen.findByRole('heading', { name: 'Memory Management concept check' });
     expect(screen.queryByRole('alert')).not.toBeInTheDocument();
   });
 
@@ -121,7 +121,7 @@ describe('local daily queue states and launch', () => {
 
   it('refreshes completed work after a learning event and retains the time choice across navigation', async () => {
     const view = mount();
-    await screen.findByRole('heading', { name: 'Memory Management recall' });
+    await screen.findByRole('heading', { name: 'Memory Management concept check' });
     fireEvent.change(screen.getByRole('combobox', { name: 'Time available' }), {
       target: { value: '20' }
     });
@@ -141,7 +141,7 @@ describe('local daily queue states and launch', () => {
 
   it('keeps the current action mounted while a background refresh is pending', async () => {
     mount();
-    const action = await screen.findByRole('heading', { name: 'Memory Management recall' });
+    const action = await screen.findByRole('heading', { name: 'Memory Management concept check' });
     const region = screen.getByRole('region', { name: "Today's study queue" });
     let release: (() => void) | undefined;
     const waiting = new Promise<void>((resolve) => {
@@ -156,7 +156,7 @@ describe('local daily queue states and launch', () => {
     act(() => window.dispatchEvent(new Event('hetu:workspace-changed')));
     await waitFor(() => expect(vi.mocked(apiRequest).mock.calls.length).toBeGreaterThan(before));
     expect(region).toHaveAttribute('aria-busy', 'false');
-    expect(screen.getByRole('heading', { name: 'Memory Management recall' })).toBe(action);
+    expect(screen.getByRole('heading', { name: 'Memory Management concept check' })).toBe(action);
     expect(screen.queryByText('Checking your saved work…')).not.toBeInTheDocument();
     await act(async () => {
       release?.();
@@ -185,11 +185,11 @@ describe('local daily queue states and launch', () => {
       .mockRejectedValueOnce(new Error('Selection changed'))
       .mockResolvedValue({ session: { id: 'saved' } } as never);
     mount();
-    await screen.findByRole('heading', { name: 'Retrieve 1 due question' });
+    await screen.findByRole('heading', { name: 'Re-attempt 1 due question' });
     expect(screen.getByText(/About 9 minutes/)).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Start retrieval' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Start re-attempts' }));
     expect(await screen.findByRole('alert')).toHaveTextContent('Selection changed');
-    fireEvent.click(screen.getByRole('button', { name: 'Start retrieval' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Start re-attempts' }));
     await waitFor(() =>
       expect(fixture.navigate).toHaveBeenCalledWith('/reattempts?recoverySession=saved')
     );
@@ -228,14 +228,14 @@ describe('local daily queue states and launch', () => {
             : { items: [], total: 0, has_more: false }
     );
     mount(true);
-    await screen.findByRole('heading', { name: 'Retrieve 2 due questions' });
-    expect(screen.getByText('7 due retrieval items · queue details')).toBeVisible();
+    await screen.findByRole('heading', { name: 'Re-attempt 2 due questions' });
+    expect(screen.getByText('7 re-attempts due, see how they are counted')).toBeVisible();
     const reason = screen.getByText(/5 other items stay scheduled/);
     expect(reason.closest('details')).not.toHaveAttribute('open');
     expect(reason).not.toBeVisible();
     fireEvent.click(screen.getByText('Why this?'));
     expect(reason).toBeVisible();
-    expect(screen.getByRole('button', { name: 'Start retrieval' })).toBeVisible();
+    expect(screen.getByRole('button', { name: 'Start re-attempts' })).toBeVisible();
   });
 
   it('does not claim clear when cached study records failed to refresh', async () => {

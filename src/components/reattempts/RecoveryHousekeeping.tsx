@@ -175,7 +175,7 @@ export function SpreadBacklog({ userId, overdueCount }: { userId: string; overdu
             </p>
             <p className="mt-1 text-[12.5px] leading-relaxed text-text-muted">
               Spread them over the next {days} days, {BACKLOG_PER_DAY} a day, most urgent first.
-              Nothing is skipped or marked done; each question still has to be recalled.
+              Nothing is skipped or marked done; each question still gets its re-attempt.
             </p>
             {error ? (
               <p role="alert" className="mt-1 text-xs text-danger">

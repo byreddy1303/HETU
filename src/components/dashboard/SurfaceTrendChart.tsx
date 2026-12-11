@@ -51,7 +51,7 @@ export default function SurfaceTrendChart({ data }: { data: MistakeSurfacePoint[
             tick={{
               fill: 'rgb(var(--color-text-faint, 101 120 113))',
               fontSize: 10,
-              fontFamily: 'Azeret Mono'
+              fontFamily: "'Geist Mono Variable', ui-monospace, monospace"
             }}
             dy={8}
           />
@@ -62,7 +62,7 @@ export default function SurfaceTrendChart({ data }: { data: MistakeSurfacePoint[
             tick={{
               fill: 'rgb(var(--color-text-faint, 101 120 113))',
               fontSize: 10,
-              fontFamily: 'Azeret Mono'
+              fontFamily: "'Geist Mono Variable', ui-monospace, monospace"
             }}
             domain={[0, top]}
             tickCount={4}

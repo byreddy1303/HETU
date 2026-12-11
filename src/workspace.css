@@ -63,7 +63,7 @@ body:has(.workspace-shell) { background-image: none; }
   border-radius: 20px 20px 0 0;
 }
 .workspace-shell .u-card-header h2 {
-  font-family: 'Bricolage Grotesque', sans-serif;
+  font-family: var(--font-display);
   font-size: 17px;
   font-weight: 550;
   line-height: 1.3;
@@ -73,7 +73,7 @@ body:has(.workspace-shell) { background-image: none; }
 }
 .workspace-shell .u-card-body { padding: 22px; }
 .workspace-shell .u-label {
-  font-family: 'Schibsted Grotesk', sans-serif;
+  font-family: var(--font-sans);
   font-size: 11px;
   font-weight: 500;
   letter-spacing: .015em;
@@ -98,7 +98,7 @@ body:has(.workspace-shell) { background-image: none; }
 .workspace-shell a:focus-visible { outline: 2px solid rgb(var(--color-accent)); outline-offset: 4px; }
 .workspace-shell .u-button:disabled { box-shadow: none; }
 .workspace-shell .u-badge {
-  font-family: 'Schibsted Grotesk', sans-serif;
+  font-family: var(--font-sans);
   font-size: 10px;
   text-transform: none;
   letter-spacing: 0;
@@ -121,7 +121,7 @@ body:has(.workspace-shell) { background-image: none; }
 .u-tab-indicator { position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: rgb(var(--color-bg-raised)); box-shadow: var(--shadow-sm), inset 0 0 0 1px rgb(var(--color-border) / .6); }
 .workspace-shell .u-data-table thead th,
 .workspace-shell .u-matrix-table thead th {
-  font-family: 'Schibsted Grotesk', sans-serif; font-size: 11px; font-weight: 550; text-transform: none;
+  font-family: var(--font-sans); font-size: 11px; font-weight: 550; text-transform: none;
   letter-spacing: 0; height: 46px; background: rgb(var(--color-bg-overlay) / .55);
 }
 .workspace-shell .u-data-table tbody td { height: 53px; }
@@ -159,11 +159,11 @@ html[data-density='compact'] .workspace-shell .u-data-table tbody td { height: 3
 .workspace-launch:nth-child(3) .workspace-launch__icon { color: rgb(var(--color-ink-violet)); background: rgb(var(--color-ink-violet) / .1); border-color: rgb(var(--color-ink-violet) / .2); box-shadow: 2px 3px 0 rgb(var(--color-ink-violet) / .12); }
 .workspace-launch:nth-child(4) .workspace-launch__icon { color: rgb(var(--color-ink-marigold)); background: rgb(var(--color-ink-marigold) / .1); border-color: rgb(var(--color-ink-marigold) / .2); box-shadow: 2px 3px 0 rgb(var(--color-ink-marigold) / .12); }
 .workspace-launch__text { min-width: 0; flex: 1; }
-.workspace-launch__text strong { display: block; font-family: 'Bricolage Grotesque', sans-serif; font-size: 16px; font-weight: 550; letter-spacing: -.02em; }
+.workspace-launch__text strong { display: block; font-family: var(--font-display); font-size: 16px; font-weight: 550; letter-spacing: -.02em; }
 .workspace-launch__text small { display: block; font-size: 10px; margin-top: 5px; line-height: 1.6; color: rgb(var(--color-text-muted)); }
 .workspace-launch > svg { width: 15px; color: rgb(var(--color-text-faint)); flex-shrink: 0; }
 .workspace-dashboard .dashboard-surface > .u-card-body { padding-top: 24px; }
-.workspace-dashboard .dashboard-surface .dashboard-big-number { font-family: 'Bricolage Grotesque', sans-serif; font-size: 50px; font-weight: 450; letter-spacing: -.055em; }
+.workspace-dashboard .dashboard-surface .dashboard-big-number { font-family: var(--font-display); font-size: 50px; font-weight: 450; letter-spacing: -.055em; }
 .workspace-dashboard .dashboard-weekly { position: relative; overflow: hidden; }
 .workspace-dashboard .dashboard-weekly::after { content: ''; pointer-events: none; position: absolute; right: -45px; bottom: -65px; width: 160px; height: 160px; border: 1px solid rgb(var(--color-accent) / .11); border-radius: 50%; box-shadow: 0 0 0 22px rgb(var(--color-accent) / .025), 0 0 0 44px rgb(var(--color-accent) / .018); }
 .workspace-filters { background: rgb(var(--color-bg-raised) / .7); }
@@ -183,11 +183,11 @@ html[data-density='compact'] .workspace-shell .u-data-table tbody td { height: 3
 .workspace-session-active { min-height: calc(100dvh - 200px); border-radius: 26px; border: 1px solid rgb(var(--color-border)); padding: 26px; background: linear-gradient(150deg, rgb(var(--workspace-surface-top)), rgb(var(--workspace-surface-bottom))); box-shadow: var(--shadow-card); }
 .workspace-timer { position: relative; width: 300px; height: 300px; max-width: 100%; justify-content: center; border-radius: 50%; border: 1px solid rgb(var(--color-border)); box-shadow: inset 0 0 0 12px rgb(var(--color-bg-raised)), inset 0 0 0 13px rgb(var(--color-border) / .5), 0 0 0 12px rgb(var(--color-accent) / .025); background: radial-gradient(circle, rgb(var(--color-accent) / .035), transparent 65%); }
 .workspace-timer::before { content: ''; position: absolute; inset: -1px; border-radius: 50%; background: conic-gradient(rgb(var(--color-accent)) var(--timer-progress), transparent 0); mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 0); pointer-events: none; }
-.workspace-timer .timer-digits { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 450; font-size: 61px; letter-spacing: -.055em; }
+.workspace-timer .timer-digits { font-family: var(--font-display); font-weight: 450; font-size: 61px; letter-spacing: -.055em; }
 .workspace-timer .timer-track { width: 170px; }
 .workspace-review .review-heading { border-radius: 21px; border: 1px solid rgb(var(--color-border)); padding: 27px; background: linear-gradient(130deg, rgb(var(--color-accent-faint) / .5), rgb(var(--color-bg-raised))); }
 .workspace-review .review-heading h1 { font-size: 34px; font-weight: 500; letter-spacing: -.04em; }
-.workspace-shell .u-stamp { border-radius: 99px; border-width: 1px; font-family: 'Schibsted Grotesk', sans-serif; font-size: 12px; letter-spacing: 0; text-transform: none; padding: 9px 16px; transform: none; }
+.workspace-shell .u-stamp { border-radius: 99px; border-width: 1px; font-family: var(--font-sans); font-size: 12px; letter-spacing: 0; text-transform: none; padding: 9px 16px; transform: none; }
 .workspace-settings .settings-jumps { display: flex; gap: 9px; flex-wrap: wrap; padding-bottom: 7px; }
 .settings-jumps a { display: inline-flex; align-items: center; gap: 7px; font-size: 11px; color: rgb(var(--color-text-muted)); padding: 9px 14px; border-radius: 99px; border: 1px solid rgb(var(--color-border)); background: rgb(var(--color-bg-raised)); }
 .settings-jumps a:hover { border-color: rgb(var(--color-accent)); color: rgb(var(--color-accent)); }

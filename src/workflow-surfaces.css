@@ -126,7 +126,7 @@
   background: var(--workflow-recess);
 }
 .pyq-workbench .workbench-history #pyq-session-history {
-  font-family: 'Bricolage Grotesque', sans-serif;
+  font-family: var(--font-display);
   font-size: 22px;
   font-weight: 550;
   color: rgb(var(--color-text));
@@ -156,7 +156,7 @@
   box-shadow: 0 4px 0 rgb(var(--color-border) / 40%), 0 12px 25px -20px rgb(var(--color-scrim) / 50%);
 }
 .planner-day-launch__date strong {
-  font: 500 48px/1.15 'Bricolage Grotesque', sans-serif;
+  font: 500 48px/1.15 var(--font-display);
   letter-spacing: -0.05em;
   color: rgb(var(--color-text));
 }
@@ -166,7 +166,7 @@
 .planner-day-launch__copy h2,
 .retrieval-overview__copy h2 {
   color: rgb(var(--color-text));
-  font: 500 25px/1.16 'Bricolage Grotesque', sans-serif;
+  font: 500 25px/1.16 var(--font-display);
   letter-spacing: -0.035em;
 }
 .planner-day-launch__copy p,
@@ -329,14 +329,14 @@
 }
 .retrieval-overview__stage dd {
   margin-top: 8px;
-  font: 500 32px/1.1 'Bricolage Grotesque', sans-serif;
+  font: 500 32px/1.1 var(--font-display);
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.04em;
 }
 .retrieval-overview__stage .retrieval-overview__detail {
   display: block;
   margin-top: 7px;
-  font: 400 10px/1.5 'Schibsted Grotesk', sans-serif;
+  font: 400 10px/1.5 var(--font-sans);
   color: rgb(var(--color-text-faint));
   letter-spacing: normal;
 }

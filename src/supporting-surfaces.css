@@ -133,7 +133,7 @@
 
 .settings-desk__copy h2 {
   margin: 0;
-  font: 500 25px/1.18 'Bricolage Grotesque', sans-serif;
+  font: 500 25px/1.18 var(--font-display);
   letter-spacing: -0.035em;
   color: rgb(var(--color-text));
 }
@@ -170,7 +170,7 @@
 
 .settings-desk__readouts dd {
   margin: 4px 0 0;
-  font: 450 27px/1.1 'Bricolage Grotesque', sans-serif;
+  font: 450 27px/1.1 var(--font-display);
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.04em;
   color: rgb(var(--color-text));
@@ -199,7 +199,7 @@
 .settings-wayfinding__label {
   display: block;
   padding: 4px 10px 9px;
-  font: 500 10px/1.4 'Schibsted Grotesk', sans-serif;
+  font: 500 10px/1.4 var(--font-sans);
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -216,7 +216,7 @@
 }
 
 .settings-wayfinding a > span {
-  font: 550 13px/1.35 'Schibsted Grotesk', sans-serif;
+  font: 550 13px/1.35 var(--font-sans);
   letter-spacing: 0.005em;
 }
 

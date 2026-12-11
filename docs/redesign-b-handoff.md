@@ -16,9 +16,11 @@ come before anything here.
   https://claude.ai/artifact/TERw3kvxSKs8ThNHeL8tws (slug `d46da393-969d-4b2d-9403-e81a524f5282`).
   It is made from a type, so read it with `list_files` and `read_file`. `Today.dc.html` is the Today
   screen (props `direction` A/B/C and `mode` light/dark); `TodayB.dc.html` shows it as B, light.
-- The settings, the five-place menu and the first pass of the word list are committed (build order
-  steps 1–3, section 9). The fonts and B colours are next; a Geist install was started once and
-  reverted, so that step begins with installing the fonts.
+- Build order steps 1–4 (section 9) are committed: the settings, the five-place menu, the first
+  pass of the word list, and Geist with `DESIGN.md`. The B colours (step 5) are next.
+- The old fonts never actually showed: the CSS asked for "Bricolage Grotesque" and the others, but
+  Fontsource registers them as "… Variable", so the app fell back to the system font. Geist is now
+  named once in `src/index.css` (`--font-display`, `--font-sans`, `--font-mono`) and loads.
 - The user added seven design plugins to their account (section 3). They are used as working
   checklists for every step below.
 - Step 2 (a review of the current Today screen) is done; the findings are in section 5.
@@ -211,11 +213,11 @@ on sunken 4.74:1; dark 6.10, 5.88 and 5.50. Validate any new pair before using i
   `src/components/layout/workspace-shell.css` (sidebar and topbar). Also `src/lib/theme.ts`
   (`THEME_COLORS`) and `tailwind.config.js` (colours map to `rgb(var(--color-*) / <alpha-value>)`;
   fonts `display`, `sans`, `mono`; radii sm 6, default 10, lg 16).
-- **Old fonts** (Bricolage Grotesque, Schibsted Grotesk, Azeret Mono) are imported at the top of
-  `src/index.css` and named directly in about 30 places: `study-theme.css`, `workspace.css`,
-  `workflow-surfaces.css`, `supporting-surfaces.css`, `study-signals.css`, `pyq-library.css`,
-  `workspace-shell.css` and `src/components/dashboard/SurfaceTrendChart.tsx`. `landing.css` is the
-  marketing page.
+- **Fonts:** Geist and Geist Mono are imported at the top of `src/index.css` and named once there
+  (`--font-display`, `--font-sans`, `--font-mono`); Tailwind and every stylesheet use those
+  variables. The chart ticks in `src/components/dashboard/SurfaceTrendChart.tsx` name
+  `'Geist Mono Variable'` directly because they are SVG attributes. The standalone pages under
+  `public/gate-topper-notes/linear-algebra-lab/` keep their own fonts.
 - About 1,000 `text-[Npx]` classes are spread through the app. A type-scale codemod is a later,
   separate step.
 
@@ -257,6 +259,11 @@ the Mistakes and Tests lists, and the word list in the voice section.
 4. `npm install @fontsource-variable/geist @fontsource-variable/geist-mono`; swap the font imports
    and Tailwind font families; replace the hard-coded old font names. Write `DESIGN.md` from
    section 6.
+   Done: the three old font packages were removed. `DESIGN.md` adds what section 6 left open: a
+   control border that reaches 3:1, hover and disabled states, a 7-size type scale on the
+   typography skill's 16 / 14 / 12 px base (the board's 15, 13 and 22 px map to 16, 14 and 24), a
+   4 px spacing scale and four radii. The app itself still renders about 12 sizes, many below 12 px,
+   and the weights 450 and 550; the type-scale step fixes that, not the font swap.
 5. Put the B values into `study-theme.css`, `theme.ts` and Tailwind, light and dark.
 6. Restyle the sidebar like the board. Its links are 40 px tall today; make them 44 px (the
    profile's target size).

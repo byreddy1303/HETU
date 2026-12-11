@@ -61,9 +61,10 @@ export default {
         scrim: color('scrim')
       },
       fontFamily: {
-        display: ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
-        sans: ['"Schibsted Grotesk"', 'system-ui', 'sans-serif'],
-        mono: ['"Azeret Mono"', 'ui-monospace', 'monospace']
+        // Defined once in src/index.css (:root --font-*).
+        display: ['var(--font-display)'],
+        sans: ['var(--font-sans)'],
+        mono: ['var(--font-mono)']
       },
       borderRadius: {
         none: '0',

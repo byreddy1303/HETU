@@ -97,7 +97,7 @@
 .mission__focus {
   margin-top: 10px;
   max-width: 54ch;
-  font-family: 'Bricolage Grotesque', sans-serif;
+  font-family: var(--font-display);
   font-size: 19px;
   font-weight: 550;
   line-height: 1.35;
@@ -110,7 +110,7 @@
   line-height: 1;
 }
 .mission__countdown strong {
-  font-family: 'Bricolage Grotesque', sans-serif;
+  font-family: var(--font-display);
   font-size: 46px;
   font-weight: 600;
   letter-spacing: -0.04em;
@@ -166,7 +166,7 @@
   font-variant-numeric: tabular-nums;
 }
 .target-tile__value strong {
-  font-family: 'Bricolage Grotesque', sans-serif;
+  font-family: var(--font-display);
   font-size: 26px;
   font-weight: 600;
   letter-spacing: -0.03em;
@@ -524,7 +524,7 @@
 }
 .kpi__value {
   margin-top: 8px;
-  font-family: 'Bricolage Grotesque', sans-serif;
+  font-family: var(--font-display);
   font-size: 28px;
   font-weight: 600;
   letter-spacing: -0.03em;
@@ -602,7 +602,7 @@
 }
 .ladder__count {
   display: block;
-  font-family: 'Bricolage Grotesque', sans-serif;
+  font-family: var(--font-display);
   font-size: 22px;
   font-weight: 600;
   line-height: 1;

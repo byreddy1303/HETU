@@ -783,7 +783,9 @@ function PracticeSetup({
   const selectedTopics = selectedSubject?.topics ?? [];
   const selectedTopicSlug = config.topicSlug ?? 'all';
   const [libraryTab, setLibraryTab] = useState<PyqLibraryTab>('pyqs');
-  const testBooks = manifest.books.filter((book) => book.sourceClass === 'user-import');
+  const testBooks = manifest.books.filter(
+    (book) => book.sourceClass === 'user-import' && book.playAs !== 'tests'
+  );
   const usesRecommendedSet =
     showRecommendedSetup && recommendationPreset !== 'custom' && !fullPaperSelected;
   const recommendationReady =
@@ -3085,7 +3087,10 @@ export default function Pyq() {
 
       const testBook = testBookSlug
         ? manifest.books.find(
-            (book) => book.slug === testBookSlug && book.sourceClass === 'user-import'
+            (book) =>
+              book.slug === testBookSlug &&
+              book.sourceClass === 'user-import' &&
+              book.playAs !== 'tests'
           )
         : undefined;
       if (testBookSlug && !testBook)

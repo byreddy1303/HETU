@@ -38,6 +38,7 @@ COLLECTIONS = frozenset(
         "concept_reviews",
         "revision_packs",
         "test_analyses",
+        "test_series_key_disputes",
         "llm_usage_daily",
         "mock_tests",
         "notification_action_tokens",

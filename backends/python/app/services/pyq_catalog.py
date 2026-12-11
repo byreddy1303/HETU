@@ -22,7 +22,12 @@ from typing import Any
 
 from fastapi import HTTPException
 from app.services.pyq_verification import load_practice_reviews, practice_static_dir, reviewed_practice_content
-from app.services.local_test_bank import local_test_bank_path, merge_local_test_bank
+from app.services.local_test_bank import (
+    is_local_book,
+    local_question_practice_ready,
+    local_test_bank_path,
+    merge_local_test_bank,
+)
 
 DATA_DIR = Path(__file__).resolve().parents[1] / "data" / "pyq"
 
@@ -184,12 +189,21 @@ def build_catalog(
     catalog_rows = []
     reviews = practice_reviews or {}
     for index, (row, source) in enumerate(zip(rows, questions, strict=True)):
-        review = reviews.get(row["question_uid"], {})
+        local = is_local_book(row["book_slug"])
+        # Private local books are admitted on their own key checks; official
+        # books stay on the fail-closed source-verified path.
+        review = {} if local else reviews.get(row["question_uid"], {})
         content = None
+        local_penalty = None
         if row["integrity_status"] != "quarantined":
-            content = reviewed_practice_content(source, review, static_dir)
+            if local:
+                if local_question_practice_ready(source):
+                    content = row["html"]
+                    local_penalty = source.get("wrongAnswerPenaltyThirds")
+            else:
+                content = reviewed_practice_content(source, review, static_dir)
         display_number = None
-        if content:
+        if content and not local:
             display_number = review.get("printedNumber")
             if display_number is None and row["year"] >= 2022:
                 display_number = review["masterNumber"]
@@ -202,7 +216,13 @@ def build_catalog(
             practice_paper_order=review.get("paperOrder") if content else None,
             practice_source_url=review.get("paperUrl") if content else None,
             linked_prerequisite_uid=review.get("linkedPrerequisiteUid") if content else None,
-            wrong_answer_penalty_thirds=review.get("wrongAnswerPenaltyThirds") if content else None,
+            wrong_answer_penalty_thirds=(
+                local_penalty
+                if local
+                else review.get("wrongAnswerPenaltyThirds")
+                if content
+                else None
+            ),
         ))
     by_uid = {question.question_uid: question for question in catalog_rows}
     # An eligible follow-up requires a verified, independent preceding question.
@@ -410,11 +430,16 @@ def transfer_candidate(
     excluded_uids: set[str],
     required_uid: str | None = None,
 ) -> CatalogQuestion | None:
-    """Pick an unseen, answerable same-topic transfer outside the sealed reserve."""
+    """Pick an unseen, answerable same-topic transfer outside the sealed reserve.
+
+    Private test-series books are never transfer targets: drawing from them
+    would expose questions from tests the learner has not taken yet.
+    """
     candidates = [
         question
         for question in active_bank().by_subject.get(source.subject_slug, ())
         if question.topic_slug == source.topic_slug
+        and not is_local_book(question.book_slug)
         and question.question_uid != source.question_uid
         and question.content_hash != source.content_hash
         and question.answer_status == "available"

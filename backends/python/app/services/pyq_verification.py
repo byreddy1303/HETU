@@ -139,6 +139,9 @@ def practice_manifest(bank) -> dict:
         book["years"] = [{"year": year, "count": count} for year, count in sorted(years.items())]
         book["answerStatuses"] = dict(Counter(q.answer_status for q in chosen))
         book["subjects"] = subjects(book["subjects"], chosen)
+        if book.get("sourceClass") == "user-import":
+            books.append(book)
+            continue
         book["description"] = (
             "Source questions with checked grading, including independently worked answers."
             if any(isinstance(q.answer_source, dict) and q.answer_source.get("kind") == "independent_paper_review"

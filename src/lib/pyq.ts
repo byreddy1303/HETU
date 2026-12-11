@@ -33,6 +33,8 @@ export interface PyqBookManifest {
   description: string;
   difficultyFloor: PyqDifficultyFloor;
   sourceClass: PyqSourceClass;
+  /** A whole imported test series: started one test at a time, never as one book. */
+  playAs?: 'tests';
   source: string;
   sourceUrl: string;
   count: number;

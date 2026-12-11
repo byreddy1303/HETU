@@ -23,6 +23,7 @@ from app.api.routes import (
     study_actions,
     study_memory,
     test_analysis,
+    test_series,
     users,
     webhooks,
     workflows,
@@ -51,6 +52,7 @@ api_router.include_router(
     local_learning_engine.router, prefix="/study-memory/engine", tags=["local-learning"]
 )
 api_router.include_router(test_analysis.router, prefix="/test-analyses", tags=["test-analysis"])
+api_router.include_router(test_series.router, prefix="/test-series", tags=["local-test-series"])
 api_router.include_router(local_backups.router, prefix="/local-backups", tags=["local-backups"])
 api_router.include_router(daily_brief.router, prefix="/daily-brief", tags=["local-desktop"])
 api_router.include_router(files.router, prefix="/files", tags=["files"])

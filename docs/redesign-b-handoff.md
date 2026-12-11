@@ -19,8 +19,9 @@ come before anything here.
 - Build order steps 1–8 (section 9) are committed: the settings, the five-place menu, the first
   pass of the word list, Geist with `DESIGN.md`, the B colours, the B sidebar, Today in the B layout
   and the practice focus view. Ideas 8–14 are next, when the user picks them.
-  `/Applications/rebuild.app` was reinstalled on 2026-12-11 with steps 1–7; it does not have the
-  focus view yet.
+  `/Applications/rebuild.app` was reinstalled on 2026-12-12 with steps 1–8 (old app in
+  `app-backups/rebuild-before-step8-20261212.app`, database backup
+  `backups/hetu_before_step8_20261212-003231.db`).
 - The old fonts never actually showed: the CSS asked for "Bricolage Grotesque" and the others, but
   Fontsource registers them as "… Variable", so the app fell back to the system font. Geist is now
   named once in `src/index.css` (`--font-display`, `--font-sans`, `--font-mono`) and loads.

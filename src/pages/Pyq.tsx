@@ -50,6 +50,7 @@ import PageHeader from '@/components/layout/PageHeader';
 import ScientificCalculator, { CalculatorTrigger } from '@/components/shared/ScientificCalculator';
 import PyqExamWorkspace from '@/components/pyq/PyqExamWorkspace';
 import { loadTestSeriesPaper, testSeriesSessionInfo } from '@/lib/test-series';
+import { pyqExamSectionSummaries } from '@/lib/pyq-exam-screen';
 import PyqPracticeViewControl from '@/components/pyq/PyqPracticeViewControl';
 import PyqPracticeSheet from '@/components/pyq/PyqPracticeSheet';
 import PyqPracticeAnswer from '@/components/pyq/PyqPracticeAnswer';
@@ -4764,6 +4765,7 @@ export default function Pyq() {
     loadedSession.status === 'active'
   ) {
     const paletteCounts = pyqExamPaletteCounts(loadedSession, questions);
+    const sectionSummaries = pyqExamSectionSummaries(loadedSession, questions);
     const currentHasAnswer = isPyqExamAnswerPresent(
       current,
       loadedSession.config.examState.responses[current.id]
@@ -4789,6 +4791,7 @@ export default function Pyq() {
           onPrevious={() => navigateExam(index - 1)}
           onSubmit={() => setExamSubmitOpen(true)}
           onPause={() => void saveSession(loadedSession)}
+          shortcutsEnabled={!examSubmitOpen}
         />
         <Dialog
           open={examSubmitOpen}
@@ -4802,27 +4805,86 @@ export default function Pyq() {
             Submission locks every response and reveals the answer keys in your detailed report. You
             cannot edit this exam afterward.
           </p>
-          <div className="mt-4 overflow-hidden rounded border border-border">
-            <div className="grid grid-cols-[minmax(0,1fr)_70px] border-b border-border bg-bg-overlay/45 px-3 py-2 text-[11px] font-semibold uppercase tracking-[0.08em] text-text-faint">
-              <span>Status</span>
-              <span className="text-right">Questions</span>
+          {sectionSummaries.length > 1 ? (
+            <div className="mt-4 overflow-x-auto rounded border border-border">
+              <table className="w-full min-w-[460px] text-[12.5px]">
+                <caption className="sr-only">Responses by section</caption>
+                <thead>
+                  <tr className="border-b border-border bg-bg-overlay/45 text-[10.5px] font-semibold uppercase tracking-[0.06em] text-text-faint">
+                    <th scope="col" className="px-3 py-2 text-left">
+                      Section
+                    </th>
+                    <th scope="col" className="px-2 py-2 text-right">
+                      Answered
+                    </th>
+                    <th scope="col" className="px-2 py-2 text-right">
+                      Not answered
+                    </th>
+                    <th scope="col" className="px-2 py-2 text-right">
+                      Marked
+                    </th>
+                    <th scope="col" className="px-3 py-2 text-right">
+                      Not visited
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    ...sectionSummaries,
+                    { name: 'Total', total: questions.length, counts: paletteCounts }
+                  ].map(({ name, total, counts }) => (
+                    <tr
+                      key={name}
+                      className={cn(
+                        'border-b border-border/70 last:border-b-0',
+                        name === 'Total' && 'bg-bg-overlay/30 font-semibold'
+                      )}
+                    >
+                      <th scope="row" className="px-3 py-2 text-left font-medium text-text">
+                        {name}{' '}
+                        <span className="u-num text-[11px] font-normal text-text-faint">
+                          ({total})
+                        </span>
+                      </th>
+                      <td className="u-num px-2 py-2 text-right text-text">
+                        {counts.answered + counts.answeredAndMarked}
+                      </td>
+                      <td className="u-num px-2 py-2 text-right text-text">{counts.notAnswered}</td>
+                      <td className="u-num px-2 py-2 text-right text-text">
+                        {counts.markedForReview}
+                      </td>
+                      <td className="u-num px-3 py-2 text-right text-text">{counts.notVisited}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              <p className="border-t border-border px-3 py-2 text-[11px] text-text-faint">
+                Answered includes answered & marked for review; those answers are scored.
+              </p>
             </div>
-            {[
-              ['Answered', paletteCounts.answered],
-              ['Answered & marked for review', paletteCounts.answeredAndMarked],
-              ['Not answered', paletteCounts.notAnswered],
-              ['Marked for review', paletteCounts.markedForReview],
-              ['Not visited', paletteCounts.notVisited]
-            ].map(([label, value]) => (
-              <div
-                key={String(label)}
-                className="grid grid-cols-[minmax(0,1fr)_70px] border-b border-border/70 px-3 py-2.5 text-[13px] last:border-b-0"
-              >
-                <span className="text-text-muted">{label}</span>
-                <span className="u-num text-right font-semibold text-text">{value}</span>
+          ) : (
+            <div className="mt-4 overflow-hidden rounded border border-border">
+              <div className="grid grid-cols-[minmax(0,1fr)_70px] border-b border-border bg-bg-overlay/45 px-3 py-2 text-[11px] font-semibold uppercase tracking-[0.08em] text-text-faint">
+                <span>Status</span>
+                <span className="text-right">Questions</span>
               </div>
-            ))}
-          </div>
+              {[
+                ['Answered', paletteCounts.answered],
+                ['Answered & marked for review', paletteCounts.answeredAndMarked],
+                ['Not answered', paletteCounts.notAnswered],
+                ['Marked for review', paletteCounts.markedForReview],
+                ['Not visited', paletteCounts.notVisited]
+              ].map(([label, value]) => (
+                <div
+                  key={String(label)}
+                  className="grid grid-cols-[minmax(0,1fr)_70px] border-b border-border/70 px-3 py-2.5 text-[13px] last:border-b-0"
+                >
+                  <span className="text-text-muted">{label}</span>
+                  <span className="u-num text-right font-semibold text-text">{value}</span>
+                </div>
+              ))}
+            </div>
+          )}
           <p className="mt-3 text-[11px] leading-relaxed text-text-faint">
             Question {index + 1} is {currentHasAnswer ? 'answered' : 'currently blank'}. You have{' '}
             <span className="u-num font-semibold text-text">

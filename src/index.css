@@ -1706,6 +1706,22 @@
     box-shadow: var(--shadow-image);
   }
 
+  /* Exam zoom (A−/A+): text scales from the 15.5px reading size, and imported
+     question screenshots scale from the column width, scrolling sideways when
+     wider than the card. */
+  .pyq-exam-zoom {
+    overflow-x: auto;
+  }
+
+  .pyq-exam-zoom .pyq-content {
+    font-size: calc(15.5px * var(--pyq-zoom, 1));
+  }
+
+  .pyq-exam-zoom .pyq-content img.ts-question-image {
+    width: calc(100% * var(--pyq-zoom, 1));
+    max-width: none;
+  }
+
   .pyq-content table {
     display: block;
     width: max-content;

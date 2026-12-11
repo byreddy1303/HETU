@@ -1,6 +1,6 @@
 import ExamStrategy from '@/components/practice/ExamStrategy';
 import { pyqPracticeChoices } from './pyqPracticeQuestion';
-import { useState } from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -8,6 +8,7 @@ import {
   Check,
   ChevronDown,
   Clock3,
+  Delete,
   Eraser,
   Flag,
   Pause,
@@ -23,6 +24,21 @@ import {
   type PyqExamPaletteCounts,
   type PyqExamQuestionStatus
 } from '@/lib/pyq-exam';
+import {
+  applyNatKey,
+  choicesAfterShortcut,
+  isTextEntryTarget,
+  pyqExamSectionSummaries,
+  pyqExamSections,
+  pyqExamShortcut,
+  readPyqExamZoom,
+  sanitizeNatInput,
+  stepPyqExamZoom,
+  writePyqExamZoom,
+  PYQ_EXAM_ZOOM_LEVELS,
+  type NatKeypadKey,
+  type PyqExamSectionSummary
+} from '@/lib/pyq-exam-screen';
 import PyqQuestionContent from '@/components/pyq/PyqQuestionContent';
 import ScientificCalculator, { CalculatorTrigger } from '@/components/shared/ScientificCalculator';
 import { Badge } from '@/components/ui/Badge';
@@ -68,7 +84,24 @@ interface PyqExamWorkspaceProps {
   onPause: () => void;
   /** Optional while legacy callers are migrated; controls remain visible but disabled. */
   onConfidence?: (confidence: PyqExamConfidence) => void;
+  /** False while a dialog over the exam (e.g. submit) owns the keyboard. */
+  shortcutsEnabled?: boolean;
 }
+
+const NAT_KEYPAD: { key: NatKeypadKey; label: string }[] = [
+  { key: '7', label: '7' },
+  { key: '8', label: '8' },
+  { key: '9', label: '9' },
+  { key: '4', label: '4' },
+  { key: '5', label: '5' },
+  { key: '6', label: '6' },
+  { key: '1', label: '1' },
+  { key: '2', label: '2' },
+  { key: '3', label: '3' },
+  { key: '-', label: '±' },
+  { key: '0', label: '0' },
+  { key: '.', label: '.' }
+];
 
 function answerInputType(question: PyqQuestion): 'MCQ' | 'MSQ' | 'NAT' {
   if (question.type === 'MSQ' || question.type === 'NAT') return question.type;
@@ -143,12 +176,14 @@ function StatusLegend({ counts }: { counts: PyqExamPaletteCounts }) {
 function QuestionPalette({
   session,
   questions,
+  indexes,
   index,
   submitting,
   onNavigate
 }: {
   session: PyqSessionRow;
   questions: PyqQuestion[];
+  indexes: number[];
   index: number;
   submitting: boolean;
   onNavigate: (index: number) => void;
@@ -156,7 +191,8 @@ function QuestionPalette({
   return (
     <nav aria-label="Exam questions">
       <div className="grid grid-cols-5 gap-2">
-        {questions.map((question, questionIndex) => {
+        {indexes.map((questionIndex) => {
+          const question = questions[questionIndex];
           const status = pyqExamQuestionStatus(session, question);
           const current = questionIndex === index;
           return (
@@ -235,14 +271,14 @@ function ResponsePad({
             </span>
             <input
               id={`pyq-exam-numeric-${question.id}`}
-              type="number"
+              type="text"
               inputMode="decimal"
-              step="any"
               value={numeric}
               disabled={submitting}
-              onChange={(event) => onNumeric(event.target.value)}
-              placeholder="Type your answer"
+              onChange={(event) => onNumeric(sanitizeNatInput(event.target.value))}
+              placeholder="Type or use the keypad"
               autoComplete="off"
+              spellCheck={false}
               className={cn(
                 'u-control mt-3 h-12 w-full rounded border border-border bg-bg-raised px-3 font-mono text-[16px] text-text shadow-sm',
                 'placeholder:text-text-faint focus:border-accent focus:outline-none focus:ring-4 focus:ring-accent-faint',
@@ -250,6 +286,45 @@ function ResponsePad({
               )}
             />
           </label>
+        ) : null}
+        {inputType === 'NAT' ? (
+          <div
+            role="group"
+            aria-label="Numeric keypad"
+            className="mt-3 grid max-w-[280px] grid-cols-3 gap-1.5"
+          >
+            {NAT_KEYPAD.map(({ key, label }) => (
+              <button
+                key={key}
+                type="button"
+                disabled={submitting}
+                onClick={() => onNumeric(applyNatKey(numeric, key))}
+                aria-label={key === '-' ? 'Change sign' : key === '.' ? 'Decimal point' : label}
+                className="h-10 rounded border border-border bg-bg-raised font-mono text-[15px] font-semibold text-text transition-colors hover:border-border-hover hover:bg-bg-overlay disabled:cursor-wait disabled:opacity-55"
+              >
+                {label}
+              </button>
+            ))}
+            <button
+              type="button"
+              disabled={submitting || numeric === ''}
+              onClick={() => onNumeric(applyNatKey(numeric, 'backspace'))}
+              aria-label="Delete last digit"
+              className="col-span-2 flex h-10 items-center justify-center gap-1.5 rounded border border-border bg-bg-raised text-[12px] font-semibold text-text-muted transition-colors hover:border-border-hover hover:text-text disabled:cursor-not-allowed disabled:opacity-55"
+            >
+              <Delete size={14} aria-hidden="true" />
+              Backspace
+            </button>
+            <button
+              type="button"
+              disabled={submitting || numeric === ''}
+              onClick={() => onNumeric(applyNatKey(numeric, 'clear'))}
+              aria-label="Clear the number"
+              className="h-10 rounded border border-border bg-bg-raised text-[12px] font-semibold text-text-muted transition-colors hover:border-border-hover hover:text-text disabled:cursor-not-allowed disabled:opacity-55"
+            >
+              C
+            </button>
+          </div>
         ) : (
           <fieldset disabled={submitting}>
             <legend className="text-[13px] font-semibold text-text">
@@ -363,6 +438,8 @@ function ResponsePad({
 function PalettePanel({
   session,
   questions,
+  indexes,
+  sectionName,
   index,
   counts,
   submitting,
@@ -371,6 +448,9 @@ function PalettePanel({
 }: {
   session: PyqSessionRow;
   questions: PyqQuestion[];
+  /** Questions shown in the ledger: the current section, or all. */
+  indexes: number[];
+  sectionName: string | null;
   index: number;
   counts: PyqExamPaletteCounts;
   submitting: boolean;
@@ -383,18 +463,19 @@ function PalettePanel({
     <div className="flex flex-col gap-4">
       <div>
         <div className="flex items-baseline justify-between gap-3">
-          <div>
-            <p className="u-label">Question ledger</p>
+          <div className="min-w-0">
+            <p className="u-label truncate">{sectionName ?? 'Question ledger'}</p>
             <p className="mt-1 text-[12px] text-text-muted">Jump directly to any question.</p>
           </div>
           <span className="u-num text-[12px] font-semibold text-text">
-            {answered}/{questions.length}
+            {answered}/{indexes.length}
           </span>
         </div>
         <div className="mt-3">
           <QuestionPalette
             session={session}
             questions={questions}
+            indexes={indexes}
             index={index}
             submitting={submitting}
             onNavigate={onNavigate}
@@ -421,6 +502,64 @@ function PalettePanel({
           Review the ledger before final submission.
         </p>
       </div>
+
+      <div className="hidden border-t border-border pt-3 text-[10.5px] leading-relaxed text-text-faint lg:block">
+        <p className="u-label mb-1.5">Keyboard</p>
+        <p>
+          <kbd className="font-mono">A</kbd>–<kbd className="font-mono">D</kbd> answer ·{' '}
+          <kbd className="font-mono">M</kbd> mark & next · <kbd className="font-mono">←</kbd>
+          <kbd className="font-mono">→</kbd> move · <kbd className="font-mono">Alt</kbd>+
+          <kbd className="font-mono">C</kbd> calculator
+        </p>
+      </div>
+    </div>
+  );
+}
+
+function SectionTabs({
+  summaries,
+  sections,
+  active,
+  submitting,
+  onSelect
+}: {
+  summaries: PyqExamSectionSummary[];
+  sections: { name: string; indexes: number[] }[];
+  active: string | null;
+  submitting: boolean;
+  onSelect: (index: number) => void;
+}) {
+  return (
+    <div role="tablist" aria-label="Paper sections" className="flex flex-wrap gap-1.5">
+      {summaries.map((summary, position) => {
+        const selected = summary.name === active;
+        const answered = summary.counts.answered + summary.counts.answeredAndMarked;
+        return (
+          <button
+            key={summary.name}
+            type="button"
+            role="tab"
+            aria-selected={selected}
+            aria-label={`${summary.name}, ${answered} of ${summary.total} answered`}
+            disabled={submitting}
+            onClick={() => {
+              if (!selected) onSelect(sections[position].indexes[0]);
+            }}
+            className={cn(
+              'flex items-center gap-2 rounded border px-3 py-1.5 text-[12.5px] font-semibold transition-colors',
+              selected
+                ? 'border-accent bg-accent-faint text-accent'
+                : 'border-border bg-bg-raised text-text-muted hover:border-border-hover hover:text-text',
+              submitting && 'cursor-wait opacity-55'
+            )}
+          >
+            {summary.name}
+            <span className="u-num text-[11px] font-medium opacity-80">
+              {answered}/{summary.total}
+            </span>
+          </button>
+        );
+      })}
     </div>
   );
 }
@@ -443,11 +582,19 @@ export default function PyqExamWorkspace({
   onPrevious,
   onSubmit,
   onPause,
-  onConfidence
+  onConfidence,
+  shortcutsEnabled = true
 }: PyqExamWorkspaceProps) {
   const current = questions[index];
   const counts = pyqExamPaletteCounts(session, questions);
+  const sections = pyqExamSections(session, questions);
+  const sectionSummaries = sections.length > 1 ? pyqExamSectionSummaries(session, questions) : [];
+  const currentSectionPosition = sections.findIndex((section) => section.indexes.includes(index));
+  const currentSection = sections.length > 1 ? sections[currentSectionPosition] : undefined;
+  const ledgerIndexes = currentSection?.indexes ?? questions.map((_, position) => position);
+  const ledgerCounts = currentSection ? sectionSummaries[currentSectionPosition].counts : counts;
   const urgent = remainingSec <= 5 * 60;
+  const warning = !urgent && remainingSec <= 10 * 60;
   const hasResponse = choices.length > 0 || numeric.trim().length > 0;
   const isLastQuestion = index >= questions.length - 1;
   const isFullPaper = session.config.examKind === 'full-paper';
@@ -458,7 +605,45 @@ export default function PyqExamWorkspace({
       ? `${testSeries.seriesLabel} · ${testSeries.shortTitle}`
       : 'Timed PYQ exam';
   const [calcOpen, setCalcOpen] = useState(false);
+  const [zoom, setZoom] = useState(readPyqExamZoom);
   const navCollapsed = useUiStore((s) => s.navCollapsed);
+
+  function changeZoom(direction: 1 | -1) {
+    const next = stepPyqExamZoom(zoom, direction);
+    setZoom(next);
+    writePyqExamZoom(next);
+  }
+
+  // Latest props for the one window listener below.
+  const shortcutRef = useRef<(event: KeyboardEvent) => void>(() => undefined);
+  shortcutRef.current = (event: KeyboardEvent) => {
+    if (!shortcutsEnabled || submitting || !current || event.defaultPrevented) return;
+    if (isTextEntryTarget(event.target)) return;
+    // A modal dialog (submit, confirmations) owns the keyboard while open.
+    if (document.querySelector('[role="dialog"][aria-modal="true"]')) return;
+    const inputType = answerInputType(current);
+    const letters = inputType === 'NAT' ? [] : pyqPracticeChoices(current);
+    const action = pyqExamShortcut(event, letters);
+    if (!action) return;
+    // The calculator takes digits and operators while it is open.
+    if (calcOpen && action.type !== 'calculator') return;
+    if (event.repeat && action.type !== 'previous' && action.type !== 'next') return;
+    event.preventDefault();
+    if (action.type === 'calculator') setCalcOpen((open) => !open);
+    else if (action.type === 'mark') onMarkAndNext();
+    else if (action.type === 'previous') {
+      if (index > 0) onNavigate(index - 1);
+    } else if (action.type === 'next') {
+      if (index < questions.length - 1) onNavigate(index + 1);
+    } else if (inputType !== 'NAT') {
+      onChoices(choicesAfterShortcut(inputType, choices, action.choice));
+    }
+  };
+  useEffect(() => {
+    const handler = (event: KeyboardEvent) => shortcutRef.current(event);
+    window.addEventListener('keydown', handler);
+    return () => window.removeEventListener('keydown', handler);
+  }, []);
 
   return (
     <>
@@ -521,7 +706,9 @@ export default function PyqExamWorkspace({
                 'flex min-w-[108px] items-center justify-center gap-2 rounded border px-3 py-2 font-mono text-[14px] font-bold tabular-nums',
                 urgent
                   ? 'border-danger/35 bg-danger-faint text-danger'
-                  : 'border-accent/25 bg-accent-faint text-accent'
+                  : warning
+                    ? 'border-warn/40 bg-warn-faint text-warn'
+                    : 'border-accent/25 bg-accent-faint text-accent'
               )}
             >
               <Clock3 size={15} aria-hidden="true" />
@@ -538,6 +725,16 @@ export default function PyqExamWorkspace({
           >
             {error}
           </div>
+        )}
+
+        {sectionSummaries.length > 1 && (
+          <SectionTabs
+            summaries={sectionSummaries}
+            sections={sections}
+            active={currentSection?.name ?? null}
+            submitting={submitting}
+            onSelect={onNavigate}
+          />
         )}
 
         {!current ? (
@@ -572,7 +769,37 @@ export default function PyqExamWorkspace({
                     </span>
                   }
                   aside={
-                    <div className="flex flex-wrap gap-1.5">
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      <div
+                        role="group"
+                        aria-label="Question zoom"
+                        className="mr-1 flex items-center overflow-hidden rounded border border-border"
+                      >
+                        <button
+                          type="button"
+                          onClick={() => changeZoom(-1)}
+                          disabled={zoom <= PYQ_EXAM_ZOOM_LEVELS[0]}
+                          aria-label="Zoom out"
+                          className="h-7 px-2 font-mono text-[11px] font-bold text-text-muted hover:bg-bg-overlay hover:text-text disabled:opacity-40"
+                        >
+                          A−
+                        </button>
+                        <span
+                          className="u-num min-w-[42px] border-x border-border text-center text-[10.5px] text-text-faint"
+                          aria-live="polite"
+                        >
+                          {Math.round(zoom * 100)}%
+                        </span>
+                        <button
+                          type="button"
+                          onClick={() => changeZoom(1)}
+                          disabled={zoom >= PYQ_EXAM_ZOOM_LEVELS[PYQ_EXAM_ZOOM_LEVELS.length - 1]}
+                          aria-label="Zoom in"
+                          className="h-7 px-2 font-mono text-[12.5px] font-bold text-text-muted hover:bg-bg-overlay hover:text-text disabled:opacity-40"
+                        >
+                          A+
+                        </button>
+                      </div>
                       <Badge tone="accent">{current.subject}</Badge>
                       <Badge>{current.type}</Badge>
                       {current.marks && (
@@ -583,7 +810,10 @@ export default function PyqExamWorkspace({
                     </div>
                   }
                 />
-                <CardBody className="min-h-[280px] p-5 sm:min-h-[360px] sm:p-7 lg:p-8">
+                <CardBody
+                  className="pyq-exam-zoom min-h-[280px] p-5 sm:min-h-[360px] sm:p-7 lg:p-8"
+                  style={{ '--pyq-zoom': zoom } as CSSProperties}
+                >
                   <PyqQuestionContent html={current.html} />
                   {isFullPaper && current.linkedPrerequisiteUid ? (
                     <p className="mt-3 text-sm text-text-muted">
@@ -615,8 +845,10 @@ export default function PyqExamWorkspace({
                   <PalettePanel
                     session={session}
                     questions={questions}
+                    indexes={ledgerIndexes}
+                    sectionName={currentSection?.name ?? null}
                     index={index}
-                    counts={counts}
+                    counts={ledgerCounts}
                     submitting={submitting}
                     onNavigate={onNavigate}
                     onSubmit={onSubmit}
@@ -647,8 +879,10 @@ export default function PyqExamWorkspace({
               <PalettePanel
                 session={session}
                 questions={questions}
+                indexes={ledgerIndexes}
+                sectionName={currentSection?.name ?? null}
                 index={index}
-                counts={counts}
+                counts={ledgerCounts}
                 submitting={submitting}
                 onNavigate={onNavigate}
                 onSubmit={onSubmit}

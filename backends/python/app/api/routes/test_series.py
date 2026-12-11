@@ -3,28 +3,47 @@
 Everything here reads the desktop data folder (``$HETU_DATA_DIR/test-series``)
 written by ``scripts/import-test-series.py``. The content is the learner's own
 paid coaching material, so these routes exist only in the local workspace.
+
+Key disputes are the learner's own corrections to a coaching answer key. They
+are stored as records and only ever produce a separate *adjusted* score: the
+bank, the submitted attempts and their frozen scores are never changed.
 """
 
 from __future__ import annotations
 
 import json
+import math
 import re
-from datetime import date
+from datetime import UTC, date, datetime
 from pathlib import Path
 
 from fastapi import APIRouter, Depends, HTTPException, Query
 from fastapi.responses import FileResponse
+from pydantic import Field, model_validator
+from sqlalchemy import select
+from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.api.deps import CurrentUser
+from app.api.deps import CurrentUser, DbDep
 from app.api.routes.local_learning_engine import require_local_workspace
+from app.db.models import Record
+from app.schemas import StrictModel
 from app.services.local_test_bank import is_local_book, local_test_series_dir
-from app.services.pyq_catalog import CatalogBank, active_bank, question_payload
+from app.services.pyq_catalog import (
+    CatalogBank,
+    CatalogQuestion,
+    active_bank,
+    question_payload,
+)
+from app.services.records import delete_record, to_api, upsert_records
 
 router = APIRouter(dependencies=[Depends(require_local_workspace)])
 
 SERIES_RE = re.compile(r"[a-z]{1,20}")
 TEST_ID_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,119}")
 ASSET_RE = re.compile(r"[qs]\d{3}\.png")
+TEST_KEY_RE = re.compile(r"[a-z]{1,20}/[A-Za-z0-9][A-Za-z0-9_.-]{0,119}")
+DISPUTES = "test_series_key_disputes"
+DEFAULT_CHOICES = ("A", "B", "C", "D")
 
 _INDEX_CACHE: tuple[tuple[str, int, int], dict] | None = None
 
@@ -56,6 +75,15 @@ def load_test_index() -> dict:
         raise HTTPException(503, "The test-series index is malformed; re-run the importer")
     _INDEX_CACHE = (stamp, data)
     return data
+
+
+def _test_entry(key: str) -> dict:
+    entry = next(
+        (t for t in load_test_index()["tests"] if isinstance(t, dict) and t.get("key") == key), None
+    )
+    if entry is None:
+        raise HTTPException(404, "Unknown test")
+    return entry
 
 
 def _playable(bank: CatalogBank, uids: object) -> bool:
@@ -120,12 +148,7 @@ async def test_questions(
     del identity
     if not SERIES_RE.fullmatch(series) or not TEST_ID_RE.fullmatch(test_id):
         raise HTTPException(404, "Unknown test")
-    key = f"{series}/{test_id}"
-    entry = next(
-        (t for t in load_test_index()["tests"] if isinstance(t, dict) and t.get("key") == key), None
-    )
-    if entry is None:
-        raise HTTPException(404, "Unknown test")
+    entry = _test_entry(f"{series}/{test_id}")
     if _reserved_now(entry, date.today()) and not allow_reserved:
         raise HTTPException(423, f"This test is reserved until {entry.get('reservedUntil')}")
     bank = active_bank()
@@ -158,3 +181,151 @@ async def test_asset(
     return FileResponse(
         path, media_type="image/png", headers={"Cache-Control": "private, max-age=86400"}
     )
+
+
+class KeyDisputeDraft(StrictModel):
+    """The learner's corrected key for one imported question. Exactly one of
+    ``corrected_answer``, ``corrected_range`` or ``marks_to_all`` is given."""
+
+    test_key: str = Field(min_length=3, max_length=141)
+    corrected_answer: str | list[str] | float | None = None
+    corrected_range: tuple[float, float] | None = None
+    marks_to_all: bool = False
+    note: str = Field(default="", max_length=2000)
+
+    @model_validator(mode="after")
+    def one_correction(self) -> KeyDisputeDraft:
+        given = [
+            self.corrected_answer is not None,
+            self.corrected_range is not None,
+            self.marks_to_all,
+        ]
+        if sum(given) != 1:
+            raise ValueError("Give exactly one corrected answer, range, or marks-to-all")
+        return self
+
+
+def _disputed_question(bank: CatalogBank, test_key: str, question_uid: str) -> CatalogQuestion:
+    if not TEST_KEY_RE.fullmatch(test_key):
+        raise HTTPException(404, "Unknown test")
+    entry = _test_entry(test_key)
+    question = bank.by_uid.get(question_uid)
+    if (
+        question is None
+        or question_uid not in (entry.get("questionUids") or [])
+        or not is_local_book(question.book_slug)
+    ):
+        raise HTTPException(404, "This question is not part of that imported test")
+    return question
+
+
+def _normalized_correction(question: CatalogQuestion, draft: KeyDisputeDraft) -> dict:
+    """Validate the correction against the question type; return stored fields."""
+    if draft.marks_to_all:
+        return {"corrected_answer": None, "corrected_range": None, "marks_to_all": True}
+    kind = question.question_type
+    if draft.corrected_range is not None:
+        low, high = draft.corrected_range
+        if kind != "NAT" or not (math.isfinite(low) and math.isfinite(high)) or low > high:
+            raise HTTPException(422, "A range needs a numeric question and low ≤ high")
+        return {"corrected_answer": None, "corrected_range": [low, high], "marks_to_all": False}
+    answer = draft.corrected_answer
+    if kind == "NAT":
+        if isinstance(answer, bool) or not isinstance(answer, int | float):
+            raise HTTPException(422, "A numeric question needs a number")
+        if not math.isfinite(answer):
+            raise HTTPException(422, "A numeric question needs a finite number")
+        return {"corrected_answer": answer, "corrected_range": None, "marks_to_all": False}
+    choices = [c.upper() for c in (question.choices or DEFAULT_CHOICES)]
+    letters = [answer] if isinstance(answer, str) else answer
+    if not isinstance(letters, list) or not letters:
+        raise HTTPException(422, "Choose at least one option")
+    letters = sorted({str(letter).strip().upper() for letter in letters})
+    if any(letter not in choices for letter in letters):
+        raise HTTPException(422, "Choose options that the question offers")
+    if kind == "MCQ":
+        if len(letters) != 1:
+            raise HTTPException(422, "A single-answer question takes one option")
+        return {"corrected_answer": letters[0], "corrected_range": None, "marks_to_all": False}
+    if kind == "MSQ":
+        return {"corrected_answer": letters, "corrected_range": None, "marks_to_all": False}
+    raise HTTPException(422, "This question type cannot be disputed")
+
+
+async def _live_dispute(db: AsyncSession, owner_id: str, question_uid: str) -> Record | None:
+    return await db.scalar(
+        select(Record).where(
+            Record.collection == DISPUTES,
+            Record.owner_id == owner_id,
+            Record.external_id == question_uid,
+            Record.deleted_at.is_(None),
+        )
+    )
+
+
+@router.get("/tests/{series}/{test_id}/review")
+async def test_review(series: str, test_id: str, identity: CurrentUser, db: DbDep) -> dict:
+    """The learner's saved review facts for one test (key disputes)."""
+    if not SERIES_RE.fullmatch(series) or not TEST_ID_RE.fullmatch(test_id):
+        raise HTTPException(404, "Unknown test")
+    uids = [uid for uid in _test_entry(f"{series}/{test_id}").get("questionUids") or []]
+    rows = (
+        await db.scalars(
+            select(Record).where(
+                Record.collection == DISPUTES,
+                Record.owner_id == identity.user_id,
+                Record.deleted_at.is_(None),
+                Record.external_id.in_(uids),
+            )
+        )
+        if uids
+        else []
+    )
+    return {"disputes": sorted((to_api(row) for row in rows), key=lambda r: r["id"])}
+
+
+@router.put("/disputes/{question_uid}")
+async def save_dispute(
+    question_uid: str, draft: KeyDisputeDraft, identity: CurrentUser, db: DbDep
+) -> dict:
+    """Record (or replace) the learner's corrected key. Attempts stay unchanged."""
+    question = _disputed_question(active_bank(), draft.test_key, question_uid)
+    correction = _normalized_correction(question, draft)
+    current = await _live_dispute(db, identity.user_id, question_uid)
+    [row] = await upsert_records(
+        db,
+        collection=DISPUTES,
+        owner_id=identity.user_id,
+        items=[
+            {
+                "id": question_uid,
+                **({"expected_version": current.version} if current is not None else {}),
+                "question_uid": question_uid,
+                "test_key": draft.test_key,
+                "question_type": question.question_type,
+                "source_answer": question.answer,
+                "source_tolerance": question.tolerance,
+                **correction,
+                "note": draft.note.strip(),
+                "updated_at": datetime.now(UTC).isoformat(),
+            }
+        ],
+    )
+    await db.commit()
+    return to_api(row)
+
+
+@router.delete("/disputes/{question_uid}")
+async def withdraw_dispute(question_uid: str, identity: CurrentUser, db: DbDep) -> dict:
+    """Withdraw a dispute; the record keeps its history. Repeating it is harmless."""
+    current = await _live_dispute(db, identity.user_id, question_uid)
+    if current is not None:
+        await delete_record(
+            db,
+            collection=DISPUTES,
+            owner_id=identity.user_id,
+            external_id=question_uid,
+            expected_version=current.version,
+        )
+        await db.commit()
+    return {"id": question_uid, "withdrawn": current is not None}

@@ -784,9 +784,15 @@ function ResponseCard({
 export interface PyqSessionSummaryProps {
   session: PyqSessionRow;
   attempts: PyqAttemptRow[];
+  /** False when another panel (an imported test's result) lists the questions. */
+  showQuestionReview?: boolean;
 }
 
-export default function PyqSessionSummary({ session, attempts }: PyqSessionSummaryProps) {
+export default function PyqSessionSummary({
+  session,
+  attempts,
+  showQuestionReview = true
+}: PyqSessionSummaryProps) {
   const summary = useMemo(() => buildPyqSessionSummary(session, attempts), [attempts, session]);
   const responseHeadingId = useId();
   const firstSnapshot = summary.questions
@@ -1058,42 +1064,44 @@ export default function PyqSessionSummary({ session, attempts }: PyqSessionSumma
 
       <QuestionChart questions={summary.questions} />
 
-      <section aria-labelledby={responseHeadingId} className="flex flex-col gap-3">
-        <div className="flex flex-col gap-1 px-1 sm:flex-row sm:items-end sm:justify-between">
-          <div>
-            <p className="u-label text-accent">Exam response</p>
-            <h2
-              id={responseHeadingId}
-              className="mt-1 font-display text-[22px] font-bold tracking-tight text-text"
-            >
-              Question-by-question review
-            </h2>
+      {showQuestionReview ? (
+        <section aria-labelledby={responseHeadingId} className="flex flex-col gap-3">
+          <div className="flex flex-col gap-1 px-1 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <p className="u-label text-accent">Exam response</p>
+              <h2
+                id={responseHeadingId}
+                className="mt-1 font-display text-[22px] font-bold tracking-tight text-text"
+              >
+                Question-by-question review
+              </h2>
+            </div>
+            <p className="text-[11px] text-text-faint">
+              Expand any row to inspect its frozen receipt and official source.
+            </p>
           </div>
-          <p className="text-[11px] text-text-faint">
-            Expand any row to inspect its frozen receipt and official source.
-          </p>
-        </div>
 
-        {summary.questions.length > 0 ? (
-          summary.questions.map((question, index) => (
-            <ResponseCard
-              key={question.questionUid}
-              question={question}
-              defaultOpen={index === 0}
-            />
-          ))
-        ) : (
-          <Card>
-            <CardBody className="py-10 text-center">
-              <FileQuestion size={24} className="mx-auto text-text-faint" aria-hidden="true" />
-              <p className="mt-2 text-[13px] font-medium text-text">No question receipts</p>
-              <p className="mt-1 text-[12px] text-text-faint">
-                This session does not contain questions that can be reviewed.
-              </p>
-            </CardBody>
-          </Card>
-        )}
-      </section>
+          {summary.questions.length > 0 ? (
+            summary.questions.map((question, index) => (
+              <ResponseCard
+                key={question.questionUid}
+                question={question}
+                defaultOpen={index === 0}
+              />
+            ))
+          ) : (
+            <Card>
+              <CardBody className="py-10 text-center">
+                <FileQuestion size={24} className="mx-auto text-text-faint" aria-hidden="true" />
+                <p className="mt-2 text-[13px] font-medium text-text">No question receipts</p>
+                <p className="mt-1 text-[12px] text-text-faint">
+                  This session does not contain questions that can be reviewed.
+                </p>
+              </CardBody>
+            </Card>
+          )}
+        </section>
+      ) : null}
     </div>
   );
 }

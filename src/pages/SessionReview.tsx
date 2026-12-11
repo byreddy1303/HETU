@@ -23,6 +23,7 @@ import { Dialog } from '@/components/ui/Dialog';
 import QuestionEditor, { DeleteBar } from '@/components/shared/QuestionEditor';
 import SessionEditor from '@/components/shared/SessionEditor';
 import PyqSessionSummary from '@/components/pyq/PyqSessionSummary';
+import TestSeriesResult from '@/components/pyq/TestSeriesResult';
 import PostExamReview from '@/components/memory/PostExamReview';
 import MemoryPracticeResult from '@/components/memory/MemoryPracticeResult';
 import { apiConfigured } from '@/lib/api-client';
@@ -228,7 +229,16 @@ export default function SessionReview() {
 
       {session.kind === 'pyq' && (pyqSession?.config.mode !== 'exam' || showAnswerReport || !apiConfigured) ? (
         pyqSession ? (
-          <PyqSessionSummary session={pyqSession} attempts={pyqAttempts} />
+          <>
+            {pyqSession.config.testSeries ? (
+              <TestSeriesResult session={pyqSession} attempts={pyqAttempts} />
+            ) : null}
+            <PyqSessionSummary
+              session={pyqSession}
+              attempts={pyqAttempts}
+              showQuestionReview={!pyqSession.config.testSeries}
+            />
+          </>
         ) : (
           <Card>
             <CardHeader title="PYQ report unavailable" />

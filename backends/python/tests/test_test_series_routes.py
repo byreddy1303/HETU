@@ -8,6 +8,7 @@ from app.api.deps import get_current_user
 from app.api.routes import test_series as routes
 from app.core.config import Settings, get_settings
 from app.core.security import Identity
+from app.db.session import get_db
 from app.services import pyq_catalog
 from tests.test_local_test_bank import local_question
 
@@ -16,13 +17,20 @@ FIRST = "local-test-series-demo:t1:q001"
 SECOND = "local-test-series-demo:t1:q002"
 
 
-def build_app(monkeypatch, tmp_path, *, reserved=False, extra_uid=None, environment="local"):
+def build_app(
+    monkeypatch, tmp_path, *, reserved=False, extra_uid=None, environment="local", db=None
+):
     monkeypatch.setenv("ENVIRONMENT", "local")
     monkeypatch.setenv("HETU_DATA_DIR", str(tmp_path))
     monkeypatch.setattr(routes, "_INDEX_CACHE", None)
     first = local_question(id=FIRST)
     second = local_question(
-        id=SECOND, number="2", html='<p><img src="/v1/test-series/assets/demo/t1/q002.png"></p>'
+        id=SECOND,
+        number="2",
+        type="NAT",
+        choices=None,
+        answer=2.5,
+        html='<p><img src="/v1/test-series/assets/demo/t1/q002.png"></p>',
     )
     bank = pyq_catalog.build_catalog(
         manifest={"bankVersion": "v1"}, questions=[second, first], conflicting_ids=set()
@@ -59,6 +67,12 @@ def build_app(monkeypatch, tmp_path, *, reserved=False, extra_uid=None, environm
     settings = Settings(environment=environment, database_url="sqlite+aiosqlite://")
     app.dependency_overrides[get_current_user] = identity
     app.dependency_overrides[get_settings] = lambda: settings
+    if db is not None:
+
+        async def database():
+            yield db
+
+        app.dependency_overrides[get_db] = database
     return app
 
 
@@ -131,3 +145,64 @@ async def test_missing_index_is_a_clear_404(monkeypatch, tmp_path):
     async with client(app) as http:
         response = await http.get("/test-series/tests")
         assert response.status_code == 404 and "imported" in response.json()["detail"]
+
+
+@pytest.mark.asyncio
+async def test_key_disputes_are_validated_saved_and_withdrawn(monkeypatch, tmp_path, db):
+    async with client(build_app(monkeypatch, tmp_path, db=db)) as http:
+        review = await http.get("/test-series/tests/demo/t1/review")
+        assert review.status_code == 200 and review.json() == {"disputes": []}
+
+        saved = await http.put(
+            f"/test-series/disputes/{FIRST}",
+            json={"test_key": "demo/t1", "corrected_answer": "c", "note": " Option C fits "},
+        )
+        assert saved.status_code == 200
+        body = saved.json()
+        assert body["id"] == FIRST and body["corrected_answer"] == "C"
+        assert body["source_answer"] == "B" and body["note"] == "Option C fits"
+        assert body["marks_to_all"] is False and body["corrected_range"] is None
+
+        ranged = await http.put(
+            f"/test-series/disputes/{SECOND}",
+            json={"test_key": "demo/t1", "corrected_range": [2.4, 2.6]},
+        )
+        assert ranged.status_code == 200 and ranged.json()["corrected_range"] == [2.4, 2.6]
+        replaced = await http.put(
+            f"/test-series/disputes/{SECOND}", json={"test_key": "demo/t1", "marks_to_all": True}
+        )
+        assert replaced.status_code == 200, replaced.text
+        assert replaced.json()["marks_to_all"] is True and replaced.json()["version"] == 2
+
+        listed = (await http.get("/test-series/tests/demo/t1/review")).json()["disputes"]
+        assert [row["id"] for row in listed] == [FIRST, SECOND]
+
+        withdrawn = await http.delete(f"/test-series/disputes/{FIRST}")
+        assert withdrawn.status_code == 200 and withdrawn.json()["withdrawn"] is True
+        again = await http.delete(f"/test-series/disputes/{FIRST}")
+        assert again.status_code == 200 and again.json()["withdrawn"] is False
+        listed = (await http.get("/test-series/tests/demo/t1/review")).json()["disputes"]
+        assert [row["id"] for row in listed] == [SECOND]
+
+
+@pytest.mark.asyncio
+async def test_key_disputes_reject_impossible_corrections(monkeypatch, tmp_path, db):
+    async with client(build_app(monkeypatch, tmp_path, db=db)) as http:
+
+        async def put(uid, **body):
+            return (
+                await http.put(f"/test-series/disputes/{uid}", json={"test_key": "demo/t1", **body})
+            ).status_code
+
+        assert await put(FIRST, corrected_answer="E") == 422  # not an option
+        assert await put(FIRST, corrected_answer=["A", "B"]) == 422  # MCQ takes one
+        assert await put(FIRST, corrected_range=[1, 2]) == 422  # ranges are numeric only
+        assert await put(SECOND, corrected_answer="B") == 422  # numeric needs a number
+        assert await put(SECOND, corrected_range=[3, 2]) == 422
+        assert await put(FIRST) == 422  # no correction
+        assert await put(FIRST, corrected_answer="B", marks_to_all=True) == 422
+        assert await put("local-test-series-demo:t9:q001", corrected_answer="B") == 404
+        missing_test = await http.put(
+            f"/test-series/disputes/{FIRST}", json={"test_key": "demo/t9", "corrected_answer": "B"}
+        )
+        assert missing_test.status_code == 404

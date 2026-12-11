@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Plain Asterisk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Type literal asterisks in web editors, with an on/off setting for each site.",
   "permissions": ["storage"],
   "host_permissions": ["http://*/*", "https://*/*"],

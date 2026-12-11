@@ -566,6 +566,28 @@ async def credit_practice_attempt(
     }
 
 
+TEST_TOPIC_CONFIRMATIONS = "test_series_topic_confirmations"
+
+
+async def confirmed_test_topic(
+    db: AsyncSession, owner_id: str, question_uid: str
+) -> tuple[str, str] | None:
+    """The learner's confirmed (subject, topic) labels for an imported test question."""
+    if not question_uid.startswith("local-test-series-"):
+        return None
+    row = await db.scalar(
+        select(Record).where(
+            Record.owner_id == owner_id,
+            Record.collection == TEST_TOPIC_CONFIRMATIONS,
+            Record.external_id == question_uid,
+            Record.deleted_at.is_(None),
+        )
+    )
+    if row is None or not row.data.get("subject") or not row.data.get("topic"):
+        return None
+    return row.data["subject"], row.data["topic"]
+
+
 async def capture_attempt(
     db: AsyncSession, *, owner_id: str, attempt_id: str, question_id: str | None = None
 ) -> dict | None:
@@ -642,6 +664,10 @@ async def capture_attempt(
                 origin_pyq_attempt_id=attempt_id,
                 latest_pyq_attempt_id=attempt_id,
             )
+        confirmed = await confirmed_test_topic(db, owner_id, attempt["question_uid"])
+        if confirmed:
+            # The learner's confirmed topic outranks the importer's guess in the snapshot.
+            data = {**data, "subject": confirmed[0], "topic": confirmed[1]}
         item = await write(db, owner_id, "learning_items", data, existing)
     graded = bool(credit and credit.get("credited"))
     event = previous or await append_event(

@@ -35,6 +35,14 @@ from app.services.pyq_catalog import (
     question_payload,
 )
 from app.services.records import delete_record, to_api, upsert_records
+from app.services.test_series_review import (
+    TriageDecision,
+    clear_topic,
+    confirm_topic,
+    test_review_records,
+    topic_suggestions,
+    triage_attempt,
+)
 
 router = APIRouter(dependencies=[Depends(require_local_workspace)])
 
@@ -265,23 +273,81 @@ async def _live_dispute(db: AsyncSession, owner_id: str, question_uid: str) -> R
 
 @router.get("/tests/{series}/{test_id}/review")
 async def test_review(series: str, test_id: str, identity: CurrentUser, db: DbDep) -> dict:
-    """The learner's saved review facts for one test (key disputes)."""
+    """The learner's saved review of one test (key disputes, triage, confirmed
+    topics) and the topic suggestions for each of its questions."""
     if not SERIES_RE.fullmatch(series) or not TEST_ID_RE.fullmatch(test_id):
         raise HTTPException(404, "Unknown test")
-    uids = [uid for uid in _test_entry(f"{series}/{test_id}").get("questionUids") or []]
-    rows = (
-        await db.scalars(
-            select(Record).where(
-                Record.collection == DISPUTES,
-                Record.owner_id == identity.user_id,
-                Record.deleted_at.is_(None),
-                Record.external_id.in_(uids),
-            )
-        )
-        if uids
-        else []
+    key = f"{series}/{test_id}"
+    uids = [uid for uid in _test_entry(key).get("questionUids") or [] if isinstance(uid, str)]
+    bank = active_bank()
+    return {
+        **(await test_review_records(db, identity.user_id, key, uids)),
+        "topicSuggestions": {
+            uid: topic_suggestions(bank, bank.by_uid[uid]) for uid in uids if uid in bank.by_uid
+        },
+    }
+
+
+class TriageDraft(StrictModel):
+    test_key: str = Field(min_length=3, max_length=141)
+    decision: TriageDecision
+
+
+@router.post("/attempts/{attempt_id}/triage")
+async def triage(attempt_id: str, draft: TriageDraft, identity: CurrentUser, db: DbDep) -> dict:
+    """Why a wrong or skipped answer was missed; decides whether it is re-attempted."""
+    if not TEST_KEY_RE.fullmatch(draft.test_key):
+        raise HTTPException(404, "Unknown test")
+    _test_entry(draft.test_key)
+    result = await triage_attempt(
+        db,
+        owner_id=identity.user_id,
+        attempt_id=attempt_id,
+        decision=draft.decision,
+        test_key=draft.test_key,
     )
-    return {"disputes": sorted((to_api(row) for row in rows), key=lambda r: r["id"])}
+    await db.commit()
+    return result
+
+
+class TopicDraft(StrictModel):
+    test_key: str = Field(min_length=3, max_length=141)
+    subject_slug: str = Field(min_length=1, max_length=80)
+    topic_slug: str = Field(min_length=1, max_length=120)
+
+
+@router.put("/topics/{question_uid}")
+async def save_topic(
+    question_uid: str, draft: TopicDraft, identity: CurrentUser, db: DbDep
+) -> dict:
+    """Confirm the topic of one imported question; it replaces the importer's guess."""
+    bank = active_bank()
+    question = _disputed_question(bank, draft.test_key, question_uid)
+    result = await confirm_topic(
+        db,
+        owner_id=identity.user_id,
+        bank=bank,
+        question=question,
+        test_key=draft.test_key,
+        subject_slug=draft.subject_slug,
+        topic_slug=draft.topic_slug,
+    )
+    await db.commit()
+    return result
+
+
+@router.delete("/topics/{question_uid}")
+async def undo_topic(
+    question_uid: str,
+    identity: CurrentUser,
+    db: DbDep,
+    test_key: str = Query(min_length=3, max_length=141),
+) -> dict:
+    """Go back to the importer's topic for this question."""
+    question = _disputed_question(active_bank(), test_key, question_uid)
+    result = await clear_topic(db, owner_id=identity.user_id, question=question)
+    await db.commit()
+    return result
 
 
 @router.put("/disputes/{question_uid}")

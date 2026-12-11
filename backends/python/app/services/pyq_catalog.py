@@ -155,6 +155,9 @@ class CatalogQuestion:
     practice_source_url: str | None = None
     linked_prerequisite_uid: str | None = None
     wrong_answer_penalty_thirds: int | float | None = None
+    #: Imported test questions only: the importer's topic guess and its nearest
+    #: official questions, used to suggest topics on the result page.
+    topic_inference: dict[str, Any] | None = None
     ordinal: int = 0
 
 
@@ -216,6 +219,11 @@ def build_catalog(
             practice_paper_order=review.get("paperOrder") if content else None,
             practice_source_url=review.get("paperUrl") if content else None,
             linked_prerequisite_uid=review.get("linkedPrerequisiteUid") if content else None,
+            topic_inference=(
+                source["topicInference"]
+                if local and isinstance(source.get("topicInference"), dict)
+                else None
+            ),
             wrong_answer_penalty_thirds=(
                 local_penalty
                 if local

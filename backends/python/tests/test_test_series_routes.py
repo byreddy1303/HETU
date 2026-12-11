@@ -151,7 +151,8 @@ async def test_missing_index_is_a_clear_404(monkeypatch, tmp_path):
 async def test_key_disputes_are_validated_saved_and_withdrawn(monkeypatch, tmp_path, db):
     async with client(build_app(monkeypatch, tmp_path, db=db)) as http:
         review = await http.get("/test-series/tests/demo/t1/review")
-        assert review.status_code == 200 and review.json() == {"disputes": []}
+        assert review.status_code == 200 and review.json()["disputes"] == []
+        assert review.json()["triage"] == [] and review.json()["topics"] == []
 
         saved = await http.put(
             f"/test-series/disputes/{FIRST}",

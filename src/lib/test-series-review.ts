@@ -7,8 +7,15 @@ import {
 } from '@/lib/gate-scoring';
 import { pyqExamSections } from '@/lib/pyq-exam-screen';
 import { buildPyqSessionSummary, type PyqSummaryOutcome } from '@/lib/pyq-summary';
+import { cacheRecoveryResponse } from '@/lib/recovery-api';
 import { parseTestSeriesKey } from '@/lib/test-series';
-import type { PyqAttemptRow, PyqSelectedAnswer, PyqSessionRow } from '@/types';
+import type {
+  LearningItemRow,
+  PyqAttemptRow,
+  PyqSelectedAnswer,
+  PyqSessionRow,
+  ReattemptRow
+} from '@/types';
 
 /** Result page for an imported coaching test: section scores, per-question
  * rows and the learner's own key disputes. A dispute never changes a submitted
@@ -35,9 +42,60 @@ export interface TestSeriesKeyDisputeDraft {
   note?: string;
 }
 
+export type TestSeriesTriageDecision = 'concept' | 'silly' | 'not-studied' | 'key-disputed';
+/** What the triage did to the question's re-attempt item. */
+export type TestSeriesTriageQueue = 'queued' | 'held' | 'kept' | 'not-due' | 'not-in-queue';
+
+export interface TestSeriesTriage {
+  id: string;
+  attempt_id: string;
+  question_uid: string;
+  test_key: string;
+  decision: TestSeriesTriageDecision;
+  queue: TestSeriesTriageQueue;
+  decided_at: string;
+  version: number;
+}
+
+export interface TestSeriesTopicRef {
+  subjectSlug: string;
+  topicSlug: string;
+  subject: string;
+  topic: string;
+}
+
+export interface TestSeriesTopicSuggestions {
+  assigned: TestSeriesTopicRef;
+  /** The assigned topic first, then topics of the nearest official questions. */
+  suggestions: TestSeriesTopicRef[];
+  confidence: number | null;
+  basis: string | null;
+}
+
+export interface TestSeriesTopicConfirmation {
+  id: string;
+  question_uid: string;
+  subject_slug: string;
+  topic_slug: string;
+  subject: string;
+  topic: string;
+  confirmed_at: string;
+  version: number;
+}
+
 export interface TestSeriesReview {
   disputes: TestSeriesKeyDispute[];
+  triage: TestSeriesTriage[];
+  topics: TestSeriesTopicConfirmation[];
+  topicSuggestions: Record<string, TestSeriesTopicSuggestions>;
 }
+
+export const EMPTY_TEST_SERIES_REVIEW: TestSeriesReview = {
+  disputes: [],
+  triage: [],
+  topics: [],
+  topicSuggestions: {}
+};
 
 function reviewPath(key: string): string {
   const parsed = parseTestSeriesKey(key);
@@ -45,8 +103,66 @@ function reviewPath(key: string): string {
   return `/v1/test-series/tests/${encodeURIComponent(parsed.series)}/${encodeURIComponent(parsed.testId)}/review`;
 }
 
-export function loadTestSeriesReview(key: string): Promise<TestSeriesReview> {
-  return apiRequest<TestSeriesReview>(reviewPath(key));
+export async function loadTestSeriesReview(key: string): Promise<TestSeriesReview> {
+  const review = await apiRequest<Partial<TestSeriesReview>>(reviewPath(key));
+  return { ...EMPTY_TEST_SERIES_REVIEW, ...review };
+}
+
+interface QueueUpdate {
+  item: LearningItemRow | null;
+  reattempts?: ReattemptRow[];
+}
+
+/** Keep the local copy of the re-attempt queue in step with the server. */
+function cacheQueueUpdate(userId: string, update: QueueUpdate) {
+  cacheRecoveryResponse(userId, {
+    ...(update.item ? { item: update.item } : {}),
+    reattempts: update.reattempts ?? []
+  });
+}
+
+export async function triageTestSeriesAnswer(
+  testKey: string,
+  attempt: Pick<PyqAttemptRow, 'id' | 'user_id'>,
+  decision: TestSeriesTriageDecision
+): Promise<TestSeriesTriage> {
+  const result = await apiRequest<QueueUpdate & { triage: TestSeriesTriage }>(
+    `/v1/test-series/attempts/${encodeURIComponent(attempt.id)}/triage`,
+    { method: 'POST', body: JSON.stringify({ test_key: testKey, decision }) }
+  );
+  cacheQueueUpdate(attempt.user_id, result);
+  return result.triage;
+}
+
+export async function confirmTestSeriesTopic(
+  testKey: string,
+  attempt: Pick<PyqAttemptRow, 'question_uid' | 'user_id'>,
+  topic: Pick<TestSeriesTopicRef, 'subjectSlug' | 'topicSlug'>
+): Promise<TestSeriesTopicConfirmation> {
+  const result = await apiRequest<QueueUpdate & { confirmation: TestSeriesTopicConfirmation }>(
+    `/v1/test-series/topics/${encodeURIComponent(attempt.question_uid)}`,
+    {
+      method: 'PUT',
+      body: JSON.stringify({
+        test_key: testKey,
+        subject_slug: topic.subjectSlug,
+        topic_slug: topic.topicSlug
+      })
+    }
+  );
+  cacheQueueUpdate(attempt.user_id, result);
+  return result.confirmation;
+}
+
+export async function clearTestSeriesTopic(
+  testKey: string,
+  attempt: Pick<PyqAttemptRow, 'question_uid' | 'user_id'>
+): Promise<void> {
+  const result = await apiRequest<QueueUpdate & { cleared: boolean }>(
+    `/v1/test-series/topics/${encodeURIComponent(attempt.question_uid)}?test_key=${encodeURIComponent(testKey)}`,
+    { method: 'DELETE' }
+  );
+  cacheQueueUpdate(attempt.user_id, result);
 }
 
 export function saveTestSeriesKeyDispute(
@@ -113,6 +229,12 @@ export interface TestSeriesResultRow {
   dispute: TestSeriesKeyDispute | null;
   /** Score under the learner's corrected key, when a dispute applies. */
   adjusted: GateScoreResult | null;
+  /** Wrong or skipped: the answers that take triage. */
+  missed: boolean;
+  triage: TestSeriesTriage | null;
+  topic: TestSeriesTopicRef | null;
+  topicConfirmed: boolean;
+  topicSuggestions: TestSeriesTopicSuggestions | null;
 }
 
 export interface TestSeriesScoreLine {
@@ -132,6 +254,9 @@ export interface TestSeriesResult {
   sections: TestSeriesScoreLine[];
   total: TestSeriesScoreLine;
   disputedCount: number;
+  missedCount: number;
+  triagedCount: number;
+  heldCount: number;
 }
 
 function emptyLine(name: string): TestSeriesScoreLine {
@@ -165,10 +290,13 @@ function addRow(line: TestSeriesScoreLine, row: TestSeriesResultRow) {
 export function buildTestSeriesResult(
   session: PyqSessionRow,
   attempts: readonly PyqAttemptRow[],
-  disputes: readonly TestSeriesKeyDispute[] = []
+  review: Pick<TestSeriesReview, 'disputes'> & Partial<TestSeriesReview> = EMPTY_TEST_SERIES_REVIEW
 ): TestSeriesResult {
   const summary = buildPyqSessionSummary(session, attempts);
-  const disputeByUid = new Map(disputes.map((dispute) => [dispute.question_uid, dispute]));
+  const disputeByUid = new Map(review.disputes.map((dispute) => [dispute.question_uid, dispute]));
+  const triageByAttempt = new Map((review.triage ?? []).map((row) => [row.attempt_id, row]));
+  const topicByUid = new Map((review.topics ?? []).map((row) => [row.question_uid, row]));
+  const suggestions = review.topicSuggestions ?? {};
   const sectionByPosition = new Map<number, string>();
   const sectionOrder = pyqExamSections(
     session,
@@ -185,6 +313,23 @@ export function buildTestSeriesResult(
     const dispute = disputeByUid.get(question.questionUid) ?? null;
     const adjusted =
       dispute && question.attempt ? disputedAttemptScore(question.attempt, dispute) : null;
+    const confirmed = topicByUid.get(question.questionUid);
+    const snapshot = question.attempt?.question_snapshot;
+    const topic: TestSeriesTopicRef | null = confirmed
+      ? {
+          subjectSlug: confirmed.subject_slug,
+          topicSlug: confirmed.topic_slug,
+          subject: confirmed.subject,
+          topic: confirmed.topic
+        }
+      : snapshot
+        ? {
+            subjectSlug: snapshot.subject_slug,
+            topicSlug: snapshot.topic_slug,
+            subject: snapshot.subject,
+            topic: snapshot.topic
+          }
+        : null;
     return {
       questionUid: question.questionUid,
       number: question.questionNumber,
@@ -196,7 +341,14 @@ export function buildTestSeriesResult(
       scoreThirds: question.scoringCovered ? question.scoreThirds : null,
       maxThirds: question.maxThirds,
       dispute,
-      adjusted
+      adjusted,
+      missed:
+        question.attempt !== null &&
+        (question.outcome === 'wrong' || question.outcome === 'skipped'),
+      triage: question.attempt ? (triageByAttempt.get(question.attempt.id) ?? null) : null,
+      topic,
+      topicConfirmed: !!confirmed,
+      topicSuggestions: suggestions[question.questionUid] ?? null
     };
   });
 
@@ -208,11 +360,15 @@ export function buildTestSeriesResult(
     addRow(line, row);
     addRow(total, row);
   }
+  const missed = rows.filter((row) => row.missed);
   return {
     rows,
     sections: [...lines.values()],
     total,
-    disputedCount: rows.filter((row) => row.adjusted).length
+    disputedCount: rows.filter((row) => row.adjusted).length,
+    missedCount: missed.length,
+    triagedCount: missed.filter((row) => row.triage).length,
+    heldCount: missed.filter((row) => row.triage?.queue === 'held').length
   };
 }
 

@@ -188,11 +188,13 @@ describe('test result', () => {
   it('adds an adjusted score from disputes without touching attempts', () => {
     const { session, attempts } = submittedTest();
     const frozen = JSON.stringify(attempts);
-    const result = buildTestSeriesResult(session, attempts, [
-      dispute(Q2, { corrected_answer: 'C' }),
-      dispute(Q3, { question_type: 'NAT', corrected_range: [4.4, 4.6] }),
-      dispute(Q4, { marks_to_all: true })
-    ]);
+    const result = buildTestSeriesResult(session, attempts, {
+      disputes: [
+        dispute(Q2, { corrected_answer: 'C' }),
+        dispute(Q3, { question_type: 'NAT', corrected_range: [4.4, 4.6] }),
+        dispute(Q4, { marks_to_all: true })
+      ]
+    });
     // Q2 → +2 (6 thirds), Q3 → +1 (3 thirds), Q4 → marks to all (3 thirds).
     expect(result.total.scoreThirds).toBe(1);
     expect(result.total.adjustedThirds).toBe(3 + 6 + 3 + 3);

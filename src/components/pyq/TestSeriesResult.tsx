@@ -1,25 +1,36 @@
 import { useEffect, useMemo, useState } from 'react';
-import { ChevronDown, Flag, RefreshCw } from 'lucide-react';
+import { Check, ChevronDown, Flag, RefreshCw } from 'lucide-react';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { Card, CardBody, CardHeader } from '@/components/ui/Card';
 import PyqQuestionContent from '@/components/pyq/PyqQuestionContent';
+import { loadPyqManifest, type PyqManifest } from '@/lib/pyq';
 import { pyqAttemptGradingNote } from '@/lib/pyq-session';
 import {
+  EMPTY_TEST_SERIES_REVIEW,
   attemptSolutionImage,
   buildTestSeriesResult,
+  clearTestSeriesTopic,
+  confirmTestSeriesTopic,
   filterTestSeriesRows,
   formatDisputeAnswer,
   formatTestAnswer,
   formatThirds,
   loadTestSeriesReview,
   saveTestSeriesKeyDispute,
+  triageTestSeriesAnswer,
   withdrawTestSeriesKeyDispute,
   type TestSeriesKeyDispute,
   type TestSeriesKeyDisputeDraft,
   type TestSeriesResultFilter,
   type TestSeriesResultRow,
-  type TestSeriesScoreLine
+  type TestSeriesReview,
+  type TestSeriesScoreLine,
+  type TestSeriesTopicConfirmation,
+  type TestSeriesTopicRef,
+  type TestSeriesTriage,
+  type TestSeriesTriageDecision,
+  type TestSeriesTriageQueue
 } from '@/lib/test-series-review';
 import { cn, secondsToClock } from '@/lib/utils';
 import type { PyqAttemptRow, PyqSessionRow } from '@/types';
@@ -57,6 +68,28 @@ const OUTCOME_TONES: Record<
 
 const DEFAULT_CHOICES = ['A', 'B', 'C', 'D'];
 
+const TRIAGE_OPTIONS: { id: TestSeriesTriageDecision; label: string; hint: string }[] = [
+  { id: 'concept', label: 'Concept gap', hint: 'I misunderstood the idea.' },
+  { id: 'not-studied', label: 'Not studied yet', hint: 'I have not covered this topic.' },
+  { id: 'silly', label: 'Silly mistake', hint: 'I knew it but slipped.' },
+  { id: 'key-disputed', label: 'Key is wrong', hint: 'My answer was right.' }
+];
+
+const TRIAGE_LABELS: Record<TestSeriesTriageDecision, string> = {
+  concept: 'Concept gap',
+  'not-studied': 'Not studied',
+  silly: 'Silly mistake',
+  'key-disputed': 'Key wrong'
+};
+
+const QUEUE_NOTES: Record<TestSeriesTriageQueue, string> = {
+  queued: 'It stays in your re-attempts.',
+  held: 'Kept out of your re-attempts. Choose another reason to bring it back.',
+  kept: 'It stays in your re-attempts because you have already practised it there.',
+  'not-due': 'It is not due in your re-attempts right now.',
+  'not-in-queue': 'It is not in your re-attempts.'
+};
+
 function marksOf(line: TestSeriesScoreLine, adjusted: boolean) {
   return `${formatThirds(adjusted ? line.adjustedThirds : line.scoreThirds)} / ${formatThirds(line.maxThirds)}`;
 }
@@ -69,7 +102,7 @@ export default function TestSeriesResult({
   attempts: PyqAttemptRow[];
 }) {
   const info = session.config.testSeries;
-  const [disputes, setDisputes] = useState<TestSeriesKeyDispute[]>([]);
+  const [review, setReview] = useState<TestSeriesReview>(EMPTY_TEST_SERIES_REVIEW);
   const [loadState, setLoadState] = useState<'loading' | 'ready' | 'error'>('loading');
   const [reloadToken, setReloadToken] = useState(0);
   const [filter, setFilter] = useState<TestSeriesResultFilter>('all');
@@ -81,9 +114,9 @@ export default function TestSeriesResult({
     let cancelled = false;
     setLoadState('loading');
     loadTestSeriesReview(testKey)
-      .then((review) => {
+      .then((loaded) => {
         if (cancelled) return;
-        setDisputes(review.disputes);
+        setReview(loaded);
         setLoadState('ready');
       })
       .catch(() => {
@@ -95,8 +128,8 @@ export default function TestSeriesResult({
   }, [testKey, reloadToken]);
 
   const result = useMemo(
-    () => buildTestSeriesResult(session, attempts, disputes),
-    [session, attempts, disputes]
+    () => buildTestSeriesResult(session, attempts, review),
+    [session, attempts, review]
   );
   const counts = useMemo(
     () =>
@@ -112,10 +145,30 @@ export default function TestSeriesResult({
   const showSections = result.sections.length > 1;
 
   function replaceDispute(uid: string, dispute: TestSeriesKeyDispute | null) {
-    setDisputes((current) => [
-      ...current.filter((item) => item.question_uid !== uid),
-      ...(dispute ? [dispute] : [])
-    ]);
+    setReview((current) => ({
+      ...current,
+      disputes: [
+        ...current.disputes.filter((item) => item.question_uid !== uid),
+        ...(dispute ? [dispute] : [])
+      ]
+    }));
+  }
+
+  function replaceTriage(triage: TestSeriesTriage) {
+    setReview((current) => ({
+      ...current,
+      triage: [...current.triage.filter((item) => item.id !== triage.id), triage]
+    }));
+  }
+
+  function replaceTopic(uid: string, topic: TestSeriesTopicConfirmation | null) {
+    setReview((current) => ({
+      ...current,
+      topics: [
+        ...current.topics.filter((item) => item.question_uid !== uid),
+        ...(topic ? [topic] : [])
+      ]
+    }));
   }
 
   return (
@@ -126,7 +179,7 @@ export default function TestSeriesResult({
           aside={
             loadState === 'error' ? (
               <Button size="sm" variant="ghost" onClick={() => setReloadToken((n) => n + 1)}>
-                <RefreshCw size={13} aria-hidden="true" /> Reload disputes
+                <RefreshCw size={13} aria-hidden="true" /> Reload review
               </Button>
             ) : null
           }
@@ -162,6 +215,19 @@ export default function TestSeriesResult({
               <span className="u-num">{secondsToClock(result.total.timeSec)}</span> used
             </p>
           </div>
+          {result.missedCount > 0 && loadState === 'ready' ? (
+            <p className="text-[12px] text-text-muted">
+              <span className="u-num">{result.triagedCount}</span> of{' '}
+              <span className="u-num">{result.missedCount}</span> missed questions have a reason
+              {result.heldCount > 0 ? (
+                <>
+                  {' '}
+                  · <span className="u-num">{result.heldCount}</span> kept out of re-attempts
+                </>
+              ) : null}
+              . Open a wrong or skipped question to say why you missed it.
+            </p>
+          ) : null}
           {adjusted ? (
             <p className="text-[11.5px] leading-relaxed text-text-faint">
               The adjusted score uses your corrected key for{' '}
@@ -173,7 +239,8 @@ export default function TestSeriesResult({
           ) : null}
           {loadState === 'error' ? (
             <p role="alert" className="text-[12px] text-danger">
-              Your saved key disputes could not be loaded, so only the original score is shown.
+              Your saved review (disputes, reasons and topics) could not be loaded, so only the
+              original score is shown.
             </p>
           ) : null}
 
@@ -286,8 +353,10 @@ export default function TestSeriesResult({
                 onToggle={() =>
                   setOpenUid((current) => (current === row.questionUid ? null : row.questionUid))
                 }
-                disputesReady={loadState === 'ready'}
+                reviewReady={loadState === 'ready'}
                 onDisputeChange={(dispute) => replaceDispute(row.questionUid, dispute)}
+                onTriage={replaceTriage}
+                onTopicChange={(topic) => replaceTopic(row.questionUid, topic)}
               />
             ))}
           </ol>
@@ -303,16 +372,20 @@ function ResultRow({
   showSection,
   open,
   onToggle,
-  disputesReady,
-  onDisputeChange
+  reviewReady,
+  onDisputeChange,
+  onTriage,
+  onTopicChange
 }: {
   row: TestSeriesResultRow;
   testKey: string;
   showSection: boolean;
   open: boolean;
   onToggle: () => void;
-  disputesReady: boolean;
+  reviewReady: boolean;
   onDisputeChange: (dispute: TestSeriesKeyDispute | null) => void;
+  onTriage: (triage: TestSeriesTriage) => void;
+  onTopicChange: (topic: TestSeriesTopicConfirmation | null) => void;
 }) {
   const { attempt } = row;
   const snapshot = attempt?.question_snapshot ?? null;
@@ -351,6 +424,9 @@ function ResultRow({
           {' · '}
           <span className="u-num">{secondsToClock(row.timeSpentSec)}</span>
           {row.markedForReview ? <span className="ml-2 text-guess">Marked</span> : null}
+          {row.triage ? (
+            <span className="ml-2 text-accent">{TRIAGE_LABELS[row.triage.decision]}</span>
+          ) : null}
         </span>
         <span className="flex items-center gap-2">
           <span className="u-num text-[12px] font-semibold text-text">
@@ -386,7 +462,7 @@ function ResultRow({
             <span>
               Source key: <strong className="font-mono text-text">{keyText}</strong>
             </span>
-            {snapshot?.topic ? <span>Topic: {snapshot.topic}</span> : null}
+            {row.topic && !row.missed ? <span>Topic: {row.topic.topic}</span> : null}
           </div>
           {gradingNote ? <p className="text-[12px] text-text-faint">{gradingNote}</p> : null}
           <div>
@@ -401,11 +477,17 @@ function ResultRow({
               </p>
             )}
           </div>
+          {attempt && row.missed ? (
+            <TriagePanel row={row} testKey={testKey} ready={reviewReady} onChange={onTriage} />
+          ) : null}
+          {attempt && row.missed && row.topic ? (
+            <TopicPanel row={row} testKey={testKey} ready={reviewReady} onChange={onTopicChange} />
+          ) : null}
           {attempt && snapshot ? (
             <DisputePanel
               row={row}
               testKey={testKey}
-              ready={disputesReady}
+              ready={reviewReady}
               onChange={onDisputeChange}
             />
           ) : null}
@@ -653,6 +735,225 @@ function DisputePanel({
           </div>
         </form>
       )}
+    </div>
+  );
+}
+
+function TriagePanel({
+  row,
+  testKey,
+  ready,
+  onChange
+}: {
+  row: TestSeriesResultRow;
+  testKey: string;
+  ready: boolean;
+  onChange: (triage: TestSeriesTriage) => void;
+}) {
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  const current = row.triage?.decision ?? null;
+
+  async function choose(decision: TestSeriesTriageDecision) {
+    if (!row.attempt || decision === current) return;
+    setBusy(true);
+    setError('');
+    try {
+      onChange(await triageTestSeriesAnswer(testKey, row.attempt, decision));
+    } catch (cause) {
+      setError(cause instanceof Error ? cause.message : 'The reason could not be saved.');
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <div className="rounded border border-border p-3">
+      <p id={`triage-${row.number}`} className="text-[12.5px] font-semibold text-text">
+        Why did you miss it?
+      </p>
+      <div
+        role="group"
+        aria-labelledby={`triage-${row.number}`}
+        className="mt-2 flex flex-wrap gap-1.5"
+      >
+        {TRIAGE_OPTIONS.map((option) => (
+          <button
+            key={option.id}
+            type="button"
+            title={option.hint}
+            aria-pressed={current === option.id}
+            disabled={!ready || busy}
+            onClick={() => void choose(option.id)}
+            className={cn(
+              'rounded border px-2.5 py-1 text-[12px] font-semibold transition-colors disabled:opacity-55',
+              current === option.id
+                ? 'border-accent bg-accent-faint text-accent'
+                : 'border-border text-text-muted hover:border-border-hover hover:text-text'
+            )}
+          >
+            {option.label}
+          </button>
+        ))}
+      </div>
+      <p role="status" className="mt-2 text-[11.5px] text-text-faint">
+        {row.triage
+          ? QUEUE_NOTES[row.triage.queue]
+          : 'Concept gaps and unstudied topics go to re-attempts; silly mistakes and wrong keys stay out.'}
+        {current === 'key-disputed' && !row.dispute ? ' Record the corrected key below.' : ''}
+      </p>
+      {error ? (
+        <p role="alert" className="mt-1 text-[12px] text-danger">
+          {error}
+        </p>
+      ) : null}
+    </div>
+  );
+}
+
+function topicKey(topic: Pick<TestSeriesTopicRef, 'subjectSlug' | 'topicSlug'>) {
+  return `${topic.subjectSlug}/${topic.topicSlug}`;
+}
+
+function TopicPanel({
+  row,
+  testKey,
+  ready,
+  onChange
+}: {
+  row: TestSeriesResultRow;
+  testKey: string;
+  ready: boolean;
+  onChange: (topic: TestSeriesTopicConfirmation | null) => void;
+}) {
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  const [manifest, setManifest] = useState<PyqManifest | null>(null);
+  const [choosing, setChoosing] = useState(false);
+  const current = row.topic;
+  const info = row.topicSuggestions;
+  const suggestions = info?.suggestions ?? (current ? [current] : []);
+
+  async function confirm(topic: Pick<TestSeriesTopicRef, 'subjectSlug' | 'topicSlug'>) {
+    if (!row.attempt) return;
+    setBusy(true);
+    setError('');
+    try {
+      onChange(await confirmTestSeriesTopic(testKey, row.attempt, topic));
+      setChoosing(false);
+    } catch (cause) {
+      setError(cause instanceof Error ? cause.message : 'The topic could not be saved.');
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  async function undo() {
+    if (!row.attempt) return;
+    setBusy(true);
+    setError('');
+    try {
+      await clearTestSeriesTopic(testKey, row.attempt);
+      onChange(null);
+    } catch (cause) {
+      setError(cause instanceof Error ? cause.message : 'The topic could not be reset.');
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  async function chooseOther() {
+    setChoosing(true);
+    if (manifest) return;
+    try {
+      setManifest(await loadPyqManifest());
+    } catch {
+      setError('The syllabus topics could not be loaded.');
+    }
+  }
+
+  if (!current) return null;
+  return (
+    <div className="rounded border border-border p-3">
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <p className="text-[12.5px] text-text-muted">
+          Topic: <strong className="text-text">{current.topic}</strong>{' '}
+          <span className="text-text-faint">({current.subject})</span>{' '}
+          {row.topicConfirmed ? (
+            <span className="ml-1 inline-flex items-center gap-0.5 text-success">
+              <Check size={12} aria-hidden="true" /> confirmed by you
+            </span>
+          ) : (
+            <span className="ml-1 text-text-faint">
+              guessed by the import
+              {info?.confidence != null ? `, ${Math.round(info.confidence * 100)}% sure` : ''}
+            </span>
+          )}
+        </p>
+        {row.topicConfirmed ? (
+          <Button size="sm" variant="ghost" disabled={!ready || busy} onClick={() => void undo()}>
+            Use the import's topic
+          </Button>
+        ) : null}
+      </div>
+      {!row.topicConfirmed ? (
+        <div role="group" aria-label="Suggested topics" className="mt-2 flex flex-wrap gap-1.5">
+          {suggestions.map((topic, index) => (
+            <button
+              key={topicKey(topic)}
+              type="button"
+              disabled={!ready || busy}
+              onClick={() => void confirm(topic)}
+              aria-label={`Confirm topic ${topic.topic} (${topic.subject})`}
+              className="rounded border border-border px-2.5 py-1 text-[12px] text-text-muted transition-colors hover:border-accent hover:text-accent disabled:opacity-55"
+            >
+              {index === 0 ? 'Yes, ' : ''}
+              {topic.topic}
+              {topic.subjectSlug !== current.subjectSlug ? ` · ${topic.subject}` : ''}
+            </button>
+          ))}
+          <button
+            type="button"
+            disabled={!ready || busy}
+            onClick={() => void chooseOther()}
+            className="rounded border border-dashed border-border px-2.5 py-1 text-[12px] text-text-faint hover:text-text disabled:opacity-55"
+          >
+            Another topic…
+          </button>
+        </div>
+      ) : null}
+      {choosing && manifest ? (
+        <label className="mt-2 grid max-w-md gap-1 text-[12px] text-text-muted">
+          Choose the topic
+          <select
+            className="h-8 rounded border border-border bg-bg-raised px-2 text-[13px] text-text"
+            disabled={busy}
+            defaultValue=""
+            onChange={(event) => {
+              const [subjectSlug, topicSlug] = event.target.value.split('/');
+              if (subjectSlug && topicSlug) void confirm({ subjectSlug, topicSlug });
+            }}
+          >
+            <option value="" disabled>
+              Select a syllabus topic
+            </option>
+            {manifest.subjects.map((subject) => (
+              <optgroup key={subject.slug} label={subject.label}>
+                {subject.topics.map((topic) => (
+                  <option key={topic.slug} value={`${subject.slug}/${topic.slug}`}>
+                    {topic.label}
+                  </option>
+                ))}
+              </optgroup>
+            ))}
+          </select>
+        </label>
+      ) : null}
+      {error ? (
+        <p role="alert" className="mt-1 text-[12px] text-danger">
+          {error}
+        </p>
+      ) : null}
     </div>
   );
 }

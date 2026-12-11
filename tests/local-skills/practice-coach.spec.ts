@@ -18,7 +18,8 @@ test('independent repair opens bank application and keeps its reported condition
     .getByRole('button', { name: /Start (?:selected practice|practice set|fresh set)/ })
     .click();
   await page.getByPlaceholder('Enter a number').fill('2');
-  await page.getByRole('button', { name: 'Commit & reveal key' }).click();
+  await page.getByRole('button', { name: 'Sure', exact: true }).click();
+  await page.getByRole('button', { name: 'Check answer', exact: true }).click();
   await solvedJustNow(page);
   await page.getByRole('button', { name: 'Finish set', exact: true }).click();
   await page.goto('/practice-lab');
@@ -41,8 +42,7 @@ test('independent repair opens bank application and keeps its reported condition
   await page.getByRole('link', { name: 'Start selected practice' }).click();
   await page.getByRole('button', { name: 'Start selected practice' }).click();
   for (let index = 0; index < 3; index++) {
-    await page.getByRole('button', { name: 'Left blank: skipped', exact: true }).click();
-    await page.getByRole('button', { name: 'Commit & reveal key', exact: true }).click();
+    await page.getByRole('button', { name: 'Skip question', exact: true }).click();
     await page
       .getByRole('button', { name: index === 2 ? 'Finish set' : 'Next question', exact: true })
       .click();
@@ -174,18 +174,21 @@ test('real PYQ answer commits without a confidence requirement or reflection pop
     .getByRole('button', { name: /Start (?:selected practice|practice set|fresh set)/ })
     .click();
   // A correct answer shows the optional practice flags; a wrong one shows the inline
-  // "Why did you miss it?" step instead (covered in pyq-attempt-log.test.tsx).
+  // "What went wrong?" step instead (covered in pyq-attempt-log.test.tsx).
   await page.getByPlaceholder('Enter a number').fill('6596');
-  await expect(page.getByRole('button', { name: 'Answered: committed' })).toHaveAttribute(
+  await expect(page.getByRole('button', { name: 'Sure', exact: true })).toHaveAttribute(
     'aria-pressed',
     'false'
   );
-  await page.getByRole('button', { name: 'Commit & reveal key' }).click();
+  await page.getByRole('button', { name: 'Sure', exact: true }).click();
+  await page.getByRole('button', { name: 'Check answer', exact: true }).click();
   // The quick answer check is about timing, not a confidence or reflection step.
   await solvedJustNow(page);
   await expect(page.getByRole('region', { name: 'PYQ attempt receipt' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Capture your thinking' })).toHaveCount(0);
-  await expect(page.getByText('High confidence', { exact: true })).toHaveCount(0);
+  await expect(
+    page.getByRole('region', { name: 'PYQ attempt receipt' }).getByText('Sure', { exact: true })
+  ).toBeVisible();
   await page.getByRole('button', { name: 'Got stuck', exact: true }).click();
   await expect(page.getByRole('button', { name: 'Got stuck', exact: true })).toHaveAttribute(
     'aria-pressed',

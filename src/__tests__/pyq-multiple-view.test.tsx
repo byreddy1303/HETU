@@ -360,7 +360,7 @@ describe('PYQ multiple-question practice view', () => {
       'aria-pressed',
       'true'
     );
-    await user.click(screen.getByRole('button', { name: 'Pause practice' }));
+    await user.click(screen.getByRole('button', { name: 'Save and exit' }));
     expect(await screen.findByRole('button', { name: 'Resume practice' })).toBeInTheDocument();
     mounted.unmount();
     renderPractice();
@@ -467,7 +467,7 @@ describe('PYQ multiple-question practice view', () => {
 
     const later = vi.spyOn(Date, 'now').mockReturnValue(Date.now() + 60_000);
     try {
-      await user.click(screen.getByRole('button', { name: 'Pause practice' }));
+      await user.click(screen.getByRole('button', { name: 'Save and exit' }));
       await screen.findByRole('button', { name: 'Resume practice' });
       const paused = await db.pyq_sessions.get(beforePause.id);
       expect(paused?.status).toBe('paused');
@@ -500,7 +500,7 @@ describe('PYQ multiple-question practice view', () => {
       'A',
       'C'
     ]);
-    await user.click(screen.getByRole('button', { name: 'Pause practice' }));
+    await user.click(screen.getByRole('button', { name: 'Save and exit' }));
     await user.click(await screen.findByRole('button', { name: 'Resume practice' }));
     await screen.findByRole('article', { name: 'Question 1' });
     expect(option(1, 'B')).toHaveAttribute('aria-pressed', 'true');

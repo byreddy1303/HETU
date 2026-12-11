@@ -16,9 +16,11 @@ come before anything here.
   https://claude.ai/artifact/TERw3kvxSKs8ThNHeL8tws (slug `d46da393-969d-4b2d-9403-e81a524f5282`).
   It is made from a type, so read it with `list_files` and `read_file`. `Today.dc.html` is the Today
   screen (props `direction` A/B/C and `mode` light/dark); `TodayB.dc.html` shows it as B, light.
-- Build order steps 1–7 (section 9) are committed: the settings, the five-place menu, the first
-  pass of the word list, Geist with `DESIGN.md`, the B colours, the B sidebar, and Today in the B
-  layout. The practice focus view (step 8) is next. `/Applications/rebuild.app` was reinstalled on 2026-12-11 with steps 1–7.
+- Build order steps 1–8 (section 9) are committed: the settings, the five-place menu, the first
+  pass of the word list, Geist with `DESIGN.md`, the B colours, the B sidebar, Today in the B layout
+  and the practice focus view. Ideas 8–14 are next, when the user picks them.
+  `/Applications/rebuild.app` was reinstalled on 2026-12-11 with steps 1–7; it does not have the
+  focus view yet.
 - The old fonts never actually showed: the CSS asked for "Bricolage Grotesque" and the others, but
   Fontsource registers them as "… Variable", so the app fell back to the system font. Geist is now
   named once in `src/index.css` (`--font-display`, `--font-sans`, `--font-mono`) and loads.
@@ -299,6 +301,19 @@ the Mistakes and Tests lists, and the word list in the voice section.
    in Settings for now); the shell's 40 px, 13 px buttons app-wide (`.workspace-shell .u-button`
    in `workspace.css`), overridden only on Today; and the phase timeline on narrow phones.
 8. The practice focus view with ideas 3–5.
+   Done (Pattern 3, a form as a wizard; `PracticeFocus.tsx`, `practice-focus.css`). The one-question
+   practice view hides the menu (`useUiStore.practiceFocus`, `data-practice-focus` on the shell) and
+   has its own bar: "Save and exit", the set, "Question N of M", a mark per question and the timer.
+   Idea 3: keys 1–9 choose, Return checks or goes on, S skips at once, C opens the calculator; M
+   was left out because practice has no marking. Idea 4: "How sure are you?" Sure, Unsure, Guess
+   (Q, W, E) is now required before the check; they save as high, medium and low confidence, and
+   Unsure and Guess save as 50/50, which already stays out of "right first try". Idea 5: "What went
+   wrong? One key is enough." keeps the five saved reasons (concept, formula, reading, computation,
+   strategy) under short names, so Mistakes sorts them as before; the fix line is now optional, and
+   Next saves the reason. The receipt lost its pills and " · " and says how sure. "Pause practice"
+   inside a set is now "Save and exit" everywhere. Not done: the multiple-questions view keeps its
+   old answer panel (High, Medium, Low, and "Commit & reveal key"); option rows with text only show
+   for questions whose options are text, not images; the earlier-attempts row left the focus view.
 9. After each step: check at 375 and 1440 px, light and dark, keyboard only; run `ux-audit` and the
    accessibility check; `npm run test`, `npm run lint`, `npm run typecheck`, `npx prettier --check`
    on changed files; commit and `git push origin main`. Ask before any reinstall.

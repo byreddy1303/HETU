@@ -170,6 +170,19 @@ action) and "Can I still finish?" (still unseen, needed per day and the last sev
 short list, then a sentence and "Change daily goal"). The balanced-session builder is a collapsed
 row at the end.
 
+**Practice focus view** (Pattern 3, a form as a wizard): while a practice set is open in the one
+question view, the sidebar, top bars and phone tabs step aside. A white bar holds "Save and exit",
+the set name over "Question N of M", one 28 px mark per question (right is a green square with a
+tick, wrong a red circle with a cross, skipped a dashed square with a dash, the current one an
+accent ring) and the timer; it stays on screen, and on a phone the marks give way to the count. The question sits in
+a 760 px column: one `secondary` meta line, the question at 18/30, then the choices as 56 px rows
+(letter badge, option text, key number) or letter buttons when the options are part of an image.
+"How sure are you?" asks Sure, Unsure or Guess (Q, W, E) before the answer is checked; Check answer
+is the only filled button and stays clickable, saying what is missing. After the check the rows say
+"Key" and "Your answer", the receipt lists the answer, the key, the marks and how sure, and a miss
+asks "What went wrong? One key is enough." with five reasons on keys 1 to 5 and an optional fix line.
+Return checks or goes on, S skips (saved at once), C opens the calculator.
+
 **Cards and lists:** one card style (above). Lists are rows inside a card with 1 px `border`
 dividers; the Mistakes and Tests lists may be denser (40 px rows) and move with the arrow keys.
 

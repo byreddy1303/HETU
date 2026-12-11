@@ -163,8 +163,8 @@ describe('PYQ mode selection and pause controls', () => {
     expect(startedSession).toMatchObject({ status: 'active', config: { mode: 'practice' } });
 
     await user.click(screen.getByRole('button', { name: 'B' }));
-    await user.click(screen.getByRole('button', { name: 'Guessed 50/50: uncertain' }));
-    await user.click(screen.getByRole('button', { name: 'Pause practice' }));
+    await user.click(screen.getByRole('button', { name: 'Unsure' }));
+    await user.click(screen.getByRole('button', { name: 'Save and exit' }));
 
     await waitFor(async () => {
       expect(await db.pyq_sessions.get(startedSession.id)).toMatchObject({
@@ -184,10 +184,7 @@ describe('PYQ mode selection and pause controls', () => {
     await user.click(resume);
     expect(await screen.findByText('Which proposition is a tautology?')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'B' })).toHaveAttribute('aria-pressed', 'true');
-    expect(screen.getByRole('button', { name: 'Guessed 50/50: uncertain' })).toHaveAttribute(
-      'aria-pressed',
-      'true'
-    );
+    expect(screen.getByRole('button', { name: 'Unsure' })).toHaveAttribute('aria-pressed', 'true');
     await waitFor(async () => {
       expect(await db.pyq_sessions.get(startedSession.id)).toMatchObject({ status: 'active' });
     });
@@ -204,16 +201,15 @@ describe('PYQ mode selection and pause controls', () => {
     await user.click(await screen.findByRole('button', { name: 'Start practice set' }));
     expect(await screen.findByText('Which proposition is a tautology?')).toBeInTheDocument();
 
-    await user.click(screen.getByRole('button', { name: /^Left blank/ }));
-    await user.click(screen.getByRole('button', { name: 'Commit & reveal key' }));
+    await user.click(screen.getByRole('button', { name: 'Skip question' }));
     await user.click(await screen.findByRole('button', { name: 'Next question' }));
 
     expect(
       await screen.findByText('Which option completes the second question?')
     ).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: 'C' }));
-    await user.click(screen.getByRole('button', { name: /^Answered/ }));
-    await user.click(screen.getByRole('button', { name: 'Commit & reveal key' }));
+    await user.click(screen.getByRole('button', { name: 'Sure' }));
+    await user.click(screen.getByRole('button', { name: 'Check answer' }));
 
     const [startedSession] = await db.pyq_sessions.toArray();
     await waitFor(async () => {
@@ -227,8 +223,8 @@ describe('PYQ mode selection and pause controls', () => {
     await user.click(screen.getByRole('button', { name: 'Previous question' }));
     expect(await screen.findByText(/Previously skipped/)).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: 'B' }));
-    await user.click(screen.getByRole('button', { name: 'Guessed 50/50: uncertain' }));
-    await user.click(screen.getByRole('button', { name: 'Pause practice' }));
+    await user.click(screen.getByRole('button', { name: 'Unsure' }));
+    await user.click(screen.getByRole('button', { name: 'Save and exit' }));
 
     let pausedElapsed = '';
     await waitFor(async () => {
@@ -259,11 +255,8 @@ describe('PYQ mode selection and pause controls', () => {
     expect(screen.getByText(/Previously skipped/)).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'B' })).toHaveAttribute('aria-pressed', 'true');
     expect(screen.getByRole('button', { name: 'B' })).toBeEnabled();
-    expect(screen.getByRole('button', { name: 'Guessed 50/50: uncertain' })).toHaveAttribute(
-      'aria-pressed',
-      'true'
-    );
-    expect(screen.getByRole('button', { name: 'Commit & reveal key' })).toBeEnabled();
+    expect(screen.getByRole('button', { name: 'Unsure' })).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getByRole('button', { name: 'Check answer' })).toBeEnabled();
   });
 
   it('shows persisted active time as soon as a paused Practice draft is resumed', async () => {
@@ -326,7 +319,7 @@ describe('PYQ mode selection and pause controls', () => {
     const [startedSession] = await db.pyq_sessions.toArray();
 
     vi.mocked(writeLocal).mockRejectedValueOnce(new Error('Local storage is unavailable.'));
-    await user.click(screen.getByRole('button', { name: 'Pause practice' }));
+    await user.click(screen.getByRole('button', { name: 'Save and exit' }));
 
     expect(await screen.findByRole('alert')).toHaveTextContent('Local storage is unavailable.');
     expect(screen.getByText('Which proposition is a tautology?')).toBeInTheDocument();

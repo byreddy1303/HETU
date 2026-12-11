@@ -55,7 +55,8 @@ for (const example of [
       for (const option of example.selected)
         await page.getByRole('button', { name: option, exact: true }).click();
     }
-    await page.getByRole('button', { name: 'Commit & reveal key', exact: true }).click();
+    await page.getByRole('button', { name: 'Sure', exact: true }).click();
+    await page.getByRole('button', { name: 'Check answer', exact: true }).click();
     // Automated input is intentionally fast; exercise the app's explicit timing check.
     await page.getByRole('button', { name: 'Worked it out on paper first', exact: true }).click();
     const receipt = page.getByRole('region', { name: 'PYQ attempt receipt' });
@@ -95,9 +96,16 @@ test('a 2008 wrong answer records its original quarter-mark deduction', async ({
   await page.getByRole('button', { name: /Start (?:selected practice|practice set|fresh set)/ }).click();
   await expect(page.locator('.pyq-official-question img')).toHaveAttribute('alt', 'Official question 7');
   await page.getByRole('button', { name: 'A', exact: true }).click();
-  await page.getByRole('button', { name: 'Commit & reveal key', exact: true }).click();
+  await page.getByRole('button', { name: 'Sure', exact: true }).click();
+  await page.getByRole('button', { name: 'Check answer', exact: true }).click();
   await page.getByRole('button', { name: 'Worked it out on paper first', exact: true }).click();
-  await expect(page.getByRole('region', { name: 'PYQ attempt receipt' }).getByText('Score -0.25')).toBeVisible();
+  await expect(
+    page
+      .getByRole('region', { name: 'PYQ attempt receipt' })
+      .locator('dt')
+      .filter({ hasText: /^Marks$/ })
+      .locator('+ dd')
+  ).toHaveText('-0.25');
   const response = await request.post('http://127.0.0.1:18766/v1/records/pyq_attempts/query', {
     data: { filters: [{ field: 'question_uid', value: uid }], limit: 10 }
   });
@@ -256,11 +264,14 @@ test('UGC NET practice uses the revised key and gives zero marks for a wrong ans
     'Official question 34'
   );
   await page.getByRole('button', { name: 'B', exact: true }).click();
-  await page.getByRole('button', { name: 'Commit & reveal key', exact: true }).click();
+  await page.getByRole('button', { name: 'Sure', exact: true }).click();
+  await page.getByRole('button', { name: 'Check answer', exact: true }).click();
   await page.getByRole('button', { name: 'Worked it out on paper first', exact: true }).click();
   const receipt = page.getByRole('region', { name: 'PYQ attempt receipt' });
   await expect(receipt.getByText(/the revised UGC key awards credit/i)).toBeVisible();
-  await expect(receipt.getByText('Score 0', { exact: true })).toBeVisible();
+  await expect(receipt.locator('dt').filter({ hasText: /^Marks$/ }).locator('+ dd')).toHaveText(
+    '0'
+  );
   const response = await request.post('http://127.0.0.1:18766/v1/records/pyq_attempts/query', {
     data: { filters: [{ field: 'question_uid', value: uid }], limit: 10 }
   });

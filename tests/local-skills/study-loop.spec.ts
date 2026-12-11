@@ -41,12 +41,11 @@ test('local daily preferences and a blind skill check survive navigation and rel
     page.getByRole('heading', { name: 'Application check: Cache address fields' })
   ).toBeVisible();
   await page.getByRole('button', { name: 'Start selected practice' }).click();
-  await expect(page.getByText('Q 1/3', { exact: true })).toBeVisible();
+  await expect(page.getByText('Question 1 of 3', { exact: true })).toBeVisible();
   await page.reload();
-  await expect(page.getByText('Q 1/3', { exact: true })).toBeVisible();
+  await expect(page.getByText('Question 1 of 3', { exact: true })).toBeVisible();
   for (let index = 0; index < 3; index++) {
-    await page.getByRole('button', { name: 'Left blank: skipped', exact: true }).click();
-    await page.getByRole('button', { name: 'Commit & reveal key', exact: true }).click();
+    await page.getByRole('button', { name: 'Skip question', exact: true }).click();
     await expect(page.getByRole('heading', { name: 'Capture your thinking' })).toHaveCount(0);
     await page
       .getByRole('button', { name: index === 2 ? 'Finish set' : 'Next question', exact: true })

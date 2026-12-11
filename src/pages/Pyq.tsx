@@ -71,6 +71,12 @@ import { needsQuickDiagnosis, type QuickDiagnosisResult } from '@/lib/quick-diag
 import PendingDiagnoses from '@/components/practice/PendingDiagnoses';
 import RecoveryCreditNote from '@/components/practice/RecoveryCreditNote';
 import SimilarQuestionOffer from '@/components/practice/SimilarQuestionOffer';
+import {
+  PracticeFocusHeader,
+  PracticeFocusQuestion,
+  type FocusDot
+} from '@/components/pyq/PracticeFocus';
+import { useUiStore } from '@/stores/ui';
 import FastAnswerCheck from '@/components/practice/FastAnswerCheck';
 import { fastAnswerInputs, needsFastAnswerCheck, type FastAnswer } from '@/lib/fast-answer';
 import { similarUnseenQuestion } from '@/lib/similar-question';
@@ -1103,7 +1109,9 @@ function PracticeSetup({
                       <Select
                         value={selectedBookSlug}
                         onChange={(event) => {
-                          const book = practiceBooks.find(({ slug }) => slug === event.target.value);
+                          const book = practiceBooks.find(
+                            ({ slug }) => slug === event.target.value
+                          );
                           if (!book) return;
                           setConfig({
                             ...config,
@@ -1515,82 +1523,76 @@ function ResultPanel({ question, attempt }: { question: PyqQuestion; attempt: Py
   const gradingNote = pyqAttemptGradingNote(attempt);
   const effectiveConfidence =
     attempt.confidence_source === 'decision_inferred' ? null : attempt.confidence;
+  const sureWord =
+    effectiveConfidence === 'high'
+      ? 'Sure'
+      : effectiveConfidence === 'medium'
+        ? 'Unsure'
+        : effectiveConfidence === 'low'
+          ? 'Guess'
+          : null;
+  const scoreNote =
+    !score.covered && question.marks != null && question.marks > 2
+      ? `This historical question carries ${question.marks} marks. Its original scoring scheme is not included in the modern GATE score.`
+      : score.detail;
   return (
-    <section
-      aria-label="PYQ attempt receipt"
-      className={cn(
-        'rounded border p-4',
-        tone === 'success'
-          ? 'border-success/30 bg-success-faint'
-          : tone === 'danger'
-            ? 'border-danger/30 bg-danger-faint'
-            : 'border-warn/30 bg-warn-faint'
-      )}
-    >
-      <div className="flex items-start gap-3">
-        <Icon
-          size={20}
-          className={cn(
-            'mt-0.5 shrink-0',
-            tone === 'success' ? 'text-success' : tone === 'danger' ? 'text-danger' : 'text-warn'
-          )}
-        />
-        <div className="min-w-0 flex-1">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <p className="font-display text-[17px] font-semibold text-text">{title}</p>
-            <span className="u-num text-[11px] text-text-faint">
-              {secondsToClock(attempt.time_spent_sec)}
-            </span>
-          </div>
-          <dl className="mt-2 grid gap-1.5 text-[12px] sm:grid-cols-2">
-            <div>
-              <dt className="u-label">Your answer</dt>
-              <dd className="mt-0.5 font-mono font-semibold text-text">{learnerAnswer}</dd>
-            </div>
-            <div>
-              <dt className="u-label">Correct answer</dt>
-              <dd className="mt-0.5 font-mono font-semibold text-text">{capturedKey}</dd>
-            </div>
-          </dl>
-          {gradingNote ? <p className="mt-2 text-xs text-text-muted">{gradingNote}</p> : null}
-          {question.type === 'NAT' &&
-            question.tolerance?.abs != null &&
-            question.tolerance.abs > 0 && (
-              <p className="mt-1 text-[11px] text-text-faint">
-                Accepted tolerance: ±{question.tolerance.abs}
-              </p>
-            )}
-          <div className="mt-3 flex flex-wrap items-center gap-2">
-            <Badge tone={score.covered ? 'accent' : 'warn'}>{score.label}</Badge>
-            {effectiveConfidence && (
-              <Badge tone={effectiveConfidence === 'high' ? 'success' : 'guess'}>
-                {effectiveConfidence[0].toUpperCase() + effectiveConfidence.slice(1)} confidence
-              </Badge>
-            )}
-            <span className="text-[11px] text-text-faint">
-              {!score.covered && question.marks != null && question.marks > 2
-                ? `This historical question carries ${question.marks} marks. Its original scoring scheme is not included in the modern GATE score.`
-                : score.detail}
-            </span>
-          </div>
-          <p className="mt-2 text-[11px] text-text-faint">
-            Committed {new Date(attempt.attempted_at).toLocaleString()} ·{' '}
-            {attempt.time_spent_ms == null
-              ? secondsToClock(attempt.time_spent_sec)
-              : `${(attempt.time_spent_ms / 1000).toFixed(1)}s exact`}
-          </p>
-          <a
-            href={question.sourceUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="mt-3 inline-flex items-center gap-1 text-[12px] font-medium text-accent hover:underline"
-          >
-            Open source question <ExternalLink size={12} />
-          </a>
-        </div>
+    <section aria-label="PYQ attempt receipt" className="answer-receipt" data-tone={tone}>
+      <div className="answer-receipt__head">
+        <p className="answer-receipt__title">
+          <Icon size={20} aria-hidden />
+          {title}
+        </p>
+        <span className="answer-receipt__time">{secondsToClock(attempt.time_spent_sec)}</span>
       </div>
+      <dl className="answer-receipt__facts">
+        <div>
+          <dt>Your answer</dt>
+          <dd>{learnerAnswer}</dd>
+        </div>
+        <div>
+          <dt>Correct answer</dt>
+          <dd>{capturedKey}</dd>
+        </div>
+        <div>
+          <dt>Marks</dt>
+          {/* The note under the facts names the marking rule, so the value is just the marks. */}
+          <dd>{score.covered ? score.label.replace(/^(?:Score|GATE) /, '') : score.label}</dd>
+        </div>
+        {sureWord ? (
+          <div>
+            <dt>How sure</dt>
+            <dd>{sureWord}</dd>
+          </div>
+        ) : null}
+      </dl>
+      {gradingNote ? <p className="answer-receipt__note">{gradingNote}</p> : null}
+      {question.type === 'NAT' && question.tolerance?.abs != null && question.tolerance.abs > 0 ? (
+        <p className="answer-receipt__note">Accepted tolerance: ±{question.tolerance.abs}</p>
+      ) : null}
+      {scoreNote ? <p className="answer-receipt__note">{scoreNote}</p> : null}
+      {attempt.mark_correct && attempt.mark_decision === 'FIFTY_FIFTY' ? (
+        <p className="answer-receipt__note">
+          You were not sure, so it stays out of right first try and comes back as a re-attempt.
+        </p>
+      ) : null}
+      <p className="answer-receipt__note">
+        Saved {new Date(attempt.attempted_at).toLocaleString()}.
+      </p>
+      <a
+        href={question.sourceUrl}
+        target="_blank"
+        rel="noreferrer"
+        className="answer-receipt__link"
+      >
+        Open source question <ExternalLink size={14} aria-hidden />
+      </a>
     </section>
   );
+}
+
+/** Sure commits the answer; Unsure and Guess keep it out of "right first try". */
+function decisionForConfidence(confidence: PyqExamConfidence | null): MarkDecision {
+  return confidence === 'medium' || confidence === 'low' ? 'FIFTY_FIFTY' : 'MARK';
 }
 
 function formatAttemptAnswer(value: PyqSelectedAnswer): string {
@@ -2330,6 +2332,19 @@ export default function Pyq() {
   const current = questions[index] ?? null;
   const currentId = current?.id ?? null;
   const latestCurrentAttempt = currentId ? latestQuestionAttempt(completed, currentId) : null;
+  // One question per screen: the app frame steps aside while a practice set is open.
+  const setPracticeFocus = useUiStore((state) => state.setPracticeFocus);
+  const practiceFocusOn =
+    !!current &&
+    !finished &&
+    !journalOpen &&
+    loadedSession?.status === 'active' &&
+    loadedSession.config.mode !== 'exam' &&
+    loadedSession.config.practiceView !== 'multiple';
+  useEffect(() => {
+    setPracticeFocus(practiceFocusOn);
+  }, [practiceFocusOn, setPracticeFocus]);
+  useEffect(() => () => setPracticeFocus(false), [setPracticeFocus]);
   // After a miss in plain practice, find one unseen PYQ on the same topic to offer next.
   const submittedMissId =
     submitted && submitted.mark_correct === false && submitted.question_uid === currentId
@@ -3994,21 +4009,26 @@ export default function Pyq() {
 
   finalizeExamRef.current = submitExam;
 
-  async function submitAnswer(options: { fastAnswer?: FastAnswer; committedAtMs?: number } = {}) {
+  async function submitAnswer(
+    options: { fastAnswer?: FastAnswer; committedAtMs?: number; skip?: boolean } = {}
+  ) {
+    // Skip commits at once, before the state update that records it has landed.
+    const effectiveDecision: MarkDecision | null = options.skip ? 'SKIP' : decision;
+    const effectiveConfidence = options.skip ? null : confidence;
     if (
       !current ||
       !userId ||
       !manifest ||
-      !decision ||
+      !effectiveDecision ||
       submitted ||
       submitting ||
       submittingRef.current ||
       pausingSessionRef.current
     )
       return;
-    const selected = selectedAnswer(current);
+    const selected = effectiveDecision === 'SKIP' ? null : selectedAnswer(current);
     if (
-      decision !== 'SKIP' &&
+      effectiveDecision !== 'SKIP' &&
       (selected == null ||
         (Array.isArray(selected) && selected.length === 0) ||
         (typeof selected === 'number' && !Number.isFinite(selected)))
@@ -4056,7 +4076,7 @@ export default function Pyq() {
         !existing &&
         !options.fastAnswer &&
         session.config.mode !== 'exam' &&
-        needsFastAnswerCheck(elapsedMs, decision)
+        needsFastAnswerCheck(elapsedMs, effectiveDecision)
       ) {
         setFastCheck({
           questionUid: current.id,
@@ -4066,7 +4086,7 @@ export default function Pyq() {
         return;
       }
       setFastCheck(null);
-      const inputs = fastAnswerInputs(options.fastAnswer, decision, confidence);
+      const inputs = fastAnswerInputs(options.fastAnswer, effectiveDecision, effectiveConfidence);
       const screenshot =
         existing?.screenshot_url ?? (await capturePyqSnapshot(current, questionCaptureRef.current));
       setQuestionScreenshot(screenshot);
@@ -4928,15 +4948,15 @@ export default function Pyq() {
               onClick={() => {
                 if (loadedSession) void saveSession(loadedSession);
               }}
-              aria-label="Pause practice"
+              aria-label="Save and exit"
               aria-describedby="pyq-analysis-pause-hint"
               className="-mr-2 whitespace-nowrap"
             >
               <Pause size={14} />
-              {loading ? 'Pausing…' : 'Pause practice'}
+              {loading ? 'Saving…' : 'Save and exit'}
             </Button>
             <span id="pyq-analysis-pause-hint" className="text-[9.5px] text-text-faint">
-              Session progress is saved
+              Your answers and time so far are saved.
             </span>
           </div>
         </div>
@@ -4972,15 +4992,18 @@ export default function Pyq() {
       return;
     }
     setChoices(nextChoices);
-    setConfidence(null);
-    setDecision(nextChoices.length > 0 ? 'MARK' : null);
+    // "How sure" belongs to an answer: changing an answer clears it, a first answer keeps it.
+    const keptConfidence = choices.length === 0 ? confidence : null;
+    setConfidence(keptConfidence);
+    setDecision(nextChoices.length > 0 ? decisionForConfidence(keptConfidence) : null);
   }
 
   function changePracticeNumeric(nextNumeric: string) {
     if (submitted || submittingRef.current || loading || nextNumeric === numeric) return;
     setNumeric(nextNumeric);
-    setConfidence(null);
-    setDecision(nextNumeric.trim().length > 0 ? 'MARK' : null);
+    const keptConfidence = numeric.trim() === '' ? confidence : null;
+    setConfidence(keptConfidence);
+    setDecision(nextNumeric.trim().length > 0 ? decisionForConfidence(keptConfidence) : null);
   }
 
   // Weak answers get a 15-second reason before moving on; the reason feeds the re-attempt cue.
@@ -5254,6 +5277,205 @@ export default function Pyq() {
     </div>
   );
 
+  if (!multiplePractice) {
+    const allCompleted = questions.every((question) =>
+      completed.some((attempt) => attempt.question_uid === question.id)
+    );
+    const nextLabel =
+      index + 1 === questions.length
+        ? allCompleted
+          ? 'Finish set'
+          : 'Next unanswered question'
+        : 'Next question';
+    const focusDots: FocusDot[] = questions.map((question) => {
+      const attempt = latestQuestionAttempt(completed, question.id);
+      if (!attempt) return 'open';
+      if (attempt.mark_decision === 'SKIP') return 'skipped';
+      if (attempt.mark_correct === true) return 'right';
+      if (attempt.mark_correct === false) return 'wrong';
+      return 'answered';
+    });
+    const hideTopics = !!loadedSession?.config.hideTopicLabels;
+    const typeWord =
+      inputType === 'NAT'
+        ? 'numerical answer'
+        : inputType === 'MSQ'
+          ? 'one or more answers'
+          : 'one answer';
+    const topicLabel =
+      hideTopics && !submitted ? 'Mixed practice' : current.topic || current.subject;
+    return (
+      <div className="practice-focus">
+        <PracticeFocusHeader
+          title={
+            hideTopics ? 'Mixed practice set' : `${pyqPracticeSubject(questions)} practice set`
+          }
+          index={index}
+          total={questions.length}
+          dots={focusDots}
+          timer={
+            <PracticeTimerBadge
+              startedAt={startedAt}
+              submittedSec={submitted?.time_spent_sec}
+              draftElapsedSec={practiceDraftElapsedSec}
+            />
+          }
+          busy={loading}
+          disabled={loading || submitting || !loadedSession}
+          onExit={() => {
+            if (loadedSession) void saveSession(loadedSession);
+          }}
+        />
+        <PracticeFocusQuestion
+          key={current.id}
+          question={current}
+          meta={`${current.paperLabel}, question ${current.number}. ${topicLabel}, ${typeWord}, ${pyqMarksLabel(current)}.`}
+          choices={choices}
+          numeric={numeric}
+          confidence={confidence}
+          busy={submitting || loading}
+          submitted={submitted}
+          calcOpen={calcOpen}
+          previouslySkipped={previouslySkipped}
+          captureRef={questionCaptureRef}
+          alert={
+            submitError ? (
+              <p role="alert" className="practice-focus__alert">
+                {submitError}
+              </p>
+            ) : null
+          }
+          notice={
+            <>
+              {!isPyqAutoGradable(current) ? (
+                <p role="status" className="practice-focus__note">
+                  This archived question has no automatically verifiable answer. Skip it to
+                  continue; it will not be counted as incorrect.
+                </p>
+              ) : null}
+              {previouslySkipped ? (
+                <p className="practice-focus__note">
+                  Previously skipped. You can answer it now; once checked, the answer is locked.
+                </p>
+              ) : null}
+            </>
+          }
+          fastCheck={
+            fastCheck?.questionUid === current.id ? (
+              <FastAnswerCheck
+                seconds={fastCheck.seconds}
+                busy={submitting}
+                onChoose={(choice) =>
+                  void submitAnswer({
+                    fastAnswer: choice,
+                    committedAtMs: fastCheck.committedAtMs
+                  })
+                }
+                onCancel={() => setFastCheck(null)}
+              />
+            ) : undefined
+          }
+          receipt={
+            submitted ? (
+              <>
+                <ResultPanel question={current} attempt={submitted} />
+                {recoveryCredit?.attemptId === submitted.id ? (
+                  <RecoveryCreditNote credit={recoveryCredit.credit} />
+                ) : null}
+                {needsWhy ? null : <QuickPracticeSignals attemptId={submitted.id} />}
+                {similar?.attemptId === submitted.id ? (
+                  <SimilarQuestionOffer
+                    missed={current}
+                    similar={similar.question}
+                    added={similar.added}
+                    onAdd={addSimilarNext}
+                  />
+                ) : null}
+              </>
+            ) : undefined
+          }
+          needsReason={needsWhy}
+          nextLabel={nextLabel}
+          canGoBack={index > 0}
+          more={
+            submitted ? (
+              <>
+                <Button
+                  variant="ghost"
+                  onClick={() =>
+                    queueOrOpenDebrief({
+                      attemptId: submitted.id,
+                      questionUid: current.id,
+                      subject: current.subject,
+                      topic: current.topic,
+                      selectedOption: Array.isArray(submitted.selected_answer)
+                        ? submitted.selected_answer.join(',')
+                        : String(submitted.selected_answer ?? ''),
+                      correctOption: Array.isArray(submitted.correct_answer)
+                        ? submitted.correct_answer.join(',')
+                        : String(submitted.correct_answer ?? ''),
+                      timeSpentSeconds: submitted.time_spent_sec ?? 0
+                    })
+                  }
+                  disabled={loading || submitting}
+                >
+                  Debug thinking
+                </Button>
+                {journalSaved ? (
+                  <span className="practice-focus__hint">Saved to journal.</span>
+                ) : (
+                  <Button
+                    variant="ghost"
+                    onClick={() => setJournalOpen(true)}
+                    disabled={loading || submitting}
+                  >
+                    Analyze in Journal
+                  </Button>
+                )}
+              </>
+            ) : undefined
+          }
+          footer={
+            <PyqPracticeViewControl
+              value={loadedSession?.config.practiceView}
+              onChange={(view) => void changePracticeView(view)}
+              disabled={loading || submitting}
+            />
+          }
+          onChoices={changePracticeChoices}
+          onNumeric={changePracticeNumeric}
+          onSure={(level) => {
+            setConfidence(level);
+            setDecision(decisionForConfidence(level));
+          }}
+          onCheck={() => void submitAnswer()}
+          onSkip={() => {
+            setChoices([]);
+            setNumeric('');
+            setConfidence(null);
+            setDecision('SKIP');
+            void submitAnswer({ skip: true });
+          }}
+          onKeepSkipped={() => void goNext()}
+          onCalculator={() => setCalcOpen((open) => !open)}
+          onNext={goNext}
+          onPrevious={goPrevious}
+          onSaveReason={async (diagnosis) => {
+            if (submitted) await saveQuickDiagnosis(submitted, current, diagnosis);
+          }}
+        />
+        <ScientificCalculator open={calcOpen} onClose={() => setCalcOpen(false)} />
+        <ThinkingReviewDrawer ctx={debriefCtx} open={debriefOpen} onClose={closeDebrief} />
+        {debriefQueue.length > 0 && (
+          <div className="fixed bottom-4 left-4 z-40 rounded-lg border border-accent/30 bg-bg-raised px-3 py-2 text-[12px] text-text shadow-lift">
+            {debriefQueue.length} more debrief{debriefQueue.length === 1 ? '' : 's'} queued. Finish
+            this one to continue.
+          </div>
+        )}
+      </div>
+    );
+  }
+
   return (
     <div className="practice-solving mx-auto flex w-full max-w-5xl flex-col gap-4">
       <div className="practice-solving-toolbar flex flex-wrap items-center justify-between gap-3">
@@ -5265,18 +5487,18 @@ export default function Pyq() {
             onClick={() => {
               if (loadedSession) void saveSession(loadedSession);
             }}
-            aria-label="Pause practice"
+            aria-label="Save and exit"
             aria-describedby="pyq-practice-pause-hint"
             className="-ml-2 whitespace-nowrap"
           >
             <Pause size={14} />
-            {loading ? 'Pausing…' : 'Pause practice'}
+            {loading ? 'Saving…' : 'Save and exit'}
           </Button>
           <span
             id="pyq-practice-pause-hint"
             className="hidden pl-1 text-[9.5px] text-text-faint sm:block"
           >
-            Draft and active time are saved
+            Your answers and time so far are saved.
           </span>
         </div>
         <div className="flex items-center gap-3">

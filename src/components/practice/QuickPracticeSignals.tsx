@@ -43,9 +43,9 @@ export default function QuickPracticeSignals({ attemptId }: { attemptId: string 
     }
   }
   return (
-    <div className="space-y-2" aria-label="Optional practice flags">
-      <p className="text-xs text-text-muted">
-        Answer saved. Anything worth revisiting? <span className="text-text-faint">Optional</span>
+    <div className="flex flex-col gap-3" aria-label="Optional practice flags">
+      <p className="text-[14px] leading-[22px] text-text-muted">
+        Answer saved. Anything worth revisiting? (optional)
       </p>
       <div className="flex flex-wrap gap-2">
         {[
@@ -60,14 +60,14 @@ export default function QuickPracticeSignals({ attemptId }: { attemptId: string 
             disabled={!saved || busy}
             aria-pressed={saved?.flag === value}
             onClick={() => void flag(value)}
-            className={`rounded-full border px-3 py-1.5 text-xs ${saved?.flag === value ? 'border-accent bg-accent-faint text-accent' : 'border-border text-text-muted'}`}
+            className={`inline-flex min-h-[44px] items-center rounded-[12px] border px-4 text-[14px] font-medium ${saved?.flag === value ? 'border-accent bg-accent-faint text-text' : 'border-line bg-bg-raised text-text-muted hover:text-text'}`}
           >
             {label}
           </button>
         ))}
       </div>
       {error && (
-        <p role="alert" className="text-xs text-danger">
+        <p role="alert" className="text-[14px] text-danger">
           {error}
         </p>
       )}

@@ -335,8 +335,8 @@ describe('PYQ committed-attempt logging', () => {
     );
     await user.click(await screen.findByRole('button', { name: 'Start practice set' }));
     await user.click(await screen.findByRole('button', { name: 'B' }));
-    await user.click(screen.getByRole('button', { name: /^Answered/ }));
-    await user.click(screen.getByRole('button', { name: 'Commit & reveal key' }));
+    await user.click(screen.getByRole('button', { name: 'Sure' }));
+    await user.click(screen.getByRole('button', { name: 'Check answer' }));
     expect(screen.getByRole('button', { name: 'Saving answer…' })).toBeDisabled();
     const receipt = await screen.findByRole(
       'region',
@@ -357,15 +357,15 @@ describe('PYQ committed-attempt logging', () => {
     );
     await user.click(await screen.findByRole('button', { name: 'Start practice set' }));
     await user.click(await screen.findByRole('button', { name: 'B' }));
-    await user.click(screen.getByRole('button', { name: /^Answered/ }));
+    await user.click(screen.getByRole('button', { name: 'Sure' }));
     vi.spyOn(db.pyq_sessions, 'bulkPut').mockRejectedValueOnce(new Error('connection interrupted'));
-    await user.click(screen.getByRole('button', { name: 'Commit & reveal key' }));
+    await user.click(screen.getByRole('button', { name: 'Check answer' }));
     expect(
       await screen.findByText(/Could not finish saving your answer: connection interrupted/)
     ).toBeInTheDocument();
     const [saved] = await db.pyq_attempts.toArray();
     expect(saved).toBeDefined();
-    await user.click(screen.getByRole('button', { name: 'Commit & reveal key' }));
+    await user.click(screen.getByRole('button', { name: 'Check answer' }));
     await screen.findByRole('region', { name: 'PYQ attempt receipt' });
     expect(await db.pyq_attempts.count()).toBe(1);
     expect((await db.pyq_sessions.toArray())[0].completed_count).toBe(1);
@@ -390,8 +390,8 @@ describe('PYQ committed-attempt logging', () => {
       actual_duration_min: null
     });
     await user.click(screen.getByRole('button', { name: 'A' }));
-    await user.click(screen.getByRole('button', { name: /^Answered/ }));
-    await user.click(screen.getByRole('button', { name: 'Commit & reveal key' }));
+    await user.click(screen.getByRole('button', { name: 'Sure' }));
+    await user.click(screen.getByRole('button', { name: 'Check answer' }));
 
     await waitFor(() =>
       expect(captureElementToDataUrl).toHaveBeenCalledWith(expect.any(HTMLElement), {
@@ -405,15 +405,15 @@ describe('PYQ committed-attempt logging', () => {
     expect(within(receipt).getByText('A')).toBeInTheDocument();
     expect(within(receipt).getByText('Correct answer')).toBeInTheDocument();
     expect(within(receipt).getByText('B')).toBeInTheDocument();
-    expect(within(receipt).getByText('GATE -⅓')).toBeInTheDocument();
+    expect(within(receipt).getByText('-⅓', { exact: true })).toBeInTheDocument();
     expect(
       within(receipt).getByText('Exact GATE-rule score using the stored question type and marks.')
     ).toBeInTheDocument();
 
     // A miss now asks for a 15-second reason inline; the full four-step analysis stays available.
-    expect(screen.getByRole('region', { name: 'Why did you miss it?' })).toBeInTheDocument();
-    await user.click(screen.getByRole('button', { name: 'Full analysis' }));
-    expect(await screen.findByRole('button', { name: 'Pause practice' })).toBeEnabled();
+    expect(screen.getByRole('region', { name: /What went wrong/ })).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Analyze in Journal' }));
+    expect(await screen.findByRole('button', { name: 'Save and exit' })).toBeEnabled();
     await user.click(screen.getByRole('button', { name: 'Back to answer' }));
 
     await waitFor(async () => {
@@ -501,8 +501,8 @@ describe('PYQ committed-attempt logging', () => {
 
     await user.click(await screen.findByRole('button', { name: 'Start practice set' }));
     await user.click(await screen.findByRole('button', { name: 'B' }));
-    await user.click(screen.getByRole('button', { name: /^Answered/ }));
-    await user.click(screen.getByRole('button', { name: 'Commit & reveal key' }));
+    await user.click(screen.getByRole('button', { name: 'Sure' }));
+    await user.click(screen.getByRole('button', { name: 'Check answer' }));
 
     await waitFor(async () => {
       const [attempt] = await db.pyq_attempts.toArray();
@@ -527,8 +527,8 @@ describe('PYQ committed-attempt logging', () => {
     await user.click(await screen.findByRole('button', { name: 'Start practice set' }));
     const [firstSession] = await db.pyq_sessions.toArray();
     await user.click(await screen.findByRole('button', { name: 'A' }));
-    await user.click(screen.getByRole('button', { name: /^Answered/ }));
-    await user.click(screen.getByRole('button', { name: 'Commit & reveal key' }));
+    await user.click(screen.getByRole('button', { name: 'Sure' }));
+    await user.click(screen.getByRole('button', { name: 'Check answer' }));
     expect(await screen.findByRole('region', { name: 'PYQ attempt receipt' })).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: 'Finish set' }));
 
@@ -540,7 +540,7 @@ describe('PYQ committed-attempt logging', () => {
     expect(screen.queryByRole('region', { name: 'PYQ attempt receipt' })).not.toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'A' })).toBeEnabled();
     expect(screen.getByRole('button', { name: 'A' })).toHaveAttribute('aria-pressed', 'false');
-    expect(screen.getByRole('button', { name: /^Answered/ })).toBeEnabled();
+    expect(screen.getByRole('button', { name: 'Sure' })).toBeEnabled();
 
     const repeatedSession = (await db.pyq_sessions.toArray()).find(
       (session) => session.id !== firstSession.id
@@ -553,8 +553,8 @@ describe('PYQ committed-attempt logging', () => {
     });
 
     await user.click(screen.getByRole('button', { name: 'B' }));
-    await user.click(screen.getByRole('button', { name: /^Answered/ }));
-    await user.click(screen.getByRole('button', { name: 'Commit & reveal key' }));
+    await user.click(screen.getByRole('button', { name: 'Sure' }));
+    await user.click(screen.getByRole('button', { name: 'Check answer' }));
     expect(await screen.findByRole('region', { name: 'PYQ attempt receipt' })).toBeInTheDocument();
 
     await waitFor(async () => {
@@ -580,8 +580,8 @@ describe('PYQ committed-attempt logging', () => {
     await user.click(await screen.findByRole('button', { name: 'Start practice set' }));
     const [startedSession] = await db.pyq_sessions.toArray();
     await user.click(await screen.findByRole('button', { name: 'A' }));
-    await user.click(screen.getByRole('button', { name: /^Answered/ }));
-    await user.click(screen.getByRole('button', { name: 'Commit & reveal key' }));
+    await user.click(screen.getByRole('button', { name: 'Sure' }));
+    await user.click(screen.getByRole('button', { name: 'Check answer' }));
     expect(await screen.findByRole('region', { name: 'PYQ attempt receipt' })).toBeInTheDocument();
 
     await db.pyq_sessions.delete(startedSession.id);
@@ -604,7 +604,7 @@ describe('PYQ committed-attempt logging', () => {
 
     await user.click(await screen.findByRole('button', { name: 'Start practice set' }));
     await user.click(await screen.findByRole('button', { name: 'A' }));
-    await user.click(screen.getByRole('button', { name: /^Answered/ }));
+    await user.click(screen.getByRole('button', { name: 'Sure' }));
 
     const [startedSession] = await db.pyq_sessions.toArray();
     const originalGet = db.pyq_sessions.get.bind(db.pyq_sessions);
@@ -618,8 +618,8 @@ describe('PYQ committed-attempt logging', () => {
     }) as unknown as typeof db.pyq_sessions.get;
     const getSpy = vi.spyOn(db.pyq_sessions, 'get').mockImplementationOnce(delayedGet);
 
-    const commit = screen.getByRole('button', { name: 'Commit & reveal key' });
-    const pause = screen.getByRole('button', { name: 'Pause practice' });
+    const commit = screen.getByRole('button', { name: 'Check answer' });
+    const pause = screen.getByRole('button', { name: 'Save and exit' });
     act(() => {
       fireEvent.click(commit);
       fireEvent.click(pause);
@@ -655,7 +655,7 @@ describe('PYQ committed-attempt logging', () => {
 
     await user.click(await screen.findByRole('button', { name: 'Start practice set' }));
     await user.click(await screen.findByRole('button', { name: 'A' }));
-    await user.click(screen.getByRole('button', { name: /^Answered/ }));
+    await user.click(screen.getByRole('button', { name: 'Sure' }));
 
     const [startedSession] = await db.pyq_sessions.toArray();
     const originalGet = db.pyq_sessions.get.bind(db.pyq_sessions);
@@ -669,8 +669,8 @@ describe('PYQ committed-attempt logging', () => {
     }) as unknown as typeof db.pyq_sessions.get;
     const getSpy = vi.spyOn(db.pyq_sessions, 'get').mockImplementationOnce(delayedGet);
 
-    const pause = screen.getByRole('button', { name: 'Pause practice' });
-    const commit = screen.getByRole('button', { name: 'Commit & reveal key' });
+    const pause = screen.getByRole('button', { name: 'Save and exit' });
+    const commit = screen.getByRole('button', { name: 'Check answer' });
     act(() => {
       fireEvent.click(pause);
       fireEvent.click(commit);
@@ -698,8 +698,8 @@ describe('PYQ committed-attempt logging', () => {
 
     await user.click(await screen.findByRole('button', { name: 'Start practice set' }));
     await user.click(await screen.findByRole('button', { name: 'A' }));
-    await user.click(screen.getByRole('button', { name: /^Answered/ }));
-    await user.click(screen.getByRole('button', { name: 'Commit & reveal key' }));
+    await user.click(screen.getByRole('button', { name: 'Sure' }));
+    await user.click(screen.getByRole('button', { name: 'Check answer' }));
     expect(await screen.findByRole('region', { name: 'PYQ attempt receipt' })).toBeInTheDocument();
 
     const [startedSession] = await db.pyq_sessions.toArray();
@@ -715,7 +715,7 @@ describe('PYQ committed-attempt logging', () => {
     const getSpy = vi.spyOn(db.pyq_sessions, 'get').mockImplementationOnce(delayedGet);
 
     const finish = screen.getByRole('button', { name: 'Finish set' });
-    const pause = screen.getByRole('button', { name: 'Pause practice' });
+    const pause = screen.getByRole('button', { name: 'Save and exit' });
     act(() => {
       fireEvent.click(finish);
       fireEvent.click(pause);
@@ -744,8 +744,8 @@ describe('PYQ committed-attempt logging', () => {
 
     await user.click(await screen.findByRole('button', { name: 'Start practice set' }));
     await user.click(await screen.findByRole('button', { name: 'A' }));
-    await user.click(screen.getByRole('button', { name: /^Answered/ }));
-    await user.click(screen.getByRole('button', { name: 'Commit & reveal key' }));
+    await user.click(screen.getByRole('button', { name: 'Sure' }));
+    await user.click(screen.getByRole('button', { name: 'Check answer' }));
     expect(await screen.findByRole('region', { name: 'PYQ attempt receipt' })).toBeInTheDocument();
 
     const [startedSession] = await db.pyq_sessions.toArray();
@@ -760,7 +760,7 @@ describe('PYQ committed-attempt logging', () => {
     }) as unknown as typeof db.pyq_sessions.get;
     const getSpy = vi.spyOn(db.pyq_sessions, 'get').mockImplementationOnce(delayedGet);
 
-    const pause = screen.getByRole('button', { name: 'Pause practice' });
+    const pause = screen.getByRole('button', { name: 'Save and exit' });
     const finish = screen.getByRole('button', { name: 'Finish set' });
     act(() => {
       fireEvent.click(pause);
@@ -917,12 +917,12 @@ describe('PYQ committed-attempt logging', () => {
     expect(await screen.findByText('Which proposition is a tautology?')).toBeInTheDocument();
 
     await user.click(screen.getByRole('button', { name: 'A' }));
-    // Select Low confidence (aria-label: "Guessed: uncertain")
-    await user.click(screen.getByRole('button', { name: 'Guessed: uncertain' }));
-    await user.click(screen.getByRole('button', { name: 'Commit & reveal key' }));
+    // Guess is the low-confidence choice.
+    await user.click(screen.getByRole('button', { name: 'Guess' }));
+    await user.click(screen.getByRole('button', { name: 'Check answer' }));
 
     const receipt = await screen.findByRole('region', { name: 'PYQ attempt receipt' });
-    expect(within(receipt).getByText('Low confidence')).toBeInTheDocument();
+    expect(within(receipt).getByText('Guess')).toBeInTheDocument();
 
     const attempts = await db.pyq_attempts.toArray();
     expect(attempts).toHaveLength(1);

@@ -1,0 +1,556 @@
+/* The practice focus view (DESIGN.md): one question per screen with the menu hidden. */
+
+/* While a practice set is open the app frame steps aside: no sidebar, top bars or phone tabs. */
+.workspace-shell[data-practice-focus='true']
+  :is(.workspace-sidebar, .workspace-topbar, .workspace-mobile-topbar, .workspace-dock) {
+  display: none !important;
+}
+.workspace-shell[data-practice-focus='true'] .workspace-main {
+  min-height: 100dvh;
+  padding: 0;
+  transition: none;
+}
+.workspace-shell[data-practice-focus='true'] .workspace-content.workspace-content {
+  max-width: none;
+  padding: 0;
+}
+
+.practice-focus {
+  display: flex;
+  min-height: 100dvh;
+  flex-direction: column;
+  background: rgb(var(--color-bg));
+  font-variant-numeric: tabular-nums;
+}
+
+/* The set's own bar: leave, where you are, every question's state, the clock. */
+.practice-focus__bar {
+  position: sticky;
+  z-index: 30;
+  top: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  padding: calc(12px + var(--safe-top, 0px)) max(24px, var(--safe-right, 0px)) 12px
+    max(24px, var(--safe-left, 0px));
+  border-bottom: 1px solid rgb(var(--color-border));
+  background: rgb(var(--color-bg-raised));
+}
+/* Keep the macOS window controls clear, and let the bar move the window. */
+:root[data-desktop='darwin'] .practice-focus__bar {
+  padding-left: 108px;
+}
+:root[data-desktop] .practice-focus__bar {
+  -webkit-app-region: drag;
+}
+:root[data-desktop] .practice-focus__bar :is(a, button) {
+  -webkit-app-region: no-drag;
+}
+.workspace-shell .practice-focus .u-button {
+  min-height: 44px;
+  font-size: 14px;
+}
+.workspace-shell .practice-focus .u-button.practice-focus__exit {
+  padding-inline: 12px 16px;
+  border-radius: 12px;
+}
+.practice-focus__where {
+  display: flex;
+  min-width: 0;
+  flex: 1 1 200px;
+  flex-direction: column;
+}
+.practice-focus__title {
+  overflow: hidden;
+  color: rgb(var(--color-text));
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.practice-focus__count {
+  color: rgb(var(--color-text-muted));
+  font-size: 14px;
+  line-height: 22px;
+}
+.practice-focus__dots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.practice-focus__dot {
+  display: flex;
+  width: 28px;
+  height: 28px;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  background: rgb(var(--color-bg-overlay));
+  color: rgb(var(--color-text-faint));
+  font-size: 13px;
+  font-weight: 500;
+}
+.practice-focus__dot[data-state='right'] {
+  background: rgb(var(--color-success));
+  color: rgb(var(--color-success-contrast));
+}
+/* Wrong is a circle as well as red, so the state never rests on colour alone. */
+.practice-focus__dot[data-state='wrong'] {
+  border-radius: 50%;
+  background: rgb(var(--color-danger));
+  color: rgb(var(--color-danger-contrast));
+}
+.practice-focus__dot[data-state='skipped'],
+.practice-focus__dot[data-state='answered'] {
+  border: 1px dashed rgb(var(--color-control));
+  background: transparent;
+  color: rgb(var(--color-text-muted));
+}
+.practice-focus__dot[data-state='answered'] {
+  border-style: solid;
+}
+.practice-focus__dot[data-current] {
+  outline: 2px solid rgb(var(--color-accent));
+  outline-offset: 2px;
+}
+.practice-focus__dot[data-current][data-state='open'] {
+  background: rgb(var(--color-bg-raised));
+  color: rgb(var(--color-accent-text));
+  font-weight: 600;
+}
+.practice-focus__timer {
+  min-width: 72px;
+  color: rgb(var(--color-text-muted));
+  font-size: 14px;
+  text-align: right;
+}
+
+/* One question in a reading column. */
+.practice-focus__body {
+  display: flex;
+  width: min(760px, 100%);
+  box-sizing: border-box;
+  flex-direction: column;
+  gap: 24px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+.practice-focus__question {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: rgb(var(--color-bg));
+}
+.practice-focus__meta {
+  color: rgb(var(--color-text-muted));
+  font-size: 14px;
+  line-height: 22px;
+}
+.practice-focus .practice-focus__stem .pyq-content {
+  font-size: 18px;
+  line-height: 30px;
+}
+.practice-focus__choices {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.practice-focus__choices[data-layout='keys'] {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+}
+.practice-focus__choice {
+  display: flex;
+  width: 100%;
+  min-height: 56px;
+  box-sizing: border-box;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 16px;
+  border: 1px solid rgb(var(--color-line));
+  border-radius: 16px;
+  background: rgb(var(--color-bg-raised));
+  color: rgb(var(--color-text));
+  cursor: pointer;
+  text-align: left;
+}
+.practice-focus__choices[data-layout='keys'] .practice-focus__choice {
+  justify-content: center;
+  padding: 12px;
+}
+/* Letter-only choices are too narrow for words: the receipt says the same, so the words stay
+   for screen readers only. */
+.practice-focus__choices[data-layout='keys'] .practice-focus__mark {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.practice-focus__choices[data-layout='keys']
+  .practice-focus__choice[data-tone='idle']
+  .practice-focus__letter {
+  background: transparent;
+  font-size: 16px;
+}
+.practice-focus__choice:hover:not(:disabled) {
+  border-color: rgb(var(--color-accent) / 55%);
+}
+.practice-focus__choice:disabled {
+  cursor: default;
+}
+.practice-focus__letter {
+  display: flex;
+  width: 32px;
+  height: 32px;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: rgb(var(--color-bg-overlay));
+  color: rgb(var(--color-text-muted));
+  font-size: 14px;
+  font-weight: 600;
+}
+.practice-focus__option {
+  min-width: 0;
+  flex: 1;
+}
+.practice-focus .practice-focus__option .pyq-content {
+  font-size: 17px;
+  line-height: 26px;
+}
+.practice-focus__mark {
+  flex: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+.practice-focus__key {
+  flex: none;
+  width: 16px;
+  color: rgb(var(--color-text-faint));
+  font-family: var(--font-mono);
+  font-size: 13px;
+  text-align: right;
+}
+.practice-focus__choice[data-tone='picked'] {
+  border-color: rgb(var(--color-accent));
+  background: rgb(var(--color-accent-faint));
+}
+.practice-focus__choice[data-tone='picked'] .practice-focus__letter {
+  background: rgb(var(--color-accent));
+  color: rgb(var(--color-accent-contrast));
+}
+.practice-focus__choice[data-tone='key'] {
+  border-color: rgb(var(--color-success));
+  background: rgb(var(--color-success-faint));
+}
+.practice-focus__choice[data-tone='key'] .practice-focus__letter {
+  background: rgb(var(--color-success));
+  color: rgb(var(--color-success-contrast));
+}
+.practice-focus__choice[data-tone='key'] .practice-focus__mark {
+  color: rgb(var(--color-success));
+}
+.practice-focus__choice[data-tone='miss'] {
+  border-color: rgb(var(--color-danger));
+  background: rgb(var(--color-danger-faint));
+}
+.practice-focus__choice[data-tone='miss'] .practice-focus__letter {
+  background: rgb(var(--color-danger));
+  color: rgb(var(--color-danger-contrast));
+}
+.practice-focus__choice[data-tone='miss'] .practice-focus__mark {
+  color: rgb(var(--color-danger));
+}
+.practice-focus__choice[data-revealed][data-tone='idle'] {
+  color: rgb(var(--color-text-muted));
+}
+
+.practice-focus__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: rgb(var(--color-text));
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 22px;
+}
+.practice-focus__numeric,
+.practice-focus__text {
+  width: 100%;
+  height: 48px;
+  box-sizing: border-box;
+  padding: 0 12px;
+  border: 1px solid rgb(var(--color-control));
+  border-radius: 10px;
+  background: rgb(var(--color-bg-raised));
+  color: rgb(var(--color-text));
+  font-size: 16px;
+  font-weight: 400;
+}
+.practice-focus__numeric {
+  max-width: 280px;
+  font-family: var(--font-mono);
+}
+.practice-focus__help {
+  color: rgb(var(--color-text-faint));
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+/* How sure, the reason and the actions. */
+.practice-focus__ask-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.practice-focus__ask {
+  color: rgb(var(--color-text));
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
+.practice-focus__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.practice-focus__chip {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 16px;
+  border: 1px solid rgb(var(--color-line));
+  border-radius: 12px;
+  background: rgb(var(--color-bg-raised));
+  color: rgb(var(--color-text-muted));
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+}
+.practice-focus__chip:hover:not(:disabled) {
+  border-color: rgb(var(--color-accent) / 55%);
+  color: rgb(var(--color-text));
+}
+.practice-focus__chip[aria-pressed='true'] {
+  border-color: rgb(var(--color-accent));
+  background: rgb(var(--color-accent-faint));
+  color: rgb(var(--color-text));
+  font-weight: 600;
+}
+.practice-focus__chip kbd {
+  color: rgb(var(--color-text-faint));
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 400;
+}
+.practice-focus__chip[aria-pressed='true'] kbd {
+  color: rgb(var(--color-accent-text));
+}
+.practice-focus__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.practice-focus__spacer {
+  flex: 1;
+}
+.workspace-shell .practice-focus .u-button.practice-focus__primary {
+  min-height: 48px;
+  padding-inline: 24px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.practice-focus__hint {
+  color: rgb(var(--color-text-faint));
+  font-size: 14px;
+  line-height: 22px;
+}
+.practice-focus__prompt {
+  color: rgb(var(--color-text-muted));
+  font-size: 14px;
+  line-height: 22px;
+}
+.practice-focus__error {
+  color: rgb(var(--color-danger));
+  font-size: 14px;
+  line-height: 22px;
+}
+.practice-focus__note {
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: rgb(var(--color-bg-overlay));
+  color: rgb(var(--color-text-muted));
+  font-size: 14px;
+  line-height: 22px;
+}
+.practice-focus__alert {
+  padding: 12px 16px;
+  border: 1px solid rgb(var(--color-danger) / 35%);
+  border-radius: 12px;
+  background: rgb(var(--color-danger-faint));
+  color: rgb(var(--color-danger));
+  font-size: 14px;
+  line-height: 22px;
+}
+.practice-focus__after {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.practice-focus__reason {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px 24px;
+  border: 1px solid rgb(var(--color-border));
+  border-radius: 16px;
+  background: rgb(var(--color-bg-raised));
+}
+.practice-focus__more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.practice-focus__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid rgb(var(--color-border));
+}
+.practice-focus__keys {
+  color: rgb(var(--color-text-faint));
+  font-size: 13px;
+  line-height: 20px;
+}
+.practice-focus__foot [role='group'] button {
+  min-height: 44px;
+  font-size: 14px;
+}
+/* The view switch is a quiet setting here: the only filled button is the step's action. */
+.practice-focus__foot [role='group'] button[aria-pressed='true'] {
+  background: rgb(var(--color-accent-faint));
+  color: rgb(var(--color-accent-text));
+}
+
+/* The answer receipt: what you gave, the key, the score, then the notes. */
+.answer-receipt {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px 24px;
+  border: 1px solid rgb(var(--color-border));
+  border-radius: 16px;
+  background: rgb(var(--color-bg-raised));
+}
+.answer-receipt__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.answer-receipt__title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgb(var(--color-text));
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 26px;
+}
+.answer-receipt[data-tone='success'] .answer-receipt__title > svg {
+  color: rgb(var(--color-success));
+}
+.answer-receipt[data-tone='danger'] .answer-receipt__title > svg {
+  color: rgb(var(--color-danger));
+}
+.answer-receipt[data-tone='warn'] .answer-receipt__title > svg {
+  color: rgb(var(--color-warn));
+}
+.answer-receipt__time {
+  color: rgb(var(--color-text-muted));
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+.answer-receipt__facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px 16px;
+  margin: 0;
+}
+.answer-receipt__facts dt {
+  color: rgb(var(--color-text-muted));
+  font-size: 13px;
+  line-height: 20px;
+}
+.answer-receipt__facts dd {
+  margin: 0;
+  color: rgb(var(--color-text));
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+.answer-receipt__note {
+  color: rgb(var(--color-text-muted));
+  font-size: 14px;
+  line-height: 22px;
+}
+.answer-receipt__link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  align-self: flex-start;
+  gap: 6px;
+  color: rgb(var(--color-accent-text));
+  font-size: 14px;
+  font-weight: 500;
+}
+.answer-receipt__link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+  /* On a phone the bar is one row: the count stands in for the marks, so "Save and exit" can stay
+     on screen without taking the question's room. */
+  .practice-focus__bar {
+    gap: 8px 12px;
+    padding-inline: max(16px, var(--safe-left, 0px)) max(16px, var(--safe-right, 0px));
+  }
+  .practice-focus__where {
+    flex: 1 1 0;
+  }
+  .practice-focus__timer {
+    min-width: 0;
+  }
+  .practice-focus__dots {
+    display: none;
+  }
+  .practice-focus__body {
+    gap: 20px;
+    padding: 24px 16px 32px;
+  }
+  .practice-focus .practice-focus__stem .pyq-content {
+    font-size: 17px;
+    line-height: 28px;
+  }
+  .practice-focus__spacer {
+    display: none;
+  }
+}

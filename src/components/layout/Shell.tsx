@@ -56,6 +56,7 @@ export default function Shell() {
   const navCollapsed = useUiStore((s) => s.navCollapsed);
   const setNavCollapsed = useUiStore((s) => s.setNavCollapsed);
   const toggleNavCollapsed = useUiStore((s) => s.toggleNavCollapsed);
+  const practiceFocus = useUiStore((s) => s.practiceFocus);
   const [searchOpen, setSearchOpen] = useState(false);
   const [category, section] = ROUTE_CONTEXT[`/${pathname.split('/')[1]}`] ?? ['Workspace', 'Study'];
   const focusedSession =
@@ -121,7 +122,12 @@ export default function Shell() {
   }, [authUserId, isSandbox]);
 
   return (
-    <div className="workspace-shell" data-collapsed={navCollapsed} data-focused={focusedSession}>
+    <div
+      className="workspace-shell"
+      data-collapsed={navCollapsed}
+      data-focused={focusedSession}
+      data-practice-focus={practiceFocus || undefined}
+    >
       <a href="#workspace-content" className="workspace-skip">
         Skip to content
       </a>

@@ -164,7 +164,8 @@ describe('fast answer check in practice', () => {
     await user.click(await screen.findByRole('button', { name: /Start practice set/i }));
     expect(await screen.findByText('Which proposition is a tautology?')).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: 'B' }));
-    await user.click(screen.getByRole('button', { name: 'Commit & reveal key' }));
+    await user.click(screen.getByRole('button', { name: 'Sure' }));
+    await user.click(screen.getByRole('button', { name: 'Check answer' }));
     expect(await screen.findByRole('region', { name: 'Quick answer check' })).toBeInTheDocument();
     // Nothing is saved until the learner answers the check.
     expect(await db.pyq_attempts.toArray()).toHaveLength(0);
@@ -194,7 +195,7 @@ describe('fast answer check in practice', () => {
     const user = await commitQuickly();
     await user.click(screen.getByRole('button', { name: 'Keep working' }));
     expect(screen.queryByRole('region', { name: 'Quick answer check' })).toBeNull();
-    expect(screen.getByRole('button', { name: 'Commit & reveal key' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Check answer' })).toBeInTheDocument();
     expect(await db.pyq_attempts.toArray()).toHaveLength(0);
   });
 });

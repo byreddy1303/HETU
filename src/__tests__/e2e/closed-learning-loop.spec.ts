@@ -68,10 +68,9 @@ test('a skipped PYQ creates blind recovery without Journal and preserves an inte
   await page.getByRole('combobox', { name: 'Questions', exact: true }).selectOption('5');
   await expect(page.getByText('Selected distribution', { exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Start practice set', exact: true }).click();
-  await page.getByRole('button', { name: 'Left blank: skipped' }).click();
-  await page.getByRole('button', { name: 'Commit & reveal key' }).click();
+  await page.getByRole('button', { name: 'Skip question', exact: true }).click();
   await expect(page.getByRole('region', { name: 'PYQ attempt receipt' })).toBeVisible();
-  await page.getByRole('button', { name: 'Pause practice' }).click();
+  await page.getByRole('button', { name: 'Save and exit' }).click();
   await page.clock.setFixedTime(new Date('2026-09-14T06:00:00Z'));
   await page.goto('/reattempts');
   await expect(page.getByRole('region', { name: 'Canonical recovery due now' })).toBeVisible();

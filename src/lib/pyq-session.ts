@@ -469,7 +469,7 @@ export function pyqAttemptScorePresentation(
     covered: true,
     detail:
       score.status === 'bonus'
-        ? 'Exact GATE-rule score from stored metadata · marks awarded to all.'
+        ? 'Exact GATE-rule score from stored metadata; marks awarded to all.'
         : score.outcome === 'not-evaluated'
           ? 'The first question in the linked pair was incorrect or left blank.'
           : 'Exact GATE-rule score using the stored question type and marks.'

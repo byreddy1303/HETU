@@ -232,15 +232,14 @@ describe('PYQ practice navigation', () => {
 
     await user.click(await screen.findByRole('button', { name: /Start (?:fresh set|practice)/ }));
     await user.click(await screen.findByRole('button', { name: 'A' }));
-    await user.click(screen.getByRole('button', { name: /^Answered/ }));
-    await user.click(screen.getByRole('button', { name: 'Commit & reveal key' }));
+    await user.click(screen.getByRole('button', { name: 'Sure' }));
+    await user.click(screen.getByRole('button', { name: 'Check answer' }));
     await user.click(await screen.findByRole('button', { name: 'Next question' }));
 
     expect(
       await screen.findByText('Which option completes the second question?')
     ).toBeInTheDocument();
-    await user.click(screen.getByRole('button', { name: /^Left blank/ }));
-    await user.click(screen.getByRole('button', { name: 'Commit & reveal key' }));
+    await user.click(screen.getByRole('button', { name: 'Skip question' }));
     await user.click(await screen.findByRole('button', { name: 'Next question' }));
 
     expect(
@@ -249,9 +248,9 @@ describe('PYQ practice navigation', () => {
     await user.click(screen.getByRole('button', { name: 'Previous question' }));
     expect(await screen.findByText(/Previously skipped/)).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: 'C' }));
-    await user.click(screen.getByRole('button', { name: /^Answered/ }));
-    expect(screen.getByRole('button', { name: 'Commit & reveal key' })).toBeEnabled();
-    await user.click(screen.getByRole('button', { name: 'Commit & reveal key' }));
+    await user.click(screen.getByRole('button', { name: 'Sure' }));
+    expect(screen.getByRole('button', { name: 'Check answer' })).toBeEnabled();
+    await user.click(screen.getByRole('button', { name: 'Check answer' }));
     await waitFor(async () => {
       expect(
         (await db.pyq_attempts.toArray()).find(
@@ -265,7 +264,8 @@ describe('PYQ practice navigation', () => {
     expect(await screen.findByText('Which proposition is a tautology?')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'A' })).toBeDisabled();
     expect(screen.getByRole('button', { name: 'B' })).toBeDisabled();
-    expect(screen.getByRole('button', { name: /^Answered/ })).toBeDisabled();
+    // Once checked, the answer and how sure it was are locked: the question shows its receipt.
+    expect(screen.queryByRole('button', { name: 'Sure' })).toBeNull();
 
     await waitFor(async () => {
       const attempts = await db.pyq_attempts.orderBy('attempted_at').toArray();

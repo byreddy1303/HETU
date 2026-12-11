@@ -1,4 +1,13 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
+
+// A non-skipped answer committed in under eight seconds asks how it was reached
+// (FastAnswerCheck). "Solved it just now" keeps the answer and its timing unchanged.
+async function solvedJustNow(page: Page) {
+  await page
+    .getByRole('region', { name: 'Quick answer check' })
+    .getByRole('button', { name: 'Solved it just now', exact: true })
+    .click();
+}
 
 test('independent repair opens bank application and keeps its reported conditions after reload', async ({
   page
@@ -10,6 +19,7 @@ test('independent repair opens bank application and keeps its reported condition
     .click();
   await page.getByPlaceholder('Enter a number').fill('2');
   await page.getByRole('button', { name: 'Commit & reveal key' }).click();
+  await solvedJustNow(page);
   await page.getByRole('button', { name: 'Finish set', exact: true }).click();
   await page.goto('/practice-lab');
   await page.getByRole('button', { name: 'Prepare from my mistakes' }).click();
@@ -163,12 +173,16 @@ test('real PYQ answer commits without a confidence requirement or reflection pop
   await page
     .getByRole('button', { name: /Start (?:selected practice|practice set|fresh set)/ })
     .click();
-  await page.getByPlaceholder('Enter a number').fill('4096');
+  // A correct answer shows the optional practice flags; a wrong one shows the inline
+  // "Why did you miss it?" step instead (covered in pyq-attempt-log.test.tsx).
+  await page.getByPlaceholder('Enter a number').fill('6596');
   await expect(page.getByRole('button', { name: 'Answered: committed' })).toHaveAttribute(
     'aria-pressed',
     'false'
   );
   await page.getByRole('button', { name: 'Commit & reveal key' }).click();
+  // The quick answer check is about timing, not a confidence or reflection step.
+  await solvedJustNow(page);
   await expect(page.getByRole('region', { name: 'PYQ attempt receipt' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Capture your thinking' })).toHaveCount(0);
   await expect(page.getByText('High confidence', { exact: true })).toHaveCount(0);

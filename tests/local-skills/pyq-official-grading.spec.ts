@@ -147,6 +147,10 @@ test('checked full papers preserve bonus questions and original booklet order', 
   );
   expect(olderSession.question_uids[0]).toBe('go:118698');
   expect(olderSession.question_uids[55]).toBe('go:118403');
+  // Submit it too: an open exam holds coaching for the tests that run after this one.
+  await page.getByRole('button', { name: 'Submit exam', exact: true }).click();
+  await page.getByRole('dialog').getByRole('button', { name: 'Submit exam', exact: true }).click();
+  await expect(page.getByRole('dialog')).toBeHidden();
 });
 
 test('a 2012 full paper applies linked grading and retains all 100 available marks', async ({

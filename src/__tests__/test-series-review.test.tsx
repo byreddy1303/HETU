@@ -274,7 +274,7 @@ describe('test result panel', () => {
     apiRequest.mockRejectedValue(new Error('offline'));
     render(<TestSeriesResult session={session} attempts={attempts} />);
     await screen.findByRole('alert');
-    expect(screen.getByRole('button', { name: /Reload disputes/ })).toBeTruthy();
+    expect(screen.getByRole('button', { name: /Reload review/ })).toBeTruthy();
     expect(screen.queryByText('Adjusted score')).toBeNull();
   });
 });

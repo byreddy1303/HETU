@@ -334,3 +334,190 @@
     white-space: normal;
   }
 }
+
+/* Study goal: the three passes, today's share of the plan and the morning review. */
+.goal-card {
+  grid-column: 1 / -1;
+  gap: 20px;
+}
+.goal-card > * {
+  align-self: stretch;
+}
+.goal-card__head {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.goal-passes {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.goal-pass {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) minmax(112px, auto) minmax(132px, auto);
+  align-items: center;
+  gap: 12px 16px;
+  font-size: 14px;
+  line-height: 22px;
+  font-variant-numeric: tabular-nums;
+}
+.goal-pass__name {
+  color: rgb(var(--color-text));
+  font-weight: 600;
+}
+.goal-pass__bar {
+  display: block;
+  height: 10px;
+  overflow: hidden;
+  border: 1px solid rgb(var(--color-border));
+  border-radius: 999px;
+  background: rgb(var(--color-bg-overlay));
+}
+.goal-pass__bar > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: rgb(var(--color-accent));
+}
+.goal-pass[data-state='done'] .goal-pass__bar > span {
+  background: rgb(var(--color-success));
+}
+.goal-pass__count {
+  color: rgb(var(--color-text));
+  text-align: right;
+}
+.goal-pass__due {
+  color: rgb(var(--color-text-muted));
+}
+.goal-pass[data-state='now'] .goal-pass__due {
+  color: rgb(var(--color-text));
+  font-weight: 500;
+}
+.goal-card__block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 16px;
+  border-top: 1px solid rgb(var(--color-border));
+}
+.goal-card__subtitle {
+  margin: 0;
+  color: rgb(var(--color-text));
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+.goal-card__minor {
+  margin: 8px 0 0;
+  color: rgb(var(--color-text));
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 22px;
+}
+.goal-card__progress,
+.goal-card__pace {
+  margin: 0;
+  color: rgb(var(--color-text));
+  font-size: 14px;
+  line-height: 22px;
+  font-variant-numeric: tabular-nums;
+}
+.goal-card__pace {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.goal-card__pace svg {
+  flex: none;
+  margin-top: 3px;
+}
+.goal-card__pace[data-state='on-pace'] svg,
+.goal-card__pace[data-state='ahead'] svg {
+  color: rgb(var(--color-success));
+}
+.goal-card__pace[data-state='behind'] {
+  color: rgb(var(--color-warn));
+  font-weight: 500;
+}
+.goal-card__meta {
+  margin: 0;
+  color: rgb(var(--color-text-muted));
+  font-size: 13px;
+  line-height: 20px;
+}
+.goal-card__summary {
+  max-width: 72ch;
+  color: rgb(var(--color-text));
+}
+.goal-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+  gap: 12px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.goal-actions > li {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+.goal-actions__meta {
+  color: rgb(var(--color-text-muted));
+  font-size: 13px;
+  line-height: 20px;
+}
+.goal-topics {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.goal-topics > li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-left: 12px;
+  border-left: 2px solid rgb(var(--color-border));
+}
+.goal-topics__name {
+  margin: 0;
+  color: rgb(var(--color-text));
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 22px;
+}
+.goal-topics__subject {
+  color: rgb(var(--color-text-muted));
+  font-weight: 400;
+}
+.goal-card__retry {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 4px;
+}
+.goal-card__facts {
+  margin-top: 8px;
+}
+@media (max-width: 767px) {
+  .goal-pass {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 4px 12px;
+  }
+  .goal-pass__bar {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+  .goal-pass__due {
+    grid-column: 1 / -1;
+    grid-row: 3;
+  }
+}

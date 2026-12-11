@@ -21,6 +21,7 @@ from app.api.routes import (
     section_context,
     skill_coach,
     study_actions,
+    study_goal,
     study_memory,
     test_analysis,
     test_series,
@@ -65,3 +66,4 @@ root_router.include_router(health.router)
 
 api_router.include_router(skill_coach.router, prefix="/skill-coach", tags=["local-skills"])
 api_router.include_router(practice_coach.router, prefix="/practice-coach", tags=["local-practice"])
+api_router.include_router(study_goal.router, prefix="/study-goal", tags=["local-study-goal"])

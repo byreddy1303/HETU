@@ -61,6 +61,9 @@ A review has a `summary`, up to six `topics`, and up to 40 `question_uids` to re
 topic names its `basis`: `your-reasons` (the learner's own one-key reasons), `numbers`, or
 `assistant-hypothesis` (a guess, which Today labels as not checked yet).
 
-The scheduled task `rebuild-goal-morning-review` in the Claude desktop app runs this every day at
-9:00. It runs while the app is open and the Mac is awake. If the Mac was asleep, it runs on the
-next launch.
+The scheduled task `rebuild-goal-morning-review` in the Claude desktop app runs this every morning
+at 9:00 on Sonnet (the app starts it up to about 15 minutes late to spread the load). It runs while
+the app is open and the Mac is awake; a run missed while the Mac slept happens on the next launch.
+Its runs start in the app's default permission mode, so the first run may stop to ask before it
+runs the script; approvals given there are kept for later runs. If an exam is open, the run writes
+nothing.

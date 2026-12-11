@@ -38,7 +38,7 @@ async function createWindow(route = '/') {
     height: 900,
     minWidth: 1024,
     minHeight: 700,
-    backgroundColor: '#090a0f',
+    backgroundColor: '#0a0c10',
     title: 'rebuild',
     titleBarStyle: process.platform === 'darwin' ? 'hiddenInset' : 'default',
     trafficLightPosition: { x: 18, y: 18 },

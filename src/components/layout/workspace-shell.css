@@ -460,7 +460,7 @@
   border: 1px solid rgb(var(--color-border-hover) / 55%);
   border-radius: 23px;
   background: rgb(var(--color-bg-raised));
-  box-shadow: 0 30px 100px rgb(16 7 14 / 24%);
+  box-shadow: var(--shadow-lift);
 }
 .workspace-search-heading {
   display: flex;
@@ -579,7 +579,7 @@
   border-radius: 25px;
   background: rgb(var(--color-bg-raised));
   color: rgb(var(--color-text));
-  box-shadow: 0 24px 80px rgb(17 7 14 / 24%);
+  box-shadow: var(--shadow-lift);
 }
 .workspace-menu__panel {
   display: flex;

@@ -16,8 +16,9 @@ come before anything here.
   https://claude.ai/artifact/TERw3kvxSKs8ThNHeL8tws (slug `d46da393-969d-4b2d-9403-e81a524f5282`).
   It is made from a type, so read it with `list_files` and `read_file`. `Today.dc.html` is the Today
   screen (props `direction` A/B/C and `mode` light/dark); `TodayB.dc.html` shows it as B, light.
-- Build order steps 1–4 (section 9) are committed: the settings, the five-place menu, the first
-  pass of the word list, and Geist with `DESIGN.md`. The B colours (step 5) are next.
+- Build order steps 1–5 (section 9) are committed: the settings, the five-place menu, the first
+  pass of the word list, Geist with `DESIGN.md`, and the B colours in the theme. The sidebar restyle
+  (step 6) is next.
 - The old fonts never actually showed: the CSS asked for "Bricolage Grotesque" and the others, but
   Fontsource registers them as "… Variable", so the app fell back to the system font. Geist is now
   named once in `src/index.css` (`--font-display`, `--font-sans`, `--font-mono`) and loads.
@@ -265,6 +266,13 @@ the Mistakes and Tests lists, and the word list in the voice section.
    4 px spacing scale and four radii. The app itself still renders about 12 sizes, many below 12 px,
    and the weights 450 and 550; the type-scale step fixes that, not the font swap.
 5. Put the B values into `study-theme.css`, `theme.ts` and Tailwind, light and dark.
+   Done: every `--color-*` token in `study-theme.css` now holds a B value (light and dark), plus
+   new `line`, `control`, `accent-text` and `subject-1`…`5` tokens with Tailwind names. 128
+   contrast pairs were checked; none is below target. Status and ink tokens use text-safe values
+   (see DESIGN.md). Shared Input, Select and Textarea use the control border. Cards lost their
+   shadow; floating panels share one `shadow-lift` under 8% opacity. Left for later: the old plum
+   rules in `workspace-shell.css` and the garnet `:root` palette in `index.css` (both overridden),
+   the daily brief window's own palette, and raw inputs that still use `border-border`.
 6. Restyle the sidebar like the board. Its links are 40 px tall today; make them 44 px (the
    profile's target size).
 7. Rebuild Today in the B layout with ideas 6 and 7, fixing review findings 1–7. Drop the arrow

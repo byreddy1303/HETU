@@ -5,11 +5,17 @@ enough for daily work. The GATE exam states are the one bold element. Every scre
 file. `.ux-profile.md` holds the taste, accessibility and voice rules; the redesign plan is
 `docs/redesign-b-handoff.md`.
 
-**Status, 2026-12-11.** The fonts are live: the three families are named once, in `src/index.css`
-(`--font-display`, `--font-sans`, `--font-mono`), and Tailwind's `font-display`, `font-sans` and
-`font-mono` point at them. The colours below are not in the theme yet; that is build step 5
-(`study-theme.css`, `src/lib/theme.ts`, `tailwind.config.js`). Until then, new code uses the
-existing theme variables, never raw hex values.
+**Status, 2026-12-11.** Fonts and colours are live. The three font families are named once, in
+`src/index.css` (`--font-display`, `--font-sans`, `--font-mono`). The colours are the `--color-*`
+variables in `src/study-theme.css` (light and dark), which apply at `:root`, so dialogs outside the
+shell use them too. Tailwind maps every token to a class (`bg-bg-raised`, `text-text-muted`,
+`border-border-control`, `text-accent-text`, `bg-subject-1` …). New code uses those names, never
+raw hex values.
+
+**Token names in code:** `bg` = background, `bg-raised` = surface, `bg-overlay` = sunken,
+`border-hover` and `line` = line, `control` = control border, `text-muted` = secondary,
+`text-faint` = tertiary, `accent-faint` = accent tint, `accent-contrast` = label on accent,
+`success` / `danger` / `guess` = correct / wrong / marked, `subject-1` to `subject-5`.
 
 ## Colour
 
@@ -43,6 +49,11 @@ Checked: white on accent 5.93:1, on accent hover 6.59:1; dark label on accent 6.
 
 Status is always shape or a word as well as colour, never colour alone.
 
+In code each status token serves as both text and fill, so the theme uses the text values below
+(light `#17693A`, `#A8271B`, `#5B3BB0`; dark `#5BD596`, `#FF8679`, `#B497FF`). They pass 4.5:1 as
+text on every background and tint, and under their labels. The lighter fills are for large shapes
+only, such as the exam palette marks, if a screen needs them.
+
 | Status  | Fill (light / dark)   | Label on fill     | Text on tint (light)   | Dark text on tint      |
 | ------- | --------------------- | ----------------- | ---------------------- | ---------------------- |
 | Correct | `#1D8448` / `#43C982` | white / `#06210F` | `#17693A` on `#E2F0E6` | `#5BD596` on `#14302A` |
@@ -60,6 +71,11 @@ Light `#257DE0 #F47230 #00B894 #F2A600 #EE7FAC`; dark `#338CED #E76624 #00A888 #
 Each subject keeps the same colour on every screen. These are for dots, bars and chart series only,
 always next to the subject's name: most are under 3:1 on white, so they never carry text and never
 stand alone.
+
+**Ink colours** (`ink-cobalt`, `ink-teal`, `ink-violet`, `ink-rose`, `ink-marigold`, `ink-slate`)
+are older accents used as text in about 50 places. They stay, darkened in light mode so each reaches
+4.5:1 on background, surface and sunken: cobalt matches the accent, teal `#17705F`, violet
+`#7650D1`, rose `#B83368`, marigold `#8A5A0B` (also `warn`).
 
 ## Typography
 
@@ -106,10 +122,11 @@ One 4 px scale: 4, 8, 12, 16, 20, 24, 32, 40, 48. The board's in-between values 
 cards and wells), `xl` 20 (page-level cards such as the hero). Circles for status marks and rings.
 No other radii.
 
-**Depth:** borders first. Cards are `surface` with a 1 px `border` and no shadow. One shadow, for
-things that float (menus, dialogs, the ⌘K panel): `0 12px 32px rgb(15 23 42 / 0.12), 0 2px 6px
-rgb(15 23 42 / 0.06)`. In dark mode floating things use `sunken` and a `line` border instead of a
-shadow. No glass, blur or gradients.
+**Depth:** borders first. Cards are `surface` with a 1 px `border` and no shadow (`shadow-card` is
+`none`). One shadow, `shadow-lift`, for things that float (menus, dialogs, toasts, the ⌘K panel):
+`0 12px 32px rgb(15 23 42 / 7%), 0 2px 6px rgb(15 23 42 / 5%)`, kept under 8% opacity in light
+mode. In dark mode it is `0 12px 32px rgb(0 0 0 / 40%)`, soft and wide, and floating panels keep
+their `line` border. Dialogs sit on the `scrim` colour at 50%. No glass panels or gradients.
 
 ## Components
 

@@ -1,16 +1,12 @@
 /* rebuild identity: outlined Damaru mark beside a lowercase blue wordmark. */
 .rebuild-brand {
-  --brand-ink: #244ed0;
+  --brand-ink: rgb(var(--color-accent));
   display: inline-flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 9px;
   color: var(--brand-ink);
   vertical-align: middle;
-}
-
-:root[data-theme='dark'] .rebuild-brand {
-  --brand-ink: #a6bfff;
 }
 
 .rebuild-brand__lockup {

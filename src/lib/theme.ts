@@ -2,8 +2,8 @@ export type ThemeMode = 'light' | 'dark' | 'system';
 export type ResolvedTheme = Exclude<ThemeMode, 'system'>;
 
 export const THEME_COLORS: Record<ResolvedTheme, string> = {
-  light: '#F7F8FC',
-  dark: '#131726'
+  light: '#F5F6F8',
+  dark: '#0A0C10'
 };
 
 export function resolveTheme(mode: ThemeMode, prefersDark: boolean): ResolvedTheme {

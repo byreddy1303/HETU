@@ -129,8 +129,8 @@ html[data-density='compact'] .workspace-shell .u-data-table tbody td { height: 3
 .workspace-shell .u-data-table tbody tr:hover { background: rgb(var(--color-table-tint) / .07); }
 .workspace-shell .u-table-wrap { border-radius: 0 0 18px 18px; }
 .workspace-shell .u-tactile-tile { border-radius: 14px; background: rgb(var(--color-bg-raised)); }
-.workspace-shell .u-dialog-overlay { backdrop-filter: blur(8px); background: rgb(25 13 28 / .57); }
-.workspace-shell .u-dialog-panel { border-radius: 22px; box-shadow: 0 35px 100px rgb(10 4 18 / .4), inset 0 1px 0 rgb(var(--workspace-glint) / .14); }
+.workspace-shell .u-dialog-overlay { backdrop-filter: blur(8px); background: rgb(var(--color-scrim) / .5); }
+.workspace-shell .u-dialog-panel { border-radius: 22px; box-shadow: var(--shadow-lift); }
 .workspace-shell .u-dialog-header { padding: 20px 23px; }
 .workspace-shell .u-dialog-header h2 { font-size: 21px; font-weight: 550; letter-spacing: -.03em; }
 .workspace-shell .u-dialog-body { padding: 23px; }

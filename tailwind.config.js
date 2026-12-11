@@ -13,7 +13,9 @@ export default {
         },
         border: {
           DEFAULT: color('border'),
-          hover: color('border-hover')
+          hover: color('border-hover'),
+          line: color('line'),
+          control: color('control')
         },
         text: {
           DEFAULT: color('text'),
@@ -24,7 +26,8 @@ export default {
           DEFAULT: color('accent'),
           hover: color('accent-hover'),
           faint: color('accent-faint'),
-          contrast: color('accent-contrast')
+          contrast: color('accent-contrast'),
+          text: color('accent-text')
         },
         success: {
           DEFAULT: color('success'),
@@ -57,6 +60,14 @@ export default {
           rose: color('ink-rose'),
           marigold: color('ink-marigold'),
           slate: color('ink-slate')
+        },
+        // Subject families in a fixed order (DESIGN.md): dots, bars and series only.
+        subject: {
+          1: color('subject-1'),
+          2: color('subject-2'),
+          3: color('subject-3'),
+          4: color('subject-4'),
+          5: color('subject-5')
         },
         scrim: color('scrim')
       },

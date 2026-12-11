@@ -2,16 +2,38 @@ import type { MarkDecision, PyqAttemptRow, QuestionRow } from '@/types';
 import {
   legacyPyqJournalQuestionId,
   pyqJournalSourceMap,
-  pyqJournalQuestionId,
+  pyqJournalQuestionId
 } from '@/lib/pyq-session';
 
 export type AttemptEvidenceOutcome = 'correct' | 'wrong' | 'skipped' | 'ungraded';
 export type AttemptEvidenceSource = 'pyq-attempt' | 'legacy-journal';
+/**
+ * Official GATE papers (and the learner's own Journal) versus imported
+ * coaching tests. Coaching answers are real evidence, but their difficulty and
+ * keys come from a coaching institute, so they are reported on their own and
+ * never mixed into the official-PYQ readiness signal.
+ */
+export type AttemptEvidenceClass = 'official' | 'coaching';
+
+/** Imported coaching tests live in books named `local-test-series-<series>`. */
+export const COACHING_BOOK_PREFIX = 'local-test-series-';
+
+export function isCoachingAttempt(
+  attempt: Pick<PyqAttemptRow, 'question_uid' | 'question_snapshot'>
+): boolean {
+  // Legacy rows can lack a snapshot or even a uid; they are never coaching.
+  const book = attempt.question_snapshot?.book_slug;
+  if (typeof book === 'string' && book) return book.startsWith(COACHING_BOOK_PREFIX);
+  return typeof attempt.question_uid === 'string'
+    ? attempt.question_uid.startsWith(COACHING_BOOK_PREFIX)
+    : false;
+}
 
 /** One and only one readiness/calibration event. Uncertainty is orthogonal. */
 export interface AttemptEvidenceEvent {
   id: string;
   source: AttemptEvidenceSource;
+  evidenceClass: AttemptEvidenceClass;
   userId: string;
   attemptId: string | null;
   questionId: string | null;
@@ -35,6 +57,8 @@ export interface AttemptEvidenceCounts {
   uncertain: number;
   pyqAttempts: number;
   legacyJournal: number;
+  /** Events from imported coaching tests (a subset of pyqAttempts). */
+  coaching: number;
 }
 
 export interface AttemptEvidenceLedger {
@@ -57,6 +81,7 @@ function eventFromAttempt(attempt: PyqAttemptRow): AttemptEvidenceEvent {
   return {
     id: `pyq-attempt:${attempt.id}`,
     source: 'pyq-attempt',
+    evidenceClass: isCoachingAttempt(attempt) ? 'coaching' : 'official',
     userId: attempt.user_id,
     attemptId: attempt.id,
     questionId: null,
@@ -92,6 +117,7 @@ function eventFromJournal(question: QuestionRow): AttemptEvidenceEvent | null {
   return {
     id: `legacy-journal:${question.id}`,
     source: 'legacy-journal',
+    evidenceClass: 'official',
     userId: question.user_id,
     attemptId: null,
     questionId: question.id,
@@ -107,7 +133,7 @@ function eventFromJournal(question: QuestionRow): AttemptEvidenceEvent | null {
   };
 }
 
-function countsFor(events: AttemptEvidenceEvent[]): AttemptEvidenceCounts {
+export function countsFor(events: readonly AttemptEvidenceEvent[]): AttemptEvidenceCounts {
   const counts: AttemptEvidenceCounts = {
     total: events.length,
     correct: 0,
@@ -116,13 +142,15 @@ function countsFor(events: AttemptEvidenceEvent[]): AttemptEvidenceCounts {
     ungraded: 0,
     uncertain: 0,
     pyqAttempts: 0,
-    legacyJournal: 0
+    legacyJournal: 0,
+    coaching: 0
   };
   for (const event of events) {
     counts[event.outcome] += 1;
     if (event.uncertain) counts.uncertain += 1;
     if (event.source === 'pyq-attempt') counts.pyqAttempts += 1;
     else counts.legacyJournal += 1;
+    if (event.evidenceClass === 'coaching') counts.coaching += 1;
   }
   if (
     counts.total !== counts.correct + counts.wrong + counts.skipped + counts.ungraded ||

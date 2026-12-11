@@ -91,6 +91,12 @@ const baseConfig: PyqSessionConfig = {
 };
 
 /** Q1 correct (GA), Q2 wrong and marked, Q3 NAT wrong (4.5 vs key 4), Q4 skipped. */
+/** Match a paragraph by its whole text, across the number spans inside it. */
+function paragraph(pattern: RegExp) {
+  return (_: string, element: Element | null) =>
+    element?.tagName === 'P' && pattern.test(element.textContent ?? '');
+}
+
 function submittedTest() {
   const config = createPyqExamConfig(
     {
@@ -276,5 +282,105 @@ describe('test result panel', () => {
     await screen.findByRole('alert');
     expect(screen.getByRole('button', { name: /Reload review/ })).toBeTruthy();
     expect(screen.queryByText('Adjusted score')).toBeNull();
+  });
+
+  it('records why a question was missed and confirms its topic', async () => {
+    const user = userEvent.setup();
+    const { session, attempts } = submittedTest();
+    const wrong = attempts.find((attempt) => attempt.question_uid === Q2)!;
+    const topic = (subject: string, slug: string, label: string) => ({
+      subjectSlug: subject,
+      topicSlug: slug,
+      subject: subject === 'algorithms' ? 'Algorithms' : 'Databases',
+      topic: label
+    });
+    apiRequest.mockImplementation((path: string, init?: RequestInit) => {
+      if (path === '/v1/test-series/tests/zz/sample/review')
+        return Promise.resolve({
+          disputes: [],
+          triage: [],
+          topics: [],
+          topicSuggestions: {
+            [Q2]: {
+              assigned: topic('algorithms', 'sorting', 'Sorting'),
+              suggestions: [
+                topic('algorithms', 'sorting', 'Sorting'),
+                topic('databases', 'sql', 'SQL')
+              ],
+              confidence: 0.42,
+              basis: 'nearest-official'
+            }
+          }
+        });
+      if (path.endsWith('/triage')) {
+        const body = JSON.parse(String(init?.body));
+        return Promise.resolve({
+          triage: {
+            id: wrong.id,
+            attempt_id: wrong.id,
+            question_uid: Q2,
+            test_key: body.test_key,
+            decision: body.decision,
+            queue: 'held',
+            decided_at: '2026-12-01T06:00:00.000Z',
+            version: 1
+          },
+          item: null,
+          reattempts: []
+        });
+      }
+      if (path.startsWith('/v1/test-series/topics/') && init?.method === 'PUT') {
+        const body = JSON.parse(String(init.body));
+        return Promise.resolve({
+          confirmation: {
+            id: Q2,
+            question_uid: Q2,
+            subject_slug: body.subject_slug,
+            topic_slug: body.topic_slug,
+            subject: 'Databases',
+            topic: 'SQL',
+            confirmed_at: '2026-12-01T06:00:00.000Z',
+            version: 1
+          },
+          item: null
+        });
+      }
+      return Promise.reject(new Error(`unexpected ${path}`));
+    });
+    render(<TestSeriesResult session={session} attempts={attempts} />);
+    await screen.findByText(paragraph(/0 of 3 missed questions have a reason/));
+
+    await user.click(screen.getByRole('button', { name: /Wrong 2/ }));
+    const list = screen.getByRole('list', { name: 'Question results' });
+    await user.click(within(list).getAllByRole('button', { expanded: false })[0]);
+    const reasons = screen.getByRole('group', { name: 'Why did you miss it?' });
+    await user.click(within(reasons).getByRole('button', { name: 'Silly mistake' }));
+    await screen.findByText(/Kept out of your re-attempts/);
+    expect(within(reasons).getByRole('button', { name: 'Silly mistake' })).toHaveAttribute(
+      'aria-pressed',
+      'true'
+    );
+    expect(JSON.parse(String(apiRequest.mock.calls.at(-1)?.[1]?.body))).toEqual({
+      test_key: 'zz/sample',
+      decision: 'silly'
+    });
+    expect(apiRequest.mock.calls.at(-1)?.[0]).toBe(
+      `/v1/test-series/attempts/${encodeURIComponent(wrong.id)}/triage`
+    );
+    expect(
+      screen.getByText(
+        paragraph(/1 of 3 missed questions have a reason · 1 kept out of re-attempts/)
+      )
+    ).toBeTruthy();
+
+    expect(screen.getByText(/guessed by the import, 42% sure/)).toBeTruthy();
+    await user.click(screen.getByRole('button', { name: 'Confirm topic SQL (Databases)' }));
+    await screen.findByText(/confirmed by you/);
+    expect(JSON.parse(String(apiRequest.mock.calls.at(-1)?.[1]?.body))).toEqual({
+      test_key: 'zz/sample',
+      subject_slug: 'databases',
+      topic_slug: 'sql'
+    });
+    expect(screen.getByRole('button', { name: "Use the import's topic" })).toBeTruthy();
   });
 });

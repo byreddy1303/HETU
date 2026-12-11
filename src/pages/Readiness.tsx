@@ -27,11 +27,14 @@ import { db } from '@/lib/db';
 import { useAuth } from '@/hooks/useAuth';
 import { apiClient, apiConfigured } from '@/lib/api-client';
 import {
+  computeCoachingEvidence,
   computeReadiness,
   computeReadinessBySubject,
   COMPONENT_TOOLTIPS,
   nextMoves,
   readinessComponents,
+  type CoachingEvidence,
+  type CoachingEvidenceLine,
   type NextMove,
   type ReadinessComponentKey,
   type SubjectReadiness
@@ -200,6 +203,8 @@ export default function Readiness() {
       }),
     [patterns, pyqAttempts, questions, reattempts, today]
   );
+
+  const coaching = useMemo(() => computeCoachingEvidence(pyqAttempts), [pyqAttempts]);
 
   const perSubject = useMemo(
     () =>
@@ -649,9 +654,7 @@ export default function Readiness() {
             <Card className="order-1">
               <CardHeader
                 title={`Fix pack · ${questionPack.length} questions`}
-                aside={
-                  <span className="text-[11px] text-text-faint">due first, then fragile</span>
-                }
+                aside={<span className="text-[11px] text-text-faint">due first, then fragile</span>}
               />
               <ul className="divide-y divide-border">
                 {questionPack.slice(0, 8).map((action) => (
@@ -742,9 +745,7 @@ export default function Readiness() {
                     {learningSignals.totals.backlogNet > 0 ? '+' : ''}
                     {learningSignals.totals.backlogNet}
                   </p>
-                  <p className="mt-1 text-[11px] text-text-faint">
-                    new + lapses − mastered
-                  </p>
+                  <p className="mt-1 text-[11px] text-text-faint">new + lapses − mastered</p>
                 </div>
               </div>
 
@@ -958,6 +959,8 @@ export default function Readiness() {
               <SubjectMatrix rows={perSubject} />
             </CardBody>
           </Card>
+
+          {coaching.attempts > 0 ? <CoachingEvidenceCard evidence={coaching} /> : null}
 
           {/* --- Persistent evidence watchlist + optional peer context --- */}
           <div className="order-1 grid grid-cols-1 gap-4 md:grid-cols-2">
@@ -1370,5 +1373,80 @@ function SubjectMatrix({ rows }: { rows: SubjectReadiness[] }) {
         </tbody>
       </table>
     </div>
+  );
+}
+
+function percentCorrect(line: CoachingEvidenceLine): string {
+  const answered = line.correct + line.wrong;
+  return answered > 0 ? `${Math.round((line.correct / answered) * 100)}%` : '—';
+}
+
+/** Coaching tests are their own evidence class: shown here, never in the score. */
+function CoachingEvidenceCard({ evidence }: { evidence: CoachingEvidence }) {
+  return (
+    <Card className="order-4">
+      <CardHeader
+        title="Coaching tests"
+        aside={
+          <span className="text-[11px] text-text-faint">
+            separate from official PYQs · not in the score
+          </span>
+        }
+      />
+      <CardBody className="flex flex-col gap-3">
+        <p className="text-[12.5px] leading-relaxed text-text-muted">
+          <span className="u-num">{evidence.attempts}</span> answers to imported coaching-test
+          questions: <span className="u-num">{evidence.correct}</span> correct,{' '}
+          <span className="u-num">{evidence.wrong}</span> wrong,{' '}
+          <span className="u-num">{evidence.skipped}</span> skipped (
+          <span className="u-num">{percentCorrect(evidence)}</span> of answered). Their keys and
+          difficulty come from coaching institutes, so readiness above counts official papers only.
+          Missed questions still join your re-attempts by the reason you give on each{' '}
+          <Link to="/tests" className="text-accent hover:underline">
+            test result
+          </Link>
+          .
+        </p>
+        <table className="w-full text-[12.5px]">
+          <caption className="sr-only">Coaching test answers by subject</caption>
+          <thead>
+            <tr className="text-left text-[11px] uppercase tracking-wide text-text-faint">
+              <th scope="col" className="py-1 pr-3 font-semibold">
+                Subject
+              </th>
+              <th scope="col" className="py-1 pr-3 text-right font-semibold">
+                Answers
+              </th>
+              <th scope="col" className="py-1 pr-3 text-right font-semibold">
+                Correct
+              </th>
+              <th scope="col" className="py-1 pr-3 text-right font-semibold">
+                Wrong
+              </th>
+              <th scope="col" className="py-1 pr-3 text-right font-semibold">
+                Skipped
+              </th>
+              <th scope="col" className="py-1 text-right font-semibold">
+                Accuracy
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            {evidence.bySubject.map((line) => (
+              <tr key={line.subject} className="border-t border-border">
+                <th scope="row" className="py-1.5 pr-3 text-left font-medium text-text">
+                  {line.subject}
+                </th>
+                <td className="u-num py-1.5 pr-3 text-right">{line.attempts}</td>
+                <td className="u-num py-1.5 pr-3 text-right">{line.correct}</td>
+                <td className="u-num py-1.5 pr-3 text-right">{line.wrong}</td>
+                <td className="u-num py-1.5 pr-3 text-right">{line.skipped}</td>
+                <td className="u-num py-1.5 text-right">{percentCorrect(line)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </CardBody>
+    </Card>
   );
 }

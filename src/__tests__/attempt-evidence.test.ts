@@ -1,10 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import type { MarkDecision, PyqAttemptRow, QuestionRow } from '@/types';
-import { normalizeAttemptEvidence } from '@/lib/attempt-evidence';
-import {
-  legacyPyqJournalQuestionId,
-  pyqJournalQuestionId
-} from '@/lib/pyq-session';
+import { isCoachingAttempt, normalizeAttemptEvidence } from '@/lib/attempt-evidence';
+import { computeCoachingEvidence, computeReadiness } from '@/lib/readiness';
+import { legacyPyqJournalQuestionId, pyqJournalQuestionId } from '@/lib/pyq-session';
 
 function attempt(
   id: string,
@@ -112,15 +110,18 @@ describe('canonical attempt evidence', () => {
       ungraded: 0,
       uncertain: 1,
       pyqAttempts: 3,
-      legacyJournal: 1
+      legacyJournal: 1,
+      coaching: 0
     });
     expect(ledger.duplicateAttemptIds).toEqual([answered.id]);
-    expect(ledger.suppressedJournalQuestionIds).toEqual([
-      'explicit-analysis',
-      legacyPyqJournalQuestionId(answered.id),
-      pyqJournalQuestionId(skipped.id),
-      'random-legacy-analysis'
-    ].sort());
+    expect(ledger.suppressedJournalQuestionIds).toEqual(
+      [
+        'explicit-analysis',
+        legacyPyqJournalQuestionId(answered.id),
+        pyqJournalQuestionId(skipped.id),
+        'random-legacy-analysis'
+      ].sort()
+    );
   });
 
   it('keeps an explicitly linked analysis out even during a partial attempt pull', () => {
@@ -209,5 +210,77 @@ describe('canonical attempt evidence', () => {
       uncertain: 1,
       legacyJournal: 1
     });
+  });
+
+  it('keeps imported coaching tests in their own evidence class', () => {
+    const coachingSnapshot = (book: string) =>
+      ({ book_slug: book }) as unknown as PyqAttemptRow['question_snapshot'];
+    const official = attempt('official', 'MARK', true);
+    const coachRight = attempt('coach-right', 'MARK', true, {
+      pyq_session_id: 'test-1',
+      subject: 'Databases',
+      question_snapshot: coachingSnapshot('local-test-series-zz')
+    });
+    const coachWrong = attempt('coach-wrong', 'MARK', false, {
+      pyq_session_id: 'test-2',
+      question_snapshot: coachingSnapshot('local-test-series-zz')
+    });
+    const coachSkip = attempt('coach-skip', 'SKIP', null, {
+      pyq_session_id: 'test-2',
+      question_uid: 'local-test-series-zz:t2:q003'
+    });
+    expect(isCoachingAttempt(official)).toBe(false);
+    expect(isCoachingAttempt(coachSkip)).toBe(true);
+    const legacy = { ...official, question_uid: undefined } as unknown as PyqAttemptRow;
+    expect(isCoachingAttempt(legacy)).toBe(false);
+    expect(
+      isCoachingAttempt(
+        attempt('gate', 'MARK', true, { question_snapshot: coachingSnapshot('gate-cse') })
+      )
+    ).toBe(false);
+
+    const attempts = [official, coachRight, coachWrong, coachSkip];
+    const ledger = normalizeAttemptEvidence({ attempts, questions: [] });
+    expect(
+      Object.fromEntries(ledger.events.map((event) => [event.attemptId, event.evidenceClass]))
+    ).toEqual({
+      official: 'official',
+      'coach-right': 'coaching',
+      'coach-wrong': 'coaching',
+      'coach-skip': 'coaching'
+    });
+    expect(ledger.counts.coaching).toBe(3);
+
+    const readiness = computeReadiness({
+      questions: [],
+      pyqAttempts: attempts,
+      reattempts: [],
+      patterns: [],
+      asOfDate: '2026-08-22'
+    });
+    expect(readiness.counts).toMatchObject({
+      attempts: 1,
+      correct: 1,
+      wrong: 0,
+      coachingAttempts: 3
+    });
+    // Coaching answers do not move the official readiness signal at all.
+    const officialOnly = computeReadiness({
+      questions: [],
+      pyqAttempts: [official],
+      reattempts: [],
+      patterns: [],
+      asOfDate: '2026-08-22'
+    });
+    expect({ ...readiness, counts: { ...readiness.counts, coachingAttempts: 0 } }).toEqual(
+      officialOnly
+    );
+
+    const coaching = computeCoachingEvidence(attempts);
+    expect(coaching).toMatchObject({ attempts: 3, correct: 1, wrong: 1, skipped: 1 });
+    expect(coaching.bySubject.map((line) => [line.subject, line.attempts])).toEqual([
+      ['Algorithms', 2],
+      ['Databases', 1]
+    ]);
   });
 });

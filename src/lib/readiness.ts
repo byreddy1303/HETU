@@ -2,7 +2,11 @@
 // [0..1] fraction, then weighted per §5.3. Pure math so the same function
 // runs client-side (for immediate feedback) and inside compute-readiness.
 import type { PatternRow, PyqAttemptRow, QuestionRow, ReattemptRow } from '@/types';
-import { normalizeAttemptEvidence, type AttemptEvidenceEvent } from '@/lib/attempt-evidence';
+import {
+  countsFor,
+  normalizeAttemptEvidence,
+  type AttemptEvidenceEvent
+} from '@/lib/attempt-evidence';
 import { canonicalSubjectLabel } from '@/lib/subjects';
 import { todayISO } from '@/lib/utils';
 
@@ -44,6 +48,8 @@ export interface ReadinessBreakdown {
     ungraded: number;
     uncertain: number;
     legacyJournalAttempts: number;
+    /** Coaching-test answers kept out of this readiness signal. */
+    coachingAttempts: number;
     patterns: number;
     totalReattempts: number;
     eligibleReattempts: number;
@@ -87,10 +93,14 @@ export function surface(openReattemptCount: number): number {
 
 export function computeReadiness(inputs: ReadinessInputs): ReadinessBreakdown {
   const asOf = inputs.asOfDate ?? todayISO();
-  const ledger = normalizeAttemptEvidence({
+  const all = normalizeAttemptEvidence({
     attempts: inputs.pyqAttempts ?? [],
     questions: inputs.questions
-  });
+  }).events;
+  // Readiness is an official-paper signal: coaching tests are reported apart.
+  const events = all.filter((event) => event.evidenceClass === 'official');
+  const ledger = { events, counts: countsFor(events) };
+  const coachingAttempts = all.length - events.length;
   const answered = ledger.counts.correct + ledger.counts.wrong;
   const eligibleReattempts = inputs.reattempts.filter(
     (r) => r.history.length > 0 || r.scheduled_date <= asOf
@@ -131,6 +141,7 @@ export function computeReadiness(inputs: ReadinessInputs): ReadinessBreakdown {
       ungraded: ledger.counts.ungraded,
       uncertain: ledger.counts.uncertain,
       legacyJournalAttempts: ledger.counts.legacyJournal,
+      coachingAttempts,
       patterns: inputs.patterns.length,
       totalReattempts: inputs.reattempts.length,
       eligibleReattempts: eligibleReattempts.length,
@@ -253,10 +264,17 @@ export function computeReadinessBySubject(
   subjects: readonly string[]
 ): SubjectReadiness[] {
   const asOf = inputs.asOfDate ?? todayISO();
-  const events = normalizeAttemptEvidence({
+  const allEvents = normalizeAttemptEvidence({
     attempts: inputs.pyqAttempts ?? [],
     questions: inputs.questions
   }).events;
+  const events = allEvents.filter((event) => event.evidenceClass === 'official');
+  const coachingBySubj = new Map<string, number>();
+  for (const event of allEvents) {
+    if (event.evidenceClass !== 'coaching') continue;
+    const subject = canonicalSubjectLabel(event.subject);
+    coachingBySubj.set(subject, (coachingBySubj.get(subject) ?? 0) + 1);
+  }
   const eBySubj = new Map<string, AttemptEvidenceEvent[]>();
   const questionById = new Map<string, QuestionRow>();
   const pBySubj = new Map<string, PatternRow[]>();
@@ -336,6 +354,7 @@ export function computeReadinessBySubject(
         uncertain: subjectEvents.filter((event) => event.uncertain).length,
         legacyJournalAttempts: subjectEvents.filter((event) => event.source === 'legacy-journal')
           .length,
+        coachingAttempts: coachingBySubj.get(subject) ?? 0,
         patterns: ps.length,
         totalReattempts: rs.length,
         eligibleReattempts: eligible.length,
@@ -435,4 +454,41 @@ export function nextMoves(overall: ReadinessBreakdown, perSubject: SubjectReadin
 
   const urgencyOrder = { high: 0, medium: 1, low: 2 };
   return moves.sort((a, b) => urgencyOrder[a.urgency] - urgencyOrder[b.urgency]).slice(0, 3);
+}
+
+export interface CoachingEvidenceLine {
+  subject: string;
+  attempts: number;
+  correct: number;
+  wrong: number;
+  skipped: number;
+}
+
+export interface CoachingEvidence extends CoachingEvidenceLine {
+  bySubject: CoachingEvidenceLine[];
+}
+
+/** Imported coaching-test answers, summarised on their own (never in readiness). */
+export function computeCoachingEvidence(attempts: readonly PyqAttemptRow[]): CoachingEvidence {
+  const events = normalizeAttemptEvidence({ attempts: [...attempts], questions: [] }).events.filter(
+    (event) => event.evidenceClass === 'coaching'
+  );
+  const line = (subject: string, list: AttemptEvidenceEvent[]): CoachingEvidenceLine => ({
+    subject,
+    attempts: list.length,
+    correct: list.filter((event) => event.outcome === 'correct').length,
+    wrong: list.filter((event) => event.outcome === 'wrong').length,
+    skipped: list.filter((event) => event.outcome === 'skipped').length
+  });
+  const bySubject = new Map<string, AttemptEvidenceEvent[]>();
+  for (const event of events) {
+    const subject = canonicalSubjectLabel(event.subject);
+    bySubject.set(subject, [...(bySubject.get(subject) ?? []), event]);
+  }
+  return {
+    ...line('All subjects', events),
+    bySubject: [...bySubject.entries()]
+      .map(([subject, list]) => line(subject, list))
+      .sort((a, b) => b.attempts - a.attempts || a.subject.localeCompare(b.subject))
+  };
 }

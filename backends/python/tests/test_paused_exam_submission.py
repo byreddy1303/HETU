@@ -206,7 +206,7 @@ async def test_paused_sessions_still_reject_ordinary_attempt_writes(db, monkeypa
                 decision="MARK",
                 selected_answer="B",
             ),
-            app_url="https://hetu.example",
+            app_url="https://rebuild.example",
         )
     assert mcp_attempt.value.status_code == 422
     with pytest.raises(HTTPException) as generic:

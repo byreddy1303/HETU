@@ -6,7 +6,7 @@ import { useAuth } from '@/hooks/useAuth';
 
 vi.mock('@/hooks/useAuth', () => ({ useAuth: vi.fn() }));
 vi.mock('@/pages/Landing', () => ({
-  default: () => <h1>Public HETU landing</h1>
+  default: () => <h1>Public rebuild landing</h1>
 }));
 
 const mockedUseAuth = vi.mocked(useAuth);
@@ -43,7 +43,7 @@ describe('RequireAuth public landing boundary', () => {
   it('shows the public landing page to a signed-out visitor at the root', async () => {
     renderGuard('/');
 
-    expect(await screen.findByRole('heading', { name: 'Public HETU landing' })).toBeVisible();
+    expect(await screen.findByRole('heading', { name: 'Public rebuild landing' })).toBeVisible();
     expect(screen.queryByRole('heading', { name: 'Private app shell' })).not.toBeInTheDocument();
   });
 
@@ -65,6 +65,6 @@ describe('RequireAuth public landing boundary', () => {
     renderGuard('/');
 
     expect(screen.getByRole('heading', { name: 'Private app shell' })).toBeVisible();
-    expect(screen.queryByRole('heading', { name: 'Public HETU landing' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: 'Public rebuild landing' })).not.toBeInTheDocument();
   });
 });

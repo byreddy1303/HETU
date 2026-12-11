@@ -16,7 +16,7 @@ from typing import Any
 from sqlalchemy import event
 from sqlalchemy.ext.asyncio import AsyncEngine
 
-_QUERY_STARTS_KEY = "hetu_query_starts"
+_QUERY_STARTS_KEY = "rebuild_query_starts"
 
 
 @dataclass(slots=True)
@@ -28,7 +28,7 @@ class RequestTiming:
 
 # The middleware stores one mutable accumulator per request. SQLAlchemy's async
 # greenlets inherit the request context, so cursor events update the same object.
-_current: ContextVar[RequestTiming | None] = ContextVar("hetu_request_timing", default=None)
+_current: ContextVar[RequestTiming | None] = ContextVar("rebuild_request_timing", default=None)
 
 
 def start_request_timing() -> RequestTiming:

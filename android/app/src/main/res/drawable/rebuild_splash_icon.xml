@@ -25,7 +25,7 @@
                 android:fillColor="@color/colorPrimary"
                 android:pathData="M54,32 L61,39 L54,46 L47,39 Z" />
             <path
-                android:fillColor="@color/hetuGold"
+                android:fillColor="@color/rebuildGold"
                 android:pathData="M54,34.5 L58.5,39 L54,43.5 L49.5,39 Z" />
         </group>
     </group>

@@ -38,7 +38,7 @@ export interface LocalLearningActions {
 }
 
 const root = '/v1/study-memory/engine';
-export const LEARNING_UPDATED_EVENT = 'hetu:local-learning-updated';
+export const LEARNING_UPDATED_EVENT = 'rebuild:local-learning-updated';
 
 export function getLocalLearningConfig(): Promise<LocalLearningEngineConfig> {
   return apiRequest(`${root}/config`);

@@ -132,7 +132,7 @@ describe('Custom PYQ setup and Rishi catalog visibility', () => {
       }
     );
     vi.spyOn(globalThis, 'fetch').mockImplementation(async (input) => {
-      const url = new URL(String(input), 'https://hetu.test');
+      const url = new URL(String(input), 'https://rebuild.test');
       if (url.pathname === '/api/v1/pyq/manifest') return Response.json(manifest);
       if (url.pathname === '/api/v1/pyq/subjects/discrete-mathematics')
         return Response.json({

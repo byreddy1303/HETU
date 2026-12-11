@@ -5,5 +5,5 @@
         android:width="48dp"
         android:height="48dp"
         android:gravity="center"
-        android:drawable="@drawable/hetu_brand_icon_round" />
+        android:drawable="@drawable/rebuild_brand_icon_round" />
 </layer-list>

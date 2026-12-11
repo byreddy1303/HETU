@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 20
     env:
       ELECTRON_SKIP_BINARY_DOWNLOAD: '1'
-      HETU_TEST_PYTHON: python3
+      REBUILD_TEST_PYTHON: python3
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -78,8 +78,8 @@ jobs:
     env:
       ENVIRONMENT: test
       # PostgreSQL checks run separately in Data safety against its disposable service.
-      HETU_TEST_DATABASE_URL: ''
-      HETU_BACKUP_TEST_DATABASE_URL: ''
+      REBUILD_TEST_DATABASE_URL: ''
+      REBUILD_BACKUP_TEST_DATABASE_URL: ''
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -90,6 +90,6 @@ jobs:
       - run: pip install -r requirements-dev.txt
       - name: Verify SQLite workflows, recovery, restart, and backup with disposable fixtures
         env:
-          DATABASE_URL: sqlite+aiosqlite:///${{ runner.temp }}/hetu-ci.db
-          HETU_DATA_DIR: ${{ runner.temp }}/hetu-ci-workspace
+          DATABASE_URL: sqlite+aiosqlite:///${{ runner.temp }}/rebuild-ci.db
+          REBUILD_DATA_DIR: ${{ runner.temp }}/rebuild-ci-workspace
         run: pytest

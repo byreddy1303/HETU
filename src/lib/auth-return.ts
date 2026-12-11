@@ -4,7 +4,7 @@ const oauthReturnPaths = new Set([
   '/__clerk/oauth/authorize/continue'
 ]);
 
-/** Resume only HETU's OAuth flow; never trust an arbitrary sign-in redirect. */
+/** Resume only rebuild's OAuth flow; never trust an arbitrary sign-in redirect. */
 export function getAuthReturnPath(redirectUrl: string | null, origin: string): string {
   if (!redirectUrl) return '/';
   try {

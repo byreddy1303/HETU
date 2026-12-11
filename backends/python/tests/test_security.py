@@ -98,7 +98,7 @@ def _oauth_request(monkeypatch: pytest.MonkeyPatch, method: str, scope: str | No
 
 @pytest.mark.asyncio
 async def test_oauth_token_with_read_scope_can_read(monkeypatch: pytest.MonkeyPatch) -> None:
-    request = _oauth_request(monkeypatch, "GET", "openid profile hetu:read hetu:write")
+    request = _oauth_request(monkeypatch, "GET", "openid profile rebuild:read rebuild:write")
     settings = Settings(clerk_jwt_key=SecretStr("unused"))
     identity = await authenticate_http_request(request, settings)
     assert identity.user_id == "user_oauth"
@@ -117,10 +117,10 @@ async def test_oauth_token_without_read_scope_is_rejected(monkeypatch: pytest.Mo
 @pytest.mark.asyncio
 async def test_oauth_token_needs_write_scope_for_writes(monkeypatch: pytest.MonkeyPatch) -> None:
     settings = Settings(clerk_jwt_key=SecretStr("unused"))
-    denied = _oauth_request(monkeypatch, "POST", "openid hetu:read")
+    denied = _oauth_request(monkeypatch, "POST", "openid rebuild:read")
     with pytest.raises(HTTPException) as exc:
         await authenticate_http_request(denied, settings)
     assert exc.value.status_code == 403
-    allowed = _oauth_request(monkeypatch, "POST", "openid hetu:read hetu:write")
+    allowed = _oauth_request(monkeypatch, "POST", "openid rebuild:read rebuild:write")
     identity = await authenticate_http_request(allowed, settings)
     assert identity.user_id == "user_oauth"

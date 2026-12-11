@@ -50,7 +50,7 @@ async def test_canonical_pyq_attempt_scoring_retries_and_owner_boundary(db, monk
                 selected_answer=selected,
                 decision=decision,
             ),
-            app_url="https://hetu.example",
+            app_url="https://rebuild.example",
         )
         await db.commit()
         return result
@@ -87,7 +87,7 @@ async def test_canonical_pyq_attempt_scoring_retries_and_owner_boundary(db, monk
                 selected_answer="B",
                 session_id="not-owned-or-active",
             ),
-            app_url="https://hetu.example",
+            app_url="https://rebuild.example",
         )
     assert foreign_session.value.status_code == 422
     await db.rollback()

@@ -18,7 +18,7 @@ Verified Preview deployment:
 | Clerk | Development instance `moving-chow-3954.clerk.accounts.dev` | Session verification with its RSA public key |
 
 Neon's default branch is named `production` **inside the staging project**. That
-branch name does not make it Hetu's production database. The free Neon project's
+branch name does not make it rebuild's production database. The free Neon project's
 console reported six hours of restore history at provisioning time.
 
 ## Credentials and deployment
@@ -39,7 +39,7 @@ Preview explicitly sets `ENVIRONMENT=staging` and `MAINTENANCE_MODE=false`.
 Without an explicit override, both Vercel Preview and Production default to
 maintenance mode. Production has no staging service credentials.
 
-The Redis namespaces are `hetu:staging:events:v1` and `hetu:staging:jobs:v1`.
+The Redis namespaces are `rebuild:staging:events:v1` and `rebuild:staging:jobs:v1`.
 Clerk authorized parties and API/R2 CORS currently allow only
 `http://localhost:5173` and `http://localhost:4173`. These are allowed **client
 origins**, not database locations. The backend, database, Redis, and bucket are

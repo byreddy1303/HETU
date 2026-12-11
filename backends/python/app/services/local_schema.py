@@ -24,13 +24,13 @@ def migrate_database(path: Path) -> None:
                 row[0] for row in db.execute("SELECT name FROM sqlite_master WHERE type='table'")
             }
             version = (
-                db.execute("SELECT version FROM hetu_schema_version WHERE id=1").fetchone()[0]
-                if "hetu_schema_version" in tables
+                db.execute("SELECT version FROM rebuild_schema_version WHERE id=1").fetchone()[0]
+                if "rebuild_schema_version" in tables
                 else 0
             )
             if version > SCHEMA_VERSION:
                 raise RuntimeError(
-                    "This workspace was upgraded by a newer HETU. Use that version; "
+                    "This workspace was upgraded by a newer rebuild. Use that version; "
                     "the database has not been changed."
                 )
             if version == SCHEMA_VERSION or "records" not in tables:
@@ -42,7 +42,7 @@ def migrate_database(path: Path) -> None:
             )
             db.execute("BEGIN IMMEDIATE")
             db.execute(
-                "CREATE TABLE IF NOT EXISTS hetu_schema_version (id INTEGER PRIMARY "
+                "CREATE TABLE IF NOT EXISTS rebuild_schema_version (id INTEGER PRIMARY "
                 "KEY CHECK(id=1), version INTEGER NOT NULL, upgraded_at TEXT NOT NULL)"
             )
             db.execute(
@@ -55,7 +55,7 @@ def migrate_database(path: Path) -> None:
                 "'$.config.memoryRepairId'), deleted_at)"
             )
             db.execute(
-                "INSERT INTO hetu_schema_version(id,version,upgraded_at) "
+                "INSERT INTO rebuild_schema_version(id,version,upgraded_at) "
                 "VALUES(1,?,datetime('now')) ON CONFLICT(id) DO UPDATE SET "
                 "version=excluded.version, upgraded_at=excluded.upgraded_at",
                 (SCHEMA_VERSION,),
@@ -74,6 +74,6 @@ async def migrate_local_schema(engine: AsyncEngine) -> None:
         except BackupBusy:
             if attempt == 99:
                 raise RuntimeError(
-                    "Another HETU process is upgrading this workspace. Retry shortly."
+                    "Another rebuild process is upgrading this workspace. Retry shortly."
                 ) from None
             await asyncio.sleep(0.1)

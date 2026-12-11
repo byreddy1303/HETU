@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Import Gate Portal coaching tests into HETU's LOCAL test-series bank.
+"""Import Gate Portal coaching tests into rebuild's LOCAL test-series bank.
 
 Python standard library only. Nothing is uploaded: images are cloned into the
 desktop data folder, OCR runs on-device through Apple Vision
 (``scripts/test-series-ocr.swift``), and topics are inferred offline from
-HETU's labelled official bank.
+rebuild's labelled official bank.
 
     python3 scripts/import-test-series.py --source "<Gate Portal folder>" \
         [--data-dir DIR] [--dry-run] [--skip-ocr] [--force] [--retag]
@@ -16,7 +16,7 @@ Writes (never into git):
   <data>/test-series/assets/...           question and solution images (APFS clones)
   <data>/test-series/ocr-cache.json       OCR text keyed by image sha256
 
-The bank file is deterministic: HETU pins exam sessions to a hash of it, so a
+The bank file is deterministic: rebuild pins exam sessions to a hash of it, so a
 re-run with unchanged inputs leaves it byte-for-byte alone, and existing topic
 tags are kept unless --retag is given.
 """
@@ -56,7 +56,7 @@ BOOK_SLUGS = {series: f"{BOOK_PREFIX}{series}" for series in SERIES_ORDER}
 QUESTION_YEAR = 2026
 OCR_ENGINE = "apple-vision-accurate-v1"
 
-# PW's PYQ papers duplicate HETU's official bank; they are only used to calibrate
+# PW's PYQ papers duplicate rebuild's official bank; they are only used to calibrate
 # the duplicate detector.
 EXCLUDED_TEST = re.compile(r"^gate-pyq-test-")
 RESERVED_UNTIL = "2027-01-01"
@@ -250,7 +250,7 @@ def gate_marks(question: dict) -> tuple[int | None, list[str]]:
 
 
 def normalize_key(question: dict) -> tuple[dict, list[str]]:
-    """Map a Gate Portal key onto HETU's answer/tolerance shape."""
+    """Map a Gate Portal key onto rebuild's answer/tolerance shape."""
     kind = question.get("type")
     issues = []
     if question.get("type_orig") and question["type_orig"] != kind:
@@ -597,7 +597,7 @@ def existing_bank(path: Path) -> dict:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--source", required=True, type=Path, help="Gate Portal folder (contains data/)")
-    parser.add_argument("--data-dir", type=Path, help="HETU data folder (default: $HETU_DATA_DIR or the macOS app folder)")
+    parser.add_argument("--data-dir", type=Path, help="rebuild data folder (default: $REBUILD_DATA_DIR or the macOS app folder)")
     parser.add_argument("--dry-run", action="store_true", help="write nothing; cached OCR only")
     parser.add_argument("--skip-ocr", action="store_true", help="tag by test subject only")
     parser.add_argument("--force", action="store_true", help="write even if a paused/active session uses the current bank")
@@ -605,11 +605,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--duplicate-threshold", type=float, default=0.8)
     args = parser.parse_args(argv)
 
-    data_dir = (args.data_dir or Path(os.environ.get("HETU_DATA_DIR") or
-                Path.home() / "Library" / "Application Support" / "hetu")).expanduser()
-    db_path = data_dir / "hetu.db"
+    data_dir = (args.data_dir or Path(os.environ.get("REBUILD_DATA_DIR") or
+                Path.home() / "Library" / "Application Support" / "rebuild")).expanduser()
+    db_path = data_dir / "rebuild.db"
     if not db_path.is_file():
-        raise RuntimeError(f"No HETU database at {db_path}; point --data-dir at the desktop data folder")
+        raise RuntimeError(f"No rebuild database at {db_path}; point --data-dir at the desktop data folder")
     try:
         health = local_request("/health/ready")
     except (OSError, ValueError, urllib.error.URLError):

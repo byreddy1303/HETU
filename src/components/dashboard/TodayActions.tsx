@@ -210,9 +210,9 @@ export default function TodayActions({
     const unsubscribe = subscribeDb(refresh, TODAY_TABLES);
     const events = [
       LEARNING_UPDATED_EVENT,
-      'hetu:memory-saved',
-      'hetu:concept-reviews-updated',
-      'hetu:workspace-changed',
+      'rebuild:memory-saved',
+      'rebuild:concept-reviews-updated',
+      'rebuild:workspace-changed',
       'focus'
     ];
     for (const event of events) window.addEventListener(event, refresh);

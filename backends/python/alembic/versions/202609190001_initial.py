@@ -1,4 +1,4 @@
-"""Create the Clerk-owned Hetu API schema.
+"""Create the Clerk-owned rebuild API schema.
 
 Revision ID: 202609190001
 Revises:

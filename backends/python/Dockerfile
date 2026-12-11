@@ -17,15 +17,15 @@ ENV PATH="/opt/venv/bin:$PATH" \
     PYTHONDONTWRITEBYTECODE=1 \
     PORT=8000
 
-RUN groupadd --system --gid 10001 hetu \
-    && useradd --system --uid 10001 --gid hetu --create-home hetu
+RUN groupadd --system --gid 10001 rebuild \
+    && useradd --system --uid 10001 --gid rebuild --create-home rebuild
 
 WORKDIR /app
 COPY --from=builder /opt/venv /opt/venv
-COPY --chown=hetu:hetu alembic.ini ./
-COPY --chown=hetu:hetu alembic ./alembic
-COPY --chown=hetu:hetu app ./app
+COPY --chown=rebuild:rebuild alembic.ini ./
+COPY --chown=rebuild:rebuild alembic ./alembic
+COPY --chown=rebuild:rebuild app ./app
 
-USER hetu
+USER rebuild
 EXPOSE 8000
 CMD ["sh", "-c", "exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000} --loop uvloop --http httptools --proxy-headers --forwarded-allow-ips='*'"]

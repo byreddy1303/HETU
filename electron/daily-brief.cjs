@@ -5,7 +5,7 @@ const http = require('node:http');
 const { execFile } = require('node:child_process');
 const { promisify } = require('node:util');
 const run = promisify(execFile);
-const LABEL = 'com.hetu.daily-brief';
+const LABEL = 'com.rebuild.daily-brief';
 
 function indiaClock(now = new Date()) {
   const parts = Object.fromEntries(

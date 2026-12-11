@@ -28,7 +28,7 @@ export default defineConfig(({ mode }) => {
     const isLocal = env.VITE_LOCAL_MODE === 'true';
     if ((env.VITE_BACKEND && env.VITE_BACKEND !== 'fastapi') || !env.VITE_API_URL || !validUrl
       || (!isLocal && !/^pk_(test|live)_\S+$/.test(env.VITE_CLERK_PUBLISHABLE_KEY ?? ''))) {
-      throw new Error('HETU requires VITE_BACKEND=fastapi, VITE_API_URL and VITE_CLERK_PUBLISHABLE_KEY. Android requires an absolute HTTPS API URL.');
+      throw new Error('rebuild requires VITE_BACKEND=fastapi, VITE_API_URL and VITE_CLERK_PUBLISHABLE_KEY. Android requires an absolute HTTPS API URL.');
     }
   }
 
@@ -42,18 +42,18 @@ export default defineConfig(({ mode }) => {
         disable: nativeBuild || desktopBuild,
         registerType: 'autoUpdate',
         manifest: {
-          name: 'HETU',
-          short_name: 'HETU',
+          name: 'rebuild',
+          short_name: 'rebuild',
           description: 'Find the reason behind every mistake.',
           theme_color: '#F3F7FF',
           background_color: '#F3F7FF',
           display: 'standalone',
           start_url: '/',
           icons: [
-            { src: '/hetu-cobalt-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
-            { src: '/hetu-cobalt-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+            { src: '/rebuild-cobalt-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+            { src: '/rebuild-cobalt-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
             {
-              src: '/hetu-cobalt-maskable-512.png',
+              src: '/rebuild-cobalt-maskable-512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'maskable'

@@ -1,4 +1,4 @@
-"""Sourced revision sheets assembled by the same domain API for HETU and MCP."""
+"""Sourced revision sheets assembled by the same domain API for rebuild and MCP."""
 
 from __future__ import annotations
 
@@ -73,7 +73,7 @@ async def build_pack(
 ) -> dict[str, Any]:
     user = await db.get(User, owner_id)
     if user is None or user.deleted_at is not None:
-        raise HTTPException(404, "HETU account is unavailable")
+        raise HTTPException(404, "rebuild account is unavailable")
     timezone = _text(user.profile.get("timezone")) or "Asia/Kolkata"
     try:
         zone = ZoneInfo(timezone)
@@ -407,7 +407,7 @@ async def build_pack(
 
 def pack_text(pack: dict[str, Any]) -> str:
     sections = pack["sections"]
-    lines = [f"HETU REVISION PACK · {pack['as_of']}", f"Timezone: {pack['timezone']}", ""]
+    lines = [f"rebuild REVISION PACK · {pack['as_of']}", f"Timezone: {pack['timezone']}", ""]
     focus = sections["weekly_focus"]
     if focus and focus.get("this_weeks_fix"):
         lines.extend(["THIS WEEK", focus["this_weeks_fix"], ""])

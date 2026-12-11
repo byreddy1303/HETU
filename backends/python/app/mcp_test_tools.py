@@ -40,18 +40,18 @@ def register_test_tools(
 ) -> None:
     read = {
         "securitySchemes": [
-            {"type": "oauth2", "scopes": ["hetu:read"]} if authenticated else {"type": "noauth"}
+            {"type": "oauth2", "scopes": ["rebuild:read"]} if authenticated else {"type": "noauth"}
         ]
     }
     write = {
         "securitySchemes": [
-            {"type": "oauth2", "scopes": ["hetu:write"]} if authenticated else {"type": "noauth"}
+            {"type": "oauth2", "scopes": ["rebuild:write"]} if authenticated else {"type": "noauth"}
         ]
     }
 
     @server.tool(
         description=(
-            "Save a completed external test analyzed in this conversation into HETU atomically: "
+            "Save a completed external test analyzed in this conversation into rebuild atomically: "
             "question Log/Journal, Saved discussions with sources and linked evidence, formulas, "
             "recognition cues, Patterns, D3 re-attempts, concept recall and verified mock totals. "
             "Save a test-specific revision pack and resumable Workflow. Keep screenshot text in "
@@ -81,7 +81,7 @@ def register_test_tools(
     ) -> dict[str, Any]:
         async with get_session_factory()() as db:
             try:
-                owner = await authorize(db, "hetu:write")
+                owner = await authorize(db, "rebuild:write")
                 result = await save_analysis(
                     db,
                     owner_id=owner,
@@ -106,7 +106,7 @@ def register_test_tools(
     async def list_test_analyses(limit: int = 25, cursor: str | None = None) -> dict[str, Any]:
         async with get_session_factory()() as db:
             try:
-                owner = await authorize(db, "hetu:read")
+                owner = await authorize(db, "rebuild:read")
                 return await list_test_analyses_domain(
                     db, owner_id=owner, limit=limit, cursor=cursor
                 )
@@ -126,7 +126,7 @@ def register_test_tools(
     async def get_test_analysis(test_analysis_id: str) -> dict[str, Any]:
         async with get_session_factory()() as db:
             try:
-                owner = await authorize(db, "hetu:read")
+                owner = await authorize(db, "rebuild:read")
                 return await get_test_analysis_domain(
                     db, owner_id=owner, report_id=test_analysis_id
                 )

@@ -119,7 +119,7 @@ async def create_access_request(
         await send_email(
             settings,
             to=settings.owner_email,
-            subject="New HETU access request",
+            subject="New rebuild access request",
             html=f"<p>{row.name} ({row.email}) requested access.</p><p>{row.purpose}</p>",
             text=f"{row.name} ({row.email}) requested access.\n\n{row.purpose}",
         )
@@ -156,12 +156,12 @@ async def approve_access_request(
     sent, mail_error = await send_email(
         settings,
         to=row.email,
-        subject="Your HETU invitation",
+        subject="Your rebuild invitation",
         html=(
             "<p>Your access request was approved.</p>"
             f'<p><a href="{url}">Create your account</a></p>'
         ),
-        text=f"Your HETU access request was approved: {url}",
+        text=f"Your rebuild access request was approved: {url}",
     )
     return {
         "ok": True,
@@ -201,8 +201,8 @@ async def decline_access_request(
         sent, mail_error = await send_email(
             settings,
             to=row.email,
-            subject="HETU access request update",
-            html="<p>Your HETU access request could not be approved at this time.</p>",
-            text="Your HETU access request could not be approved at this time.",
+            subject="rebuild access request update",
+            html="<p>Your rebuild access request could not be approved at this time.</p>",
+            text="Your rebuild access request could not be approved at this time.",
         )
     return {"ok": True, "mail_sent": sent, "mail_error": mail_error}

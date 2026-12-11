@@ -55,7 +55,7 @@ async def clerk_webhook(
                 UserIdentity.provider == "clerk", UserIdentity.subject == clerk_id
             )
         )
-        # Existing accounts retain their permanent HETU ID. A provider event
+        # Existing accounts retain their permanent rebuild ID. A provider event
         # cannot create an account or bypass the invite signup transaction.
         user_id = mapping.user_id if mapping else clerk_id
         await lock_identity(db, "users", user_id, "identity")

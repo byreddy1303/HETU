@@ -1,4 +1,4 @@
-# HETU Cognitive AI Master Integration Specification
+# rebuild Cognitive AI Master Integration Specification
 ## Metacognitive Thinking Tracing, Pattern Debugging, and Prescriptive Revision Engine
 
 **Document Status**: Official Architecture & Integration Blueprint  
@@ -155,7 +155,7 @@ Every component in this system is designed to eliminate friction, prevent cognit
 
 3. **Post-Exam Diagnostic Review Suite (Mock Protection Mode)**:
    - During an authentic 3-hour, 65-question mock exam, the Socratic Debrief Drawer is **strictly disabled** to maintain exam timing integrity.
-   - When the exam is submitted, HETU automatically populates a **Post-Mortem Queue**:
+   - When the exam is submitted, rebuild automatically populates a **Post-Mortem Queue**:
      - Orders missed and hesitant questions by maximum mark impact.
      - Allows conducting the Socratic debrief session question-by-question during the evening post-mortem.
 
@@ -164,14 +164,14 @@ Every component in this system is designed to eliminate friction, prevent cognit
 ## 4. Deep AI Implementation & Engineering Specs
 
 ### 4.1 Model Routing & Dual Execution Architecture
-HETU supports two complementary AI execution pathways, both maintaining local single-user sovereignty:
+rebuild supports two complementary AI execution pathways, both maintaining local single-user sovereignty:
 
 ```
 +-----------------------------------------------------------------------------------------+
 |                                    AI ROUTING MATRIX                                    |
 |                                                                                         |
 |  [ Pathway A: Native stdio MCP Server ]         [ Pathway B: In-App Direct Engine ]      |
-|  - Zero extra API cost.                         - Built directly into HETU UI.          |
+|  - Zero extra API cost.                         - Built directly into rebuild UI.          |
 |  - Connects to ChatGPT macOS App, Claude        - User enters API Key (OpenAI, Claude,  |
 |    Desktop, or Cursor.                            Gemini, DeepSeek) OR points to local  |
 |  - AI invokes `log_cognitive_trace`,              offline Ollama (`qwen2.5-coder`).     |
@@ -221,7 +221,7 @@ class CognitiveDiagnosis(BaseModel):
 
 ### 4.3 Anti-Hallucination & Canonical Grounding Pipeline
 To ensure the AI never invents false GATE rules or hallucinated solutions:
-1. **Official Key Anchor**: The prompt always injects the verified official GATE answer key, marking metadata, and stored textbook explanation from HETU's verified catalog.
+1. **Official Key Anchor**: The prompt always injects the verified official GATE answer key, marking metadata, and stored textbook explanation from rebuild's verified catalog.
 2. **Deterministic Pre-Checks**: If the student's selected answer matches the official key, the failure mode defaults to `CLEAN` unless the attempt was tagged as `RBG` (Lucky Guess).
 3. **Student Override Control**: Every AI diagnostic output features a subtle `"Disagree / Edit Heuristic"` button. If the aspirant feels the AI misdiagnosed their thought, they can adjust the heuristic in one click.
 
@@ -229,7 +229,7 @@ To ensure the AI never invents false GATE rules or hallucinated solutions:
 
 ## 5. Local Database Schema & Synchronisation
 
-All data is stored in the local SQLite database at `~/Library/Application Support/hetu/hetu.db` with Write-Ahead Logging (`WAL`) enabled.
+All data is stored in the local SQLite database at `~/Library/Application Support/rebuild/rebuild.db` with Write-Ahead Logging (`WAL`) enabled.
 
 ### 5.1 Tables Definition
 
@@ -326,7 +326,7 @@ Every complex system faces edge cases. Here is how each potential issue is proac
 ### Problem 3: Cold-Start Problem (0 to 50 Questions Logged)
 * **The Risk**: In the first two weeks, there are not enough attempts for the AI to cluster patterns.
 * **The Solution**:
-  * HETU ships with **40 Pre-Seeded GATE CS Trap Archetypes** compiled from 35 years of GATE papers (e.g., *Strict Alternation Starvation*, *CFL Universal Absorption*, *Dijkstra Negative Edge Greed*, *Little-Endian Memory Significance*).
+  * rebuild ships with **40 Pre-Seeded GATE CS Trap Archetypes** compiled from 35 years of GATE papers (e.g., *Strict Alternation Starvation*, *CFL Universal Absorption*, *Dijkstra Negative Edge Greed*, *Little-Endian Memory Significance*).
   * The AI immediately maps your very first mistake onto these pre-seeded archetypes!
 
 ### Problem 4: AI Latency or Offline Operation
@@ -380,4 +380,4 @@ By linking:
 4. **Cross-Subject Cognitive Clustering** (identifying systemic thinking blindspots), and
 5. **Far-Transfer Pattern Sprints** (verifying retention on unseen questions),
 
-HETU transforms from a standard question-solving database into an **autonomous cognitive training simulator**, systematically engineering the mental reflexes required to score **AIR < 100 in GATE CSE 2027**.
+rebuild transforms from a standard question-solving database into an **autonomous cognitive training simulator**, systematically engineering the mental reflexes required to score **AIR < 100 in GATE CSE 2027**.

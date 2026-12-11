@@ -53,7 +53,7 @@ async def test_oauth_mcp_transport_exposes_and_executes_learning_workflow(monkey
         mcp_resource_url="http://testserver/mcp",
         clerk_oauth_issuer="https://clerk.example.test",
         mcp_allowed_client_ids="https://chatgpt.com/oauth/client.json",
-        app_url="https://hetu.example.test",
+        app_url="https://rebuild.example.test",
     )
 
     async def fake_verify(self, token: str):
@@ -65,7 +65,7 @@ async def test_oauth_mcp_transport_exposes_and_executes_learning_workflow(monkey
             subject={"oat_other": "user_other", "oat_unmapped": "user_unmapped"}.get(
                 token, "user_mcp"
             ),
-            scopes=["hetu:read"] if token == "oat_read" else ["hetu:read", "hetu:write"],
+            scopes=["rebuild:read"] if token == "oat_read" else ["rebuild:read", "rebuild:write"],
             resource=settings.mcp_resource_url,
         )
 
@@ -103,19 +103,19 @@ async def test_oauth_mcp_transport_exposes_and_executes_learning_workflow(monkey
             listed = await call("oat_one", "tools/list", {}, 2)
             assert listed.status_code == 200
             tools = {item["name"]: item for item in listed.json()["result"]["tools"]}
-            assert "save_to_hetu" in tools
+            assert "save_to_rebuild" in tools
             assert "search_pyq_catalog" in tools
             assert "submit_pyq_answer" in tools
             assert "start_recovery_session" in tools
             assert "submit_recovery_answer" in tools
             assert "link_saved_concepts" in tools
-            assert tools["save_to_hetu"]["_meta"]["securitySchemes"][0]["scopes"] == ["hetu:write"]
+            assert tools["save_to_rebuild"]["_meta"]["securitySchemes"][0]["scopes"] == ["rebuild:write"]
             assert tools["get_profile"]["_meta"]["openai/profile"] is True
 
             saved = await call(
                 "oat_one",
                 "tools/call",
-                {"name": "save_to_hetu", "arguments": {"request": capture()}},
+                {"name": "save_to_rebuild", "arguments": {"request": capture()}},
                 3,
             )
             assert saved.status_code == 200, saved.text
@@ -233,7 +233,7 @@ async def test_oauth_mcp_transport_exposes_and_executes_learning_workflow(monkey
             second_saved = await call(
                 "oat_one",
                 "tools/call",
-                {"name": "save_to_hetu", "arguments": {"request": second_capture}},
+                {"name": "save_to_rebuild", "arguments": {"request": second_capture}},
                 31,
             )
             second_concept_id = second_saved.json()["result"]["structuredContent"]["concept_ids"][0]
@@ -449,7 +449,7 @@ async def test_oauth_mcp_transport_exposes_and_executes_learning_workflow(monkey
             denied = await call(
                 "oat_read",
                 "tools/call",
-                {"name": "save_to_hetu", "arguments": {"request": capture("read-only-save")}},
+                {"name": "save_to_rebuild", "arguments": {"request": capture("read-only-save")}},
                 6,
             )
             assert denied.json()["result"]["isError"] is True
@@ -471,7 +471,7 @@ async def test_clerk_verifier_requires_allowed_client_and_user_subject(monkeypat
     payload = {
         "subject": "user_one",
         "client_id": "https://chatgpt.com/oauth/client.json",
-        "scopes": ["hetu:read", "hetu:write"],
+        "scopes": ["rebuild:read", "rebuild:write"],
         "aud": "https://api.example.test/mcp",
         "revoked": False,
         "expired": False,

@@ -135,7 +135,7 @@ def now_utc() -> datetime:
 async def account_clock(db: AsyncSession, owner_id: str) -> tuple[str, date, str]:
     user = await db.get(User, owner_id)
     if user is None or user.deleted_at is not None:
-        raise HTTPException(404, "HETU account is unavailable")
+        raise HTTPException(404, "rebuild account is unavailable")
     timezone = user.profile.get("timezone") or "Asia/Kolkata"
     try:
         zone = ZoneInfo(timezone)

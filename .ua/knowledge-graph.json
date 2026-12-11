@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "project": {
-    "name": "hetu",
+    "name": "rebuild",
     "languages": [
       "batch",
       "css",
@@ -1638,7 +1638,7 @@
         60,
         83
       ],
-      "summary": "Registers the supported HETU commands with Telegram once per warm function instance.",
+      "summary": "Registers the supported rebuild commands with Telegram once per warm function instance.",
       "tags": [
         "api-handler",
         "telegram",
@@ -2094,7 +2094,7 @@
       "type": "file",
       "name": "Brand.tsx",
       "filePath": "src/components/shared/Brand.tsx",
-      "summary": "Defines the reusable HETU brand mark and size-aware wordmark used across navigation, loading, authentication, and error surfaces.",
+      "summary": "Defines the reusable rebuild brand mark and size-aware wordmark used across navigation, loading, authentication, and error surfaces.",
       "tags": [
         "component",
         "branding",
@@ -2489,7 +2489,7 @@
         17,
         36
       ],
-      "summary": "Renders the reusable decorative or labeled SVG symbol for the HETU brand.",
+      "summary": "Renders the reusable decorative or labeled SVG symbol for the rebuild brand.",
       "tags": [
         "component",
         "branding",
@@ -2507,7 +2507,7 @@
         38,
         59
       ],
-      "summary": "Combines the brand mark with a size-aware HETU wordmark.",
+      "summary": "Combines the brand mark with a size-aware rebuild wordmark.",
       "tags": [
         "component",
         "branding",
@@ -4065,7 +4065,7 @@
       "type": "file",
       "name": "RequestAccess.tsx",
       "filePath": "src/pages/RequestAccess.tsx",
-      "summary": "Combines a public HETU overview with a validated, honeypot-protected access-request form and deduplicated submission feedback.",
+      "summary": "Combines a public rebuild overview with a validated, honeypot-protected access-request form and deduplicated submission feedback.",
       "tags": [
         "component",
         "access-request",
@@ -13134,7 +13134,7 @@
       "type": "table",
       "name": "20260717000001_initial_schema.sql",
       "filePath": "supabase/migrations/20260717000001_initial_schema.sql",
-      "summary": "Establishes the original Hetu learning schema, covering users, study sessions, question analysis, spaced reattempts, review artifacts, buddy sharing, study rooms, and invite onboarding.",
+      "summary": "Establishes the original rebuild learning schema, covering users, study sessions, question analysis, spaced reattempts, review artifacts, buddy sharing, study rooms, and invite onboarding.",
       "tags": [
         "database",
         "migration",
@@ -14323,7 +14323,7 @@
       "type": "document",
       "name": "ANDROID.md",
       "filePath": "ANDROID.md",
-      "summary": "Explains how HETU is packaged and released as a local-bundle Capacitor Android app, including Firebase push setup, signing, device verification, app links, and performance budgets.",
+      "summary": "Explains how rebuild is packaged and released as a local-bundle Capacitor Android app, including Firebase push setup, signing, device verification, app links, and performance budgets.",
       "tags": [
         "documentation",
         "android",
@@ -14354,7 +14354,7 @@
       "type": "document",
       "name": "README.md",
       "filePath": "README.md",
-      "summary": "Introduces HETU as a local-first GATE PYQ analysis and buddy-study application, then covers setup, account access, data isolation, product philosophy, stack, testing, deployment, and Android distribution.",
+      "summary": "Introduces rebuild as a local-first GATE PYQ analysis and buddy-study application, then covers setup, account access, data isolation, product philosophy, stack, testing, deployment, and Android distribution.",
       "tags": [
         "documentation",
         "entry-point",
@@ -14478,11 +14478,11 @@
       "complexity": "simple"
     },
     {
-      "id": "config:android/app/src/main/res/drawable/hetu_launcher_foreground.xml",
+      "id": "config:android/app/src/main/res/drawable/rebuild_launcher_foreground.xml",
       "type": "config",
-      "name": "hetu_launcher_foreground.xml",
-      "filePath": "android/app/src/main/res/drawable/hetu_launcher_foreground.xml",
-      "summary": "Defines the scalable Android launcher foreground artwork as a grouped three-path vector using the HETU mark and brand palette.",
+      "name": "rebuild_launcher_foreground.xml",
+      "filePath": "android/app/src/main/res/drawable/rebuild_launcher_foreground.xml",
+      "summary": "Defines the scalable Android launcher foreground artwork as a grouped three-path vector using the rebuild mark and brand palette.",
       "tags": [
         "configuration",
         "android-resource",
@@ -14492,10 +14492,10 @@
       "complexity": "simple"
     },
     {
-      "id": "config:android/app/src/main/res/drawable/hetu_splash.xml",
+      "id": "config:android/app/src/main/res/drawable/rebuild_splash.xml",
       "type": "config",
-      "name": "hetu_splash.xml",
-      "filePath": "android/app/src/main/res/drawable/hetu_splash.xml",
+      "name": "rebuild_splash.xml",
+      "filePath": "android/app/src/main/res/drawable/rebuild_splash.xml",
       "summary": "Defines the Android splash drawable as a branded paper-color layer with a centered launcher foreground mark.",
       "tags": [
         "configuration",
@@ -14520,11 +14520,11 @@
       "complexity": "simple"
     },
     {
-      "id": "config:android/app/src/main/res/drawable/ic_stat_hetu.xml",
+      "id": "config:android/app/src/main/res/drawable/ic_stat_rebuild.xml",
       "type": "config",
-      "name": "ic_stat_hetu.xml",
-      "filePath": "android/app/src/main/res/drawable/ic_stat_hetu.xml",
-      "summary": "Defines a compact monochrome HETU vector mark suitable for Android status-bar notification icons.",
+      "name": "ic_stat_rebuild.xml",
+      "filePath": "android/app/src/main/res/drawable/ic_stat_rebuild.xml",
+      "summary": "Defines a compact monochrome rebuild vector mark suitable for Android status-bar notification icons.",
       "tags": [
         "configuration",
         "android-resource",
@@ -14795,7 +14795,7 @@
       "type": "file",
       "name": "BuddyMessagingService.java",
       "filePath": "android/app/src/main/java/in/airjournal/app/BuddyMessagingService.java",
-      "summary": "Extends Capacitor Firebase messaging to render HETU buddy and study notifications with channels, safe deep links, inline replies, and authenticated action buttons.",
+      "summary": "Extends Capacitor Firebase messaging to render rebuild buddy and study notifications with channels, safe deep links, inline replies, and authenticated action buttons.",
       "tags": [
         "service",
         "android",
@@ -15545,7 +15545,7 @@
       "type": "file",
       "name": "capacitor.config.ts",
       "filePath": "capacitor.config.ts",
-      "summary": "Configures HETU’s Capacitor Android shell to load the production HTTPS host, disable unsafe WebView behavior, and tune keyboard, splash-screen, and push-notification plugins.",
+      "summary": "Configures rebuild’s Capacitor Android shell to load the production HTTPS host, disable unsafe WebView behavior, and tune keyboard, splash-screen, and push-notification plugins.",
       "tags": [
         "configuration",
         "capacitor",
@@ -15587,7 +15587,7 @@
       "type": "config",
       "name": "assetlinks.json",
       "filePath": "public/.well-known/assetlinks.json",
-      "summary": "Publishes the Android Digital Asset Links statement authorizing the signed HETU application package to handle URLs for the hosting domain.",
+      "summary": "Publishes the Android Digital Asset Links statement authorizing the signed rebuild application package to handle URLs for the hosting domain.",
       "tags": [
         "configuration",
         "android-app-links",
@@ -15815,7 +15815,7 @@
       "type": "file",
       "name": "index.css",
       "filePath": "src/index.css",
-      "summary": "Implements HETU’s global Tailwind-backed design system with light and dark tokens, typography, safe-area and native WebView behavior, responsive components, tables, print rules, reduced-motion support, and PYQ and topper-notes content styling.",
+      "summary": "Implements rebuild’s global Tailwind-backed design system with light and dark tokens, typography, safe-area and native WebView behavior, responsive components, tables, print rules, reduced-motion support, and PYQ and topper-notes content styling.",
       "tags": [
         "design-system",
         "tailwind",
@@ -16576,7 +16576,7 @@
       "type": "file",
       "name": ".understandignore",
       "filePath": ".ua/.understandignore",
-      "summary": "Defines HETU-specific knowledge-graph scan exclusions for secrets, machine-local deployment state, generated build and test artifacts, analysis outputs, large PYQ datasets, and binary study assets while retaining commented cross-language test-pattern examples.",
+      "summary": "Defines rebuild-specific knowledge-graph scan exclusions for secrets, machine-local deployment state, generated build and test artifacts, analysis outputs, large PYQ datasets, and binary study assets while retaining commented cross-language test-pattern examples.",
       "tags": [
         "configuration",
         "analysis-scope",
@@ -30441,22 +30441,22 @@
       "weight": 0.6
     },
     {
-      "source": "config:android/app/src/main/res/drawable/hetu_splash.xml",
-      "target": "config:android/app/src/main/res/drawable/hetu_launcher_foreground.xml",
+      "source": "config:android/app/src/main/res/drawable/rebuild_splash.xml",
+      "target": "config:android/app/src/main/res/drawable/rebuild_launcher_foreground.xml",
       "type": "depends_on",
       "direction": "forward",
       "weight": 0.6
     },
     {
-      "source": "config:android/app/src/main/res/drawable/hetu_launcher_foreground.xml",
+      "source": "config:android/app/src/main/res/drawable/rebuild_launcher_foreground.xml",
       "target": "config:android/app/src/main/res/drawable/ic_launcher_background.xml",
       "type": "related",
       "direction": "forward",
       "weight": 0.5
     },
     {
-      "source": "config:android/app/src/main/res/drawable/ic_stat_hetu.xml",
-      "target": "config:android/app/src/main/res/drawable/hetu_launcher_foreground.xml",
+      "source": "config:android/app/src/main/res/drawable/ic_stat_rebuild.xml",
+      "target": "config:android/app/src/main/res/drawable/rebuild_launcher_foreground.xml",
       "type": "related",
       "direction": "forward",
       "weight": 0.5
@@ -31700,7 +31700,7 @@
     {
       "id": "layer:ui",
       "name": "React UI and Navigation",
-      "description": "Route pages, reusable React components, the application shell, and global responsive styling for HETU’s PYQ, planning, readiness, review, and buddy-study experiences.",
+      "description": "Route pages, reusable React components, the application shell, and global responsive styling for rebuild’s PYQ, planning, readiness, review, and buddy-study experiences.",
       "nodeIds": [
         "file:index.html",
         "file:src/App.tsx",
@@ -31912,7 +31912,7 @@
     {
       "id": "layer:database",
       "name": "Database Schema and Policies",
-      "description": "Ordered PostgreSQL migrations defining HETU’s study records, PYQ audit history, planner and notification data, RLS policies, RPCs, indexes, and scheduled operations.",
+      "description": "Ordered PostgreSQL migrations defining rebuild’s study records, PYQ audit history, planner and notification data, RLS policies, RPCs, indexes, and scheduled operations.",
       "nodeIds": [
         "table:supabase/migrations/20260717000001_initial_schema.sql:migration",
         "table:supabase/migrations/20260717000001_initial_schema.sql:users",
@@ -32118,10 +32118,10 @@
         "file:android/app/proguard-rules.pro",
         "config:android/app/src/main/AndroidManifest.xml",
         "config:android/app/src/main/res/drawable-v24/ic_launcher_foreground.xml",
-        "config:android/app/src/main/res/drawable/hetu_launcher_foreground.xml",
-        "config:android/app/src/main/res/drawable/hetu_splash.xml",
+        "config:android/app/src/main/res/drawable/rebuild_launcher_foreground.xml",
+        "config:android/app/src/main/res/drawable/rebuild_splash.xml",
         "config:android/app/src/main/res/drawable/ic_launcher_background.xml",
-        "config:android/app/src/main/res/drawable/ic_stat_hetu.xml",
+        "config:android/app/src/main/res/drawable/ic_stat_rebuild.xml",
         "config:android/app/src/main/res/layout/activity_main.xml",
         "config:android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
         "config:android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
@@ -32154,7 +32154,7 @@
     {
       "id": "layer:documentation",
       "name": "Project Documentation",
-      "description": "The project overview, production deployment runbook, Android release guide, and repository working agreements for operating and maintaining HETU.",
+      "description": "The project overview, production deployment runbook, Android release guide, and repository working agreements for operating and maintaining rebuild.",
       "nodeIds": [
         "document:AGENTS.md",
         "document:ANDROID.md",
@@ -32167,7 +32167,7 @@
     {
       "order": 1,
       "title": "Project Overview",
-      "description": "Start with the README to understand HETU as a local-first GATE study system that records structured question evidence, schedules spaced re-attempts, supports buddy study, and surfaces weekly weaknesses. It also introduces the React, Dexie, Zustand, Supabase, and Capacitor architecture that the rest of this tour follows.",
+      "description": "Start with the README to understand rebuild as a local-first GATE study system that records structured question evidence, schedules spaced re-attempts, supports buddy study, and surfaces weekly weaknesses. It also introduces the React, Dexie, Zustand, Supabase, and Capacitor architecture that the rest of this tour follows.",
       "nodeIds": [
         "document:README.md"
       ]
@@ -32204,7 +32204,7 @@
     {
       "order": 5,
       "title": "Local-First Data Flow",
-      "description": "HETU treats the versioned Dexie database as its primary offline store, then synchronizes ordered changes with Supabase using conflict-aware pulls, queued deletes, and retry backoff. The Supabase client preserves a local-only fallback, while the isolation helper wipes persisted state between accounts so offline convenience does not weaken data separation.",
+      "description": "rebuild treats the versioned Dexie database as its primary offline store, then synchronizes ordered changes with Supabase using conflict-aware pulls, queued deletes, and retry backoff. The Supabase client preserves a local-only fallback, while the isolation helper wipes persisted state between accounts so offline convenience does not weaken data separation.",
       "nodeIds": [
         "file:src/lib/db.ts",
         "file:src/lib/sync.ts",

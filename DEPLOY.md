@@ -1,6 +1,6 @@
-# HETU deployment
+# rebuild deployment
 
-HETU's application backend is Python/FastAPI. The React website and Capacitor
+rebuild's application backend is Python/FastAPI. The React website and Capacitor
 Android app use that API and its shared online PostgreSQL database. Clerk owns
 login sessions. Redis supports rate limiting and realtime transport. Application
 records, preferences, drafts, PYQ history and inline study images are durable in
@@ -20,7 +20,7 @@ Postgres; browser memory is a temporary view of server data.
   `VITE_CLERK_PROXY_URL=https://hetu-app.vercel.app/__clerk`. Copy `.env.capacitor.example`
   to `.env.capacitor.local` and fill in the publishable key before building.
 - Backend credentials belong only in the Python project's environment. Use the
-  restricted `hetu_app` Postgres role; migration-owner credentials must never be
+  restricted `rebuild_app` Postgres role; migration-owner credentials must never be
   deployed. Configure `CLERK_JWT_KEY` with the matched production public signing
   key so request authentication verifies signatures without remote JWKS lookups.
   Update it when the provider rotates signing keys. Preview resources are

@@ -2,10 +2,10 @@ import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const bootstrap = `// Study progress is supplied by the authenticated HETU parent, never browser storage.
-var hetuLabStorage = (function () {
+const bootstrap = `// Study progress is supplied by the authenticated rebuild parent, never browser storage.
+var rebuildLabStorage = (function () {
   var host = window.frameElement;
-  if (host && host.hetuLabStorage) {
+  if (host && host.rebuildLabStorage) {
     document.addEventListener('click', function (event) {
       var link = event.target.closest && event.target.closest('a[href]');
       if (!link) return;
@@ -16,12 +16,12 @@ var hetuLabStorage = (function () {
         link.target = '_self';
       }
     }, true);
-    return host.hetuLabStorage;
+    return host.rebuildLabStorage;
   }
   // Direct bookmarks must enter the authenticated application before making edits.
   var page = location.pathname.split('/').pop() || 'index.html';
   location.replace('/linear-algebra-lab?module=' + encodeURIComponent(page));
-  return { getItem: function () { return null; }, setItem: function () { throw new Error('Open the lab in HETU.'); }, removeItem: function () { throw new Error('Open the lab in HETU.'); } };
+  return { getItem: function () { return null; }, setItem: function () { throw new Error('Open the lab in rebuild.'); }, removeItem: function () { throw new Error('Open the lab in rebuild.'); } };
 })();
 `;
 
@@ -29,7 +29,7 @@ export async function prepareLinearAlgebraLab(directory) {
   for (const name of await readdir(directory)) {
     if (!/\.(?:html|js)$/.test(name) || name === 'account-storage.js') continue;
     const filename = path.join(directory, name);
-    let text = (await readFile(filename, 'utf8')).replace(/\blocalStorage\b/g, 'hetuLabStorage');
+    let text = (await readFile(filename, 'utf8')).replace(/\blocalStorage\b/g, 'rebuildLabStorage');
     if (name.endsWith('.html')) {
       if (!text.includes('src="account-storage.js')) {
         text = text.replace('<head>', '<head>\n<script src="account-storage.js?storage=online-v1"></script>');

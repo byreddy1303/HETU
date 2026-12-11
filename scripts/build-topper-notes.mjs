@@ -212,7 +212,7 @@ const notes = [
     sequence: 6,
     title: 'Linear Algebra Foundations',
     description: 'A typeset companion covering vectors, span, rank and elimination.',
-    author: 'HETU study companion',
+    author: 'rebuild study companion',
     credential: 'Typeset edition',
     pages: 11,
     input: 'Engineering Mathematics/L.A/LA_NOTES_01_Foundations_Dark.pdf',

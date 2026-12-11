@@ -34,10 +34,10 @@ square. The notification badge uses white shapes on transparency at 96 pixels.
 ## Existing desktop installations
 
 The product and window name are `rebuild`; the application identifier remains
-`com.hetu.app`. The local profile and SQLite database remain in
-`~/Library/Application Support/hetu/hetu.db`. Existing `HETU_*` environment
+`com.rebuild.app`. The local profile and SQLite database remain in
+`~/Library/Application Support/rebuild/rebuild.db`. Existing `REBUILD_*` environment
 settings, API arguments, browser storage keys, and the daily-brief LaunchAgent
 identifier remain compatible. This rebrand requires no data migration.
 
-Legacy HETU assets are retained for older/native builds. This change ships the
+Legacy rebuild assets are retained for older/native builds. This change ships the
 local desktop identity and does not deploy or access a hosted workspace.

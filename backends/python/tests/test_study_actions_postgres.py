@@ -1,4 +1,4 @@
-"""Concurrency tests require a migrated, disposable local hetu_test database."""
+"""Concurrency tests require a migrated, disposable local rebuild_test database."""
 
 from __future__ import annotations
 
@@ -16,11 +16,11 @@ from sqlalchemy.ext.asyncio import async_sessionmaker, create_async_engine
 from app.db.models import Record, User
 from app.services.study_actions import FormulaDraft, PlannerBlock, PlannerDraft, execute_action
 
-URL = os.getenv("HETU_TEST_DATABASE_URL")
+URL = os.getenv("REBUILD_TEST_DATABASE_URL")
 if URL and (
-    urlsplit(URL).hostname not in {"127.0.0.1", "localhost"} or urlsplit(URL).path != "/hetu_test"
+    urlsplit(URL).hostname not in {"127.0.0.1", "localhost"} or urlsplit(URL).path != "/rebuild_test"
 ):
-    raise pytest.UsageError("Study action tests require local disposable hetu_test")
+    raise pytest.UsageError("Study action tests require local disposable rebuild_test")
 pytestmark = pytest.mark.skipif(not URL, reason="Requires disposable migrated PostgreSQL")
 
 
@@ -43,7 +43,7 @@ async def test_parallel_mcp_retries_create_one_formula_and_one_receipt():
         async def save():
             async with factory() as db:
                 result = await execute_action(
-                    db, owner_id=owner, draft=draft, app_url="https://hetu.test", origin="chatgpt"
+                    db, owner_id=owner, draft=draft, app_url="https://rebuild.test", origin="chatgpt"
                 )
                 await db.commit()
                 return result
@@ -88,7 +88,7 @@ async def test_parallel_planner_edits_detect_stale_revision_and_keep_winning_day
                 ],
             )
             first = await execute_action(
-                db, owner_id=owner, draft=draft, app_url="https://hetu.test"
+                db, owner_id=owner, draft=draft, app_url="https://rebuild.test"
             )
             await db.commit()
 
@@ -106,7 +106,7 @@ async def test_parallel_planner_edits_detect_stale_revision_and_keep_winning_day
                                 PlannerBlock(id=label, subject="OS", duration_min=30, target=label)
                             ],
                         ),
-                        app_url="https://hetu.test",
+                        app_url="https://rebuild.test",
                     )
                     await db.commit()
                     return result
@@ -136,7 +136,7 @@ async def test_parallel_planner_edits_detect_stale_revision_and_keep_winning_day
                 == 2
             )
             replay = await execute_action(
-                db, owner_id=owner, draft=draft, app_url="https://hetu.test"
+                db, owner_id=owner, draft=draft, app_url="https://rebuild.test"
             )
             assert replay == {**first, "idempotent_replay": True}
     finally:

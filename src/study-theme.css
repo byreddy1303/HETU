@@ -1,4 +1,4 @@
-/* HETU's shared study palette. Dialogs inherit the same tokens outside the shell. */
+/* rebuild's shared study palette. Dialogs inherit the same tokens outside the shell. */
 /* Direction B, "Exam hall" (DESIGN.md). Status and ink tokens double as text, so they use the
    values that pass 4.5:1 as text on bg, surface and sunken as well as under their labels. */
 :root,

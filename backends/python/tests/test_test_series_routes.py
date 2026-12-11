@@ -21,7 +21,7 @@ def build_app(
     monkeypatch, tmp_path, *, reserved=False, extra_uid=None, environment="local", db=None
 ):
     monkeypatch.setenv("ENVIRONMENT", "local")
-    monkeypatch.setenv("HETU_DATA_DIR", str(tmp_path))
+    monkeypatch.setenv("REBUILD_DATA_DIR", str(tmp_path))
     monkeypatch.setattr(routes, "_INDEX_CACHE", None)
     first = local_question(id=FIRST)
     second = local_question(

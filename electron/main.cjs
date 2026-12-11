@@ -6,7 +6,7 @@ const { createDailyBrief } = require('./daily-brief.cjs');
 const { showDailyBrief } = require('./daily-brief-window.cjs');
 const { prepareDesktopRenderer } = require('./desktop-renderer.cjs');
 
-// The display name changes; runtime.cjs keeps the established hetu workspace.
+// The display name changes; runtime.cjs keeps the established rebuild workspace.
 app.setName('rebuild');
 const dataDir = getLocalDataDir();
 let profileError;
@@ -48,7 +48,7 @@ async function createWindow(route = '/') {
       contextIsolation: true,
       sandbox: true,
       webSecurity: true,
-      additionalArguments: [`--hetu-api-url=${appUrl}`],
+      additionalArguments: [`--rebuild-api-url=${appUrl}`],
     },
   });
   mainWindow.webContents.setWindowOpenHandler(({ url }) => {
@@ -108,8 +108,8 @@ if (!app.requestSingleInstanceLock()) {
     await createWindow();
     dailyBrief = createDailyBrief({
       dataDir, port: BACKEND_PORT,
-      allowAutoLaunch: app.isPackaged && process.env.HETU_TEST_DISABLE_AUTOLAUNCH !== '1',
-      autoDeliver: process.env.HETU_TEST_DISABLE_AUTOLAUNCH !== '1',
+      allowAutoLaunch: app.isPackaged && process.env.REBUILD_TEST_DISABLE_AUTOLAUNCH !== '1',
+      autoDeliver: process.env.REBUILD_TEST_DISABLE_AUTOLAUNCH !== '1',
       launchOptions: { pythonPath: runtime.pythonPath, backendDir, executable: app.getPath('exe') },
       show: showDailyBrief,
       navigate: async (route) => {
@@ -143,7 +143,7 @@ function triggerBackup(runtime, backendDir) {
     const backupScript = path.join(backendDir, 'scripts', 'backup_local_db.py');
     if (fs.existsSync(backupScript) && runtime?.pythonPath) {
       const { spawn } = require('node:child_process');
-      const proc = spawn(runtime.pythonPath, [backupScript, '--source', path.join(dataDir, 'hetu.db'), '--backup-dir', path.join(dataDir, 'backups'), '--no-icloud'], {
+      const proc = spawn(runtime.pythonPath, [backupScript, '--source', path.join(dataDir, 'rebuild.db'), '--backup-dir', path.join(dataDir, 'backups'), '--no-icloud'], {
         env: { ...runtime.env },
         detached: true,
         stdio: 'ignore',

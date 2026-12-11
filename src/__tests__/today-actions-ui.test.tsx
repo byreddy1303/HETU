@@ -41,7 +41,7 @@ vi.mock('@/lib/planner-execution', () => ({
 vi.mock('@/lib/planner-storage', () => ({ loadDayPlan: () => null }));
 vi.mock('@/lib/planner-cloud', () => ({ queuePlannerCloudWrite: vi.fn() }));
 vi.mock('@/lib/local-learning-engine', () => ({
-  LEARNING_UPDATED_EVENT: 'hetu:local-learning-updated',
+  LEARNING_UPDATED_EVENT: 'rebuild:local-learning-updated',
   prepareLocalLearningActivity: vi.fn()
 }));
 vi.mock('@/lib/study-memory-practice', () => ({ memoryRepairHref: vi.fn() }));
@@ -153,7 +153,7 @@ describe('local daily queue states and launch', () => {
       )
     );
     responses({ ...concepts, items: [] });
-    act(() => window.dispatchEvent(new Event('hetu:concept-reviews-updated')));
+    act(() => window.dispatchEvent(new Event('rebuild:concept-reviews-updated')));
     await screen.findByText(/The queue is clear/);
     view.unmount();
     mount();
@@ -174,7 +174,7 @@ describe('local daily queue states and launch', () => {
       return original(...args);
     });
     const before = vi.mocked(apiRequest).mock.calls.length;
-    act(() => window.dispatchEvent(new Event('hetu:workspace-changed')));
+    act(() => window.dispatchEvent(new Event('rebuild:workspace-changed')));
     await waitFor(() => expect(vi.mocked(apiRequest).mock.calls.length).toBeGreaterThan(before));
     expect(region).toHaveAttribute('aria-busy', 'false');
     expect(screen.getByRole('heading', { name: 'Memory Management concept check' })).toBe(action);

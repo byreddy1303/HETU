@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">HETU</string>
-    <string name="title_activity_main">HETU</string>
+    <string name="app_name">rebuild</string>
+    <string name="title_activity_main">rebuild</string>
     <string name="package_name">in.airjournal.app</string>
     <string name="custom_url_scheme">airjournal</string>
     <string name="buddy_notification_channel_id">buddy_messages</string>
@@ -13,10 +13,10 @@
     <string name="buddy_notification_sent">You: %1$s</string>
     <string name="buddy_notification_failed">Reply not sent. Tap to open the chat.</string>
     <string name="study_notification_channel_name">Study reminders</string>
-    <string name="study_notification_channel_description">Daily, interactive reminders for HETU study modules.</string>
+    <string name="study_notification_channel_description">Daily, interactive reminders for rebuild study modules.</string>
     <string name="notification_action_working">Updating…</string>
     <string name="notification_action_done">Done.</string>
-    <string name="notification_action_failed">Action failed. Tap to open HETU.</string>
+    <string name="notification_action_failed">Action failed. Tap to open rebuild.</string>
     <string name="notification_marked_read">Marked as read.</string>
     <string name="notification_buddy_muted">Buddy alerts muted for 1 hour.</string>
     <string name="notification_reminder_set">Reminder set for 1 hour.</string>

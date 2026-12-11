@@ -21,7 +21,7 @@ come before anything here.
   and the practice focus view. Ideas 8–14 are next, when the user picks them.
   `/Applications/rebuild.app` was reinstalled on 2026-12-12 with steps 1–8 (old app in
   `app-backups/rebuild-before-step8-20261212.app`, database backup
-  `backups/hetu_before_step8_20261212-003231.db`).
+  `backups/rebuild_before_step8_20261212-003231.db`).
 - The old fonts never actually showed: the CSS asked for "Bricolage Grotesque" and the others, but
   Fontsource registers them as "… Variable", so the app fell back to the system font. Geist is now
   named once in `src/index.css` (`--font-display`, `--font-sans`, `--font-mono`) and loads.
@@ -33,10 +33,12 @@ come before anything here.
 
 ## 2. Rules that matter for this work
 
-- Local HETU only. Never use the hosted site, cloud account or remote connector.
+- Local rebuild only. Never use the hosted site, cloud account or remote connector.
 - Verify UI changes on a **copy** of the data folder (section 10), never the live data.
 - Never commit paid coaching content (test images, OCR text, `tests.json`, `test-series-bank.json`),
-  the local database or private study data. Only code and docs go into git.
+  the local database or private study data to this public repository. Only code and docs go
+  into it. Those files are backed up only to the private `byreddy1303/rebuild-backup` with
+  `scripts/backup-to-github.sh`.
 - Mockups, canvases and screenshots shared outside this Mac use synthetic content only: no paid
   question text and no learner's name.
 - Work on `main` in this checkout (no worktree, no other branch). After each finished change, run the
@@ -327,13 +329,13 @@ setting, phone with five tabs and search), the exam hall and result, the type-sc
 
 ```bash
 # 1. Copy the live data folder into this chat's scratchpad (read-only access to the live DB).
-D="<scratchpad>/hetu-data"; L="$HOME/Library/Application Support/hetu"
-mkdir -p "$D" && sqlite3 "file:$L/hetu.db?mode=ro" ".backup '$D/hetu.db'"
+D="<scratchpad>/rebuild-data"; L="$HOME/Library/Application Support/rebuild"
+mkdir -p "$D" && sqlite3 "file:$L/rebuild.db?mode=ro" ".backup '$D/rebuild.db'"
 cp "$L/test-series-bank.json" "$D/" && rsync -a "$L/test-series/" "$D/test-series/"
 
 # 2. Backend on port 8799 against the copy (run in the background).
-cd backends/python && env -u PYTHONHOME HETU_DATA_DIR="$D" ENVIRONMENT=local MAINTENANCE_MODE=false \
-  DATABASE_URL="sqlite+aiosqlite:///$D/hetu.db" APP_URL=http://127.0.0.1:8799 API_URL=http://127.0.0.1:8799 \
+cd backends/python && env -u PYTHONHOME REBUILD_DATA_DIR="$D" ENVIRONMENT=local MAINTENANCE_MODE=false \
+  DATABASE_URL="sqlite+aiosqlite:///$D/rebuild.db" APP_URL=http://127.0.0.1:8799 API_URL=http://127.0.0.1:8799 \
   CORS_ORIGINS=http://127.0.0.1:8799,http://localhost:5173,http://127.0.0.1:5173 TRUSTED_HOSTS=localhost,127.0.0.1 \
   CLERK_SECRET_KEY= CLERK_JWT_KEY= CLERK_WEBHOOK_SECRET= MCP_RESOURCE_URL= CLERK_OAUTH_ISSUER= \
   UPSTASH_REDIS_REST_URL= UPSTASH_REDIS_REST_TOKEN= KV_REST_API_URL= KV_REST_API_TOKEN= \
@@ -352,7 +354,7 @@ The copy has an open exam, so Today shows the exam hold. Do not resume or submit
 
 1. Check for an active or paused exam in the live database (read-only) and say so to the user.
 2. Back up the live database:
-   `sqlite3 "$L/hetu.db" ".backup '$L/backups/hetu_before_<change>_<timestamp>.db'"`.
+   `sqlite3 "$L/rebuild.db" ".backup '$L/backups/rebuild_before_<change>_<timestamp>.db'"`.
 3. Build: `npm run desktop:pack` (output: `release/mac-arm64/rebuild.app`).
 4. Quit the app: `osascript -e 'tell application "/Applications/rebuild.app" to quit'` and wait until
    it has exited.

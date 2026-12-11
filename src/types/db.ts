@@ -554,7 +554,7 @@ export interface PyqAttemptRow {
   confidence_source?: 'reported' | 'unknown' | 'decision_inferred';
   id: string;
   user_id: string;
-  /** Present on answers captured through the authenticated HETU MCP workflow. */
+  /** Present on answers captured through the authenticated rebuild MCP workflow. */
   capture_origin?: 'chatgpt';
   duration_source?: 'measured' | 'reported' | 'unknown';
   pyq_session_id: string | null;

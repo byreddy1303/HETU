@@ -238,7 +238,7 @@ export default function ConceptReview() {
       setNotice(
         `Response saved as your own assessment. Next review: ${saved.due_on || review.due_on}.`
       );
-      window.dispatchEvent(new Event('hetu:concept-reviews-updated'));
+      window.dispatchEvent(new Event('rebuild:concept-reviews-updated'));
       setAnswer('');
       setRevealed(false);
       setEvaluation('ungraded');
@@ -273,7 +273,7 @@ export default function ConceptReview() {
               : 'No supported study activity needs a new recall check. Complete practice or add a question from a saved insight.'
       );
       await loadPage(signal);
-      window.dispatchEvent(new Event('hetu:concept-reviews-updated'));
+      window.dispatchEvent(new Event('rebuild:concept-reviews-updated'));
       window.dispatchEvent(new Event(LEARNING_UPDATED_EVENT));
     } catch (cause) {
       if (!signal.aborted)

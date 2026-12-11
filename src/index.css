@@ -18,7 +18,7 @@
     --font-sans: 'Geist Variable', system-ui, sans-serif;
     --font-mono: 'Geist Mono Variable', ui-monospace, monospace;
 
-    /* HETU daylight — warm paper, garnet source mark, antique-gold detail. */
+    /* rebuild daylight — warm paper, garnet source mark, antique-gold detail. */
     --color-bg: 246 241 233;
     --color-bg-raised: 255 253 249;
     --color-bg-overlay: 239 231 224;
@@ -73,7 +73,7 @@
   }
 
   html[data-theme='dark'] {
-    /* HETU after dusk: ink-black sheets with a softened garnet accent. */
+    /* rebuild after dusk: ink-black sheets with a softened garnet accent. */
     --color-bg: 20 17 19;
     --color-bg-raised: 29 25 28;
     --color-bg-overlay: 43 36 40;

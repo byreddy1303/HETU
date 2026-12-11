@@ -11,7 +11,7 @@ export async function practiceApi<T>(
     signal,
     ...(body === undefined ? {} : { body: JSON.stringify(body) })
   });
-  if (method !== 'GET') window.dispatchEvent(new Event('hetu:memory-saved'));
+  if (method !== 'GET') window.dispatchEvent(new Event('rebuild:memory-saved'));
   return result;
 }
 export type RepairDifficulty = 'uncertain' | 'understanding' | 'recognition' | 'execution' | 'time';

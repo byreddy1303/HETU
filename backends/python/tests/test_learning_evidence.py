@@ -26,7 +26,7 @@ async def test_evidence_links_http_ownership_history_and_delayed_retry(db):
         db,
         owner_id="learner-a",
         request=CaptureRequest.model_validate(capture()),
-        app_url="https://hetu.test",
+        app_url="https://rebuild.test",
     )
     concept_id = saved["concept_ids"][0]
     for owner, record_id in [

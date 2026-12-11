@@ -132,7 +132,7 @@ const PYQ_MATH_DELIMITERS = [
 const PYQ_MATH_ENVIRONMENT_PATTERN =
   /\\begin\{(array|gathered|matrix|pmatrix|aligned|bmatrix|vmatrix|cases|align\*?)\}[\s\S]*?\\end\{\1\}/g;
 const PYQ_MATH_BREAK_PATTERN = /<br\s*\/?\s*>/gi;
-const PYQ_MATH_TOKEN_PATTERN = /HETUPYQMATHSEGMENT(\d+)TOKEN/g;
+const PYQ_MATH_TOKEN_PATTERN = /REBUILDPYQMATHSEGMENT(\d+)TOKEN/g;
 const PYQ_TEXT_COMMAND_PATTERN = /\\(text|textbf|textit|textrm|textsf|texttt)\s*\{([^{}]*)\}/g;
 
 function replaceBalancedPyqMathCommand(
@@ -264,7 +264,7 @@ export function normalizePyqQuestionHtml(html: string): string {
       continue;
     }
     tokenized += html.slice(cursor, next.index);
-    tokenized += `HETUPYQMATHSEGMENT${mathSegments.length}TOKEN`;
+    tokenized += `REBUILDPYQMATHSEGMENT${mathSegments.length}TOKEN`;
     mathSegments.push(
       normalizePyqMathSegment(
         html.slice(next.index, end + next.right.length),

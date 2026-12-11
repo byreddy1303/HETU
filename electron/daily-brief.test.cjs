@@ -12,7 +12,7 @@ const {
   configureLaunchAgent
 } = require('./daily-brief.cjs');
 function temporary(t) {
-  const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'hetu-brief-'));
+  const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'rebuild-brief-'));
   t.after(() => fs.rmSync(folder, { recursive: true, force: true }));
   return folder;
 }
@@ -156,7 +156,7 @@ test('macOS launch job runs a local clock helper with explicit paths and can be 
     dataDir: path.join(folder, 'data & files'),
     pythonPath: '/bundle/python',
     backendDir: '/bundle/backend',
-    executable: '/Apps/HETU.app/Contents/MacOS/HETU',
+    executable: '/Apps/rebuild.app/Contents/MacOS/rebuild',
     platform: 'darwin',
     homedir: folder,
     uid: 501,
@@ -166,7 +166,7 @@ test('macOS launch job runs a local clock helper with explicit paths and can be 
     }
   };
   assert.deepEqual(await configureLaunchAgent(options), { supported: true, installed: true });
-  const file = path.join(folder, 'Library', 'LaunchAgents', 'com.hetu.daily-brief.plist');
+  const file = path.join(folder, 'Library', 'LaunchAgents', 'com.rebuild.daily-brief.plist');
   const xml = fs.readFileSync(file, 'utf8');
   assert.match(xml, /StartInterval<\/key><integer>60/);
   assert.match(xml, /daily_brief_launcher.py/);

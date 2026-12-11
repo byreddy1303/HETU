@@ -217,7 +217,7 @@ async def test_context_and_export_retain_sources_without_other_accounts(db):
     assert context["question_snapshot"]["html"] == "<p>Exact frozen question</p>"
     assert context["provenance"]["model_used"] is False
     exported = await export_memory(db, owner_id="learner-a")
-    assert exported["schema"] == "hetu.study-memory.v1"
+    assert exported["schema"] == "rebuild.study-memory.v1"
     assert [row["id"] for row in exported["entries"]] == ["thought"]
     assert [row["id"] for row in exported["attempt_receipts"]] == ["attempt-a"]
 

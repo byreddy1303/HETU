@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Print client configuration, or explicitly register HETU in the local Codex host.
+// Print client configuration, or explicitly register rebuild in the local Codex host.
 const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
@@ -8,7 +8,7 @@ const { getLocalDataDir } = require('../electron/runtime.cjs');
 
 const launcher = path.resolve(__dirname, 'mcp-local.cjs');
 const command = process.execPath;
-const serverName = 'hetu-local';
+const serverName = 'rebuild-local';
 const quote = (value) => `'${value.replaceAll("'", "'\\''")}'`;
 const args = process.argv.slice(2);
 if (args.some((arg) => arg !== '--install-codex')) {
@@ -38,7 +38,7 @@ if (args.includes('--install-codex')) {
     const codexDir = process.env.CODEX_HOME || path.join(os.homedir(), '.codex');
     const configPath = path.join(codexDir, 'config.toml');
     if (fs.existsSync(configPath)) {
-      const backup = path.join(codexDir, `config.toml.before-hetu-${Date.now()}`);
+      const backup = path.join(codexDir, `config.toml.before-rebuild-${Date.now()}`);
       fs.copyFileSync(configPath, backup, fs.constants.COPYFILE_EXCL);
       fs.chmodSync(backup, 0o600);
     }
@@ -51,7 +51,7 @@ if (args.includes('--install-codex')) {
   }
 }
 
-console.log(`\nHETU personal database: ${path.join(getLocalDataDir(), 'hetu.db')}`);
+console.log(`\nrebuild personal database: ${path.join(getLocalDataDir(), 'rebuild.db')}`);
 console.log('\nFor a client that supports local stdio MCP, use:');
 console.log(JSON.stringify({ mcpServers: { [serverName]: { command, args: [launcher] } } }, null, 2));
 console.log('\nCodex registration command:');

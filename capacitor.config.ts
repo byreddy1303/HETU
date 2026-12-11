@@ -4,7 +4,7 @@ import { KeyboardResize, KeyboardStyle } from '@capacitor/keyboard';
 
 const config: CapacitorConfig = {
   appId: 'in.airjournal.app',
-  appName: 'HETU',
+  appName: 'rebuild',
   // Bundle the application shell in the APK so startup does not depend on
   // Vercel, DNS, or a network connection. The native server keeps the
   // production hostname to preserve the origin used by existing installs.

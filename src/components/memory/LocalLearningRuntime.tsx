@@ -37,7 +37,7 @@ export default function LocalLearningRuntime() {
       void check();
     }, 60_000);
     document.addEventListener('visibilitychange', changed);
-    window.addEventListener('hetu:memory-saved', changed);
+    window.addEventListener('rebuild:memory-saved', changed);
     void check();
     return () => {
       active = false;
@@ -45,7 +45,7 @@ export default function LocalLearningRuntime() {
       clearInterval(interval);
       clearTimeout(debounce);
       document.removeEventListener('visibilitychange', changed);
-      window.removeEventListener('hetu:memory-saved', changed);
+      window.removeEventListener('rebuild:memory-saved', changed);
     };
   }, [userId]);
   return null;

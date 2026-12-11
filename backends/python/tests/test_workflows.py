@@ -25,9 +25,9 @@ async def test_task_brief_retains_corrections_receipts_and_retry_state(db) -> No
         pending_steps=["Inspect OS mistakes", "Choose review work"],
         success_criteria=["Unaided recall after a delay"],
     )
-    first = await start_workflow(db, owner_id="user-a", start=start, app_url="https://hetu.test")
+    first = await start_workflow(db, owner_id="user-a", start=start, app_url="https://rebuild.test")
     await db.commit()
-    retry = await start_workflow(db, owner_id="user-a", start=start, app_url="https://hetu.test")
+    retry = await start_workflow(db, owner_id="user-a", start=start, app_url="https://rebuild.test")
     assert retry["idempotent_replay"] is True
     assert retry["id"] == first["id"]
 

@@ -42,7 +42,7 @@ def importer():
         ({"type": "NAT", "ans": True}, None, None, "unsupported"),
     ],
 )
-def test_answer_keys_map_to_hetu_shapes(importer, question, answer, tolerance, status):
+def test_answer_keys_map_to_rebuild_shapes(importer, question, answer, tolerance, status):
     key, _issues = importer.normalize_key(question)
     assert (key["answer"], key["tolerance"], key["answerStatus"]) == (answer, tolerance, status)
     assert ("choices" in key and key["choices"] is None) == (question["type"] == "NAT")
@@ -145,17 +145,17 @@ def test_session_guard_counts_only_sessions_on_the_current_bank(importer, tmp_pa
     bank.write_text(json.dumps({"books": []}))
     current = importer.current_bank_version(bank, "base-v2")
     make_db(
-        tmp_path / "hetu.db",
+        tmp_path / "rebuild.db",
         [
             ("live", "paused", current),
             ("stale", "paused", current.replace("base-v2", "base-v1")),
             ("done", "completed", current),
         ],
     )
-    assert importer.sessions_pinned_to_current_bank(tmp_path / "hetu.db", bank, "base-v2") == [
+    assert importer.sessions_pinned_to_current_bank(tmp_path / "rebuild.db", bank, "base-v2") == [
         "live"
     ]
-    suffix_only = importer.sessions_pinned_to_current_bank(tmp_path / "hetu.db", bank, None)
+    suffix_only = importer.sessions_pinned_to_current_bank(tmp_path / "rebuild.db", bank, None)
     assert suffix_only == ["live", "stale"]
 
 
@@ -208,7 +208,7 @@ def test_import_writes_playable_books_and_is_idempotent(importer, tmp_path, monk
     source = synthetic_source(tmp_path / "portal")
     data = tmp_path / "data"
     data.mkdir()
-    make_db(data / "hetu.db", [])
+    make_db(data / "rebuild.db", [])
     kept = {
         "slug": "local-test-series-own",
         "label": "Own",

@@ -11,7 +11,7 @@ from app.api.routes import clerk_proxy
 from app.core.config import Settings
 
 CLIENT_PATH = b"/v1/me/oauth/consent/https%3A%2F%2Fchatgpt.com%2Foauth%2Fclient.json"
-QUERY = b"scope=openid%20hetu%3Aread&redirect_uri=https%3A%2F%2Fchatgpt.com%2Fcallback"
+QUERY = b"scope=openid%20rebuild%3Aread&redirect_uri=https%3A%2F%2Fchatgpt.com%2Fcallback"
 
 
 def proxy_request(raw_path: bytes, method: str = "GET", query: bytes = QUERY) -> Request:

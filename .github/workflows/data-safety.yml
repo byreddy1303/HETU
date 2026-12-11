@@ -22,7 +22,7 @@ jobs:
         image: postgres:17-alpine
         env:
           POSTGRES_PASSWORD: ci-test-only
-          POSTGRES_DB: hetu_test
+          POSTGRES_DB: rebuild_test
         ports: ['5432:5432']
         options: >-
           --health-cmd "pg_isready -U postgres"
@@ -31,10 +31,10 @@ jobs:
       run:
         working-directory: backends/python
     env:
-      DATABASE_URL: postgresql://postgres:ci-test-only@127.0.0.1:5432/hetu_test
-      HETU_TEST_DATABASE_URL: postgresql+asyncpg://postgres:ci-test-only@127.0.0.1:5432/hetu_test
-      BACKUP_DATABASE_URL: postgresql://postgres:ci-test-only@127.0.0.1:5432/hetu_test
-      RESTORED_DATABASE_URL: postgresql://postgres:ci-test-only@127.0.0.1:5432/hetu_restored
+      DATABASE_URL: postgresql://postgres:ci-test-only@127.0.0.1:5432/rebuild_test
+      REBUILD_TEST_DATABASE_URL: postgresql+asyncpg://postgres:ci-test-only@127.0.0.1:5432/rebuild_test
+      BACKUP_DATABASE_URL: postgresql://postgres:ci-test-only@127.0.0.1:5432/rebuild_test
+      RESTORED_DATABASE_URL: postgresql://postgres:ci-test-only@127.0.0.1:5432/rebuild_restored
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -52,14 +52,14 @@ jobs:
         env:
           PG_CONTAINER: ${{ job.services.postgres.id }}
         run: |
-          mkdir -p "$RUNNER_TEMP/hetu-pg-tools"
-          printf '#!/bin/sh\nexec docker exec "$PG_CONTAINER" pg_dump -U postgres -d hetu_test "$@"\n' > "$RUNNER_TEMP/hetu-pg-tools/pg_dump"
-          chmod +x "$RUNNER_TEMP/hetu-pg-tools/pg_dump"
-          PATH="$RUNNER_TEMP/hetu-pg-tools:$PATH" python scripts/backup_database.py backup "$RUNNER_TEMP/hetu-backup"
+          mkdir -p "$RUNNER_TEMP/rebuild-pg-tools"
+          printf '#!/bin/sh\nexec docker exec "$PG_CONTAINER" pg_dump -U postgres -d rebuild_test "$@"\n' > "$RUNNER_TEMP/rebuild-pg-tools/pg_dump"
+          chmod +x "$RUNNER_TEMP/rebuild-pg-tools/pg_dump"
+          PATH="$RUNNER_TEMP/rebuild-pg-tools:$PATH" python scripts/backup_database.py backup "$RUNNER_TEMP/rebuild-backup"
       - name: Restore only into a new isolated database and compare all rows
         env:
           PG_CONTAINER: ${{ job.services.postgres.id }}
         run: |
-          docker exec "$PG_CONTAINER" createdb -U postgres hetu_restored
-          docker exec -i "$PG_CONTAINER" pg_restore -U postgres -d hetu_restored --no-owner --no-acl --exit-on-error --single-transaction < "$RUNNER_TEMP/hetu-backup/database.dump"
-          python scripts/backup_database.py verify "$RUNNER_TEMP/hetu-backup"
+          docker exec "$PG_CONTAINER" createdb -U postgres rebuild_restored
+          docker exec -i "$PG_CONTAINER" pg_restore -U postgres -d rebuild_restored --no-owner --no-acl --exit-on-error --single-transaction < "$RUNNER_TEMP/rebuild-backup/database.dump"
+          python scripts/backup_database.py verify "$RUNNER_TEMP/rebuild-backup"

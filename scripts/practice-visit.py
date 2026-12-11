@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Review and refresh the installed LOCAL mistake queue at a HETU chat visit.
+"""Review and refresh the installed LOCAL mistake queue at a rebuild chat visit.
 
 No credentials, hosted connector, model download or external requests are used.
 Author uncovered packs through the validated local /authored-packs endpoint.

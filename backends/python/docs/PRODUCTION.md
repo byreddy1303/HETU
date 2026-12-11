@@ -41,7 +41,7 @@ operation and its recovery inverse preserves the prior cron states.
 
 After freezing writes, the final public export imported and compared **1,680
 source rows with zero mismatches**. All four original account profiles and
-Clerk mappings were checked. Permanent HETU UUIDs and bcrypt password digests
+Clerk mappings were checked. Permanent rebuild UUIDs and bcrypt password digests
 were preserved. The four original provider accounts were refreshed with the
 final exported bcrypt digests before any successful provider sign-in, so the
 older import cannot leave stale credentials behind. A disposable six-digit PIN

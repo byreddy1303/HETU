@@ -73,7 +73,7 @@ test('notebook batch becomes a deduplicated blind repair with durable answers an
   await page.getByLabel('Outcome for question 13').selectOption('correct');
   await page
     .getByLabel('Attach notebook photo', { exact: false })
-    .setInputFiles('public/hetu-cobalt-512.png');
+    .setInputFiles('public/rebuild-cobalt-512.png');
   await expect(page.getByAltText('Notebook page to attach')).toBeVisible();
   await page.getByRole('button', { name: 'Save 2 questions together' }).click();
   await expect(page.getByText('2 questions saved together.', { exact: false })).toBeVisible();

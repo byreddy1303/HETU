@@ -1,4 +1,4 @@
-# HETU Local Desktop: Supercharged Component Blueprint & Architecture
+# rebuild Local Desktop: Supercharged Component Blueprint & Architecture
 
 **Document Version**: 1.0.0  
 **Target Goal**: GATE CSE 2027 AIR < 100  
@@ -23,7 +23,7 @@ When transitioning from a cloud SaaS (Vercel Edge, Neon Singapore, Upstash Redis
 
 ## 2. Tiny Components: Atomic Precision & Ergonomics
 
-Tiny components are the high-frequency touchpoints where seconds and cognitive load accumulate. Making them hyper-detailed and functional transforms HETU into an extension of the aspirant's reflexes.
+Tiny components are the high-frequency touchpoints where seconds and cognitive load accumulate. Making them hyper-detailed and functional transforms rebuild into an extension of the aspirant's reflexes.
 
 ### 2.1 1:1 TCS iON Scientific Calculator (Native Floating Component)
 *GATE is notoriously unforgiving with arithmetic and unit conversions. Practicing with standard OS calculators breeds fatal exam-day habits.*
@@ -125,7 +125,7 @@ Medium components connect atomic inputs into complete feedback loops.
   1. Detects question bounding boxes and splits multi-column layouts.
   2. Masks out answer keys and score summaries to preserve blind reattempts.
   3. Extracts question text, options, and question number via local OCR.
-  4. Automatically stores cropped image files in `~/Library/Application Support/hetu/screenshots/`.
+  4. Automatically stores cropped image files in `~/Library/Application Support/rebuild/screenshots/`.
   5. Populates the Journal queue ready for review.
 
 ### 3.4 Dynamic Daily Planner & Spaced Debt Injector
@@ -200,7 +200,7 @@ Large components provide complete operational environments for practice, diagnos
   * Seamless return to reading.
 
 ### 4.5 Local MCP Command Center & Socratic Agent Co-Pilot
-*Connects ChatGPT, Claude Desktop, Cursor, or local LLMs (Ollama) to your local HETU engine.*
+*Connects ChatGPT, Claude Desktop, Cursor, or local LLMs (Ollama) to your local rebuild engine.*
 * **Socratic Post-Mortem Debrief**:
   * When a question is logged as wrong, local AI doesn't give away the solution.
   * Prompts: *"What premise did you assume regarding cycle detection in directed vs undirected graphs?"*
@@ -246,8 +246,8 @@ Large components provide complete operational environments for practice, diagnos
 |                     v                                         | (stdio JSON-RPC)   |
 |  +---------------------------------------+   +-----------------------------------+ |
 |  | Local SQLite WAL Database             |   | Local stdio MCP Server            | |
-|  | `~/Library/Application Support/hetu/` |   | (`mcp_local.py`)                  | |
-|  |  - `hetu.db` (Write-Ahead Logging)    |   |  - ChatGPT Mac App                | |
+|  | `~/Library/Application Support/rebuild/` |   | (`mcp_local.py`)                  | |
+|  |  - `rebuild.db` (Write-Ahead Logging)    |   |  - ChatGPT Mac App                | |
 |  |  - Automatic hourly local rotation    |   |  - Claude Desktop                 | |
 |  |  - Full FTS5 search index             |   |  - Cursor / Local LLM (Ollama)    | |
 |  +---------------------------------------+   +-----------------------------------+ |

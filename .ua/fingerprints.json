@@ -1164,8 +1164,8 @@
       "totalLines": 35,
       "hasStructuralAnalysis": false
     },
-    "android/app/src/main/res/drawable/hetu_launcher_foreground.xml": {
-      "filePath": "android/app/src/main/res/drawable/hetu_launcher_foreground.xml",
+    "android/app/src/main/res/drawable/rebuild_launcher_foreground.xml": {
+      "filePath": "android/app/src/main/res/drawable/rebuild_launcher_foreground.xml",
       "contentHash": "6ad68b7436e3181d9b8504ddd56035f7c196c46ad7a77d6d2f41c2365cb8204d",
       "functions": [],
       "classes": [],
@@ -1174,8 +1174,8 @@
       "totalLines": 23,
       "hasStructuralAnalysis": false
     },
-    "android/app/src/main/res/drawable/hetu_splash.xml": {
-      "filePath": "android/app/src/main/res/drawable/hetu_splash.xml",
+    "android/app/src/main/res/drawable/rebuild_splash.xml": {
+      "filePath": "android/app/src/main/res/drawable/rebuild_splash.xml",
       "contentHash": "4567d3783c72baa4dfd80e5c18981ca29b344b608d1409862389f0efc6ec36ca",
       "functions": [],
       "classes": [],
@@ -1194,8 +1194,8 @@
       "totalLines": 11,
       "hasStructuralAnalysis": false
     },
-    "android/app/src/main/res/drawable/ic_stat_hetu.xml": {
-      "filePath": "android/app/src/main/res/drawable/ic_stat_hetu.xml",
+    "android/app/src/main/res/drawable/ic_stat_rebuild.xml": {
+      "filePath": "android/app/src/main/res/drawable/ic_stat_rebuild.xml",
       "contentHash": "c533b67a94407be9a0135b29c3d00b165b8ccbd7dd36a5d7f3dd11fa88b8d453",
       "functions": [],
       "classes": [],

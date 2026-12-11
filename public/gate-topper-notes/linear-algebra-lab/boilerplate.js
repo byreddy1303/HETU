@@ -63,7 +63,7 @@ function ThemeToggle() {
     root.classList.add("theme-switching");
     root.classList.remove("dark", "light");
     root.classList.add(next);
-    try { hetuLabStorage.setItem("la-hub::theme", next); } catch {}
+    try { rebuildLabStorage.setItem("la-hub::theme", next); } catch {}
     setTheme(next);
     setTimeout(() => root.classList.remove("theme-switching"), 360);
   };
@@ -90,7 +90,7 @@ function SidebarProvider({ currentModule, children }) {
   const isDesktop = () => typeof window !== "undefined" && window.innerWidth >= 1280;
   const [open, setOpen] = useState(() => {
     try {
-      const saved = hetuLabStorage.getItem("la-hub::sidebar");
+      const saved = rebuildLabStorage.getItem("la-hub::sidebar");
       return saved !== null ? saved === "open" : isDesktop();
     } catch { return false; }
   });
@@ -98,7 +98,7 @@ function SidebarProvider({ currentModule, children }) {
   const toggle = useCallback(() => setOpen(o => !o), []);
 
   useEffect(() => {
-    try { hetuLabStorage.setItem("la-hub::sidebar", open ? "open" : "closed"); } catch {}
+    try { rebuildLabStorage.setItem("la-hub::sidebar", open ? "open" : "closed"); } catch {}
     const root = document.getElementById("root");
     if (root) {
       const push = open && window.innerWidth >= 1280;
@@ -456,7 +456,7 @@ function PYQ({ year, exam, marks, question, solution }) {
 window.PYQ = PYQ;
 
 /* ────────────────────────────────────────────────────────────────
-   PROGRESS PILL (hetuLabStorage)
+   PROGRESS PILL (rebuildLabStorage)
    ──────────────────────────────────────────────────────────────── */
 const PROGRESS_STATES = [
   { key: "not",    label: "Not Started",    color: "var(--text-mute)" },
@@ -469,11 +469,11 @@ function ProgressPill({ conceptId }) {
   const key = "la-hub::progress::" + conceptId;
   const [state, setStateRaw] = useState("not");
   useEffect(() => {
-    try { const v = hetuLabStorage.getItem(key); if (v) setStateRaw(v); } catch {}
+    try { const v = rebuildLabStorage.getItem(key); if (v) setStateRaw(v); } catch {}
   }, [key]);
   const set = (k) => {
     setStateRaw(k);
-    try { hetuLabStorage.setItem(key, k); } catch {}
+    try { rebuildLabStorage.setItem(key, k); } catch {}
   };
   return (
     <div className="my-5 rounded-xl p-3 flex flex-wrap items-center gap-2"

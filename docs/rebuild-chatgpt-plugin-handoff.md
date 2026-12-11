@@ -1,7 +1,7 @@
-# HETU plugin implementation handoff
+# rebuild plugin implementation handoff
 
 Date: 2026-09-27.
-Design: [hetu-chatgpt-plugin-spec.md](hetu-chatgpt-plugin-spec.md).
+Design: [rebuild-chatgpt-plugin-spec.md](rebuild-chatgpt-plugin-spec.md).
 Status: specification only; implementation has not started.
 
 ## Start here
@@ -11,12 +11,12 @@ The user intends to switch to GPT-5.6 for implementation. Do not change models o
 create another task unless requested. The design supports continued discussion;
 the presence of this handoff is not authorization to bypass "discuss first."
 
-The user wants an assistant that understands an outcome, chooses the right HETU
+The user wants an assistant that understands an outcome, chooses the right rebuild
 operations, and completes the workflow across any relevant sections. Do not shrink
 this into a read-only dashboard, a note-saving endpoint, an uploaded-export-only
 skill, or a collection of commands the user must micromanage.
 
-"Save to HETU" captures useful learning: core ideas, actual reasoning corrections,
+"Save to rebuild" captures useful learning: core ideas, actual reasoning corrections,
 intuition, how to think, examples, recognition cues, unresolved questions, and
 sources. Organize by subject/topic/concept, support any subject, and preserve full
 depth behind concise views. Repeated discussion should improve existing knowledge.
@@ -32,7 +32,7 @@ Maximum capability means a complete useful outcome, not indiscriminate activity.
   aspiration within this scope. Pursue it through learning and exam evidence;
   never represent a target as a guaranteed or already-achieved rank.
 - **Build relevant missing app features.** The user explicitly authorizes using
-  judgment to extend HETU wherever it materially helps preparation. Inventory gaps,
+  judgment to extend rebuild wherever it materially helps preparation. Inventory gaps,
   prioritize by learning benefit, and complete useful additions rather than merely
   listing them as suggestions. Routine additions do not need renewed approval.
 - **Use the Python backend.** Implement MCP, APIs, domain logic, and persistence
@@ -61,7 +61,7 @@ features first and build the missing pieces. Feature volume is not the objective
    replacement is documented as incomplete; complete required release verification
    rather than using the legacy backend as a shortcut.
 4. Define the first complete vertical workflow: authenticate -> capture discussion
-   -> persist -> display in HETU -> retrieve in a later ChatGPT Work conversation
+   -> persist -> display in rebuild -> retrieve in a later ChatGPT Work conversation
    -> revise without duplicating or losing history.
 5. Follow the remaining phases and acceptance cases in the specification. Each phase
    needs real working integration; all-section coverage remains the delivery target.
@@ -112,8 +112,8 @@ them. If provisioning becomes necessary, follow the applicable integration workf
 
 ## Suggested implementation-start prompt
 
-> Implement the HETU ChatGPT plugin according to
-> docs/hetu-chatgpt-plugin-spec.md and docs/hetu-chatgpt-plugin-handoff.md.
+> Implement the rebuild ChatGPT plugin according to
+> docs/rebuild-chatgpt-plugin-spec.md and docs/rebuild-chatgpt-plugin-handoff.md.
 > Preserve the full-app, intent-driven behavior and build relevant missing features
 > that help my preparation toward GATE AIR top 10. Make every new feature usable by
 > ChatGPT. Use the existing Python/FastAPI backend for MCP, APIs, domain logic, and

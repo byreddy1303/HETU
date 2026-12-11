@@ -1,6 +1,6 @@
-# HETU: the reasoning observatory
+# rebuild: the reasoning observatory
 
-HETU helps GATE CS learners turn answer evidence into diagnosis, retrieval, and fresh transfer. Its interface should make those connections tangible and keep actual study work readable.
+rebuild helps GATE CS learners turn answer evidence into diagnosis, retrieval, and fresh transfer. Its interface should make those connections tangible and keep actual study work readable.
 
 ## Directions considered
 
@@ -29,7 +29,7 @@ Mobile: navigation → copy → actions → sculpture → stage controls → exa
 ## Visual tokens
 
 - Observatory plum: `#251720`, the immersive stage and dashboard hero.
-- Deep garnet: `#98182B`, HETU's existing identity and primary daylight actions.
+- Deep garnet: `#98182B`, rebuild's existing identity and primary daylight actions.
 - Rose metal: `#EFA8A1`, illuminated geometry and active dark-stage controls.
 - Warm ivory: `#FFF5EC`, legible dark-stage typography.
 - Soft porcelain: `#F7F1EF`, daylight explanatory sections.

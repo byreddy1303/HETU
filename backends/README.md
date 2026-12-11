@@ -1,8 +1,8 @@
-# HETU backend
+# rebuild backend
 
 `python/` contains the FastAPI application API. The root React frontend and
 Capacitor Android app both use its shared online PostgreSQL database. Clerk
-verifies account sessions, with permanent HETU user IDs resolved in Postgres.
+verifies account sessions, with permanent rebuild user IDs resolved in Postgres.
 
 `typescript/` is the archived Supabase/Deno implementation. It is retained for
 migration and recovery evidence and excluded from deployments. It is not a

@@ -92,7 +92,7 @@ describe('planner execution links', () => {
         durationMin: 30
       })
     );
-    const params = new URL(href, 'https://hetu.test').searchParams;
+    const params = new URL(href, 'https://rebuild.test').searchParams;
 
     expect(params.get('subjectSlug')).toBe('all');
     expect(params.get('subjectSlugs')?.split(',').sort()).toEqual([

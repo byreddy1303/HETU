@@ -31,14 +31,14 @@ def _now() -> str:
 
 
 def default_data_dir() -> Path:
-    if os.environ.get("HETU_DATA_DIR"):
-        return Path(os.environ["HETU_DATA_DIR"]).expanduser().resolve()
+    if os.environ.get("REBUILD_DATA_DIR"):
+        return Path(os.environ["REBUILD_DATA_DIR"]).expanduser().resolve()
     if sys.platform == "darwin":
-        return Path.home() / "Library" / "Application Support" / "hetu"
+        return Path.home() / "Library" / "Application Support" / "rebuild"
     if sys.platform == "win32":
         app_data = os.environ.get("APPDATA") or str(Path.home() / "AppData" / "Roaming")
-        return Path(app_data) / "hetu"
-    return Path.home() / ".local" / "share" / "hetu"
+        return Path(app_data) / "rebuild"
+    return Path.home() / ".local" / "share" / "rebuild"
 
 
 def _write_status(directory: Path, value: dict) -> None:
@@ -179,7 +179,7 @@ def _icloud_directory() -> Path | None:
     if sys.platform != "darwin":
         return None
     base = Path.home() / "Library" / "Mobile Documents" / "com~apple~CloudDocs"
-    return base / "HetuBackups" if base.is_dir() else None
+    return base / "RebuildBackups" if base.is_dir() else None
 
 
 def backup_database(
@@ -197,12 +197,12 @@ def backup_database(
         previous = _read_status(source, directory)
         state = {**previous, "state": "running", "last_attempt_at": _now(), "last_error": None}
         _write_status(directory, state)
-        name = dt.datetime.now(dt.UTC).strftime("hetu_backup_%Y%m%d_%H%M%S_%f.db")
+        name = dt.datetime.now(dt.UTC).strftime("rebuild_backup_%Y%m%d_%H%M%S_%f.db")
         snapshot = directory / name
         temporary = directory / f".{name}.{uuid.uuid4().hex}.tmp"
         try:
             if not source.is_file():
-                raise BackupFailure("The local database is unavailable. Reopen HETU and try again.")
+                raise BackupFailure("The local database is unavailable. Reopen rebuild and try again.")
             with contextlib.closing(
                 sqlite3.connect(f"{source.as_uri()}?mode=ro", uri=True)
             ) as original:
@@ -231,7 +231,7 @@ def backup_database(
                 }
             )
             try:
-                _copy_verified(snapshot, directory / "hetu_latest.db")
+                _copy_verified(snapshot, directory / "rebuild_latest.db")
             except (OSError, BackupFailure):
                 state.update(
                     state="warning",
@@ -258,7 +258,7 @@ def backup_database(
                     )
             _write_status(directory, state)
             # Rotation happens only after a verified snapshot and its receipt exist.
-            for old in sorted(directory.glob("hetu_backup_*.db"), reverse=True)[keep_count:]:
+            for old in sorted(directory.glob("rebuild_backup_*.db"), reverse=True)[keep_count:]:
                 with contextlib.suppress(OSError):
                     old.unlink()
             return snapshot

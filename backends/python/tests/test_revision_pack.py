@@ -32,7 +32,7 @@ from app.services.revision_pack import (
 )
 from tests.test_learning_library import capture
 
-APP_URL = "https://hetu.example.test"
+APP_URL = "https://rebuild.example.test"
 
 
 async def seed(db):

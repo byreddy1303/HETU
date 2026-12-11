@@ -84,7 +84,7 @@ describe('structured Planner PYQ handoff', () => {
         plannerTimeBudgetMin: 24
       }
     });
-    const params = new URL(plannerPyqPrescriptionHref(first), 'https://hetu.test').searchParams;
+    const params = new URL(plannerPyqPrescriptionHref(first), 'https://rebuild.test').searchParams;
     expect(params.get('questionUids')).toBe('slow-2,wrong-1');
     expect(params.get('cohort')).toBe('exact-uid');
     expect(params.get('preset')).toBe('repair');
@@ -107,7 +107,7 @@ describe('structured Planner PYQ handoff', () => {
       subjectSlug: 'all',
       subjectSlugs: ['data-structure', 'c-programming']
     });
-    const params = new URL(plannerPyqPrescriptionHref(prescription), 'https://hetu.test')
+    const params = new URL(plannerPyqPrescriptionHref(prescription), 'https://rebuild.test')
       .searchParams;
     expect(params.get('subjectSlug')).toBe('all');
     expect(params.get('subjectSlugs')).toBe('data-structure,c-programming');

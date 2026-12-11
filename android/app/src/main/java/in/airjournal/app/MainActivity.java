@@ -12,7 +12,7 @@ import java.io.File;
 public class MainActivity extends BridgeActivity {
 
     private static final String APP_LINK_HOST = "hetu-app.vercel.app";
-    private static final String TAG = "HetuMainActivity";
+    private static final String TAG = "RebuildMainActivity";
     private static final String NATIVE_PREFS = "hetu_native_migrations";
     private static final String SERVICE_WORKER_CLEANUP_V1 = "service_worker_cleanup_v1";
 

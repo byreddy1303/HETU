@@ -161,7 +161,7 @@ export async function saveMemoryEntry(entry: StudyMemoryEntry): Promise<StudyMem
   const saved = await apiRequest<StudyMemoryEntry>(`/v1/study-memory/entries/${encodeURIComponent(entry.id)}`, {
     method: 'PUT', body: JSON.stringify(memoryWritePayload(entry))
   });
-  window.dispatchEvent(new Event('hetu:memory-saved'));
+  window.dispatchEvent(new Event('rebuild:memory-saved'));
   return saved;
 }
 

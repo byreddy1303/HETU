@@ -156,7 +156,7 @@ def key(value: str) -> str:
 
 
 def stable_id(kind: str, value: str) -> str:
-    return str(uuid5(NAMESPACE_URL, f"hetu:{kind}:{value}"))
+    return str(uuid5(NAMESPACE_URL, f"rebuild:{kind}:{value}"))
 
 
 def fingerprint(value: Any) -> str:

@@ -10,7 +10,7 @@
 <script>
   (function () {
     try {
-      var t = hetuLabStorage.getItem("la-hub::theme") || "dark";
+      var t = rebuildLabStorage.getItem("la-hub::theme") || "dark";
       document.documentElement.classList.add(t === "light" ? "light" : "dark");
     } catch (e) {
       document.documentElement.classList.add("dark");

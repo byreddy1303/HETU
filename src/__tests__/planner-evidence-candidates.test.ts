@@ -157,7 +157,7 @@ function snapshot(overrides: Partial<ReadinessSnapshot> = {}): ReadinessSnapshot
 }
 
 function exactUids(href: string | undefined): string[] {
-  const url = new URL(href ?? '/', 'https://hetu.test');
+  const url = new URL(href ?? '/', 'https://rebuild.test');
   return (url.searchParams.get('questionUids') ?? '').split(',').filter(Boolean);
 }
 

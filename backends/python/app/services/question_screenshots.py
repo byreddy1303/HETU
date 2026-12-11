@@ -1,4 +1,4 @@
-"""Persist question-only ChatGPT files in Hetu's existing inline image format."""
+"""Persist question-only ChatGPT files in rebuild's existing inline image format."""
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""Evidence retrieval for HETU sections; never invents derived scores."""
+"""Evidence retrieval for rebuild sections; never invents derived scores."""
 
 from __future__ import annotations
 
@@ -68,7 +68,7 @@ SECTION_COLLECTIONS: dict[str, tuple[str, ...]] = {
 def _collections(section: str) -> tuple[str, ...]:
     value = SECTION_COLLECTIONS.get(section)
     if value is None:
-        raise HTTPException(404, "Unknown HETU section")
+        raise HTTPException(404, "Unknown rebuild section")
     return value
 
 

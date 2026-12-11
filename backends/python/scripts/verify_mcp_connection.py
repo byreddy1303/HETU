@@ -1,4 +1,4 @@
-"""Read-only public checks for a deployed HETU MCP endpoint and OAuth issuer."""
+"""Read-only public checks for a deployed rebuild MCP endpoint and OAuth issuer."""
 
 from __future__ import annotations
 
@@ -43,7 +43,7 @@ def check_connection(client: httpx.Client, resource_url: str, issuer: str) -> di
         check("resource_audience", metadata.get("resource") == resource_url)
         check("authorization_server", issuer in metadata.get("authorization_servers", []))
         scopes = metadata.get("scopes_supported", [])
-        check("resource_scopes", {"hetu:read", "hetu:write"}.issubset(scopes), scopes)
+        check("resource_scopes", {"rebuild:read", "rebuild:write"}.issubset(scopes), scopes)
         # CIMD is an OAuth authorization-server capability, not an OIDC requirement.
         response = client.get(issuer.rstrip("/") + "/.well-known/oauth-authorization-server")
         check("issuer_discovery", response.status_code == 200, response.status_code)
@@ -53,7 +53,7 @@ def check_connection(client: httpx.Client, resource_url: str, issuer: str) -> di
         check("public_client_auth", "none" in auth.get("token_endpoint_auth_methods_supported", []))
         check("cimd_published", auth.get("client_id_metadata_document_supported") is True)
         scopes = auth.get("scopes_supported", [])
-        check("issuer_scopes", {"hetu:read", "hetu:write"}.issubset(scopes), scopes)
+        check("issuer_scopes", {"rebuild:read", "rebuild:write"}.issubset(scopes), scopes)
         response = client.post(
             resource_url,
             headers={"accept": "application/json, text/event-stream"},

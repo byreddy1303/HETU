@@ -29,11 +29,11 @@ from app.services.learning_library import (
 from app.services.records import patch_record, upsert_records
 from app.services.revision_pack import PackDraft, save_pack
 
-URL = os.getenv("HETU_TEST_DATABASE_URL")
+URL = os.getenv("REBUILD_TEST_DATABASE_URL")
 if URL:
     parsed = urlsplit(URL)
-    if parsed.hostname not in {"127.0.0.1", "localhost"} or parsed.path != "/hetu_test":
-        raise pytest.UsageError("Safety integration tests require local disposable hetu_test")
+    if parsed.hostname not in {"127.0.0.1", "localhost"} or parsed.path != "/rebuild_test":
+        raise pytest.UsageError("Safety integration tests require local disposable rebuild_test")
 pytestmark = pytest.mark.skipif(not URL, reason="Requires disposable migrated PostgreSQL")
 
 
@@ -177,7 +177,7 @@ async def test_recovery_concurrent_sessions_answers_and_stale_position(monkeypat
                     db,
                     owner_id=owner,
                     draft=recovery.SessionStart(idempotency_key="pg-recovery-start"),
-                    app_url="https://hetu.test",
+                    app_url="https://rebuild.test",
                 )
                 await db.commit()
                 return result
@@ -204,7 +204,7 @@ async def test_recovery_concurrent_sessions_answers_and_stale_position(monkeypat
                     owner_id=owner,
                     session_id=session["id"],
                     draft=draft,
-                    app_url="https://hetu.test",
+                    app_url="https://rebuild.test",
                 )
                 await db.commit()
                 return result
@@ -234,7 +234,7 @@ async def test_recovery_concurrent_sessions_answers_and_stale_position(monkeypat
                     owner_id=owner,
                     session_id=session["id"],
                     draft=draft.model_copy(update={"idempotency_key": "pg-other-key"}),
-                    app_url="https://hetu.test",
+                    app_url="https://rebuild.test",
                 )
             assert stale.value.status_code == 409
             await db.rollback()
@@ -274,7 +274,7 @@ async def test_revision_pack_concurrent_snapshot_creation_and_replay():
         async def save():
             async with factory() as db:
                 receipt = await save_pack(
-                    db, owner_id=owner, draft=draft, app_url="https://hetu.test"
+                    db, owner_id=owner, draft=draft, app_url="https://rebuild.test"
                 )
                 await db.commit()
                 return receipt
@@ -430,7 +430,7 @@ async def test_concept_links_use_postgres_identity_locks_and_revision_history():
                         },
                     ],
                 ),
-                app_url="https://hetu.example.test",
+                app_url="https://rebuild.example.test",
             )
             foundation_id, derived_id = saved["concept_ids"]
             relationship = ConceptLinkDraft(
@@ -496,7 +496,7 @@ async def test_evidence_links_concurrent_receipts_and_revisions():
             saved = await capture_learning(
                 db,
                 owner_id=owner,
-                app_url="https://hetu.test",
+                app_url="https://rebuild.test",
                 request=CaptureRequest.model_validate(
                     {
                         "idempotency_key": "pg-evidence-concept",

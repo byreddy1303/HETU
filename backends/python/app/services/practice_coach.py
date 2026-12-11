@@ -183,7 +183,7 @@ class NotebookBatch(Draft):
 
 
 def identity(kind, value):
-    return f"{kind}:{uuid5(NAMESPACE_URL, 'hetu-practice:' + value)}"
+    return f"{kind}:{uuid5(NAMESPACE_URL, 'rebuild-practice:' + value)}"
 
 
 def fingerprint(problem):

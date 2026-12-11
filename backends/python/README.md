@@ -1,4 +1,4 @@
-# Hetu Python API
+# rebuild Python API
 
 FastAPI + SQLAlchemy/asyncpg + Neon + Clerk + Upstash + R2.
 
@@ -99,11 +99,11 @@ Set `MCP_RESOURCE_URL`, `CLERK_OAUTH_ISSUER`, and an exact
 `MCP_ALLOWED_CLIENT_IDS` allowlist to mount Streamable HTTP at `/mcp`. The URL
 must be the canonical resource identifier advertised in OAuth protected resource
 metadata. Hosted connections require HTTPS. The Clerk OAuth application must
-issue `hetu:read` and `hetu:write` scopes and carry that resource identifier in
+issue `rebuild:read` and `rebuild:write` scopes and carry that resource identifier in
 the verified token audience. Tokens lacking an exact audience, approved client,
 required scope, or user subject are rejected. Opaque tokens must have explicit
 non-revoked/non-expired flags and a finite future Clerk `expiration`. MCP tools resolve the authenticated
-Clerk subject to HETU's internal owner ID; callers cannot supply another owner.
+Clerk subject to rebuild's internal owner ID; callers cannot supply another owner.
 
 The MCP server currently provides sourced learning capture/retrieval/revision,
 owner-checked concept links (related ideas, contrasts, extensions, and acyclic
@@ -112,16 +112,16 @@ search and individual answer submission, sourced revision pack build/save/list/d
 for mapped sections.
 PYQ detail hides its key by default; a quarantined key is never exposed. The
 bundled local plugin is under
-[`plugins/hetu-chatgpt`](../../plugins/hetu-chatgpt); its HTTP URL is a local
+[`plugins/rebuild-chatgpt`](../../plugins/rebuild-chatgpt); its HTTP URL is a local
 development endpoint until a production URL is verified. It has not been
 installed in ChatGPT or cleared for production writes. Whole-app actions,
 complete migration, and live OAuth reconnection remain release work tracked in
-[`docs/hetu-plugin-implementation.md`](../../docs/hetu-plugin-implementation.md).
+[`docs/rebuild-plugin-implementation.md`](../../docs/rebuild-plugin-implementation.md).
 
 ## Vercel
 
 Project: **hetu-python-api**. GitHub root directory: **backends/python**.
-The existing **hetu** Vite project remains separate and now uses the Python API
+The existing **rebuild** Vite project remains separate and now uses the Python API
 runtime. Its Clerk frontend requests use the configured Python proxy.
 
 Settings detect the Vercel deployment environment: Production uses `production`
@@ -148,7 +148,7 @@ credential boundaries, verification results, and remaining production work.
 ruff check app tests alembic scripts
 ruff format --check app tests alembic scripts
 pytest
-# Set HETU_TEST_DATABASE_URL to an isolated migrated PostgreSQL database.
+# Set REBUILD_TEST_DATABASE_URL to an isolated migrated PostgreSQL database.
 # Tests insert synthetic rows and attempt blocked destructive operations.
 # NEVER use a production database.
 pytest tests/test_postgres_safety.py

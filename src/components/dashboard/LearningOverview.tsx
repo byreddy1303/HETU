@@ -116,9 +116,9 @@ function OverviewData({
     };
     void load();
     window.addEventListener(LEARNING_UPDATED_EVENT, refresh);
-    window.addEventListener('hetu:memory-saved', refresh);
-    window.addEventListener('hetu:concept-reviews-updated', refresh);
-    window.addEventListener('hetu:workflows-updated', refresh);
+    window.addEventListener('rebuild:memory-saved', refresh);
+    window.addEventListener('rebuild:concept-reviews-updated', refresh);
+    window.addEventListener('rebuild:workflows-updated', refresh);
     window.addEventListener('focus', refresh);
     document.addEventListener('visibilitychange', visible);
     return () => {
@@ -127,9 +127,9 @@ function OverviewData({
       clearTimeout(debounce);
       clearTimeout(poll);
       window.removeEventListener(LEARNING_UPDATED_EVENT, refresh);
-      window.removeEventListener('hetu:memory-saved', refresh);
-      window.removeEventListener('hetu:concept-reviews-updated', refresh);
-      window.removeEventListener('hetu:workflows-updated', refresh);
+      window.removeEventListener('rebuild:memory-saved', refresh);
+      window.removeEventListener('rebuild:concept-reviews-updated', refresh);
+      window.removeEventListener('rebuild:workflows-updated', refresh);
       window.removeEventListener('focus', refresh);
       document.removeEventListener('visibilitychange', visible);
     };

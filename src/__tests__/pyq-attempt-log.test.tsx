@@ -248,7 +248,7 @@ describe('PYQ committed-attempt logging', () => {
     });
     vi.mocked(loadPyqManifest).mockResolvedValue(multiManifest);
     vi.mocked(globalThis.fetch).mockImplementation(async (input) => {
-      const pathname = new URL(String(input), 'https://hetu.test').pathname;
+      const pathname = new URL(String(input), 'https://rebuild.test').pathname;
       if (pathname === '/api/v1/pyq/manifest') return Response.json(multiManifest);
       if (pathname === '/api/v1/pyq/subjects/c-programming') {
         return Response.json({

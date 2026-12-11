@@ -1,4 +1,4 @@
-# HETU MCP connection and section actions
+# rebuild MCP connection and section actions
 
 The Python service exposes authenticated MCP at `/mcp` when the resource URL,
 Clerk OAuth issuer and approved client IDs are configured. The local plugin
@@ -8,7 +8,7 @@ package still targets `http://localhost:8000/mcp`; it is a development package.
 
 Public checks now return HTTP 200 for `/health/ready` (database and Redis `ok`)
 and `/.well-known/oauth-protected-resource/mcp`. The resource document advertises
-the production MCP audience, the proxied Clerk issuer and both HETU scopes. The
+the production MCP audience, the proxied Clerk issuer and both rebuild scopes. The
 issuer's `/__clerk/.well-known/oauth-authorization-server` advertises CIMD,
 S256 and public-client token authentication. CIMD is advertised in OAuth
 authorization-server metadata; it need not appear in OIDC discovery.
@@ -17,7 +17,7 @@ For ChatGPT's **Add custom MCP server** form, use:
 
 - Server URL: `https://hetu-python-api.vercel.app/mcp`.
 - Authentication: OAuth with Client ID Metadata Documents (CIMD).
-- Scopes: `hetu:read hetu:write offline_access`.
+- Scopes: `rebuild:read rebuild:write offline_access`.
 - Client ID/secret: leave manual credentials empty when using CIMD.
 
 In the production Clerk application's **Paths → Component paths**, select
@@ -36,7 +36,7 @@ request to the unavailable `accounts.hetu-app.vercel.app` account portal.
 ### An app-styled 404 at `/__clerk/oauth/authorize`
 
 The previous production PWA worker treated Clerk authorization navigations as
-app routes. It served cached `index.html`, and React rendered HETU's 404 even
+app routes. It served cached `index.html`, and React rendered rebuild's 404 even
 though the server correctly returned an OAuth redirect. Clerk and discovery
 paths must bypass both the PWA navigation fallback and the SPA rewrite. Sign-in
 must preserve Clerk's `redirect_url`, and a server continuation requires a full
@@ -96,7 +96,7 @@ No live ChatGPT grant, save, reload or reconnect has been verified.
 
 ## Production configuration
 
-Use the existing production Clerk application and its mapped HETU accounts.
+Use the existing production Clerk application and its mapped rebuild accounts.
 Do not create a replacement login application or remap owner IDs.
 
 Configure these server variables on the Python Vercel project:
@@ -114,12 +114,12 @@ resource audience. A website session token is not an MCP OAuth grant.
 
 For Clerk OAuth configuration:
 
-1. Add the custom `hetu:read` and `hetu:write` scopes.
+1. Add the custom `rebuild:read` and `rebuild:write` scopes.
 2. Pre-register the ChatGPT public client from
    `https://chatgpt.com/oauth/client.json`, with callback
-   `https://chatgpt.com/connector_platform_oauth_redirect` and the required HETU
+   `https://chatgpt.com/connector_platform_oauth_redirect` and the required rebuild
    scopes. Allow `offline_access` for reconnects; do not request account metadata
-   scopes for HETU study operations.
+   scopes for rebuild study operations.
 3. Publish Client ID Metadata Documents (CIMD) and restrict authorization to
    pre-registered clients. Keep PKCE required and opaque access tokens enabled.
 4. Enable resource audience inclusion and the learner consent flow. The audience
@@ -161,7 +161,7 @@ section records and `expected_revision` for a Planner day; use 0 only for
 creation. A successful result includes the persisted record, a receipt and an
 app link. The account comes from the authenticated subject, not tool input.
 
-Each write requires an `idempotency_key` and `hetu:write`. Retry an uncertain
+Each write requires an `idempotency_key` and `rebuild:write`. Retry an uncertain
 request with the same key and unchanged payload. A replay returns the original
 operation's snapshot even after later edits. Reusing a key with different content
 fails with 409. Read the section again to obtain its latest state.

@@ -1,4 +1,4 @@
-# HETU Local Desktop: Supercharged Roadmap & Agent Execution Log
+# rebuild Local Desktop: Supercharged Roadmap & Agent Execution Log
 
 **Current Status**: Efficient practice, selective review, notebook batches, and mistake-family repairs implemented alongside the vibrant workspace and personal GATE pilot; broader reviewed coverage and learning-effectiveness validation remain in progress
 **Target**: GATE CSE 2027 AIR < 100  
@@ -12,11 +12,11 @@
 
 ## 1. AI Integration Architecture: The "Ultimate Master Coach"
 
-To make an AI act as a true master coach (identifying root weaknesses, predicting rank impact, and prescribing exact daily interventions) rather than a generic chatbot, HETU requires four core pillars:
+To make an AI act as a true master coach (identifying root weaknesses, predicting rank impact, and prescribing exact daily interventions) rather than a generic chatbot, rebuild requires four core pillars:
 
 ```
 +-----------------------------------------------------------------------------------+
-|                            HETU Local Architecture                                |
+|                            rebuild Local Architecture                                |
 |                                                                                   |
 |  1. Flight Recorder Telemetry         2. SQLite Engine Aggregator                 |
 |  - Reading / Solving / Review Splits  - Negative mark hemorrhage calculation      |
@@ -39,7 +39,7 @@ To make an AI act as a true master coach (identifying root weaknesses, predictin
 |                                |                                                  |
 |                                v  (Tool Invocations via MCP / In-App API)         |
 |         +---------------------------------------------+                           |
-|         | Prescriptive Actions Executed in HETU       |                           |
+|         | Prescriptive Actions Executed in rebuild       |                           |
 |         | - Injects targeted blocks into Planner      |                           |
 |         | - Generates 3 custom reflex trigger drills  |                           |
 |         | - Adjusts FSRS spacing for fragile topics   |                           |
@@ -171,7 +171,7 @@ Details and limitations: [study-history-and-session-evidence.md](study-history-a
 - [ ] **4.2 Interactive Syllabus Dependency DAG**:
   - Interactive SVG prerequisite graph color-coded by empirical accuracy.
 - [ ] **4.3 Global Desktop Quick-Capture (`Cmd + Shift + H`)**:
-  - Floating borderless window over any application for instant screenshot/text clipping into HETU.
+  - Floating borderless window over any application for instant screenshot/text clipping into rebuild.
 - [ ] **4.4 macOS Menu Bar Focus Applet**:
   - Status bar widget showing current study block countdown and due reattempts count.
 

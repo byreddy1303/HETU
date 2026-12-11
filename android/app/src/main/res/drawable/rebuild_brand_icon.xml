@@ -6,7 +6,7 @@
     android:viewportHeight="108">
     <path
         android:fillColor="@color/colorPrimary"
-        android:pathData="M54,0 A54,54 0,1 1,54,108 A54,54 0,1 1,54,0 Z" />
+        android:pathData="M24,0 H84 A24,24 0,0 1,108,24 V84 A24,24 0,0 1,84,108 H24 A24,24 0,0 1,0,84 V24 A24,24 0,0 1,24,0 Z" />
     <group
         android:pivotX="54"
         android:pivotY="54"
@@ -19,7 +19,7 @@
             android:fillColor="@color/colorPrimary"
             android:pathData="M54,32 L61,39 L54,46 L47,39 Z" />
         <path
-            android:fillColor="@color/hetuGold"
+            android:fillColor="@color/rebuildGold"
             android:pathData="M54,34.5 L58.5,39 L54,43.5 L49.5,39 Z" />
     </group>
 </vector>

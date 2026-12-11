@@ -317,8 +317,8 @@ export default function LearningWorkflows() {
       if (document.visibilityState === 'visible') void load(true);
     };
     window.addEventListener(LEARNING_UPDATED_EVENT, changed);
-    window.addEventListener('hetu:memory-saved', changed);
-    window.addEventListener('hetu:workspace-changed', changed);
+    window.addEventListener('rebuild:memory-saved', changed);
+    window.addEventListener('rebuild:workspace-changed', changed);
     document.addEventListener('visibilitychange', visible);
     void load();
     return () => {
@@ -327,8 +327,8 @@ export default function LearningWorkflows() {
       clearTimeout(timer);
       refresh.current = () => {};
       window.removeEventListener(LEARNING_UPDATED_EVENT, changed);
-      window.removeEventListener('hetu:memory-saved', changed);
-      window.removeEventListener('hetu:workspace-changed', changed);
+      window.removeEventListener('rebuild:memory-saved', changed);
+      window.removeEventListener('rebuild:workspace-changed', changed);
       document.removeEventListener('visibilitychange', visible);
     };
   }, [userId]);

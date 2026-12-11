@@ -2,7 +2,7 @@
 """Verify the desktop MCP connection through the same launcher used by local AI clients.
 
 Run with the backend Python environment. All MCP tool calls are read-only; a custom
-HETU_DATA_DIR can be supplied to check an isolated workspace instead of the desktop.
+REBUILD_DATA_DIR can be supplied to check an isolated workspace instead of the desktop.
 """
 
 from __future__ import annotations
@@ -25,7 +25,7 @@ REQUIRED_TOOLS = {
     "get_capabilities",
     "search_knowledge",
     "get_concept",
-    "save_to_hetu",
+    "save_to_rebuild",
     "save_formula",
     "save_question",
     "save_test_analysis",
@@ -40,7 +40,7 @@ REQUIRED_TOOLS = {
 async def verify(node_command: str, data_dir: str | None = None) -> dict[str, Any]:
     env = dict(os.environ)
     if data_dir:
-        env["HETU_DATA_DIR"] = data_dir
+        env["REBUILD_DATA_DIR"] = data_dir
     params = StdioServerParameters(
         command=node_command,
         args=[str(REPOSITORY_ROOT / "scripts" / "mcp-local.cjs")],

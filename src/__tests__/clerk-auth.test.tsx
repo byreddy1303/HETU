@@ -88,7 +88,7 @@ it('keeps the OAuth continuation when additional verification is needed', async 
 
 it('returns an already signed-in learner to the original consent request', async () => {
   clerk.status = 'signed_in';
-  const returnPath = '/oauth-consent?client_id=synthetic&scope=hetu%3Aread&state=test%2Bvalue';
+  const returnPath = '/oauth-consent?client_id=synthetic&scope=rebuild%3Aread&state=test%2Bvalue';
   function Destination() {
     const location = useLocation();
     return <p>{location.pathname + location.search}</p>;

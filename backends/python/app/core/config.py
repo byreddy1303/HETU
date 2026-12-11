@@ -27,7 +27,7 @@ class Settings(BaseSettings):
         case_sensitive=False,
     )
 
-    app_name: str = "Hetu API"
+    app_name: str = "rebuild API"
     app_version: str = "1.0.0"
     environment: Environment = Field(default_factory=_default_environment)
     debug: bool = False
@@ -37,7 +37,7 @@ class Settings(BaseSettings):
     )
     api_prefix: str = "/v1"
 
-    database_url: SecretStr = SecretStr("sqlite+aiosqlite:///./hetu.db")
+    database_url: SecretStr = SecretStr("sqlite+aiosqlite:///./rebuild.db")
     database_pool_size: int = Field(default=5, ge=1, le=20)
     database_max_overflow: int = Field(default=5, ge=0, le=40)
     local_display_name: str = ""
@@ -77,8 +77,8 @@ class Settings(BaseSettings):
         default=None,
         validation_alias=AliasChoices("UPSTASH_REDIS_REST_TOKEN", "KV_REST_API_TOKEN"),
     )
-    redis_events_channel: str = "hetu:events:v1"
-    redis_jobs_key: str = "hetu:jobs:v1"
+    redis_events_channel: str = "rebuild:events:v1"
+    redis_jobs_key: str = "rebuild:jobs:v1"
     rate_limit_requests: int = Field(default=120, ge=1, le=10000)
     rate_limit_window_seconds: int = Field(default=60, ge=1, le=3600)
     rate_limit_fail_open: bool = True

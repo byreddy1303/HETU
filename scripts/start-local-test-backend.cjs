@@ -7,14 +7,14 @@ const { getLocalEnvironment } = require('../electron/runtime.cjs');
 
 const root = path.resolve(__dirname, '..');
 const backendDir = path.join(root, 'backends/python');
-const dataDir = fs.mkdtempSync(path.join(os.tmpdir(), 'hetu-skill-test-'));
+const dataDir = fs.mkdtempSync(path.join(os.tmpdir(), 'rebuild-skill-test-'));
 const python =
-  process.env.HETU_TEST_PYTHON ||
+  process.env.REBUILD_TEST_PYTHON ||
   [
     path.join(root, '.codex-tmp/desktop-runtime/python/bin/python3'),
     path.join(backendDir, '.venv/bin/python')
   ].find((candidate) => fs.existsSync(candidate));
-if (!python) throw new Error('Set HETU_TEST_PYTHON to the prepared backend interpreter.');
+if (!python) throw new Error('Set REBUILD_TEST_PYTHON to the prepared backend interpreter.');
 const env = getLocalEnvironment({ backendDir, dataDir });
 env.CORS_ORIGINS = 'http://127.0.0.1:18767';
 const child = spawn(

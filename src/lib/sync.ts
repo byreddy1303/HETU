@@ -77,7 +77,7 @@ function setupRealtimeChannel(userId: string): void {
       if (data?.sourceDeviceId === 'local-sqlite' && typeof window !== 'undefined') {
         // Domain records such as study_memory are fetched directly, outside
         // the table cache. Their views still need invalidation after MCP saves.
-        window.dispatchEvent(new Event('hetu:workspace-changed'));
+        window.dispatchEvent(new Event('rebuild:workspace-changed'));
       }
       const tables = data?.tables
         ?.map((item) => syncedTable(item))

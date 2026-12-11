@@ -27,9 +27,9 @@ import org.junit.runner.RunWith;
 public class ApkUpgradeProbeTest {
 
     private static final String ORIGIN = "https://hetu-app.vercel.app";
-    private static final String MARKER = "hetu-instrumentation-upgrade-probe-v1";
+    private static final String MARKER = "rebuild-instrumentation-upgrade-probe-v1";
     private static final String VALUE = "written-by-hosted-apk-before-bundled-upgrade";
-    private static final String STATUS = "__hetuUpgradeProbeStatus";
+    private static final String STATUS = "__rebuildUpgradeProbeStatus";
     private static final long TIMEOUT_MS = 10_000;
     private ActivityScenario<MainActivity> scenario;
 
@@ -66,11 +66,11 @@ public class ApkUpgradeProbeTest {
 
             if (seed) {
                 seedMarkers();
-                Log.i("HetuUpgradeProbe", "Seed passed: committed isolated storage markers at " + ORIGIN);
+                Log.i("RebuildUpgradeProbe", "Seed passed: committed isolated storage markers at " + ORIGIN);
             } else {
                 try {
                     verifyMarkers();
-                    Log.i("HetuUpgradeProbe", "Verify passed: hosted APK storage survived the bundled APK update at " + ORIGIN);
+                    Log.i("RebuildUpgradeProbe", "Verify passed: hosted APK storage survived the bundled APK update at " + ORIGIN);
                 } finally {
                     removeMarkers();
                 }

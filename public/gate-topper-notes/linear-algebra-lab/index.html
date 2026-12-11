@@ -9,7 +9,7 @@
 <script>
   (function () {
     try {
-      var t = hetuLabStorage.getItem("la-hub::theme") || "dark";
+      var t = rebuildLabStorage.getItem("la-hub::theme") || "dark";
       document.documentElement.classList.add(t === "light" ? "light" : "dark");
     } catch (e) { document.documentElement.classList.add("dark"); }
   })();
@@ -117,7 +117,7 @@
     root.classList.add("theme-switching");
     root.classList.remove("light", "dark");
     root.classList.add(next);
-    try { hetuLabStorage.setItem("la-hub::theme", next); } catch {}
+    try { rebuildLabStorage.setItem("la-hub::theme", next); } catch {}
     setTimeout(function () { root.classList.remove("theme-switching"); }, 360);
   });
 

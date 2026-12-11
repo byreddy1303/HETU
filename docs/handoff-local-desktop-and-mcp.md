@@ -6,18 +6,18 @@
 - `23893dc`: fix(desktop): fix backend startup crash, auth bypass, and route matching
 - `e227252`: feat(mcp): add local stdio mcp server for desktop and chatgpt integration
 **Branch**: `main` (synchronized with `origin/main`)  
-**Artifacts Built**: `release/mac-arm64/HETU.app`, `release/HETU-0.1.0-arm64.dmg`
+**Artifacts Built**: `release/mac-arm64/rebuild.app`, `release/rebuild-0.1.0-arm64.dmg`
 
 ---
 
 ## 1. What Shipped & Why
 
-HETU was originally architected as a distributed cloud SaaS (Vercel Edge, Neon Serverless Postgres in Singapore, Upstash Redis, Clerk OAuth 2.0). For a single learner preparing for GATE CS, this caused unnecessary latency, cold starts, screenshot upload limits, and complex OAuth handshakes for MCP.
+rebuild was originally architected as a distributed cloud SaaS (Vercel Edge, Neon Serverless Postgres in Singapore, Upstash Redis, Clerk OAuth 2.0). For a single learner preparing for GATE CS, this caused unnecessary latency, cold starts, screenshot upload limits, and complex OAuth handshakes for MCP.
 
-We successfully transformed HETU into a **100% self-contained local desktop application** with **native Model Context Protocol (MCP)** support for ChatGPT Plus and other AI agents:
+We successfully transformed rebuild into a **100% self-contained local desktop application** with **native Model Context Protocol (MCP)** support for ChatGPT Plus and other AI agents:
 
 1. **Instant Desktop App**: Built on Electron with embedded Python backend child process and SQLite WAL. Click the app icon, and it launches immediately with zero server management or terminal commands required.
-2. **Local SQLite Engine**: Stored at `~/Library/Application Support/hetu/hetu.db`. Reads and writes take < 1ms on NVMe SSD. Zero cloud bills.
+2. **Local SQLite Engine**: Stored at `~/Library/Application Support/rebuild/rebuild.db`. Reads and writes take < 1ms on NVMe SSD. Zero cloud bills.
 3. **Native MCP Server (`stdio`)**: Built on the open MCP standard (`backends/python/app/mcp_local.py`). Connects directly to the ChatGPT macOS app, Claude Desktop, Cursor, or ChatGPT Web without manual data entry.
 4. **Automated Test Question Ingestion**: AI automatically analyzes test screenshots, crops out answer keys/spoilers, catalogs the error type (`W-C`, `W-E`, `W-R`, `RBS`, `RBG`), logs questions into the Journal, and queues them for Day 3 and Day 7 spaced re-attempts.
 
@@ -38,7 +38,7 @@ We successfully transformed HETU into a **100% self-contained local desktop appl
 | **Packaging Config** | `package.json` | Bundles `backends/python` and `.venv` inside `extraResources`, configures `electron-builder` for macOS arm64. |
 
 ### 2.2 Local Storage & SQLite WAL
-* **Database path**: `~/Library/Application Support/hetu/hetu.db` (macOS)
+* **Database path**: `~/Library/Application Support/rebuild/rebuild.db` (macOS)
 * **Mode**: Write-Ahead Logging (`WAL`) enabled for high-concurrency between Electron app reads and MCP server writes.
 * **Identity**: `local_user` (bypasses Clerk authentication entirely).
 
@@ -62,7 +62,7 @@ We successfully transformed HETU into a **100% self-contained local desktop appl
 | `edit_planner_day` | Write | Adds, edits, splits, or removes study blocks. |
 | `search_knowledge` | Read | Searches concepts and notes by query or subject. |
 | `get_concept` | Read | Retrieves full explanation and prerequisite links for a concept. |
-| `save_to_hetu` | Write | Saves ideas and notes from conversations into HETU knowledge. |
+| `save_to_rebuild` | Write | Saves ideas and notes from conversations into rebuild knowledge. |
 | `get_profile` | Read | Returns the active local user profile (`local_user`). |
 | `get_capabilities` | Read | Returns supported schema versions and operational capabilities. |
 
@@ -87,7 +87,7 @@ We successfully transformed HETU into a **100% self-contained local desktop appl
 ### Running the Desktop App
 ```bash
 # Launch packaged app
-open release/mac-arm64/HETU.app
+open release/mac-arm64/rebuild.app
 
 # Or run in development mode
 npm run desktop
@@ -98,22 +98,22 @@ Create `~/Library/Application Support/OpenAI/ChatGPT/mcp_servers.json`:
 ```json
 {
   "mcpServers": {
-    "hetu": {
-      "command": "/Users/bkalyankrishnareddy/Desktop/hetu/backends/python/.venv/bin/python",
+    "rebuild": {
+      "command": "/Users/bkalyankrishnareddy/Desktop/rebuild/backends/python/.venv/bin/python",
       "args": ["-m", "app.mcp_local"],
-      "cwd": "/Users/bkalyankrishnareddy/Desktop/hetu/backends/python",
+      "cwd": "/Users/bkalyankrishnareddy/Desktop/rebuild/backends/python",
       "env": {
         "ENVIRONMENT": "local",
-        "DATABASE_URL": "sqlite+aiosqlite:////Users/bkalyankrishnareddy/Library/Application Support/hetu/hetu.db"
+        "DATABASE_URL": "sqlite+aiosqlite:////Users/bkalyankrishnareddy/Library/Application Support/rebuild/rebuild.db"
       }
     }
   }
 }
 ```
-Restart ChatGPT for Mac (`Cmd + Q`). The 17 HETU tools will appear under the tools icon.
+Restart ChatGPT for Mac (`Cmd + Q`). The 17 rebuild tools will appear under the tools icon.
 
 ### Connecting to ChatGPT Web (`chatgpt.com`)
-1. Keep the HETU desktop app running (API on `http://127.0.0.1:8765`).
+1. Keep the rebuild desktop app running (API on `http://127.0.0.1:8765`).
 2. Run tunnel:
    ```bash
    npx cloudflared tunnel --url http://127.0.0.1:8765
@@ -124,6 +124,6 @@ Restart ChatGPT for Mac (`Cmd + Q`). The 17 HETU tools will appear under the too
 
 ## 6. Known Items / Next Slices
 
-1. **Automated SQLite Backups**: Add a periodic snapshot cron or iCloud Drive / Google Drive symlink to keep `~/Library/Application Support/hetu/hetu.db` backed up off-device.
+1. **Automated SQLite Backups**: Add a periodic snapshot cron or iCloud Drive / Google Drive symlink to keep `~/Library/Application Support/rebuild/rebuild.db` backed up off-device.
 2. **Windows Packaging**: When building on Windows, execute `npm run desktop:build:win` with the bundled Python Windows virtualenv.
-3. **In-App MCP Status Badge**: Add a small indicator dot in HETU's top navigation bar that turns green when the local backend/MCP server receives writes.
+3. **In-App MCP Status Badge**: Add a small indicator dot in rebuild's top navigation bar that turns green when the local backend/MCP server receives writes.

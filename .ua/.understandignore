@@ -93,7 +93,7 @@
 # **/Tests/**/*.swift
 # **/Specs/**/*.swift
 
-# --- HETU architecture scan exclusions ---
+# --- rebuild architecture scan exclusions ---
 
 # Local secrets and machine-specific deployment state
 .env

@@ -1,4 +1,4 @@
-# HETU Metacognitive Architecture: The Cognitive Thinking Trace & Pattern Debugger Engine
+# rebuild Metacognitive Architecture: The Cognitive Thinking Trace & Pattern Debugger Engine
 
 **Target Benchmark**: GATE CSE 2027 AIR < 100  
 **Domain**: Metacognitive Reasoning, Error-Driven Constraint Relaxation, and Pattern Synthesis  
@@ -40,7 +40,7 @@ This engine treats the human brain as an executing compiler:
                          |
                          v
      +---------------------------------------+
-     | System 1: Fast Heuristic Match        |  <--- Target of HETU's Reflex Drills
+     | System 1: Fast Heuristic Match        |  <--- Target of rebuild's Reflex Drills
      | (Pattern recognition, intuition, cues)|
      +---------------------------------------+
                          |
@@ -82,7 +82,7 @@ Through empirical audit of GATE CSE papers (1990–2026), cognitive divergence r
 
 ```
 +----------------------------------------------------------------------------------------------------+
-|                                         HETU Desktop UI                                            |
+|                                         rebuild Desktop UI                                            |
 |                                                                                                    |
 |  [ PYQ Practice / Exam Mode ]                                                                      |
 |             |                                                                                      |
@@ -106,7 +106,7 @@ Through empirical audit of GATE CSE papers (1990–2026), cognitive divergence r
 |                                     |                                                              |
 |                                     v                                                              |
 |  +----------------------------------------------------------------------------------------------+  |
-|  | Local SQLite WAL Database (`~/Library/Application Support/hetu/hetu.db`)                     |  |
+|  | Local SQLite WAL Database (`~/Library/Application Support/rebuild/rebuild.db`)                     |  |
 |  |  * `cognitive_traces` (Individual reflections, flaws, heuristics, split times)               |  |
 |  |  * `cognitive_pattern_families` (Cross-subject mental trap clusters)                         |  |
 |  |  * `pattern_sprints` (Scheduled multi-question transfer tests)                               |  |
@@ -339,15 +339,15 @@ Return a STRICT JSON response adhering to this schema:
 
 ---
 
-## 8. Integration Map with Existing HETU Modules
+## 8. Integration Map with Existing rebuild Modules
 
-| Existing HETU Module | How It Is Upgraded by the Cognitive Thinking Engine |
+| Existing rebuild Module | How It Is Upgraded by the Cognitive Thinking Engine |
 |---|---|
-| [`src/components/pyq/PyqPracticeAnswer.tsx`](file:///Users/bkalyankrishnareddy/Desktop/hetu/src/components/pyq/PyqPracticeAnswer.tsx) | Intercepts wrong submissions and renders the Socratic Debrief Drawer before revealing the answer key. |
-| [`src/pages/Journal.tsx`](file:///Users/bkalyankrishnareddy/Desktop/hetu/src/pages/Journal.tsx) | Upgraded from a static note card into a structured **Mental Diff Card**: shows `My Initial Premise` vs `Flaw Point` vs `Corrected Rule`. |
-| [`src/pages/Patterns.tsx`](file:///Users/bkalyankrishnareddy/Desktop/hetu/src/pages/Patterns.tsx) | Upgraded into the **Cognitive Pattern Vault**: visualizes pattern clusters, total marks hemorrhaged per thinking bias, and includes a 1-click **Launch Pattern Sprint** action. |
-| [`src/components/planner/DayPlanModal.tsx`](file:///Users/bkalyankrishnareddy/Desktop/hetu/src/components/planner/DayPlanModal.tsx) | Planner automatically schedules a morning 20-minute **Pattern Sprint** whenever a pattern family reaches $\ge 3$ active occurrences. |
-| [`backends/python/app/mcp_study_tools.py`](file:///Users/bkalyankrishnareddy/Desktop/hetu/backends/python/app/mcp_study_tools.py) | Adds native MCP tools: `log_cognitive_trace`, `get_cognitive_fingerprint`, `prescribe_pattern_sprint`. |
+| [`src/components/pyq/PyqPracticeAnswer.tsx`](file:///Users/bkalyankrishnareddy/Desktop/rebuild/src/components/pyq/PyqPracticeAnswer.tsx) | Intercepts wrong submissions and renders the Socratic Debrief Drawer before revealing the answer key. |
+| [`src/pages/Journal.tsx`](file:///Users/bkalyankrishnareddy/Desktop/rebuild/src/pages/Journal.tsx) | Upgraded from a static note card into a structured **Mental Diff Card**: shows `My Initial Premise` vs `Flaw Point` vs `Corrected Rule`. |
+| [`src/pages/Patterns.tsx`](file:///Users/bkalyankrishnareddy/Desktop/rebuild/src/pages/Patterns.tsx) | Upgraded into the **Cognitive Pattern Vault**: visualizes pattern clusters, total marks hemorrhaged per thinking bias, and includes a 1-click **Launch Pattern Sprint** action. |
+| [`src/components/planner/DayPlanModal.tsx`](file:///Users/bkalyankrishnareddy/Desktop/rebuild/src/components/planner/DayPlanModal.tsx) | Planner automatically schedules a morning 20-minute **Pattern Sprint** whenever a pattern family reaches $\ge 3$ active occurrences. |
+| [`backends/python/app/mcp_study_tools.py`](file:///Users/bkalyankrishnareddy/Desktop/rebuild/backends/python/app/mcp_study_tools.py) | Adds native MCP tools: `log_cognitive_trace`, `get_cognitive_fingerprint`, `prescribe_pattern_sprint`. |
 
 ---
 
@@ -365,7 +365,7 @@ Return a STRICT JSON response adhering to this schema:
 ### Phase 3: The AI Diagnostic Pipeline (Local MCP + In-App API)
 - [ ] Implement `diagnose_thinking_trace` service in `backends/python/app/services/cognitive.py`.
 - [ ] Expose native stdio MCP tool `save_cognitive_trace` for ChatGPT Mac / Claude Desktop.
-- [ ] Support local API key fallback (OpenAI, Claude, local Ollama) in HETU Settings.
+- [ ] Support local API key fallback (OpenAI, Claude, local Ollama) in rebuild Settings.
 
 ### Phase 4: Pattern Vault & Far-Transfer Sprints (The Synthesis Layer)
 - [ ] Overhaul `src/pages/Patterns.tsx` with Cognitive Fingerprint visualizations and marks-lost metrics.

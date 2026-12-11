@@ -1,6 +1,6 @@
-# HETU for Android
+# rebuild for Android
 
-HETU uses Capacitor to package the existing React application as a native Android app. The web/PWA and Android builds share the same components, Dexie database, sync engine, authentication, and tests. Every APK contains its UI bundle locally; website deployments do not change installed Android apps. All UI, content, and native updates require a newly versioned APK installation.
+rebuild uses Capacitor to package the existing React application as a native Android app. The web/PWA and Android builds share the same components, Dexie database, sync engine, authentication, and tests. Every APK contains its UI bundle locally; website deployments do not change installed Android apps. All UI, content, and native updates require a newly versioned APK installation.
 
 The bundled app keeps `https://hetu-app.vercel.app` as its local WebView origin so users upgrading from the former live shell retain their session and origin-scoped storage. It does not load the website as its application shell.
 
@@ -41,13 +41,13 @@ npm run android:apk
 The debug APK is written to:
 
 ```text
-android/app/build/outputs/apk/debug/hetu.apk
+android/app/build/outputs/apk/debug/rebuild.apk
 ```
 
 Install it on a connected device with Android Studio, or with:
 
 ```bash
-adb install -r android/app/build/outputs/apk/debug/hetu.apk
+adb install -r android/app/build/outputs/apk/debug/rebuild.apk
 ```
 
 For iterative device work, use `npm run android:run`. To inspect the native project, use `npm run android:open`.
@@ -84,20 +84,20 @@ AIR_VERSION_CODE=20260913 AIR_VERSION_NAME=1.3.0 npm run android:release
 The production-signed direct-install artifact is:
 
 ```text
-android/app/build/outputs/apk/release/hetu-release.apk
+android/app/build/outputs/apk/release/rebuild-release.apk
 ```
 
 The same command also produces a debug-signed APK for friends whose existing
 direct-share installation uses the Android debug certificate:
 
 ```text
-android/app/build/outputs/apk/release/hetu-friend.apk
+android/app/build/outputs/apk/release/rebuild-friend.apk
 ```
 
 Install a friend update without clearing its data:
 
 ```bash
-adb install -r android/app/build/outputs/apk/release/hetu-friend.apk
+adb install -r android/app/build/outputs/apk/release/rebuild-friend.apk
 ```
 
 The checked-in local build version is `20260913` / `1.3.0` in
@@ -107,8 +107,8 @@ Increment `AIR_VERSION_CODE` for every distributed release and update the
 checked-in default. Android rejects lower-version updates, and website
 deployments never update these APKs.
 
-Use the same signing identity as the installed app: `hetu-release.apk` updates
-the production-signed release; `hetu-friend.apk` updates the debug-signed
+Use the same signing identity as the installed app: `rebuild-release.apk` updates
+the production-signed release; `rebuild-friend.apk` updates the debug-signed
 direct-share build. Do not uninstall to work around a signing or version error:
 an in-place update preserves local study data. If signing fails, check that
 `storeFile` in the gitignored `android/keystore.properties` still points to the

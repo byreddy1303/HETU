@@ -9,7 +9,7 @@
 <script>
   (function () {
     try {
-      var t = hetuLabStorage.getItem("la-hub::theme") || "dark";
+      var t = rebuildLabStorage.getItem("la-hub::theme") || "dark";
       document.documentElement.classList.add(t === "light" ? "light" : "dark");
     } catch (e) {
       document.documentElement.classList.add("dark");
@@ -425,12 +425,12 @@ const { useState, useEffect, useMemo, useRef, useCallback } = React;
 
 const MODULE_NUM = 8;
 
-/* hetuLabStorage helpers ─────────────────────────────────────────── */
+/* rebuildLabStorage helpers ─────────────────────────────────────────── */
 const lsGet = (k, fallback) => {
-  try { const v = hetuLabStorage.getItem(k); return v ? JSON.parse(v) : fallback; }
+  try { const v = rebuildLabStorage.getItem(k); return v ? JSON.parse(v) : fallback; }
   catch { return fallback; }
 };
-const lsSet = (k, v) => { try { hetuLabStorage.setItem(k, JSON.stringify(v)); } catch {} };
+const lsSet = (k, v) => { try { rebuildLabStorage.setItem(k, JSON.stringify(v)); } catch {} };
 
 function useConceptProgress(conceptNum, totalProblems) {
   const aKey = "gate_la_m" + MODULE_NUM + "_c" + conceptNum + "_attempted";

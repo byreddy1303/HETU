@@ -16,11 +16,11 @@ from app.services.test_analysis import TestAnalysisDraft as AnalysisDraft
 from app.services.test_analysis import save_test_analysis
 from tests.test_test_analysis import analysis
 
-URL = os.getenv("HETU_TEST_DATABASE_URL")
+URL = os.getenv("REBUILD_TEST_DATABASE_URL")
 if URL and (
-    urlsplit(URL).hostname not in {"127.0.0.1", "localhost"} or urlsplit(URL).path != "/hetu_test"
+    urlsplit(URL).hostname not in {"127.0.0.1", "localhost"} or urlsplit(URL).path != "/rebuild_test"
 ):
-    raise pytest.UsageError("Test analysis requires local disposable hetu_test")
+    raise pytest.UsageError("Test analysis requires local disposable rebuild_test")
 pytestmark = pytest.mark.skipif(not URL, reason="Requires disposable migrated PostgreSQL")
 
 
@@ -41,7 +41,7 @@ async def test_parallel_test_imports_create_one_atomic_handoff():
                     {**payload, "idempotency_key": f"capture-{owner}-{number % 2}"}
                 )
                 result = await save_test_analysis(
-                    db, owner_id=owner, draft=draft, app_url="https://hetu.test"
+                    db, owner_id=owner, draft=draft, app_url="https://rebuild.test"
                 )
                 await db.commit()
                 return result

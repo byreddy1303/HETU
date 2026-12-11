@@ -41,7 +41,7 @@ async def require_local_workspace(request: Request, settings: SettingsDep) -> No
         and loopback
     ):
         raise HTTPException(
-            403, "Local learning is available only in HETU's local desktop workspace."
+            403, "Local learning is available only in rebuild's local desktop workspace."
         )
 
 

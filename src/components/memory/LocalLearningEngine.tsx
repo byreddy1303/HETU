@@ -96,7 +96,7 @@ export default function LocalLearningEngine({
         if (mounted.current) setError(errorMessage(cause));
       });
     };
-    const events = [LEARNING_UPDATED_EVENT, 'hetu:memory-saved', 'hetu:workspace-changed', 'focus'];
+    const events = [LEARNING_UPDATED_EVENT, 'rebuild:memory-saved', 'rebuild:workspace-changed', 'focus'];
     const visible = () => {
       if (document.visibilityState === 'visible') update();
     };

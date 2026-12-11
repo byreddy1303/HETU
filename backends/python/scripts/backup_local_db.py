@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Automated, crash-safe SQLite backup with integrity verification and rotation.
 
-Uses SQLite's Online Backup API to safely capture a consistent snapshot of hetu.db
+Uses SQLite's Online Backup API to safely capture a consistent snapshot of rebuild.db
 even while the desktop application and MCP server are writing to it in WAL mode.
 """
 
@@ -18,12 +18,12 @@ from app.services.local_backup import backup_database, backup_status, default_da
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Backup HETU SQLite database safely.")
+    parser = argparse.ArgumentParser(description="Backup rebuild SQLite database safely.")
     parser.add_argument(
         "--source",
         type=Path,
-        default=default_data_dir() / "hetu.db",
-        help="Path to source hetu.db",
+        default=default_data_dir() / "rebuild.db",
+        help="Path to source rebuild.db",
     )
     parser.add_argument(
         "--backup-dir",
@@ -59,7 +59,7 @@ def main() -> None:
             print(f"WARNING: {status['last_error']}", file=sys.stderr)
     except Exception:
         print(
-            "ERROR: Backup did not complete. Check backup health in HETU Settings.", file=sys.stderr
+            "ERROR: Backup did not complete. Check backup health in rebuild Settings.", file=sys.stderr
         )
         sys.exit(1)
 

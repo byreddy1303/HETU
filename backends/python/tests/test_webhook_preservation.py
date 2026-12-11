@@ -72,9 +72,9 @@ async def test_deleted_identity_is_not_purged_or_resurrected_by_replayed_webhook
 async def test_webhooks_follow_migrated_identity_and_never_provision_unknown_users(db, monkeypatch):
     secret = "whsec_" + base64.b64encode(b"test-signing-key-not-for-production").decode()
     monkeypatch.setattr(get_settings(), "clerk_webhook_secret", SecretStr(secret))
-    db.add(User(id="permanent-hetu-id", email="before@example.com"))
+    db.add(User(id="permanent-rebuild-id", email="before@example.com"))
     await db.flush()
-    db.add(UserIdentity(user_id="permanent-hetu-id", provider="clerk", subject="clerk-subject"))
+    db.add(UserIdentity(user_id="permanent-rebuild-id", provider="clerk", subject="clerk-subject"))
     await db.commit()
 
     async def database():
@@ -86,7 +86,7 @@ async def test_webhooks_follow_migrated_identity_and_never_provision_unknown_use
                 "type": event_type,
                 "data": {
                     "id": subject,
-                    "external_id": "permanent-hetu-id",
+                    "external_id": "permanent-rebuild-id",
                     "primary_email_address_id": "email-id",
                     "email_addresses": [{"id": "email-id", "email_address": "after@example.com"}],
                     "username": "student",
@@ -115,7 +115,7 @@ async def test_webhooks_follow_migrated_identity_and_never_provision_unknown_use
                 response = await post(client, "unknown-" + event_type, event_type, "uninvited")
                 assert response.status_code == 204
             assert await db.get(User, "uninvited") is None
-            user = await db.get(User, "permanent-hetu-id")
+            user = await db.get(User, "permanent-rebuild-id")
             assert user.email == "before@example.com"
             assert user.deleted_at is None
 

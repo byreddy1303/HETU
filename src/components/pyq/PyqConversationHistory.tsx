@@ -19,7 +19,7 @@ function resultLabel(attempt: PyqAttemptRow): string {
   return 'Outcome unavailable';
 }
 
-/** The app view for answers committed through HETU's ChatGPT connection. */
+/** The app view for answers committed through rebuild's ChatGPT connection. */
 export default function PyqConversationHistory({ attempts }: { attempts: readonly PyqAttemptRow[] }) {
   const conversationAttempts = useMemo(
     () =>

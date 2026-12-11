@@ -1,9 +1,9 @@
 openapi: 3.1.0
 info:
-  title: HETU study workspace
+  title: rebuild study workspace
   version: 1.0.0
   description: >-
-    Operate the connected learner's HETU preparation workspace: retrieve
+    Operate the connected learner's rebuild preparation workspace: retrieve
     account evidence before acting, save useful learning with source
     attribution, and verify writes. Never invent attempts or mastery.
 servers:
@@ -12,7 +12,7 @@ paths:
   /me:
     get:
       operationId: getMe
-      summary: Identify the connected HETU account
+      summary: Identify the connected rebuild account
       responses:
         '200':
           description: Account identity

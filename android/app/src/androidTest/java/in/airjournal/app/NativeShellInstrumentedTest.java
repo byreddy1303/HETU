@@ -93,9 +93,9 @@ public class NativeShellInstrumentedTest {
     @Test
     public void localStorageAndIndexedDbSurviveOfflineReloadAtExistingOrigin() throws Exception {
         String token = UUID.randomUUID().toString();
-        storageKey = "hetu-native-test-" + token;
-        databaseName = "hetu-native-test-" + token;
-        statusKey = "__hetuNativeTest_" + token;
+        storageKey = "rebuild-native-test-" + token;
+        databaseName = "rebuild-native-test-" + token;
+        statusKey = "__rebuildNativeTest_" + token;
 
         evaluate("(() => {"
             + "localStorage.setItem(" + quote(storageKey) + ", " + quote(token) + ");"

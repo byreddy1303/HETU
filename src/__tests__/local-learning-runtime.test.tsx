@@ -12,7 +12,7 @@ vi.mock('@/hooks/useAuth', () => ({ useAuth: () => ({ userId: 'owner' }) }));
 vi.mock('@/lib/backend-config', () => ({ backendConfig: { isLocal: true } }));
 vi.mock('@/lib/db', () => ({ subscribeDb: vi.fn(() => vi.fn()) }));
 vi.mock('@/lib/local-learning-engine', () => ({
-  LEARNING_UPDATED_EVENT: 'hetu:local-learning-updated',
+  LEARNING_UPDATED_EVENT: 'rebuild:local-learning-updated',
   runLocalLearningEngine: vi.fn().mockResolvedValue({ state: 'idle' })
 }));
 

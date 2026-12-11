@@ -90,7 +90,7 @@ export default function LocalWorkspaceCard() {
         </div>
         <a
           className="text-[12.5px] text-accent underline underline-offset-4"
-          href="https://github.com/byreddy1303/HETU/blob/main/docs/local-desktop-mcp.md"
+          href="https://github.com/byreddy1303/rebuild/blob/main/docs/local-desktop-mcp.md"
           target="_blank"
           rel="noreferrer"
         >

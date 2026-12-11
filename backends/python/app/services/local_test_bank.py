@@ -21,9 +21,9 @@ def is_local_book(slug: object) -> bool:
 
 
 def _local_data_dir() -> Path | None:
-    if os.environ.get("ENVIRONMENT") != "local" or not os.environ.get("HETU_DATA_DIR"):
+    if os.environ.get("ENVIRONMENT") != "local" or not os.environ.get("REBUILD_DATA_DIR"):
         return None
-    return Path(os.environ["HETU_DATA_DIR"])
+    return Path(os.environ["REBUILD_DATA_DIR"])
 
 
 def local_test_bank_path() -> Path | None:

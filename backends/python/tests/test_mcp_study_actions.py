@@ -49,7 +49,7 @@ async def test_focused_actions_through_authenticated_mcp_and_existing_app_record
         environment="test",
         mcp_resource_url="http://testserver/mcp",
         clerk_oauth_issuer="https://clerk.example.test",
-        app_url="https://hetu.test",
+        app_url="https://rebuild.test",
         mcp_allowed_client_ids="https://chatgpt.com/oauth/client.json",
     )
 
@@ -59,7 +59,7 @@ async def test_focused_actions_through_authenticated_mcp_and_existing_app_record
         return AccessToken(
             token=token,
             client_id="https://chatgpt.com/oauth/client.json",
-            scopes=["hetu:read"] if token == "oat_read" else ["hetu:read", "hetu:write"],
+            scopes=["rebuild:read"] if token == "oat_read" else ["rebuild:read", "rebuild:write"],
             subject="user_b" if token == "oat_other" else "user_a",
             resource=settings.mcp_resource_url,
         )
@@ -117,7 +117,7 @@ async def test_focused_actions_through_authenticated_mcp_and_existing_app_record
                 transport=ASGITransport(app=transport), base_url="http://testserver"
             ) as client:
                 metadata = await client.get("/.well-known/oauth-protected-resource/mcp")
-                assert metadata.json()["scopes_supported"] == ["hetu:read", "hetu:write"]
+                assert metadata.json()["scopes_supported"] == ["rebuild:read", "rebuild:write"]
                 sequence = 0
 
                 async def call(name, arguments=None, token="oat_write"):
@@ -149,7 +149,7 @@ async def test_focused_actions_through_authenticated_mcp_and_existing_app_record
                 )
                 tools = {t["name"]: t for t in listed.json()["result"]["tools"]}
                 for name, fields in drafts.items():
-                    assert tools[name]["_meta"]["securitySchemes"][0]["scopes"] == ["hetu:write"]
+                    assert tools[name]["_meta"]["securitySchemes"][0]["scopes"] == ["rebuild:write"]
                     assert tools[name]["annotations"]["idempotentHint"] is True
                     assert tools[name]["annotations"]["openWorldHint"] is False
                     draft = {"idempotency_key": f"mcp-{name}", **fields}

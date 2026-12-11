@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Launch HETU after its India-time schedule, retrying failed starts at most every 5 minutes."""
+"""Launch rebuild after its India-time schedule, retrying failed starts at most every 5 minutes."""
 
 from __future__ import annotations
 
@@ -98,7 +98,7 @@ def launch_if_due(data_dir: Path, executable: Path, now: dt.datetime | None = No
     # No shell, no network, and no database write. The app reads the live agenda.
     child = subprocess.Popen(
         [str(executable), "--daily-brief"],
-        env={**os.environ, "HETU_DATA_DIR": str(data_dir)},
+        env={**os.environ, "REBUILD_DATA_DIR": str(data_dir)},
         stdin=subprocess.DEVNULL,
         stdout=subprocess.DEVNULL,
         stderr=subprocess.DEVNULL,

@@ -37,9 +37,9 @@ it('hydrates the embedded lab from the account and finishes online saving before
   let finish!: () => void;
   vi.mocked(saveLabValue).mockImplementation(() => new Promise<void>((resolve) => { finish = resolve; }));
   renderLab();
-  const frame = await screen.findByTitle('Linear Algebra lessons and practice') as HTMLIFrameElement & { hetuLabStorage: Storage };
-  expect(frame.hetuLabStorage.getItem('la-hub::theme')).toBe('light');
-  act(() => frame.hetuLabStorage.setItem('gate_la_m1_c1_attempted', '[1]'));
+  const frame = await screen.findByTitle('Linear Algebra lessons and practice') as HTMLIFrameElement & { rebuildLabStorage: Storage };
+  expect(frame.rebuildLabStorage.getItem('la-hub::theme')).toBe('light');
+  act(() => frame.rebuildLabStorage.setItem('gate_la_m1_c1_attempted', '[1]'));
   expect(saveLabValue).toHaveBeenCalledWith('account-a', 'gate_la_m1_c1_attempted', '[1]');
   fireEvent.click(screen.getByRole('link', { name: 'Back to notes' }));
   expect(screen.queryByText('Notes library')).toBeNull();

@@ -17,7 +17,7 @@ import com.google.firebase.messaging.RemoteMessage;
 import java.util.HashMap;
 import java.util.Map;
 
-/** Upgrades FCM alerts with HETU's notification-specific Android actions. */
+/** Upgrades FCM alerts with rebuild's notification-specific Android actions. */
 public class BuddyMessagingService extends MessagingService {
 
     static final String CHANNEL_ID = "buddy_messages";
@@ -101,7 +101,7 @@ public class BuddyMessagingService extends MessagingService {
                 .setAllowFreeFormInput(true)
                 .build();
             NotificationCompat.Action replyAction = new NotificationCompat.Action.Builder(
-                R.drawable.ic_stat_hetu,
+                R.drawable.ic_stat_rebuild,
                 context.getString(R.string.buddy_notification_reply),
                 replyPendingIntent
             )
@@ -159,7 +159,7 @@ public class BuddyMessagingService extends MessagingService {
                 continue;
             }
             builder.addAction(
-                new NotificationCompat.Action.Builder(R.drawable.ic_stat_hetu, label, pendingIntent)
+                new NotificationCompat.Action.Builder(R.drawable.ic_stat_rebuild, label, pendingIntent)
                     .setShowsUserInterface("open".equals(actionType))
                     .build()
             );
@@ -234,7 +234,7 @@ public class BuddyMessagingService extends MessagingService {
             PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE
         );
         NotificationCompat.Builder builder = new NotificationCompat.Builder(context, channelId)
-            .setSmallIcon(R.drawable.ic_stat_hetu)
+            .setSmallIcon(R.drawable.ic_stat_rebuild)
             .setColor(context.getColor(R.color.colorPrimary))
             .setContentTitle(title)
             .setContentText(body)

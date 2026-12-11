@@ -1,4 +1,4 @@
-# HETU
+# rebuild
 
 ## Backend
 
@@ -6,7 +6,7 @@ The current development target is the **local desktop app**: Electron, the Pytho
 
 The local foundation release adds one daily queue shared by Dashboard and Do now, budgeted recovery launches, live refresh after external SQLite commits, and visible verified-backup health. See [local foundation release](docs/local-foundation-release.md) for the architecture, verification gates, and remaining work.
 
-Build the self-contained local app on an Apple Silicon Mac with `npm install` followed by `npm run desktop:pack`. Desktop mode supplies its loopback API configuration at build time and bundles a pinned Python runtime; no hosted account or private frontend environment file is required. The verified packaging target is macOS arm64. The local workspace lives at `~/Library/Application Support/hetu/hetu.db`; use `HETU_DATA_DIR` for an isolated installation or test workspace.
+Build the self-contained local app on an Apple Silicon Mac with `npm install` followed by `npm run desktop:pack`. Desktop mode supplies its loopback API configuration at build time and bundles a pinned Python runtime; no hosted account or private frontend environment file is required. The verified packaging target is macOS arm64. The local workspace lives at `~/Library/Application Support/rebuild/rebuild.db`; use `REBUILD_DATA_DIR` for an isolated installation or test workspace.
 
 Local-first, multi-user GATE PYQ analysis app. Captures every PYQ decision as an immutable performance event, offers optional structured Journal analysis (pattern / trigger / root cause), schedules spaced re-attempts, supports focused one-to-one buddy study, and surfaces one weekly upstream weakness. An optional Telegram bot can deliver one daily study-only digest.
 
@@ -170,7 +170,7 @@ After the first Vercel deploy, put the resulting URL into `.deploy.env` as `VITE
 
 ## Android
 
-HETU ships from the same codebase as a Capacitor Android app. Create `.env.capacitor.local` from the template, then run:
+rebuild ships from the same codebase as a Capacitor Android app. Create `.env.capacitor.local` from the template, then run:
 
 ```bash
 npm run android:apk

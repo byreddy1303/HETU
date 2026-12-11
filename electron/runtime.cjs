@@ -5,16 +5,16 @@ const http = require('node:http');
 const net = require('node:net');
 const { spawn, spawnSync } = require('node:child_process');
 
-const BACKEND_PORT = Number(process.env.HETU_BACKEND_PORT || 8765);
+const BACKEND_PORT = Number(process.env.REBUILD_BACKEND_PORT || 8765);
 if (!Number.isInteger(BACKEND_PORT) || BACKEND_PORT < 1 || BACKEND_PORT > 65535) {
-  throw new Error('HETU_BACKEND_PORT must be a valid local TCP port.');
+  throw new Error('REBUILD_BACKEND_PORT must be a valid local TCP port.');
 }
 
 function getLocalDataDir({ env = process.env, platform = process.platform, homedir = os.homedir() } = {}) {
-  if (env.HETU_DATA_DIR) return path.resolve(env.HETU_DATA_DIR);
-  if (platform === 'darwin') return path.join(homedir, 'Library', 'Application Support', 'hetu');
-  if (platform === 'win32') return path.join(env.APPDATA || path.join(homedir, 'AppData', 'Roaming'), 'hetu');
-  return path.join(env.XDG_CONFIG_HOME || path.join(homedir, '.config'), 'hetu');
+  if (env.REBUILD_DATA_DIR) return path.resolve(env.REBUILD_DATA_DIR);
+  if (platform === 'darwin') return path.join(homedir, 'Library', 'Application Support', 'rebuild');
+  if (platform === 'win32') return path.join(env.APPDATA || path.join(homedir, 'AppData', 'Roaming'), 'rebuild');
+  return path.join(env.XDG_CONFIG_HOME || path.join(homedir, '.config'), 'rebuild');
 }
 
 function getBackendDir({ resourcesPath, projectRoot = path.resolve(__dirname, '..') } = {}) {
@@ -29,10 +29,10 @@ function getLocalEnvironment({ backendDir, dataDir = getLocalDataDir(), staticDi
   const result = {
     ...env,
     // Both desktop and stdio MCP use this location, independent of their working directory.
-    HETU_DATA_DIR: resolvedDataDir,
+    REBUILD_DATA_DIR: resolvedDataDir,
     ENVIRONMENT: 'local',
     MAINTENANCE_MODE: 'false',
-    DATABASE_URL: `sqlite+aiosqlite:///${path.join(resolvedDataDir, 'hetu.db').replaceAll('\\', '/')}`,
+    DATABASE_URL: `sqlite+aiosqlite:///${path.join(resolvedDataDir, 'rebuild.db').replaceAll('\\', '/')}`,
     APP_URL: `http://127.0.0.1:${BACKEND_PORT}`,
     API_URL: `http://127.0.0.1:${BACKEND_PORT}`,
     CORS_ORIGINS: `http://localhost:5173,http://127.0.0.1:${BACKEND_PORT},http://localhost:${BACKEND_PORT}`,

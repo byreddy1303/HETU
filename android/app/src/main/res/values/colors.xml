@@ -3,7 +3,7 @@
     <color name="colorPrimary">#244ED0</color>
     <color name="colorPrimaryDark">#F3F7FF</color>
     <color name="colorAccent">#244ED0</color>
-    <color name="hetuPaper">#F3F7FF</color>
-    <color name="hetuInk">#142445</color>
-    <color name="hetuGold">#FFD166</color>
+    <color name="rebuildPaper">#F3F7FF</color>
+    <color name="rebuildInk">#142445</color>
+    <color name="rebuildGold">#FFD166</color>
 </resources>

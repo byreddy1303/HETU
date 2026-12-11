@@ -12,7 +12,7 @@ from app.services.records import lock_identity
 
 
 async def resolve_identity(db: AsyncSession, identity: Identity) -> Identity:
-    """Resolve an external login subject to Hetu's permanent database user ID."""
+    """Resolve an external login subject to rebuild's permanent database user ID."""
     subject = identity.provider_subject or identity.user_id
     provider = identity.provider.strip().lower()
     if not provider or not subject:
@@ -47,7 +47,7 @@ async def resolve_identity(db: AsyncSession, identity: Identity) -> Identity:
     )
     if mapping is None:
         # Preserve legacy rows that used the provider subject as the user id, but
-        # never provision a new HETU account just because a provider session exists.
+        # never provision a new rebuild account just because a provider session exists.
         user = await db.get(User, subject)
         if user is None:
             if provider == "local":

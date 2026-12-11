@@ -62,13 +62,13 @@ def register_study_tools(
     )
     security = {
         "securitySchemes": [
-            {"type": "oauth2", "scopes": ["hetu:write"]} if authenticated else {"type": "noauth"}
+            {"type": "oauth2", "scopes": ["rebuild:write"]} if authenticated else {"type": "noauth"}
         ]
     }
 
     async def run(draft: StudyAction) -> dict[str, Any]:
         async with get_session_factory()() as db:
-            owner = await authorize(db, "hetu:write")
+            owner = await authorize(db, "rebuild:write")
             try:
                 result = await execute_action(
                     db,
@@ -103,7 +103,7 @@ def register_study_tools(
 
     @server.tool(
         description=(
-            "Create or revise a formula in HETU. Read the current version before editing; "
+            "Create or revise a formula in rebuild. Read the current version before editing; "
             "use expected_version 0 for creation. Review and mastery evidence are preserved."
         ),
         annotations=annotations,
@@ -159,7 +159,7 @@ def register_study_tools(
 
     read_security = {
         "securitySchemes": [
-            {"type": "oauth2", "scopes": ["hetu:read"]} if authenticated else {"type": "noauth"}
+            {"type": "oauth2", "scopes": ["rebuild:read"]} if authenticated else {"type": "noauth"}
         ]
     }
     read_annotations = ToolAnnotations(read_only_hint=True)
@@ -177,7 +177,7 @@ def register_study_tools(
     async def edit_planner_day(draft: PlannerDraft) -> dict[str, Any]:
         if draft.available_min is None and draft.protected_buffer_min is None:
             async with get_session_factory()() as db:
-                owner = await authorize(db, "hetu:write")
+                owner = await authorize(db, "rebuild:write")
                 row = await db.scalar(
                     select(Record).where(
                         Record.owner_id == owner,
@@ -206,7 +206,7 @@ def register_study_tools(
     )
     async def get_planner_day(plan_date: str) -> dict[str, Any]:
         async with get_session_factory()() as db:
-            owner = await authorize(db, "hetu:read")
+            owner = await authorize(db, "rebuild:read")
             row = await db.scalar(
                 select(Record).where(
                     Record.owner_id == owner,
@@ -252,7 +252,7 @@ def register_study_tools(
 
     @server.tool(
         description=(
-            "Save a new or existing question to the HETU Journal and practice queue. "
+            "Save a new or existing question to the rebuild Journal and practice queue. "
             "Supports subject, topic, question/answer text, outcome (e.g. W-C, R, W-E, W-R), "
             "root cause, pattern name, trigger cue, and automatically schedules recovery."
         ),
@@ -271,7 +271,7 @@ def register_study_tools(
     )
     async def get_journal_question(question_id: str) -> dict[str, Any]:
         async with get_session_factory()() as db:
-            owner = await authorize(db, "hetu:read")
+            owner = await authorize(db, "rebuild:read")
             row = await db.scalar(
                 select(Record).where(
                     Record.owner_id == owner,

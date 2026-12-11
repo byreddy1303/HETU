@@ -5,9 +5,9 @@ import pytest
 
 from scripts.verify_mcp_connection import check_connection
 
-RESOURCE = "https://api.hetu.test/mcp"
-ISSUER = "https://hetu.test/__clerk"
-METADATA = "https://api.hetu.test/.well-known/oauth-protected-resource/mcp"
+RESOURCE = "https://api.rebuild.test/mcp"
+ISSUER = "https://rebuild.test/__clerk"
+METADATA = "https://api.rebuild.test/.well-known/oauth-protected-resource/mcp"
 
 
 def public_server(failure: str | None = None) -> httpx.Client:
@@ -20,7 +20,7 @@ def public_server(failure: str | None = None) -> httpx.Client:
                 json={
                     "resource": "https://other.test/mcp" if failure == "audience" else RESOURCE,
                     "authorization_servers": [ISSUER],
-                    "scopes_supported": ["hetu:read", "hetu:write"],
+                    "scopes_supported": ["rebuild:read", "rebuild:write"],
                 },
             )
         if request.url.path.endswith("/.well-known/openid-configuration"):
@@ -34,7 +34,7 @@ def public_server(failure: str | None = None) -> httpx.Client:
                     "code_challenge_methods_supported": ["S256"],
                     "token_endpoint_auth_methods_supported": ["none"],
                     "client_id_metadata_document_supported": failure != "cimd",
-                    "scopes_supported": ["hetu:read", "hetu:write"],
+                    "scopes_supported": ["rebuild:read", "rebuild:write"],
                 },
             )
         assert request.method == "POST" and str(request.url) == RESOURCE

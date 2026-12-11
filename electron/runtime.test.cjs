@@ -8,9 +8,9 @@ const { EventEmitter } = require('node:events');
 const { getLocalDataDir, getLocalEnvironment, getPythonRuntime, assertPortAvailable, requestReadiness, launchBackend } = require('./runtime.cjs');
 
 test('desktop and MCP preserve the existing Mac database path regardless of cwd', () => {
-  assert.equal(getLocalDataDir({ platform: 'darwin', homedir: '/Users/kalyan', env: {} }), '/Users/kalyan/Library/Application Support/hetu');
+  assert.equal(getLocalDataDir({ platform: 'darwin', homedir: '/Users/kalyan', env: {} }), '/Users/kalyan/Library/Application Support/rebuild');
   const env = getLocalEnvironment({ backendDir: '/backend', dataDir: '/profile with spaces', env: {} });
-  assert.equal(env.DATABASE_URL, 'sqlite+aiosqlite:////profile with spaces/hetu.db');
+  assert.equal(env.DATABASE_URL, 'sqlite+aiosqlite:////profile with spaces/rebuild.db');
   assert.equal(env.APP_URL, 'http://127.0.0.1:8765');
   assert.equal(env.ENVIRONMENT, 'local');
 });
@@ -28,13 +28,13 @@ test('local configuration overrides inherited hosted connections and maintenance
 });
 
 test('explicit data directory and platform defaults support independent installations', () => {
-  assert.equal(getLocalDataDir({ env: { HETU_DATA_DIR: '/test/workspace' } }), '/test/workspace');
-  assert.equal(getLocalDataDir({ platform: 'linux', homedir: '/home/me', env: { XDG_CONFIG_HOME: '/config' } }), '/config/hetu');
-  assert.equal(getLocalDataDir({ platform: 'win32', homedir: '/home/me', env: { APPDATA: '/roaming' } }), '/roaming/hetu');
+  assert.equal(getLocalDataDir({ env: { REBUILD_DATA_DIR: '/test/workspace' } }), '/test/workspace');
+  assert.equal(getLocalDataDir({ platform: 'linux', homedir: '/home/me', env: { XDG_CONFIG_HOME: '/config' } }), '/config/rebuild');
+  assert.equal(getLocalDataDir({ platform: 'win32', homedir: '/home/me', env: { APPDATA: '/roaming' } }), '/roaming/rebuild');
 });
 
 test('packaged Python is selected without mixing another virtual environment', (t) => {
-  const resources = fs.mkdtempSync(path.join(os.tmpdir(), 'hetu-runtime-'));
+  const resources = fs.mkdtempSync(path.join(os.tmpdir(), 'rebuild-runtime-'));
   t.after(() => fs.rmSync(resources, { recursive: true, force: true }));
   const python = path.join(resources, 'python-runtime', 'bin', 'python3.12');
   fs.mkdirSync(path.dirname(python), { recursive: true });

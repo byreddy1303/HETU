@@ -10,7 +10,7 @@ function Runtime({ children }: { children: ReactNode }) {
   const { isLoaded: userLoaded, user } = useUser();
   const [bound, setBound] = useState(false);
   // Clerk's subject and session identify this binding; the API returns a
-  // different, permanent HETU UUID for application records.
+  // different, permanent rebuild UUID for application records.
   const boundIdentity = useRef<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [retry, setRetry] = useState(0);
@@ -140,7 +140,7 @@ function LocalRuntime({ children }: { children: ReactNode }) {
       loaded: true,
       user: {
         id: 'local_user',
-        email: 'local@hetu.internal',
+        email: 'local@rebuild.internal',
         username: 'local_learner',
         user_metadata: {
           first_name: 'Local',

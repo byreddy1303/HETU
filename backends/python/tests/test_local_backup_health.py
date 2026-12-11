@@ -20,7 +20,7 @@ def make_database(path: Path) -> None:
 
 
 def test_health_preserves_last_good_snapshot_after_a_failure(tmp_path, monkeypatch):
-    source, folder = tmp_path / "hetu.db", tmp_path / "backups"
+    source, folder = tmp_path / "rebuild.db", tmp_path / "backups"
     make_database(source)
     snapshot = local_backup.backup_database(source, folder, sync_icloud=False)
     healthy = local_backup.backup_status(source, folder)
@@ -45,7 +45,7 @@ def test_health_preserves_last_good_snapshot_after_a_failure(tmp_path, monkeypat
 
 
 def test_cloud_copy_failure_is_visible_without_claiming_remote_backup(tmp_path, monkeypatch):
-    source, folder, cloud = tmp_path / "hetu.db", tmp_path / "backups", tmp_path / "cloud"
+    source, folder, cloud = tmp_path / "rebuild.db", tmp_path / "backups", tmp_path / "cloud"
     make_database(source)
     monkeypatch.setattr(local_backup, "_icloud_directory", lambda: cloud)
     original_copy = local_backup._copy_verified
@@ -66,14 +66,14 @@ def test_cloud_copy_failure_is_visible_without_claiming_remote_backup(tmp_path, 
 
 
 def test_lock_rotation_and_missing_snapshot_health(tmp_path):
-    source, folder = tmp_path / "hetu.db", tmp_path / "backups"
+    source, folder = tmp_path / "rebuild.db", tmp_path / "backups"
     make_database(source)
     with local_backup._backup_lock(folder):
         with pytest.raises(local_backup.BackupBusy):
             local_backup.backup_database(source, folder, sync_icloud=False)
     for _ in range(3):
         snapshot = local_backup.backup_database(source, folder, keep_count=2, sync_icloud=False)
-    assert len(list(folder.glob("hetu_backup_*.db"))) == 2
+    assert len(list(folder.glob("rebuild_backup_*.db"))) == 2
     snapshot.unlink()
     status = local_backup.backup_status(source, folder)
     assert status["state"] == "error"
@@ -81,7 +81,7 @@ def test_lock_rotation_and_missing_snapshot_health(tmp_path):
 
 
 def test_backup_endpoints_reject_hosted_and_remote_clients(tmp_path):
-    source = tmp_path / "hetu.db"
+    source = tmp_path / "rebuild.db"
     make_database(source)
     app = FastAPI()
     app.include_router(local_backups.router, prefix="/v1/local-backups")

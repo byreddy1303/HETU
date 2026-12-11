@@ -29,8 +29,8 @@ function createMemoryStorage(): Storage {
 const registry = globalThis as typeof globalThis & {
   [key: symbol]: Storage | undefined;
 };
-const runtimeStorageKey = Symbol.for('hetu.runtimeStorage');
-const runtimeSessionStorageKey = Symbol.for('hetu.runtimeSessionStorage');
+const runtimeStorageKey = Symbol.for('rebuild.runtimeStorage');
+const runtimeSessionStorageKey = Symbol.for('rebuild.runtimeSessionStorage');
 
 // Keep one RAM cache across hot reloads and test module resets. A full page
 // reload still creates a fresh JavaScript realm and therefore a fresh cache.

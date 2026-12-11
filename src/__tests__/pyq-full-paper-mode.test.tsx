@@ -85,7 +85,7 @@ describe('authentic PYQ full-paper mode', () => {
     vi.stubGlobal('scrollTo', vi.fn());
     usePyqPreferencesStore.getState().reset();
     vi.spyOn(globalThis, 'fetch').mockImplementation(async (input, init) => {
-      const url = new URL(String(input), 'https://hetu.test');
+      const url = new URL(String(input), 'https://rebuild.test');
       if (url.pathname === '/api/v1/pyq/manifest') return Response.json(manifest);
       if (url.pathname === '/api/v1/pyq/subjects/operating-systems') {
         return Response.json({

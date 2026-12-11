@@ -174,7 +174,7 @@ export interface StudySession {
   launch?: PlannerPyqBlockLaunch;
   /** Immutable-summary receipt derived from linked attempt evidence. */
   result?: PlannerPyqBlockResult;
-  /** Execution facts are filled by linked Hetu sessions or an explicit completion. */
+  /** Execution facts are filled by linked rebuild sessions or an explicit completion. */
   execution?: {
     sessionId: string | null;
     startedAt: string | null;

@@ -28,12 +28,12 @@ async def test_guidance_survives_refresh_and_links_real_response_to_recovery(db)
         db,
         owner_id="learner",
         request=CaptureRequest.model_validate(capture()),
-        app_url="https://hetu.test",
+        app_url="https://rebuild.test",
     )
     review = await create_review(
         db,
         owner_id="learner",
-        app_url="https://hetu.test",
+        app_url="https://rebuild.test",
         draft=ReviewDraft(
             idempotency_key="concept-help-test",
             concept_id=saved["concept_ids"][0],
@@ -95,7 +95,7 @@ async def test_recall_records_actual_assistance_and_transfer_provenance(db) -> N
         db,
         owner_id="learner",
         request=CaptureRequest.model_validate(capture()),
-        app_url="https://hetu.test",
+        app_url="https://rebuild.test",
     )
     await db.commit()
     draft = ReviewDraft(
@@ -107,9 +107,9 @@ async def test_recall_records_actual_assistance_and_transfer_provenance(db) -> N
         evaluation_guidance="Normalize all hypothesis weights.",
         question_origin="saved_note",
     )
-    review = await create_review(db, owner_id="learner", draft=draft, app_url="https://hetu.test")
+    review = await create_review(db, owner_id="learner", draft=draft, app_url="https://rebuild.test")
     await db.commit()
-    assert (await create_review(db, owner_id="learner", draft=draft, app_url="https://hetu.test"))[
+    assert (await create_review(db, owner_id="learner", draft=draft, app_url="https://rebuild.test"))[
         "idempotent_replay"
     ] is True
     assert await list_reviews(db, owner_id="another") == []
@@ -171,7 +171,7 @@ async def test_recall_records_actual_assistance_and_transfer_provenance(db) -> N
     transfer = await create_review(
         db,
         owner_id="learner",
-        app_url="https://hetu.test",
+        app_url="https://rebuild.test",
         draft=ReviewDraft(
             idempotency_key="transfer-bayes-1",
             concept_id=saved["concept_ids"][0],

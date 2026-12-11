@@ -27,7 +27,7 @@ PREFIX = "skill-diagnosis:"
 
 
 def identity(kind: str, value: str) -> str:
-    return f"{kind}:{uuid5(NAMESPACE_URL, 'hetu-skill:' + value)}"
+    return f"{kind}:{uuid5(NAMESPACE_URL, 'rebuild-skill:' + value)}"
 
 
 class StartDiagnosis(BaseModel):

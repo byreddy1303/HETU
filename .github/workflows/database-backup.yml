@@ -32,8 +32,8 @@ jobs:
           set -euo pipefail
           test -n "$BACKUP_DATABASE_URL"
           test -n "$BLOB_READ_WRITE_TOKEN"
-          mkdir -p "$RUNNER_TEMP/hetu-pg-tools"
-          cat > "$RUNNER_TEMP/hetu-pg-tools/pg_dump" <<'PY'
+          mkdir -p "$RUNNER_TEMP/rebuild-pg-tools"
+          cat > "$RUNNER_TEMP/rebuild-pg-tools/pg_dump" <<'PY'
           #!/usr/bin/env python3
           import os
           import subprocess
@@ -58,15 +58,15 @@ jobs:
           ]
           raise SystemExit(subprocess.run(command, env=container_env).returncode)
           PY
-          chmod 700 "$RUNNER_TEMP/hetu-pg-tools/pg_dump"
-          export PATH="$RUNNER_TEMP/hetu-pg-tools:$PATH"
+          chmod 700 "$RUNNER_TEMP/rebuild-pg-tools/pg_dump"
+          export PATH="$RUNNER_TEMP/rebuild-pg-tools:$PATH"
           stamp="$(date -u +%Y-%m-%d)"
           name="github-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
-          python backends/python/scripts/backup_database.py backup "$RUNNER_TEMP/hetu-backup"
+          python backends/python/scripts/backup_database.py backup "$RUNNER_TEMP/rebuild-backup"
           python backends/python/scripts/encrypt_database_backup.py encrypt \
-            "$RUNNER_TEMP/hetu-backup" \
+            "$RUNNER_TEMP/rebuild-backup" \
             backends/python/config/backup-recipient.pub \
             "$RUNNER_TEMP/$name.aesgcm"
-          rm -rf "$RUNNER_TEMP/hetu-backup"
+          rm -rf "$RUNNER_TEMP/rebuild-backup"
           python backends/python/scripts/upload_database_backup.py \
             "$RUNNER_TEMP/$name.aesgcm" "backups/$stamp/$name.aesgcm"

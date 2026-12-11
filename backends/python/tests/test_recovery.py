@@ -20,7 +20,7 @@ from tests.test_pyq_catalog import install_catalog, sample_question
 
 NOW = datetime(2026, 10, 10, 18, 31, tzinfo=UTC)  # 11 October in Kolkata
 TODAY = date(2026, 10, 11)
-APP = "https://hetu.test"
+APP = "https://rebuild.test"
 
 
 async def setup(db, monkeypatch):

@@ -39,7 +39,7 @@ PYQ, Learning Memory, skill, recall, and follow-up systems without a model accou
   checkpoint and review reserve, show a quiet reminder in the timed workspace,
   and display completed-exam aggregates without changing answers or auto-skipping.
 
-## Each future HETU chat visit
+## Each future rebuild chat visit
 
 The user explicitly requested a standing local mistake-log check. The repository
 and current task workspace `AGENTS.md` record that request. Run:
@@ -51,7 +51,7 @@ python3 scripts/practice-visit.py --include-context
 The helper verifies loopback local storage, reads the log, prepares supported
 packs, and reports uncovered groups. It retains existing packs, drafts, and due
 dates. `--inspect-only` performs no writes. This runs when an assistant actively
-handles a HETU visit; it is not a background chat-open trigger.
+handles a rebuild visit; it is not a background chat-open trigger.
 
 The initial catalog covers address translation, page faults/replacement, MMU
 permissions, context switches, Hamming distance, CRC, Ethernet backoff, window
@@ -110,7 +110,7 @@ and after-answer flags never rewrite historical PYQ receipts. The existing
 SQLite backup/recovery workflow includes the new private records.
 
 The recent-history window is bounded at 2,500 records per collection and reports
-incompleteness. It cannot establish exposure outside HETU. Micro-drill timing is
+incompleteness. It cannot establish exposure outside rebuild. Micro-drill timing is
 the current foreground interval, excluding hidden-tab time; reloading starts a
 new interval. Assistance is self-reported. Counts do not certify mastery, compare
 matched difficulty, establish learning gains, or predict a rank. Unmapped mistake

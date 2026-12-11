@@ -1,7 +1,7 @@
-# Architecture Handoff: Migrating HETU from Cloud SaaS to a 100% Local Desktop App (macOS & Windows)
+# Architecture Handoff: Migrating rebuild from Cloud SaaS to a 100% Local Desktop App (macOS & Windows)
 
 **Date**: 2026-10-14  
-**Project**: HETU (High-Efficiency Test Understanding & Spaced Retrieval System for GATE CS)  
+**Project**: rebuild (High-Efficiency Test Understanding & Spaced Retrieval System for GATE CS)  
 **Target Audience**: Astra (Senior Systems & Desktop Architect)  
 **Objective**: Review the current cloud architecture and design the optimal transition to a completely local, zero-cloud desktop application for 1–2 users (Mac & Windows) with native Local Storage and full Model Context Protocol (MCP) support.
 
@@ -9,7 +9,7 @@
 
 ## 1. Executive Summary & Why We Are Pivoting
 
-HETU is an active study workspace built specifically for GATE Computer Science preparation. It tracks question attempts, mistake DNA (conceptual, calculation, misread, formula, strategy), spaced retrieval schedules (Day 3 / Day 7 re-attempts), syllabus progress, and daily study planning.
+rebuild is an active study workspace built specifically for GATE Computer Science preparation. It tracks question attempts, mistake DNA (conceptual, calculation, misread, formula, strategy), spaced retrieval schedules (Day 3 / Day 7 re-attempts), syllabus progress, and daily study planning.
 
 ### The Problem with the Current Cloud SaaS Stack
 1. **Extreme Over-Engineering for 2 Users**:
@@ -31,9 +31,9 @@ HETU is an active study workspace built specifically for GATE Computer Science p
 ### The New Vision: 100% Local Desktop Application
 * **Zero Cloud Bills & Zero Infrastructure Ops**: No Vercel, Neon, Upstash, or Clerk accounts.
 * **Instantaneous Latency**: Reads and writes to local SQLite on an NVMe SSD take **< 1ms**.
-* **Direct File System Storage**: Full-resolution test screenshots saved locally in `~/Library/Application Support/Hetu/images/` (Mac) or `%APPDATA%\Hetu\images\` (Windows).
+* **Direct File System Storage**: Full-resolution test screenshots saved locally in `~/Library/Application Support/rebuild/images/` (Mac) or `%APPDATA%\rebuild\images\` (Windows).
 * **Native Local MCP**: Direct `stdio` pipe connection to Claude Desktop, Cursor, Antigravity, and local LLMs, plus a 1-command localhost tunnel for ChatGPT Web.
-* **Data Ownership & Privacy**: A single SQLite file (`hetu.db`) that can be backed up to iCloud Drive, Google Drive, or a private GitHub repository.
+* **Data Ownership & Privacy**: A single SQLite file (`rebuild.db`) that can be backed up to iCloud Drive, Google Drive, or a private GitHub repository.
 
 ---
 
@@ -41,7 +41,7 @@ HETU is an active study workspace built specifically for GATE Computer Science p
 
 ### 2.1 Repository Structure
 ```
-hetu/
+rebuild/
 ├── src/                          # Frontend (React 18, Vite, TypeScript, Tailwind CSS)
 │   ├── components/               # UI components (pyq, journal, readiness, planner, etc.)
 │   ├── lib/                      # Domain logic (attempt timeline, mistake DNA, sync, dexie db)
@@ -98,7 +98,7 @@ We need Astra to evaluate and propose the best concrete strategy across the foll
   * *Pros*: Predictable Chromium rendering, established packaging tooling (`electron-builder`), easy integration with local Node.js or spawned Python.
   * *Cons*: Large bundle size (~120 MB), 150MB+ idle RAM.
 * **Option C: Hybrid Local Service + PWA / Local Browser App**
-  * *Pros*: Zero desktop framework overhead; run `hetu start` (or a double-clickable macOS `.command` / `.app` wrapper) that runs FastAPI + SQLite and opens the browser to `localhost`.
+  * *Pros*: Zero desktop framework overhead; run `rebuild start` (or a double-clickable macOS `.command` / `.app` wrapper) that runs FastAPI + SQLite and opens the browser to `localhost`.
   * *Cons*: Doesn't feel like a standalone dock/taskbar app unless saved as a Chrome/Safari Web App (PWA).
 * **Question for Astra**: Which packaging path provides the smoothest development, update, and multi-platform (Mac & Windows) experience for 2 users?
 
@@ -107,7 +107,7 @@ We need Astra to evaluate and propose the best concrete strategy across the foll
 * SQLite has full JSON support via SQLite JSON1 functions.
 * Can we switch directly to **SQLite (via `aiosqlite`)** or an embedded database like **DuckDB** or **PGlite** (embedded Postgres WASM/Node)?
 * How should we store screenshot images?
-  * *Recommendation*: Move away from storing base64 strings in the DB. Store original and cropped images as `.webp` files in the OS app data directory (`~/Library/Application Support/Hetu/images/`), storing only relative paths (`file_path`) in SQLite.
+  * *Recommendation*: Move away from storing base64 strings in the DB. Store original and cropped images as `.webp` files in the OS app data directory (`~/Library/Application Support/rebuild/images/`), storing only relative paths (`file_path`) in SQLite.
 
 ### Dimension 3: Local MCP Server Integration
 * **For Claude Desktop / Cursor / Antigravity / Windsurf**:
@@ -130,7 +130,7 @@ We need Astra to evaluate and propose the best concrete strategy across the foll
 ### Dimension 5: Data Sharing & Backup Between the Two Users
 * The two users are friends studying for the same exam.
 * Should they:
-  1. Maintain completely independent local databases, with a 1-click **Export / Import Pack (`.hetupack` JSON + image zip)** to share question sets, mock tests, and revision notes?
+  1. Maintain completely independent local databases, with a 1-click **Export / Import Pack (`.rebuildpack` JSON + image zip)** to share question sets, mock tests, and revision notes?
   2. Or have an optional Git-based / folder-based sync (e.g., placing the SQLite file or export folder in iCloud Drive / Google Drive)?
 
 ---

@@ -90,7 +90,7 @@ async def test_personal_workspace_requires_loopback_client_and_trusted_origin(
 @pytest.mark.asyncio
 async def test_local_postgres_does_not_bypass_hosted_auth():
     settings = Settings(
-        _env_file=None, environment="local", database_url="postgresql://localhost/hetu"
+        _env_file=None, environment="local", database_url="postgresql://localhost/rebuild"
     )
     request = Request({"type": "http", "method": "GET", "path": "/v1/me", "headers": []})
     with pytest.raises(HTTPException) as error:
@@ -102,7 +102,7 @@ async def test_local_postgres_does_not_bypass_hosted_auth():
 async def test_desktop_static_serves_deep_links_but_never_secrets_or_missing_apis(tmp_path):
     root = tmp_path / "dist"
     root.mkdir()
-    (root / "index.html").write_text("<html>HETU</html>")
+    (root / "index.html").write_text("<html>rebuild</html>")
     (root / "logo.svg").write_text("<svg/>")
     (tmp_path / "secret.txt").write_text("secret")
     (root / ".env").write_text("SECRET=value")
@@ -110,7 +110,7 @@ async def test_desktop_static_serves_deep_links_but_never_secrets_or_missing_api
     app = FastAPI()
     app.include_router(desktop_static_router(str(root)))
     async with AsyncClient(transport=ASGITransport(app=app), base_url="http://local") as client:
-        assert (await client.get("/journal")).text == "<html>HETU</html>"
+        assert (await client.get("/journal")).text == "<html>rebuild</html>"
         assert (await client.get("/library/concepts/123")).status_code == 200
         assert (await client.get("/logo.svg")).text == "<svg/>"
         for path in [

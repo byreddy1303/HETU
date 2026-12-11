@@ -1,5 +1,5 @@
 // Deterministic pick of one compact, high-energy quote per calendar day.
-// Most lines are original HETU copy. The four character quotes are
+// Most lines are original rebuild copy. The four character quotes are
 // deliberately short, accurately attributed, and kept as a small accent.
 
 export interface QuotePreset {

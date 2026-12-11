@@ -45,7 +45,7 @@ export interface SkillDiagnosis {
   skill: Skill;
 }
 export function notifySkillChange() {
-  window.dispatchEvent(new Event('hetu:memory-saved'));
+  window.dispatchEvent(new Event('rebuild:memory-saved'));
 }
 export const loadSkills = (signal?: AbortSignal) =>
   apiRequest<SkillOverview>('/v1/skill-coach', { signal });

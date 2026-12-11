@@ -42,7 +42,7 @@ MANIFEST = {
 
 def build_app(monkeypatch, tmp_path, db):
     monkeypatch.setenv("ENVIRONMENT", "local")
-    monkeypatch.setenv("HETU_DATA_DIR", str(tmp_path))
+    monkeypatch.setenv("REBUILD_DATA_DIR", str(tmp_path))
     monkeypatch.setattr(routes, "_INDEX_CACHE", None)
     imported = local_question(
         id=UID,

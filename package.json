@@ -40,7 +40,7 @@
     "native:sync": "npm run build:native && cap sync android",
     "android:open": "npm run native:sync && cap open android",
     "android:run": "npm run native:sync && cap run android",
-    "android:apk": "npm run native:sync && bash scripts/android-gradle.sh assembleDebug && cp android/app/build/outputs/apk/debug/app-debug.apk android/app/build/outputs/apk/debug/hetu.apk",
+    "android:apk": "npm run native:sync && bash scripts/android-gradle.sh assembleDebug && cp android/app/build/outputs/apk/debug/app-debug.apk android/app/build/outputs/apk/debug/rebuild.apk",
     "android:release": "npm run native:sync && bash scripts/build-android-release.sh",
     "android:test": "npm run native:sync && bash scripts/android-gradle.sh connectedDebugAndroidTest",
     "android:bundle": "npm run native:sync && bash scripts/android-gradle.sh bundleRelease",
@@ -111,7 +111,7 @@
   },
   "build": {
     "beforePack": "./electron/before-pack.cjs",
-    "appId": "com.hetu.app",
+    "appId": "com.rebuild.app",
     "productName": "rebuild",
     "directories": {
       "output": "release"

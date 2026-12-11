@@ -74,7 +74,7 @@ export default function LinearAlgebraLab() {
         </div>
         {blocker.state === 'blocked' && <p role="status">Finishing your save before leaving the lab…</p>}
         <iframe title="Linear Algebra lessons and practice"
-          ref={(frame) => { if (frame) Object.assign(frame, { hetuLabStorage: lab.store.storage }); }}
+          ref={(frame) => { if (frame) Object.assign(frame, { rebuildLabStorage: lab.store.storage }); }}
           src={`/gate-topper-notes/linear-algebra-lab/${labPage(params.get('module'))}?storage=online-v1`}
           className="min-h-[75dvh] flex-1 rounded-lg border border-border bg-bg" />
       </>}

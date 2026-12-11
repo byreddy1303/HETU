@@ -14,8 +14,8 @@ from app.core.config import Settings
 
 # OAuth scopes mirror the MCP scopes so connected clients (MCP or GPT Actions)
 # get the same read/write boundary on the REST API.
-OAUTH_READ_SCOPE = "hetu:read"
-OAUTH_WRITE_SCOPE = "hetu:write"
+OAUTH_READ_SCOPE = "rebuild:read"
+OAUTH_WRITE_SCOPE = "rebuild:write"
 _SAFE_METHODS = frozenset({"GET", "HEAD", "OPTIONS"})
 
 
@@ -86,7 +86,7 @@ class _WebSocketAuthRequest:
 def _enforce_oauth_scopes(
     request: Request | WebSocket | _WebSocketAuthRequest, payload: dict[str, object]
 ) -> None:
-    """Require hetu:read on OAuth tokens, plus hetu:write for unsafe methods."""
+    """Require rebuild:read on OAuth tokens, plus rebuild:write for unsafe methods."""
     raw_scope = payload.get("scope")
     if isinstance(raw_scope, str):
         scopes = set(raw_scope.split())

@@ -258,7 +258,7 @@ describe('learning workflows', () => {
     expect(await screen.findByRole('alert')).toHaveTextContent('Model unavailable.');
     expect(screen.getByRole('link', { name: 'Settings' })).toHaveAttribute('href', '/settings');
     vi.mocked(getLocalLearningActions).mockResolvedValue({ items: [upcoming], latest_results: [] });
-    act(() => window.dispatchEvent(new Event('hetu:workspace-changed')));
+    act(() => window.dispatchEvent(new Event('rebuild:workspace-changed')));
     await waitFor(() =>
       expect(screen.getByRole('button', { name: 'Ready or due (0)' })).toBeInTheDocument()
     );

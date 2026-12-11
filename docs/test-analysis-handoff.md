@@ -1,14 +1,14 @@
-# Save a test analysis from ChatGPT into Hetu
+# Save a test analysis from ChatGPT into rebuild
 
 The authenticated Python MCP exposes `save_test_analysis`, `list_test_analyses`
 and `get_test_analysis`. The same domain serves `/v1/test-analyses` in the app.
 The learner can ask in the conversation that contains their test screenshots:
 
-> Save this test to Hetu. Log every question, save the concepts we discussed,
+> Save this test to rebuild. Log every question, save the concepts we discussed,
 > formulas and recognition cues, and add every question to Re-attempts with a
 > question-only screenshot. Keep the analysis and next steps together.
 
-Open **Mocks → Saved test analyses** in Hetu to continue the review.
+Open **Mocks → Saved test analyses** in rebuild to continue the review.
 
 ## What is saved
 
@@ -98,4 +98,4 @@ with `backends/python/scripts/verify_mcp_connection.py`.
 A real ChatGPT OAuth grant and screenshot save require the learner's connected
 account. Local transport tests and passing discovery checks do not establish
 that the learner has completed that account flow. See
-[MCP connection instructions](hetu-mcp-connection.md).
+[MCP connection instructions](rebuild-mcp-connection.md).

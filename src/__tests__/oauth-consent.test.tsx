@@ -11,7 +11,7 @@ import OAuthConsentPage from '@/pages/OAuthConsent';
 afterEach(cleanup);
 
 it('retains the complete consent request when a signed-out user needs to sign in', async () => {
-  const returnPath = '/oauth-consent?client_id=synthetic&scope=hetu%3Aread+hetu%3Awrite&state=test%2Bvalue';
+  const returnPath = '/oauth-consent?client_id=synthetic&scope=rebuild%3Aread+rebuild%3Awrite&state=test%2Bvalue';
   function SignInDestination() {
     const location = useLocation();
     return <p>{new URLSearchParams(location.search).get('redirect_url')}</p>;

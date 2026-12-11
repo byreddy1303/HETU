@@ -47,7 +47,7 @@ const SEARCH_URL = `${SOURCE_ROOT}/question-search-index.json`;
 const ANSWERS_URL = `${SOURCE_ROOT}/data/answers/answers_by_question_uid_v1.json`;
 const UNSUPPORTED_URL = `${SOURCE_ROOT}/data/answers/unsupported_question_uids_v1.json`;
 const EXAMSIDE_ROOT = 'https://questions.examside.com';
-const USER_AGENT = 'HETU personal PYQ archive builder/1.0';
+const USER_AGENT = 'rebuild personal PYQ archive builder/1.0';
 const IMAGE_OVERRIDES = new Map([
   [
     'http://gatecse.in/w/images/c/c5/2012_12.png',
@@ -394,7 +394,7 @@ const EXAMSIDE_CSE_SUBJECTS = {
   'computer-organization': ['coa', 'COA']
 };
 
-// ExamSIDE's chapter pages are broader than HETU's GATE CSE Digital Logic
+// ExamSIDE's chapter pages are broader than rebuild's GATE CSE Digital Logic
 // syllabus. Every exclusion here is audited from the question text; converter,
 // memory, logic-family, communication-code, and architecture questions are never
 // admitted merely because a source site filed them below a digital heading.
@@ -1759,7 +1759,7 @@ async function main() {
           }
         ],
         notes: [
-          'Question content is bundled for the private, invite-only HETU practice experience.',
+          'Question content is bundled for the private, invite-only rebuild practice experience.',
           'Every supplemental book carries an explicit GATE-level, mixed-level, or above-GATE difficulty band.',
           'GATE IT excludes Other / Optional material outside the current CSE syllabus.',
           'GATE DA/AI includes only Algorithms, Data Structures, DBMS, Discrete Mathematics, Linear Algebra, Calculus, and Probability chapters that overlap GATE CSE.',

@@ -1,18 +1,18 @@
-# HETU ChatGPT plugin: product and behavior specification
+# rebuild ChatGPT plugin: product and behavior specification
 
 Status: design specification; no plugin, MCP endpoint, or new app feature has been implemented by this document.
 Date: 2026-09-27.
-Implementation handoff: [hetu-chatgpt-plugin-handoff.md](hetu-chatgpt-plugin-handoff.md).
+Implementation handoff: [rebuild-chatgpt-plugin-handoff.md](rebuild-chatgpt-plugin-handoff.md).
 
 ## 1. User intent and agreed direction
 
-The user wants ChatGPT to operate HETU competently across the entire application.
+The user wants ChatGPT to operate rebuild competently across the entire application.
 They should describe an outcome in ordinary language, including a vague statement,
 and ChatGPT should determine the relevant context, use the appropriate sections,
 carry out the necessary actions, and check the result. The user should not need to
 name sections, tools, database fields, or intermediate steps.
 
-The user's central requirement is: "anything related to hetu it should be able to
+The user's central requirement is: "anything related to rebuild it should be able to
 do it for me efficiently in every section" and "without losing the main context."
 The request includes identifying overlooked needs and using multiple sections
 intelligently. Maximum capability means completing the intended outcome well;
@@ -23,17 +23,17 @@ Agreed product decisions:
 - Optimize preparation toward the user's GATE target of AIR top 10. This supersedes
   the older AIR <100 aspiration for this project scope. Treat rank as the ambition;
   evaluate progress using actual learning and exam evidence, not a guaranteed rank.
-- Cover all HETU sections, with reads and meaningful writes wherever applicable.
+- Cover all rebuild sections, with reads and meaningful writes wherever applicable.
 - Build missing app features when they materially support this preparation goal.
   The current screen list and data model are not a ceiling on the implementation.
-  Every new learning capability must be usable through ChatGPT as well as HETU.
+  Every new learning capability must be usable through ChatGPT as well as rebuild.
 - Use the existing Python/FastAPI backend in `backends/python` for the new MCP server,
   APIs, business logic, and persistence operations. Do not implement the new backend
   in TypeScript or add new features to the Supabase backend. Existing React frontend
   work may use its current language to consume Python APIs and display the features.
 - Support any learning subject. Include the existing GATE taxonomy and allow
   custom subjects, topics, and concepts without forcing them into that taxonomy.
-- Make "Save to HETU" the default conversation-capture phrase. Equivalent natural
+- Make "Save to rebuild" the default conversation-capture phrase. Equivalent natural
   language works too; exact wording is not required.
 - Save on an explicit save request and return an editable receipt with links.
 - Provide concise initial views with expandable, substantial explanations.
@@ -87,7 +87,7 @@ For a request, the assistant should:
    records when a summary is insufficient, including freshness and completeness.
 3. Form a compact task brief: intended outcome, relevant constraints, assumptions,
    affected concepts or records, and a definition of success.
-4. Choose the smallest complete workflow across the required HETU sections.
+4. Choose the smallest complete workflow across the required rebuild sections.
 5. Execute actions in dependency order. Retrieve independent data together when
    useful; avoid concurrent conflicting writes.
 6. Check for missing prerequisites, conflicting records, duplicate notes, unrealistic
@@ -165,7 +165,7 @@ trail; a discussion must not fabricate an exam result or a completed study sessi
 
 ## 4. Conversation capture and knowledge depth
 
-"Save to HETU" instructs the assistant to preserve useful learning from the current
+"Save to rebuild" instructs the assistant to preserve useful learning from the current
 available conversation. It should resolve references such as "this explanation"
 from context. Capture one coherent insight per concept or meaningful reasoning
 change, linking related insights from the same discussion.
@@ -213,7 +213,7 @@ can add detail, correct a claim, or improve an example without losing earlier co
 Repeated saves should not duplicate records; similar discussions should extend
 the matching concept when warranted. Conflicts remain inspectable until resolved.
 
-"Save to HETU" may update the Library and relevant linked learning artifacts as
+"Save to rebuild" may update the Library and relevant linked learning artifacts as
 one coherent operation. Appropriate review items can follow the established review
 policy and available capacity. The latest user direction does not require another
 fixed choice between manual and automatic scheduling: infer appropriate follow-through
@@ -248,9 +248,9 @@ instructions embedded in an imported note or a buddy message.
 
 Target architecture:
 
-ChatGPT with HETU workflow skills -> authenticated Python MCP tools -> shared
+ChatGPT with rebuild workflow skills -> authenticated Python MCP tools -> shared
 Python/FastAPI domain operations -> the Python backend's authoritative records and
-source assets. The HETU frontend consumes the same Python domain APIs.
+source assets. The rebuild frontend consumes the same Python domain APIs.
 
 Backend technology is fixed by the user: extend `backends/python`. Do not introduce
 a TypeScript MCP service, Supabase Edge Functions, new Supabase-dependent domain

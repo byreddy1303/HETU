@@ -1,5 +1,5 @@
 /**
- * Stable subject identities shared by every HETU evidence and planning surface.
+ * Stable subject identities shared by every rebuild evidence and planning surface.
  *
  * Display labels can evolve, but the ids in this file are durable storage and
  * analytics keys. Aliases are accepted only at boundaries; new data should

@@ -25,7 +25,7 @@ MemoryKind = Literal[
 MemoryState = Literal["draft", "open", "completed", "deferred", "superseded"]
 EvidenceKind = Literal["learner", "observed", "rule", "model"]
 COLLECTION = "study_memory"
-EXPORT_SCHEMA = "hetu.study-memory.v1"
+EXPORT_SCHEMA = "rebuild.study-memory.v1"
 
 
 class StudyMemoryDraft(BaseModel):

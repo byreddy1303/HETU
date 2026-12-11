@@ -22,7 +22,7 @@ async def test_concept_links_are_owned_versioned_idempotent_and_acyclic(db) -> N
         db,
         owner_id="learner-a",
         request=CaptureRequest.model_validate(capture("save-first-concept")),
-        app_url="https://hetu.example.test",
+        app_url="https://rebuild.example.test",
     )
     second_payload = capture("save-second-concept")
     second_payload["insights"][0].update(
@@ -34,7 +34,7 @@ async def test_concept_links_are_owned_versioned_idempotent_and_acyclic(db) -> N
         db,
         owner_id="learner-a",
         request=CaptureRequest.model_validate(second_payload),
-        app_url="https://hetu.example.test",
+        app_url="https://rebuild.example.test",
     )
     first_id, second_id = first["concept_ids"][0], second["concept_ids"][0]
     draft = ConceptLinkDraft(

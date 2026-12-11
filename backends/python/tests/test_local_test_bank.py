@@ -7,7 +7,7 @@ from tests.test_pyq_catalog import sample_question
 
 
 def test_local_file_is_never_read_in_hosted_mode(monkeypatch, tmp_path):
-    monkeypatch.setenv("HETU_DATA_DIR", str(tmp_path))
+    monkeypatch.setenv("REBUILD_DATA_DIR", str(tmp_path))
     monkeypatch.setenv("ENVIRONMENT", "production")
     assert local_test_bank_path() is None
     monkeypatch.setenv("ENVIRONMENT", "local")
@@ -37,7 +37,7 @@ def test_private_book_is_separate_from_official_metadata():
 
 def test_local_catalog_reloads_when_private_bank_changes(monkeypatch, tmp_path):
     monkeypatch.setenv("ENVIRONMENT", "local")
-    monkeypatch.setenv("HETU_DATA_DIR", str(tmp_path))
+    monkeypatch.setenv("REBUILD_DATA_DIR", str(tmp_path))
     monkeypatch.setattr(pyq_catalog, "_CACHED", None)
     monkeypatch.setattr(pyq_catalog, "_LOCAL_STAMP", None)
     before = pyq_catalog.load_catalog()
@@ -160,7 +160,7 @@ def test_local_books_keep_their_own_description():
 def test_test_series_folder_is_local_only(monkeypatch, tmp_path):
     from app.services.local_test_bank import local_test_series_dir
 
-    monkeypatch.setenv("HETU_DATA_DIR", str(tmp_path))
+    monkeypatch.setenv("REBUILD_DATA_DIR", str(tmp_path))
     monkeypatch.setenv("ENVIRONMENT", "production")
     assert local_test_series_dir() is None
     monkeypatch.setenv("ENVIRONMENT", "local")

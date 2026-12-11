@@ -26,7 +26,7 @@ from app.db.models import User, UserIdentity
 from app.db.session import get_session_factory
 from app.mcp_study_tools import STUDY_CAPABILITIES, register_study_tools
 from app.mcp_test_tools import TEST_CAPABILITIES, register_test_tools
-from app.mcp_transport import HetuMCPServer
+from app.mcp_transport import RebuildMCPServer
 from app.schemas import RecordQuery
 from app.services import recovery
 from app.services.concept_review import (
@@ -88,8 +88,8 @@ from app.services.workflows import (
     update_workflow,
 )
 
-READ_SCOPE = "hetu:read"
-WRITE_SCOPE = "hetu:write"
+READ_SCOPE = "rebuild:read"
+WRITE_SCOPE = "rebuild:write"
 
 
 class _BearerRequest:
@@ -178,11 +178,11 @@ async def _user_id(db: AsyncSession, required_scope: str) -> str:
         )
     )
     if mapping is None:
-        raise HTTPException(403, "Connected identity has no HETU account mapping")
+        raise HTTPException(403, "Connected identity has no rebuild account mapping")
     user_id = mapping.user_id
     user = await db.get(User, user_id)
     if user is None or user.deleted_at is not None:
-        raise HTTPException(403, "Connected HETU account is unavailable")
+        raise HTTPException(403, "Connected rebuild account is unavailable")
     return user_id
 
 
@@ -207,9 +207,9 @@ def create_mcp_server(settings: Settings) -> MCPServer:
         raise ValueError("MCP needs canonical /mcp URL, HTTPS issuer, and allowed client IDs")
     if settings.environment in {"staging", "production"} and resource.scheme != "https":
         raise ValueError("Hosted MCP_RESOURCE_URL must use HTTPS")
-    server = HetuMCPServer(
-        "HETU",
-        description="Operate the connected learner's HETU preparation workspace.",
+    server = RebuildMCPServer(
+        "rebuild",
+        description="Operate the connected learner's rebuild preparation workspace.",
         instructions=(
             "Preserve the user's original goal, constraints, and corrections. "
             "Retrieve account evidence before acting; do not invent attempts, mastery, "
@@ -220,7 +220,7 @@ def create_mcp_server(settings: Settings) -> MCPServer:
             "For planning: use get_planner_day to read the day's existing plan and revision, "
             "and edit_planner_day to add, edit, or remove plan blocks. "
             "For questions: use save_question to save questions, mistakes, "
-            "and practice problems to HETU, "
+            "and practice problems to rebuild, "
             "and update_journal_analysis to annotate existing Journal questions. "
             "Use save_test_analysis for a completed screenshot-based test: route useful artifacts "
             "to the existing study sections and return its app handoff link. "
@@ -256,7 +256,7 @@ def register_domain_tools(
 
     @server.tool(
         description=(
-            "Identify the connected HETU account. Never take an account ID from model input."
+            "Identify the connected rebuild account. Never take an account ID from model input."
         ),
         annotations=ToolAnnotations(read_only_hint=True),
         meta={**security(READ_SCOPE), "openai/profile": True},
@@ -268,12 +268,12 @@ def register_domain_tools(
             assert user is not None
             return {
                 "profile_id": user.id,
-                "display_name": user.display_name or user.username or "HETU learner",
+                "display_name": user.display_name or user.username or "rebuild learner",
                 "email": user.email,
             }
 
     @server.tool(
-        description="Report actual supported HETU operations and current limitations.",
+        description="Report actual supported rebuild operations and current limitations.",
         annotations=ToolAnnotations(read_only_hint=True),
         meta=security(READ_SCOPE),
     )
@@ -375,7 +375,7 @@ def register_domain_tools(
         annotations=ToolAnnotations(idempotent_hint=True),
         meta=security(WRITE_SCOPE),
     )
-    async def save_to_hetu(request: CaptureRequest) -> dict[str, Any]:
+    async def save_to_rebuild(request: CaptureRequest) -> dict[str, Any]:
         async with get_session_factory()() as db:
             user_id = await authorize(db, WRITE_SCOPE)
             result = await capture_learning(
@@ -486,7 +486,7 @@ def register_domain_tools(
             return result
 
     @server.tool(
-        description="List recent task briefs so an interrupted HETU task can be resumed.",
+        description="List recent task briefs so an interrupted rebuild task can be resumed.",
         annotations=ToolAnnotations(read_only_hint=True),
         meta=security(READ_SCOPE),
     )
@@ -604,7 +604,7 @@ def register_domain_tools(
             return result
 
     @server.tool(
-        description="List HETU sections with available underlying account records.",
+        description="List rebuild sections with available underlying account records.",
         annotations=ToolAnnotations(read_only_hint=True),
         meta=security(READ_SCOPE),
     )
@@ -615,7 +615,7 @@ def register_domain_tools(
 
     @server.tool(
         description=(
-            "Get owner-scoped record counts and freshness for a HETU section. "
+            "Get owner-scoped record counts and freshness for a rebuild section. "
             "These are raw evidence, not computed readiness or mastery."
         ),
         annotations=ToolAnnotations(read_only_hint=True),
@@ -627,7 +627,7 @@ def register_domain_tools(
             return await load_section_overview(db, owner_id=user_id, section=section)
 
     @server.tool(
-        description="Retrieve paginated detailed owner records for a mapped HETU section.",
+        description="Retrieve paginated detailed owner records for a mapped rebuild section.",
         annotations=ToolAnnotations(read_only_hint=True),
         meta=security(READ_SCOPE),
     )
@@ -647,7 +647,7 @@ def register_domain_tools(
 
     @server.tool(
         description=(
-            "Filter and page detailed owner records in a mapped HETU section. "
+            "Filter and page detailed owner records in a mapped rebuild section. "
             "Use this to inspect subject, topic, date, or status evidence."
         ),
         annotations=ToolAnnotations(read_only_hint=True),

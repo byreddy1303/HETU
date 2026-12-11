@@ -27,7 +27,7 @@ from app.services.study_actions import (
     execute_action,
 )
 
-APP_URL = "https://hetu.test"
+APP_URL = "https://rebuild.test"
 
 
 @pytest.fixture

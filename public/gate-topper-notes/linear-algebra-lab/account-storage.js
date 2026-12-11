@@ -1,7 +1,7 @@
-// Study progress is supplied by the authenticated HETU parent, never browser storage.
-var hetuLabStorage = (function () {
+// Study progress is supplied by the authenticated rebuild parent, never browser storage.
+var rebuildLabStorage = (function () {
   var host = window.frameElement;
-  if (host && host.hetuLabStorage) {
+  if (host && host.rebuildLabStorage) {
     document.addEventListener('click', function (event) {
       var link = event.target.closest && event.target.closest('a[href]');
       if (!link) return;
@@ -12,10 +12,10 @@ var hetuLabStorage = (function () {
         link.target = '_self';
       }
     }, true);
-    return host.hetuLabStorage;
+    return host.rebuildLabStorage;
   }
   // Direct bookmarks must enter the authenticated application before making edits.
   var page = location.pathname.split('/').pop() || 'index.html';
   location.replace('/linear-algebra-lab?module=' + encodeURIComponent(page));
-  return { getItem: function () { return null; }, setItem: function () { throw new Error('Open the lab in HETU.'); }, removeItem: function () { throw new Error('Open the lab in HETU.'); } };
+  return { getItem: function () { return null; }, setItem: function () { throw new Error('Open the lab in rebuild.'); }, removeItem: function () { throw new Error('Open the lab in rebuild.'); } };
 })();

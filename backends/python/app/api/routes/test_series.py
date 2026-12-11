@@ -1,6 +1,6 @@
 """Local-only test-series index, ordered question sets and imported images.
 
-Everything here reads the desktop data folder (``$HETU_DATA_DIR/test-series``)
+Everything here reads the desktop data folder (``$REBUILD_DATA_DIR/test-series``)
 written by ``scripts/import-test-series.py``. The content is the learner's own
 paid coaching material, so these routes exist only in the local workspace.
 

@@ -314,7 +314,7 @@ describe('automatic local learning UI', () => {
     mount();
     await screen.findByRole('heading', { name: 'Retry original questions' });
     finished = true;
-    act(() => window.dispatchEvent(new Event('hetu:memory-saved')));
+    act(() => window.dispatchEvent(new Event('rebuild:memory-saved')));
     await screen.findByText(/No prepared activity is waiting/);
     expect(screen.queryByRole('button', { name: 'Start practice' })).not.toBeInTheDocument();
     fireEvent.click(screen.getByText('Automatic preparation'));

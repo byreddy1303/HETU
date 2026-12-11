@@ -130,7 +130,7 @@ async def test_atomic_handoff_links_app_records_and_test_specific_pack(db):
         db,
         owner_id="learner-a",
         draft=AnalysisDraft.model_validate(analysis()),
-        app_url="https://hetu.test",
+        app_url="https://rebuild.test",
     )
     await db.commit()
     detail = await get_test_analysis(db, owner_id="learner-a", report_id=result["test_analysis_id"])
@@ -174,7 +174,7 @@ async def test_atomic_handoff_links_app_records_and_test_specific_pack(db):
         db,
         owner_id="learner-a",
         draft=AnalysisDraft.model_validate(analysis()),
-        app_url="https://hetu.test",
+        app_url="https://rebuild.test",
     )
     assert retry["idempotent_replay"] is True
     duplicate = {**analysis(), "idempotency_key": "different-operation-same-test"}
@@ -183,7 +183,7 @@ async def test_atomic_handoff_links_app_records_and_test_specific_pack(db):
             db,
             owner_id="learner-a",
             draft=AnalysisDraft.model_validate(duplicate),
-            app_url="https://hetu.test",
+            app_url="https://rebuild.test",
         )
     )["idempotent_replay"] is True
     assert (
@@ -204,7 +204,7 @@ async def test_unknown_outcomes_are_preserved_then_added_without_duplicating_pri
         db,
         owner_id="learner-a",
         draft=AnalysisDraft.model_validate(draft),
-        app_url="https://hetu.test",
+        app_url="https://rebuild.test",
     )
     await db.commit()
     assert len(result["missing_information"]) == 4
@@ -235,7 +235,7 @@ async def test_unknown_outcomes_are_preserved_then_added_without_duplicating_pri
         db,
         owner_id="learner-a",
         draft=AnalysisDraft.model_validate(addition),
-        app_url="https://hetu.test",
+        app_url="https://rebuild.test",
     )
     await db.commit()
     assert saved["version"] == 2
@@ -247,7 +247,7 @@ async def test_unknown_outcomes_are_preserved_then_added_without_duplicating_pri
         db,
         owner_id="learner-a",
         draft=AnalysisDraft.model_validate(draft),
-        app_url="https://hetu.test",
+        app_url="https://rebuild.test",
     )
     assert old_retry["version"] == 1 and old_retry["idempotent_replay"]
     report_revisions = list(
@@ -273,7 +273,7 @@ async def test_report_refresh_keeps_confirmed_skip_distinct_from_unknown_outcome
     ])
     result = await save_test_analysis(
         db, owner_id="learner-a", draft=AnalysisDraft.model_validate(initial),
-        app_url="https://hetu.test",
+        app_url="https://rebuild.test",
     )
     await db.commit()
     detail = await get_test_analysis(db, owner_id="learner-a", report_id=result["test_analysis_id"])
@@ -284,7 +284,7 @@ async def test_report_refresh_keeps_confirmed_skip_distinct_from_unknown_outcome
     )
     await db.commit()
     refreshed = await save_test_analysis(
-        db, owner_id="learner-a", app_url="https://hetu.test",
+        db, owner_id="learner-a", app_url="https://rebuild.test",
         draft=AnalysisDraft.model_validate({
             **initial, "idempotency_key": "refresh-skipped-result", "expected_version": 1,
             "questions": [], "discussions": [], "formulas": [], "recognition_cues": [],
@@ -306,7 +306,7 @@ async def test_later_annotations_keep_answers_outcomes_timing_and_review_history
         db,
         owner_id="learner-a",
         draft=AnalysisDraft.model_validate(initial),
-        app_url="https://hetu.test",
+        app_url="https://rebuild.test",
     )
     await db.commit()
     addition = {
@@ -331,7 +331,7 @@ async def test_later_annotations_keep_answers_outcomes_timing_and_review_history
         db,
         owner_id="learner-a",
         draft=AnalysisDraft.model_validate(addition),
-        app_url="https://hetu.test",
+        app_url="https://rebuild.test",
     )
     await db.commit()
     detail = await get_test_analysis(db, owner_id="learner-a", report_id=result["test_analysis_id"])
@@ -364,7 +364,7 @@ async def test_failure_in_later_action_rolls_back_every_artifact_and_receipt(db)
             db,
             owner_id="learner-a",
             draft=AnalysisDraft.model_validate(draft),
-            app_url="https://hetu.test",
+            app_url="https://rebuild.test",
         )
     assert error.value.status_code == 409
     await db.rollback()
@@ -374,7 +374,7 @@ async def test_failure_in_later_action_rolls_back_every_artifact_and_receipt(db)
         db,
         owner_id="learner-a",
         draft=AnalysisDraft.model_validate(draft),
-        app_url="https://hetu.test",
+        app_url="https://rebuild.test",
     )
     await db.commit()
     assert saved["artifact_counts"]["questions"] == 1
@@ -384,7 +384,7 @@ async def test_failure_in_later_action_rolls_back_every_artifact_and_receipt(db)
             db,
             owner_id="learner-a",
             draft=AnalysisDraft.model_validate(changed),
-            app_url="https://hetu.test",
+            app_url="https://rebuild.test",
         )
     assert error.value.status_code == 409
 
@@ -485,7 +485,7 @@ async def test_saved_question_can_be_attempted_repeatedly_with_separate_history(
         db,
         owner_id="learner-a",
         draft=AnalysisDraft.model_validate(analysis()),
-        app_url="https://hetu.test",
+        app_url="https://rebuild.test",
     )
     await db.commit()
     detail = await get_test_analysis(db, owner_id="learner-a", report_id=result["test_analysis_id"])
@@ -497,7 +497,7 @@ async def test_saved_question_can_be_attempted_repeatedly_with_separate_history(
         started = await recovery.start_session(
             db,
             owner_id="learner-a",
-            app_url="https://hetu.test",
+            app_url="https://rebuild.test",
             draft=recovery.SessionStart(
                 idempotency_key=f"test-repeat-session-{number}", item_ids=[item_id]
             ),
@@ -510,7 +510,7 @@ async def test_saved_question_can_be_attempted_repeatedly_with_separate_history(
             db,
             owner_id="learner-a",
             session_id=session["id"],
-            app_url="https://hetu.test",
+            app_url="https://rebuild.test",
             draft=recovery.RecoveryAnswer(
                 idempotency_key=f"test-repeat-answer-{number}",
                 expected_version=session["version"],

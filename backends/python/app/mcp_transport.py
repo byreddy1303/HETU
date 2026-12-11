@@ -11,7 +11,7 @@ from mcp.types import CallToolResult, InputRequiredResult
 from starlette.applications import Starlette
 
 
-class HetuMCPServer(MCPServer):
+class RebuildMCPServer(MCPServer):
     async def call_tool(
         self,
         name: str,
@@ -52,8 +52,8 @@ class HetuMCPServer(MCPServer):
             routes = create_protected_resource_routes(
                 resource_url=auth.resource_server_url,
                 authorization_servers=[auth.issuer_url],
-                scopes_supported=["hetu:read", "hetu:write"],
-                resource_name="HETU",
+                scopes_supported=["rebuild:read", "rebuild:write"],
+                resource_name="rebuild",
             )
             paths = {route.path for route in routes}
             app.router.routes[:] = routes + [

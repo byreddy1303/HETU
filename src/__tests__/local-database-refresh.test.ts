@@ -86,7 +86,7 @@ describe('local database changes received while the app stays open', () => {
     expect(await repository.db.formulas.get(formula.id)).toMatchObject({ version: 1 });
     const changed = vi.fn();
     const domainChanged = vi.fn();
-    window.addEventListener('hetu:workspace-changed', domainChanged);
+    window.addEventListener('rebuild:workspace-changed', domainChanged);
     const unsubscribe = repository.subscribeDb(changed, ['formulas']);
 
     // An unrelated local commit causes a full refresh. Unchanged practice and
@@ -121,6 +121,6 @@ describe('local database changes received while the app stays open', () => {
     expect(Socket.instances).toHaveLength(1);
     expect(socket.readyState).toBe(Socket.OPEN);
     unsubscribe();
-    window.removeEventListener('hetu:workspace-changed', domainChanged);
+    window.removeEventListener('rebuild:workspace-changed', domainChanged);
   });
 });

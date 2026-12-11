@@ -12,7 +12,7 @@ from scripts.backup_local_db import backup_database
 
 def test_backup_database_creates_verified_snapshot(tmp_path: Path):
     # Setup test database with sample table and row
-    source_db = tmp_path / "test_hetu.db"
+    source_db = tmp_path / "test_rebuild.db"
     backup_dir = tmp_path / "backups"
 
     conn = sqlite3.connect(source_db)
@@ -30,7 +30,7 @@ def test_backup_database_creates_verified_snapshot(tmp_path: Path):
     )
 
     assert backup_file.exists()
-    assert (backup_dir / "hetu_latest.db").exists()
+    assert (backup_dir / "rebuild_latest.db").exists()
 
     # Verify content in the backup file
     verify_conn = sqlite3.connect(backup_file)

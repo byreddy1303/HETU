@@ -73,7 +73,7 @@ async def test_authenticated_mcp_file_input_crops_and_queues_even_correct_questi
         environment="test",
         mcp_resource_url="http://testserver/mcp",
         clerk_oauth_issuer="https://clerk.example.test",
-        app_url="https://hetu.test",
+        app_url="https://rebuild.test",
         mcp_allowed_client_ids="https://chatgpt.com/oauth/client.json",
     )
 
@@ -81,7 +81,7 @@ async def test_authenticated_mcp_file_input_crops_and_queues_even_correct_questi
         return AccessToken(
             token=token,
             client_id="https://chatgpt.com/oauth/client.json",
-            scopes=["hetu:read"] if token == "read" else ["hetu:read", "hetu:write"],
+            scopes=["rebuild:read"] if token == "read" else ["rebuild:read", "rebuild:write"],
             subject="user_b" if token == "other" else "user_a",
             resource=settings.mcp_resource_url,
         )

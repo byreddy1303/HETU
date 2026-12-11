@@ -1,4 +1,4 @@
-# Hetu closed learning loop — implementation plan
+# rebuild closed learning loop — implementation plan
 
 Status: active  
 Owner: repository implementation program  
@@ -68,7 +68,7 @@ preserves its intended user outcome; the decision must be recorded in this file.
 
 ### Subject, audience, and job
 
-Hetu is a GATE CSE evidence ledger for a serious learner targeting AIR <100. The redesigned surfaces
+rebuild is a GATE CSE evidence ledger for a serious learner targeting AIR <100. The redesigned surfaces
 have one job: make the next defensible study action obvious while preserving the provenance of why
 it was chosen.
 
@@ -85,7 +85,7 @@ it was chosen.
 - Evidence / numeric utility: Azeret Mono
 
 The palette, typography, ledger grid, restrained grain, and ink colors are already specific to
-Hetu. New UI must extend those tokens instead of introducing a generic productivity-app gradient,
+rebuild. New UI must extend those tokens instead of introducing a generic productivity-app gradient,
 glassmorphism, or unrelated component library.
 
 ### Layout concept
@@ -453,7 +453,7 @@ known limitations. Never mark an item complete based only on code inspection.
 
 ## Decision log
 
-### D001 — Preserve Hetu's visual language
+### D001 — Preserve rebuild's visual language
 
 Do not restyle the product into a generic dashboard. Extend its existing daylight/dusk ledger,
 garnet source mark, antique-gold warning, green retrieval, violet uncertainty, and three-role type

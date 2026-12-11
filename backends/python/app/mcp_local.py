@@ -22,7 +22,7 @@ from app.core.logging import configure_logging  # noqa: E402
 from app.db.models import User  # noqa: E402
 from app.db.session import close_database  # noqa: E402
 from app.mcp_server import READ_SCOPE, WRITE_SCOPE, register_domain_tools  # noqa: E402
-from app.mcp_transport import HetuMCPServer  # noqa: E402
+from app.mcp_transport import RebuildMCPServer  # noqa: E402
 from app.services.local_workspace import (  # noqa: E402
     LOCAL_USER_ID,
     ensure_local_workspace,
@@ -39,10 +39,10 @@ def _validate_local_settings(settings: Settings) -> None:
 async def authorize_local(db: AsyncSession, required_scope: str) -> str:
     """Use the same persisted personal account as the desktop API, never a model-supplied ID."""
     if required_scope not in {READ_SCOPE, WRITE_SCOPE}:
-        raise ToolError("Unsupported local HETU scope")
+        raise ToolError("Unsupported local rebuild scope")
     user = await db.get(User, LOCAL_USER_ID)
     if user is None or user.deleted_at is not None:
-        raise ToolError("The personal HETU workspace is unavailable")
+        raise ToolError("The personal rebuild workspace is unavailable")
     return user.id
 
 
@@ -55,9 +55,9 @@ async def init_local_db(settings: Settings) -> None:
 def create_local_server(settings: Settings | None = None) -> MCPServer:
     current_settings = settings or get_settings()
     _validate_local_settings(current_settings)
-    server = HetuMCPServer(
-        "HETU",
-        description="Operate your personal HETU preparation workspace on this computer.",
+    server = RebuildMCPServer(
+        "rebuild",
+        description="Operate your personal rebuild preparation workspace on this computer.",
         instructions=(
             "Preserve the user's original goal, constraints, and corrections. "
             "Retrieve account evidence before acting; do not invent attempts, mastery, "

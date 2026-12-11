@@ -1,12 +1,12 @@
 # Data preservation and recovery
 
 Production uses one online PostgreSQL database through Python/FastAPI. The
-website and updated Android app share permanent HETU account IDs and records.
+website and updated Android app share permanent rebuild account IDs and records.
 See [production verification](PRODUCTION.md) for the cutover evidence and limits.
 
 ## Runtime controls
 
-- The deployed `hetu_app` role has SELECT/INSERT/UPDATE and required sequence
+- The deployed `rebuild_app` role has SELECT/INSERT/UPDATE and required sequence
   permissions. It cannot physically delete/truncate data, create schema objects,
   own tables or disable their preservation triggers. Owner credentials are used
   only for operator migrations and imports.
@@ -51,9 +51,9 @@ come from private environment files or secret injection, never command history.
 
 ```sh
 # BACKUP_DATABASE_URL is a restricted source connection.
-python scripts/backup_database.py backup /secure/backups/hetu-YYYYMMDD
-python scripts/encrypt_database_backup.py encrypt /secure/backups/hetu-YYYYMMDD \
-  config/backup-recipient.pub /secure/backups/hetu-YYYYMMDD.aesgcm
+python scripts/backup_database.py backup /secure/backups/rebuild-YYYYMMDD
+python scripts/encrypt_database_backup.py encrypt /secure/backups/rebuild-YYYYMMDD \
+  config/backup-recipient.pub /secure/backups/rebuild-YYYYMMDD.aesgcm
 ```
 
 Restore only into a new, empty, isolated database with pg_restore
@@ -62,7 +62,7 @@ or a production connection for a drill. Then verify every public table:
 
 ```sh
 # RESTORED_DATABASE_URL points to the isolated restored database.
-python scripts/backup_database.py verify /secure/backups/hetu-YYYYMMDD
+python scripts/backup_database.py verify /secure/backups/rebuild-YYYYMMDD
 ```
 
 The comparison verifies rows and counts, not external object bytes, Clerk account

@@ -98,11 +98,11 @@ async def test_local_tools_persist_retry_safely_and_keep_other_owner_private(loc
     server, factory = local_workspace
     payload = capture("local-capture-1")
     # Flat model arguments are accepted by both transports.
-    saved = await server.call_tool("save_to_hetu", payload)
+    saved = await server.call_tool("save_to_rebuild", payload)
     assert saved.is_error is False
     receipt = saved.structured_content
     assert receipt["links"][0].startswith("http://127.0.0.1:8765/")
-    replay = await server.call_tool("save_to_hetu", payload)
+    replay = await server.call_tool("save_to_rebuild", payload)
     assert replay.structured_content["idempotent_replay"] is True
     assert replay.structured_content["concept_ids"] == receipt["concept_ids"]
 
@@ -176,7 +176,7 @@ async def test_local_tools_reject_missing_or_deleted_workspace(local_workspace, 
     [
         ("production", "sqlite+aiosqlite://"),
         ("test", "sqlite+aiosqlite://"),
-        ("local", "postgresql+asyncpg://localhost/hetu"),
+        ("local", "postgresql+asyncpg://localhost/rebuild"),
     ],
 )
 @pytest.mark.asyncio
@@ -208,12 +208,12 @@ async def test_stdio_protocol_with_real_client_and_isolated_database(tmp_path):
     async with stdio_client(params) as (read, write):
         async with ClientSession(read, write, read_timeout_seconds=15) as client:
             initialized = await client.initialize()
-            assert initialized.server_info.name == "HETU"
+            assert initialized.server_info.name == "rebuild"
             tools = await client.list_tools()
             assert len(tools.tools) >= 53
             profile = await client.call_tool("get_profile")
             assert profile.structured_content["display_name"] == "Personal MCP Test"
-            saved = await client.call_tool("save_to_hetu", capture("stdio-capture-1"))
+            saved = await client.call_tool("save_to_rebuild", capture("stdio-capture-1"))
             assert saved.is_error is False
             concept_id = saved.structured_content["concept_ids"][0]
             detail = await client.call_tool("get_concept", {"concept_id": concept_id})
@@ -238,4 +238,4 @@ async def test_direct_stdio_requires_explicit_database_instead_of_creating_cwd_d
     assert process.returncode != 0
     assert stdout == b""
     assert b"refusing to create a separate database" in stderr
-    assert not (tmp_path / "hetu.db").exists()
+    assert not (tmp_path / "rebuild.db").exists()

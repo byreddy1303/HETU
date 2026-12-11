@@ -3,7 +3,7 @@ const { contextBridge, ipcRenderer } = require('electron');
 contextBridge.exposeInMainWorld('electronAPI', {
   platform: process.platform,
   isElectron: true,
-  apiUrl: process.argv.find((value) => value.startsWith('--hetu-api-url='))?.slice('--hetu-api-url='.length),
+  apiUrl: process.argv.find((value) => value.startsWith('--rebuild-api-url='))?.slice('--rebuild-api-url='.length),
   getAppVersion: () => ipcRenderer.invoke('get-app-version'),
   getDailyBrief: () => ipcRenderer.invoke('daily-brief:get'),
   saveDailyBrief: (patch) => ipcRenderer.invoke('daily-brief:save', patch),

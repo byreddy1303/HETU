@@ -91,7 +91,7 @@
       "review": {
         "kind": "assistant-reviewed-skill-mapping",
         "date": "2026-11-13",
-        "scope": "Question-to-skill relevance; answer provenance remains the catalog source. Contrast exercises are original HETU teaching material, not official exam questions."
+        "scope": "Question-to-skill relevance; answer provenance remains the catalog source. Contrast exercises are original rebuild teaching material, not official exam questions."
       }
     },
     {
@@ -184,7 +184,7 @@
       "review": {
         "kind": "assistant-reviewed-skill-mapping",
         "date": "2026-11-13",
-        "scope": "Question-to-skill relevance; answer provenance remains the catalog source. Contrast exercises are original HETU teaching material, not official exam questions."
+        "scope": "Question-to-skill relevance; answer provenance remains the catalog source. Contrast exercises are original rebuild teaching material, not official exam questions."
       }
     },
     {
@@ -253,7 +253,7 @@
       "review": {
         "kind": "assistant-reviewed-skill-mapping",
         "date": "2026-11-13",
-        "scope": "Question-to-skill relevance; answer provenance remains the catalog source. Contrast exercises are original HETU teaching material, not official exam questions."
+        "scope": "Question-to-skill relevance; answer provenance remains the catalog source. Contrast exercises are original rebuild teaching material, not official exam questions."
       }
     }
   ]

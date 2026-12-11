@@ -103,15 +103,15 @@ def test_launcher_is_india_timed_once_daily_and_respects_disabled_preferences(
     monkeypatch.setattr("scripts.daily_brief_launcher._app_is_running", lambda _path: False)
     popen = Mock(return_value=Mock(pid=123))
     monkeypatch.setattr("scripts.daily_brief_launcher.subprocess.Popen", popen)
-    assert not launch_if_due(tmp_path, tmp_path / "HETU", datetime(2026, 10, 29, 3, 29, tzinfo=UTC))
-    assert launch_if_due(tmp_path, tmp_path / "HETU", datetime(2026, 10, 29, 3, 30, tzinfo=UTC))
+    assert not launch_if_due(tmp_path, tmp_path / "rebuild", datetime(2026, 10, 29, 3, 29, tzinfo=UTC))
+    assert launch_if_due(tmp_path, tmp_path / "rebuild", datetime(2026, 10, 29, 3, 30, tzinfo=UTC))
     settings["last_shown_on"] = "2026-10-29"
     (tmp_path / "daily-brief.json").write_text(json.dumps(settings))
-    assert not launch_if_due(tmp_path, tmp_path / "HETU", datetime(2026, 10, 29, 9, tzinfo=UTC))
+    assert not launch_if_due(tmp_path, tmp_path / "rebuild", datetime(2026, 10, 29, 9, tzinfo=UTC))
     assert popen.call_count == 1
     settings["enabled"] = False
     (tmp_path / "daily-brief.json").write_text(json.dumps(settings))
-    assert not launch_if_due(tmp_path, tmp_path / "HETU", datetime(2026, 10, 30, 4, tzinfo=UTC))
+    assert not launch_if_due(tmp_path, tmp_path / "rebuild", datetime(2026, 10, 30, 4, tzinfo=UTC))
 
 
 def test_launcher_retries_failed_start_after_cooldown_but_not_a_running_app(tmp_path, monkeypatch):
@@ -126,7 +126,7 @@ def test_launcher_retries_failed_start_after_cooldown_but_not_a_running_app(tmp_
     monkeypatch.setattr(launcher, "_app_is_running", lambda _path: running)
     popen = Mock(return_value=Mock(pid=123))
     monkeypatch.setattr(launcher.subprocess, "Popen", popen)
-    app = tmp_path / "HETU"
+    app = tmp_path / "rebuild"
     assert launch_if_due(tmp_path, app, datetime(2026, 10, 29, 3, 30, tzinfo=UTC))
     assert not launch_if_due(tmp_path, app, datetime(2026, 10, 29, 3, 34, tzinfo=UTC))
     running = True
@@ -149,11 +149,11 @@ def test_launcher_handles_corrupt_marker_and_throttles_spawn_errors(tmp_path, mo
     popen = Mock(side_effect=OSError("App unavailable"))
     monkeypatch.setattr(launcher.subprocess, "Popen", popen)
     with pytest.raises(OSError, match="App unavailable"):
-        launch_if_due(tmp_path, tmp_path / "HETU", datetime(2026, 10, 29, 3, 30, tzinfo=UTC))
-    assert not launch_if_due(tmp_path, tmp_path / "HETU", datetime(2026, 10, 29, 3, 31, tzinfo=UTC))
+        launch_if_due(tmp_path, tmp_path / "rebuild", datetime(2026, 10, 29, 3, 30, tzinfo=UTC))
+    assert not launch_if_due(tmp_path, tmp_path / "rebuild", datetime(2026, 10, 29, 3, 31, tzinfo=UTC))
     popen.side_effect = None
     popen.return_value = Mock(pid=456)
-    assert launch_if_due(tmp_path, tmp_path / "HETU", datetime(2026, 10, 29, 3, 36, tzinfo=UTC))
+    assert launch_if_due(tmp_path, tmp_path / "rebuild", datetime(2026, 10, 29, 3, 36, tzinfo=UTC))
     assert popen.call_count == 2
 
 
@@ -171,7 +171,7 @@ def test_launcher_waits_for_persisted_snooze_and_ignores_old_day(tmp_path, monke
     monkeypatch.setattr(launcher, "_app_is_running", lambda _path: False)
     popen = Mock(return_value=Mock(pid=123))
     monkeypatch.setattr(launcher.subprocess, "Popen", popen)
-    app = tmp_path / "HETU"
+    app = tmp_path / "rebuild"
     assert not launch_if_due(tmp_path, app, datetime(2026, 11, 17, 3, 44, tzinfo=UTC))
     assert launch_if_due(tmp_path, app, datetime(2026, 11, 17, 3, 45, tzinfo=UTC))
     assert launch_if_due(tmp_path, app, datetime(2026, 11, 18, 3, 30, tzinfo=UTC))

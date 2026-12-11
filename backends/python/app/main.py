@@ -46,9 +46,9 @@ mcp_asgi = (
 configure_logging(settings.log_level)
 log = structlog.get_logger()
 
-REQUESTS = Counter("hetu_http_requests_total", "HTTP requests", ("method", "path", "status"))
+REQUESTS = Counter("rebuild_http_requests_total", "HTTP requests", ("method", "path", "status"))
 DURATION = Histogram(
-    "hetu_http_request_duration_seconds", "HTTP request latency", ("method", "path")
+    "rebuild_http_request_duration_seconds", "HTTP request latency", ("method", "path")
 )
 
 
@@ -84,7 +84,7 @@ if settings.sentry_dsn:
     sentry_sdk.init(
         dsn=settings.sentry_dsn.get_secret_value(),
         environment=settings.environment,
-        release=f"hetu-api@{settings.app_version}",
+        release=f"rebuild-api@{settings.app_version}",
         traces_sample_rate=0.1,
         send_default_pii=False,
     )

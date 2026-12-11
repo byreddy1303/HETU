@@ -23,5 +23,5 @@ test('desktop cache migration is origin-scoped and never clears learner storage'
 
 test('cache migration refuses a hosted origin before clearing any storage', async () => {
   const session = { clearStorageData: () => { throw new Error('must not run'); } };
-  await assert.rejects(prepareDesktopRenderer(session, 'https://hetu.example'), /local app origin/);
+  await assert.rejects(prepareDesktopRenderer(session, 'https://rebuild.example'), /local app origin/);
 });

@@ -1,5 +1,5 @@
 {
-  "name": "hetu",
+  "name": "rebuild",
   "description": "A GATE PYQ study app for analysis, tagging, spaced re-attempts, root-cause review, and focused buddy study. Note: this project has over 100 source files; consider scoping analysis to a subdirectory for faster results.",
   "languages": [
     "batch",
@@ -168,13 +168,13 @@
       "fileCategory": "config"
     },
     {
-      "path": "android/app/src/main/res/drawable/hetu_launcher_foreground.xml",
+      "path": "android/app/src/main/res/drawable/rebuild_launcher_foreground.xml",
       "language": "xml",
       "sizeLines": 22,
       "fileCategory": "config"
     },
     {
-      "path": "android/app/src/main/res/drawable/hetu_splash.xml",
+      "path": "android/app/src/main/res/drawable/rebuild_splash.xml",
       "language": "xml",
       "sizeLines": 9,
       "fileCategory": "config"
@@ -186,7 +186,7 @@
       "fileCategory": "config"
     },
     {
-      "path": "android/app/src/main/res/drawable/ic_stat_hetu.xml",
+      "path": "android/app/src/main/res/drawable/ic_stat_rebuild.xml",
       "language": "xml",
       "sizeLines": 10,
       "fileCategory": "config"
@@ -2193,10 +2193,10 @@
     "android/app/src/main/java/in/airjournal/app/NotificationActionReceiver.java": [],
     "android/app/src/main/java/in/airjournal/app/NotificationActionWorker.java": [],
     "android/app/src/main/res/drawable-v24/ic_launcher_foreground.xml": [],
-    "android/app/src/main/res/drawable/hetu_launcher_foreground.xml": [],
-    "android/app/src/main/res/drawable/hetu_splash.xml": [],
+    "android/app/src/main/res/drawable/rebuild_launcher_foreground.xml": [],
+    "android/app/src/main/res/drawable/rebuild_splash.xml": [],
     "android/app/src/main/res/drawable/ic_launcher_background.xml": [],
-    "android/app/src/main/res/drawable/ic_stat_hetu.xml": [],
+    "android/app/src/main/res/drawable/ic_stat_rebuild.xml": [],
     "android/app/src/main/res/layout/activity_main.xml": [],
     "android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml": [],
     "android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml": [],

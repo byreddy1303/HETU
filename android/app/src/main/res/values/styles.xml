@@ -7,11 +7,11 @@
         <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
         <item name="colorAccent">@color/colorAccent</item>
         <item name="android:fontFamily">sans</item>
-        <item name="android:navigationBarColor">@color/hetuPaper</item>
+        <item name="android:navigationBarColor">@color/rebuildPaper</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:windowLightStatusBar">true</item>
         <item name="android:windowLightNavigationBar">true</item>
-        <item name="android:windowBackground">@color/hetuPaper</item>
+        <item name="android:windowBackground">@color/rebuildPaper</item>
     </style>
 
     <style name="AppTheme.NoActionBar" parent="Theme.AppCompat.Light.NoActionBar">
@@ -22,9 +22,9 @@
 
 
     <style name="AppTheme.NoActionBarLaunch" parent="Theme.SplashScreen">
-        <item name="android:background">@drawable/hetu_splash</item>
-        <item name="windowSplashScreenBackground">@color/hetuPaper</item>
-        <item name="windowSplashScreenAnimatedIcon">@drawable/hetu_splash_icon</item>
+        <item name="android:background">@drawable/rebuild_splash</item>
+        <item name="windowSplashScreenBackground">@color/rebuildPaper</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/rebuild_splash_icon</item>
         <item name="postSplashScreenTheme">@style/AppTheme.NoActionBar</item>
     </style>
 </resources>

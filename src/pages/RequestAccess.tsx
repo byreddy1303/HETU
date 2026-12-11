@@ -1,5 +1,5 @@
 // Public landing + access-request form. Rendered outside RequireAuth.
-// Sells what HETU is in one screen, then lets an outsider ask to join.
+// Sells what rebuild is in one screen, then lets an outsider ask to join.
 // The owner reviews requests in Settings → Access requests.
 import { useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Link, Navigate } from 'react-router-dom';

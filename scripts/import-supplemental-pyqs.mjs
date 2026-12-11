@@ -98,7 +98,7 @@ function baseQuestion({
 }
 
 async function download(url, destination) {
-  const response = await fetch(url, { headers: { 'user-agent': 'HETU supplemental PYQ importer/1.0' } });
+  const response = await fetch(url, { headers: { 'user-agent': 'rebuild supplemental PYQ importer/1.0' } });
   if (!response.ok) throw new Error(`Could not download ${url}: HTTP ${response.status}`);
   await writeFile(destination, Buffer.from(await response.arrayBuffer()));
 }
@@ -688,7 +688,7 @@ async function importUgc(temp) {
 }
 
 async function main() {
-  const temp = await mkdtemp(path.join(tmpdir(), 'hetu-supplemental-pyqs-'));
+  const temp = await mkdtemp(path.join(tmpdir(), 'rebuild-supplemental-pyqs-'));
   try {
     const payloads = await Promise.all([
       importIsro(temp),

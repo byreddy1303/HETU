@@ -43,7 +43,7 @@ async def check_rate_limit(identifier: str) -> RateLimitResult:
             True, settings.rate_limit_requests, settings.rate_limit_requests, reset
         )
 
-    key = f"hetu:ratelimit:{now // window}:{identifier}"
+    key = f"rebuild:ratelimit:{now // window}:{identifier}"
     try:
         count = int(await redis.incr(key))
         if count == 1:

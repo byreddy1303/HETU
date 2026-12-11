@@ -9,7 +9,7 @@ export default defineConfig({
   projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }],
   webServer: [
     {
-      command: 'HETU_BACKEND_PORT=18766 node scripts/start-local-test-backend.cjs',
+      command: 'REBUILD_BACKEND_PORT=18766 node scripts/start-local-test-backend.cjs',
       url: 'http://127.0.0.1:18766/health/ready',
       timeout: 60_000
     },

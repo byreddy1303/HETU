@@ -1,6 +1,6 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import { Clock3, Search } from 'lucide-react';
+import { ChevronDown, Clock3, Play, Search } from 'lucide-react';
 import PageHeader from '@/components/layout/PageHeader';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
@@ -19,14 +19,18 @@ import {
   TEST_SERIES_KIND_LABELS,
   filterTestSeries,
   formatTestMarks,
+  hasActiveTestSeriesFilters,
   loadTestSeriesIndex,
+  organizeTestSeries,
   testSeriesProgress,
   type TestSeriesFilters,
+  type TestSeriesGroup,
   type TestSeriesIndex,
   type TestSeriesKind,
   type TestSeriesProgress,
   type TestSeriesSummary
 } from '@/lib/test-series';
+import { cn } from '@/lib/utils';
 
 const FILTER_KEYS = ['search', 'series', 'kind', 'subject', 'status'] as const;
 
@@ -37,6 +41,17 @@ const STATUS_OPTIONS = [
   ['attempted', 'Attempted'],
   ['reserved', 'Reserved']
 ] as const;
+
+const KIND_SECTION_LABELS: Record<TestSeriesKind, string> = {
+  topic: 'Topic tests',
+  demo: 'Short demo tests',
+  subject: 'Whole-subject tests',
+  'multi-subject': 'Multi-subject tests',
+  other: 'Other tests',
+  'full-length': 'Full-length mocks'
+};
+
+type OpenTest = (test: TestSeriesSummary, allowReserved?: boolean) => void;
 
 function readFilters(params: URLSearchParams): TestSeriesFilters {
   const filters = { ...DEFAULT_TEST_SERIES_FILTERS };
@@ -58,15 +73,34 @@ function reservedLabel(until: string | null): string {
   return date ? `Reserved for ${date.toLocaleString('en-US', { month: 'long' })}` : 'Reserved';
 }
 
+/** Consecutive runs of tests sharing a heading, in the order given. */
+function sectionsBy(
+  tests: readonly TestSeriesSummary[],
+  heading: (test: TestSeriesSummary) => string
+): { heading: string; tests: TestSeriesSummary[] }[] {
+  const sections: { heading: string; tests: TestSeriesSummary[] }[] = [];
+  for (const test of tests) {
+    const name = heading(test);
+    const last = sections[sections.length - 1];
+    if (last?.heading === name) last.tests.push(test);
+    else sections.push({ heading: name, tests: [test] });
+  }
+  return sections;
+}
+
 export default function TestSeries() {
   const navigate = useNavigate();
   const { userId } = useAuth();
   const [params, setParams] = useSearchParams();
   const filters = useMemo(() => readFilters(params), [params]);
+  const expanded = useMemo(
+    () => new Set((params.get('open') ?? '').split(',').filter(Boolean)),
+    [params]
+  );
   const [index, setIndex] = useState<TestSeriesIndex | null>(null);
   const [error, setError] = useState<{ message: string; missing: boolean } | null>(null);
   const [retry, setRetry] = useState(0);
-  const [subjectLabels, setSubjectLabels] = useState<Map<string, string>>(new Map());
+  const [subjectOrder, setSubjectOrder] = useState<{ slug: string; label: string }[]>([]);
   const [confirmReserved, setConfirmReserved] = useState<TestSeriesSummary | null>(null);
 
   useEffect(() => {
@@ -84,12 +118,12 @@ export default function TestSeries() {
           missing: status === 404
         });
       });
-    // Labels are cosmetic; the manifest is cached and shared with practice.
+    // Subject names and syllabus order; the manifest is cached and shared with practice.
     loadPyqManifest()
       .then((manifest) => {
         if (active) {
-          setSubjectLabels(
-            new Map(manifest.subjects.map((subject) => [subject.slug, subject.label]))
+          setSubjectOrder(
+            manifest.subjects.map((subject) => ({ slug: subject.slug, label: subject.label }))
           );
         }
       })
@@ -112,6 +146,10 @@ export default function TestSeries() {
   const progress = useMemo(() => testSeriesProgress(sessions, attempts), [sessions, attempts]);
 
   const tests = useMemo(() => index?.tests ?? [], [index]);
+  const subjectLabels = useMemo(
+    () => new Map(subjectOrder.map((subject) => [subject.slug, subject.label])),
+    [subjectOrder]
+  );
   const options = useMemo(() => {
     const series = new Map<string, string>();
     const kinds = new Set<TestSeriesKind>();
@@ -131,27 +169,49 @@ export default function TestSeries() {
         .sort((a, b) => a[1].localeCompare(b[1]))
     };
   }, [subjectLabels, tests]);
+  const filtering = hasActiveTestSeriesFilters(filters);
   const visible = useMemo(
-    () => filterTestSeries(tests, filters, progress),
-    [filters, progress, tests]
+    () => (filtering ? filterTestSeries(tests, filters, progress) : []),
+    [filtering, filters, progress, tests]
+  );
+  const organized = useMemo(
+    () => organizeTestSeries(tests, progress, subjectOrder),
+    [progress, subjectOrder, tests]
   );
   const attemptedCount = tests.filter(
     (test) => progress.get(test.key)?.status === 'attempted'
   ).length;
 
-  function setFilter(key: keyof TestSeriesFilters, value: string) {
+  function updateParams(change: (next: URLSearchParams) => void) {
     setParams(
       (current) => {
         const next = new URLSearchParams(current);
-        if (value === DEFAULT_TEST_SERIES_FILTERS[key]) next.delete(key);
-        else next.set(key, value);
+        change(next);
         return next;
       },
       { replace: true }
     );
   }
 
-  function open(test: TestSeriesSummary, testProgress: TestSeriesProgress, allowReserved = false) {
+  function setFilter(key: keyof TestSeriesFilters, value: string) {
+    updateParams((next) => {
+      if (value === DEFAULT_TEST_SERIES_FILTERS[key]) next.delete(key);
+      else next.set(key, value);
+    });
+  }
+
+  function toggleGroup(id: string) {
+    updateParams((next) => {
+      const open = new Set(expanded);
+      if (open.has(id)) open.delete(id);
+      else open.add(id);
+      if (open.size) next.set('open', [...open].join(','));
+      else next.delete('open');
+    });
+  }
+
+  const openTest: OpenTest = (test, allowReserved = false) => {
+    const testProgress = progress.get(test.key) ?? EMPTY_TEST_SERIES_PROGRESS;
     if (testProgress.openSession) {
       navigate(`/pyq?resumeSession=${encodeURIComponent(testProgress.openSession.id)}`);
       return;
@@ -162,7 +222,7 @@ export default function TestSeries() {
     }
     const reserved = allowReserved ? '&allowReserved=1' : '';
     navigate(`/pyq?testSeries=${encodeURIComponent(test.key)}${reserved}`);
-  }
+  };
 
   const header = (
     <PageHeader
@@ -274,26 +334,114 @@ export default function TestSeries() {
             ))}
           </Select>
         </div>
-        <p className="text-[12px] text-text-faint" aria-live="polite">
-          Showing {visible.length} of {tests.length} tests · {attemptedCount} attempted
-        </p>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <p className="text-[12px] text-text-faint" aria-live="polite">
+            {filtering
+              ? `Showing ${visible.length} of ${tests.length} tests`
+              : `${tests.length} tests · ${attemptedCount} attempted`}
+          </p>
+          {filtering && (
+            <Button
+              size="sm"
+              variant="ghost"
+              onClick={() => updateParams((next) => FILTER_KEYS.forEach((key) => next.delete(key)))}
+            >
+              Clear filters
+            </Button>
+          )}
+        </div>
       </Card>
 
-      {visible.length === 0 ? (
-        <Card>
-          <Empty title="No tests match these filters" hint="Clear a filter to see more tests." />
-        </Card>
-      ) : (
-        <ul className="grid gap-2 lg:grid-cols-2" aria-label="Tests">
-          {visible.map((test) => (
-            <TestCard
-              key={test.key}
-              test={test}
-              progress={progress.get(test.key) ?? EMPTY_TEST_SERIES_PROGRESS}
-              onOpen={open}
+      {filtering ? (
+        visible.length === 0 ? (
+          <Card>
+            <Empty title="No tests match these filters" hint="Clear a filter to see more tests." />
+          </Card>
+        ) : (
+          <Card className="overflow-hidden">
+            <TestList
+              label="Matching tests"
+              tests={visible}
+              progress={progress}
+              onOpen={openTest}
             />
-          ))}
-        </ul>
+          </Card>
+        )
+      ) : (
+        <>
+          {organized.continueTests.length > 0 && (
+            <section aria-labelledby="tests-continue" className="flex flex-col gap-2">
+              <h2 id="tests-continue" className="u-label px-1">
+                Continue
+              </h2>
+              <Card className="overflow-hidden">
+                <TestList
+                  label="Tests in progress"
+                  tests={organized.continueTests}
+                  progress={progress}
+                  onOpen={openTest}
+                />
+              </Card>
+            </section>
+          )}
+
+          <GroupCard
+            group={organized.mocks}
+            hint="65 questions · 3 hours · exam conditions"
+            expanded={expanded.has('mocks')}
+            onToggle={() => toggleGroup('mocks')}
+            onOpen={openTest}
+          >
+            <GroupSections
+              sections={sectionsBy(organized.mocks.tests, (test) => test.seriesLabel)}
+              progress={progress}
+              onOpen={openTest}
+              showSeries={false}
+            />
+          </GroupCard>
+
+          <section aria-labelledby="tests-subjects" className="flex flex-col gap-2">
+            <h2 id="tests-subjects" className="u-label px-1 pt-1">
+              By subject
+            </h2>
+            <div className="flex flex-col gap-2">
+              {organized.subjects.map((group) => (
+                <GroupCard
+                  key={group.id}
+                  group={group}
+                  expanded={expanded.has(group.id)}
+                  onToggle={() => toggleGroup(group.id)}
+                  onOpen={openTest}
+                >
+                  <GroupSections
+                    sections={sectionsBy(group.tests, (test) => KIND_SECTION_LABELS[test.kind])}
+                    progress={progress}
+                    onOpen={openTest}
+                  />
+                </GroupCard>
+              ))}
+            </div>
+          </section>
+
+          {organized.mixed.tests.length > 0 && (
+            <GroupCard
+              group={organized.mixed}
+              hint="Several subjects in one paper"
+              expanded={expanded.has('mixed')}
+              onToggle={() => toggleGroup('mixed')}
+              onOpen={openTest}
+            >
+              <GroupSections
+                sections={sectionsBy(
+                  organized.mixed.tests,
+                  (test) => KIND_SECTION_LABELS[test.kind]
+                )}
+                progress={progress}
+                onOpen={openTest}
+              />
+            </GroupCard>
+          )}
+        </>
       )}
 
       <Dialog
@@ -320,7 +468,7 @@ export default function TestSeries() {
             onClick={() => {
               const test = confirmReserved;
               setConfirmReserved(null);
-              if (test) open(test, progress.get(test.key) ?? EMPTY_TEST_SERIES_PROGRESS, true);
+              if (test) openTest(test, true);
             }}
           >
             Start anyway
@@ -331,14 +479,183 @@ export default function TestSeries() {
   );
 }
 
-function TestCard({
+function GroupCard({
+  group,
+  hint,
+  expanded,
+  onToggle,
+  onOpen,
+  children
+}: {
+  group: TestSeriesGroup;
+  hint?: string;
+  expanded: boolean;
+  onToggle: () => void;
+  onOpen: OpenTest;
+  children: ReactNode;
+}) {
+  const total = group.tests.length;
+  const percent = total ? Math.round((group.doneCount / total) * 100) : 0;
+  const panelId = `test-group-${group.id}`;
+  return (
+    <Card className="overflow-hidden">
+      <div className="flex items-center gap-3 p-3 sm:px-4">
+        <button
+          type="button"
+          onClick={onToggle}
+          aria-expanded={expanded}
+          aria-controls={panelId}
+          className="flex min-w-0 flex-1 items-center gap-3 text-left"
+        >
+          <ChevronDown
+            size={16}
+            aria-hidden="true"
+            className={cn(
+              'shrink-0 text-text-faint transition-transform',
+              expanded ? 'rotate-0' : '-rotate-90'
+            )}
+          />
+          <span className="min-w-0 flex-1">
+            <span className="block truncate font-display text-[14px] font-semibold text-text">
+              {group.label}
+            </span>
+            <span className="mt-0.5 block truncate text-[11.5px] text-text-faint">
+              {total} {total === 1 ? 'test' : 'tests'} · {group.doneCount} done
+              {hint ? ` · ${hint}` : ''}
+            </span>
+            <span
+              className="mt-1.5 block h-1 w-full max-w-[220px] overflow-hidden rounded-full bg-bg-overlay"
+              role="progressbar"
+              aria-label={`${group.label}: ${group.doneCount} of ${total} done`}
+              aria-valuemin={0}
+              aria-valuemax={total}
+              aria-valuenow={group.doneCount}
+            >
+              <span
+                className="block h-full rounded-full bg-success"
+                style={{ width: `${percent}%` }}
+              />
+            </span>
+          </span>
+        </button>
+        {group.next ? (
+          <NextButton test={group.next} resume={group.nextIsOpen} onOpen={onOpen} />
+        ) : (
+          <span className="shrink-0 text-[11.5px] text-text-faint">
+            {group.doneCount === total
+              ? 'All done'
+              : group.tests.some((test) => test.reservedNow)
+                ? 'Rest reserved'
+                : 'Nothing to start'}
+          </span>
+        )}
+      </div>
+      {expanded && (
+        <div id={panelId} className="border-t border-border">
+          {children}
+        </div>
+      )}
+    </Card>
+  );
+}
+
+function NextButton({
   test,
-  progress,
+  resume,
   onOpen
 }: {
   test: TestSeriesSummary;
+  resume: boolean;
+  onOpen: OpenTest;
+}) {
+  const verb = resume ? 'Resume' : 'Next';
+  return (
+    <Button
+      size="sm"
+      variant={resume ? 'primary' : 'secondary'}
+      className="max-w-[46%] shrink-0"
+      onClick={() => onOpen(test)}
+      title={`${verb}: ${test.title}`}
+      aria-label={`${resume ? 'Resume test' : 'Next test'}: ${test.shortTitle}`}
+    >
+      <Play size={13} aria-hidden="true" />
+      <span className="truncate">
+        <span className="hidden sm:inline">{verb}: </span>
+        {test.shortTitle}
+      </span>
+    </Button>
+  );
+}
+
+function GroupSections({
+  sections,
+  progress,
+  onOpen,
+  showSeries = true
+}: {
+  sections: { heading: string; tests: TestSeriesSummary[] }[];
+  progress: ReadonlyMap<string, TestSeriesProgress>;
+  onOpen: OpenTest;
+  showSeries?: boolean;
+}) {
+  return (
+    <div className="flex flex-col">
+      {sections.map((section) => (
+        <div key={section.heading} className="border-b border-border/70 last:border-b-0">
+          <p className="bg-bg-overlay/45 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.08em] text-text-faint">
+            {section.heading} · {section.tests.length}
+          </p>
+          <TestList
+            label={section.heading}
+            tests={section.tests}
+            progress={progress}
+            onOpen={onOpen}
+            showSeries={showSeries}
+          />
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function TestList({
+  label,
+  tests,
+  progress,
+  onOpen,
+  showSeries = true
+}: {
+  label: string;
+  tests: TestSeriesSummary[];
+  progress: ReadonlyMap<string, TestSeriesProgress>;
+  onOpen: OpenTest;
+  showSeries?: boolean;
+}) {
+  return (
+    <ul aria-label={label} className="divide-y divide-border/70">
+      {tests.map((test) => (
+        <TestRow
+          key={test.key}
+          test={test}
+          progress={progress.get(test.key) ?? EMPTY_TEST_SERIES_PROGRESS}
+          onOpen={onOpen}
+          showSeries={showSeries}
+        />
+      ))}
+    </ul>
+  );
+}
+
+function TestRow({
+  test,
+  progress,
+  onOpen,
+  showSeries
+}: {
+  test: TestSeriesSummary;
   progress: TestSeriesProgress;
-  onOpen: (test: TestSeriesSummary, progress: TestSeriesProgress) => void;
+  onOpen: OpenTest;
+  showSeries: boolean;
 }) {
   const action =
     progress.status === 'in-progress'
@@ -347,60 +664,50 @@ function TestCard({
         ? 'Retake'
         : 'Start';
   const unavailable = !test.available && !progress.openSession;
+  const left = test.sourceQuestionCount - test.questionCount;
   return (
-    <li className="u-panel flex flex-col gap-2.5 p-3 sm:p-4">
-      <div className="flex items-start justify-between gap-3">
-        <div className="min-w-0">
-          <p
-            className="truncate font-display text-[14px] font-semibold text-text"
-            title={test.title}
-          >
-            {test.shortTitle}
-          </p>
-          <p className="mt-0.5 truncate text-[11.5px] text-text-faint">
-            {test.seriesLabel} · {TEST_SERIES_KIND_LABELS[test.kind]}
-            {test.subjectLabel && test.kind !== 'full-length' ? ` · ${test.subjectLabel}` : ''}
-          </p>
-        </div>
-        <Button
-          size="sm"
-          variant={progress.status === 'in-progress' ? 'primary' : 'secondary'}
-          disabled={unavailable}
-          onClick={() => onOpen(test, progress)}
-          aria-label={`${action} ${test.shortTitle}`}
-        >
-          {action}
-        </Button>
-      </div>
-      <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] text-text-muted">
-        <span className="u-num inline-flex items-center gap-1">
-          <Clock3 size={13} aria-hidden="true" />
-          {test.durationMin} min
-        </span>
-        <span className="u-num">{test.questionCount} questions</span>
-        <span className="u-num">{test.maxMarks} marks</span>
-        {progress.bestScore !== null && (
-          <span className="u-num font-semibold text-text">
-            Best {formatTestMarks(progress.bestScore)} / {test.maxMarks}
-            {progress.completedCount > 1 && progress.firstScore !== null
-              ? ` · First ${formatTestMarks(progress.firstScore)}`
-              : ''}
+    <li className="flex items-center gap-3 px-4 py-2.5">
+      <div className="min-w-0 flex-1">
+        <p className="truncate text-[13px] font-semibold text-text" title={test.title}>
+          {test.shortTitle}
+        </p>
+        <div className="mt-0.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[11.5px] text-text-faint">
+          {showSeries && <span>{test.seriesLabel}</span>}
+          <span className="u-num inline-flex items-center gap-1">
+            <Clock3 size={11} aria-hidden="true" />
+            {test.durationMin} min
           </span>
-        )}
+          <span className="u-num">{test.questionCount} questions</span>
+          <span className="u-num">{test.maxMarks} marks</span>
+          {progress.bestScore !== null && (
+            <span className="u-num font-semibold text-text">
+              Best {formatTestMarks(progress.bestScore)} / {test.maxMarks}
+              {progress.completedCount > 1 && progress.firstScore !== null
+                ? ` · First ${formatTestMarks(progress.firstScore)}`
+                : ''}
+            </span>
+          )}
+          {progress.status === 'in-progress' && <Badge tone="accent">In progress</Badge>}
+          {test.reservedNow && <Badge tone="warn">{reservedLabel(test.reservedUntil)}</Badge>}
+          {!test.hasSolutions && <Badge>No solutions</Badge>}
+          {!test.keyComplete && <Badge tone="warn">Key incomplete</Badge>}
+          {left > 0 && (
+            <Badge tone="warn">
+              {left} question{left === 1 ? '' : 's'} left out
+            </Badge>
+          )}
+          {unavailable && <Badge tone="danger">Re-run the import</Badge>}
+        </div>
       </div>
-      <div className="flex flex-wrap gap-1.5">
-        {progress.status === 'in-progress' && <Badge tone="accent">In progress</Badge>}
-        {test.reservedNow && <Badge tone="warn">{reservedLabel(test.reservedUntil)}</Badge>}
-        {!test.hasSolutions && <Badge>No solutions</Badge>}
-        {!test.keyComplete && <Badge tone="warn">Key incomplete</Badge>}
-        {test.questionCount < test.sourceQuestionCount && (
-          <Badge tone="warn">
-            {test.sourceQuestionCount - test.questionCount} question
-            {test.sourceQuestionCount - test.questionCount === 1 ? '' : 's'} left out
-          </Badge>
-        )}
-        {unavailable && <Badge tone="danger">Re-run the import</Badge>}
-      </div>
+      <Button
+        size="sm"
+        variant={progress.status === 'in-progress' ? 'primary' : 'secondary'}
+        disabled={unavailable}
+        onClick={() => onOpen(test)}
+        aria-label={`${action} ${test.shortTitle}`}
+      >
+        {action}
+      </Button>
     </li>
   );
 }

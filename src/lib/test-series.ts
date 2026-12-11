@@ -266,3 +266,110 @@ export const TEST_SERIES_KIND_LABELS: Record<TestSeriesKind, string> = {
   demo: 'Demo',
   other: 'Other'
 };
+
+export function hasActiveTestSeriesFilters(filters: TestSeriesFilters): boolean {
+  return (Object.keys(DEFAULT_TEST_SERIES_FILTERS) as (keyof TestSeriesFilters)[]).some(
+    (key) => filters[key].trim() !== DEFAULT_TEST_SERIES_FILTERS[key]
+  );
+}
+
+export interface TestSeriesGroup {
+  /** "mocks", "mixed", or a subject slug. */
+  id: string;
+  label: string;
+  tests: TestSeriesSummary[];
+  doneCount: number;
+  /** The run to resume, or the first untaken open test in group order. */
+  next: TestSeriesSummary | null;
+  /** `next` is a run already in progress. */
+  nextIsOpen: boolean;
+}
+
+export interface OrganizedTestSeries {
+  /** Tests with an open run, newest first. They also stay in their group. */
+  continueTests: TestSeriesSummary[];
+  mocks: TestSeriesGroup;
+  subjects: TestSeriesGroup[];
+  mixed: TestSeriesGroup;
+}
+
+/** Short focused tests come before whole-subject tests within a subject. */
+const KIND_ORDER: Record<TestSeriesKind, number> = {
+  topic: 0,
+  demo: 1,
+  subject: 2,
+  'multi-subject': 3,
+  other: 4,
+  'full-length': 5
+};
+
+function groupOf(
+  id: string,
+  label: string,
+  tests: TestSeriesSummary[],
+  progress: ReadonlyMap<string, TestSeriesProgress>
+): TestSeriesGroup {
+  const status = (test: TestSeriesSummary) => progress.get(test.key)?.status ?? 'new';
+  const open = tests.find((test) => status(test) === 'in-progress');
+  return {
+    id,
+    label,
+    tests,
+    doneCount: tests.filter((test) => status(test) === 'attempted').length,
+    next:
+      open ??
+      tests.find((test) => status(test) === 'new' && test.available && !test.reservedNow) ??
+      null,
+    nextIsOpen: open !== undefined
+  };
+}
+
+/** Turn the flat index into a short list: mocks, one group per subject in
+ * syllabus order, and mixed papers. A test belongs to exactly one group; a
+ * combined-subject test (e.g. DS and Algorithms) sits under its first subject. */
+export function organizeTestSeries(
+  tests: readonly TestSeriesSummary[],
+  progress: ReadonlyMap<string, TestSeriesProgress>,
+  subjectOrder: readonly { slug: string; label: string }[] = []
+): OrganizedTestSeries {
+  const mocks: TestSeriesSummary[] = [];
+  const mixed: TestSeriesSummary[] = [];
+  const bySubject = new Map<string, TestSeriesSummary[]>();
+  for (const test of tests) {
+    const focus = test.focusSubjectSlugs ?? [];
+    if (test.kind === 'full-length') mocks.push(test);
+    else if (['topic', 'subject', 'demo'].includes(test.kind) && focus.length > 0) {
+      bySubject.set(focus[0], [...(bySubject.get(focus[0]) ?? []), test]);
+    } else mixed.push(test);
+  }
+  const rank = new Map(subjectOrder.map((subject, position) => [subject.slug, position]));
+  const labels = new Map(subjectOrder.map((subject) => [subject.slug, subject.label]));
+  const subjects = [...bySubject]
+    .sort(
+      ([a], [b]) =>
+        (rank.get(a) ?? Number.MAX_SAFE_INTEGER) - (rank.get(b) ?? Number.MAX_SAFE_INTEGER) ||
+        a.localeCompare(b)
+    )
+    .map(([slug, rows]) =>
+      groupOf(
+        slug,
+        labels.get(slug) ?? slug.replace(/-/g, ' '),
+        // Stable sort keeps the source order (series, then number) inside a kind.
+        [...rows].sort((a, b) => KIND_ORDER[a.kind] - KIND_ORDER[b.kind]),
+        progress
+      )
+    );
+  const continueTests = tests
+    .filter((test) => progress.get(test.key)?.status === 'in-progress')
+    .sort((a, b) =>
+      (progress.get(b.key)?.openSession?.updated_at ?? '').localeCompare(
+        progress.get(a.key)?.openSession?.updated_at ?? ''
+      )
+    );
+  return {
+    continueTests,
+    mocks: groupOf('mocks', 'Full-length mocks', mocks, progress),
+    subjects,
+    mixed: groupOf('mixed', 'Mixed practice', mixed, progress)
+  };
+}

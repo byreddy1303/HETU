@@ -72,6 +72,15 @@ const index: TestSeriesIndex = {
   tests: [
     test({}),
     test({
+      key: 'zz/sample-topic-1',
+      testId: 'sample-topic-1',
+      title: 'SAMPLE TOPIC TEST 1',
+      shortTitle: 'Sample Topic 1',
+      group: 'Topic Wise',
+      kind: 'topic',
+      durationMin: 45
+    }),
+    test({
       key: 'yy/mock-1',
       series: 'yy',
       seriesLabel: 'Other Series',
@@ -115,41 +124,64 @@ beforeEach(() => {
 });
 
 describe('Tests page', () => {
-  it('lists tests with their limits, badges and filters', async () => {
+  it('groups tests into mocks and subjects with a suggested next test', async () => {
     const user = userEvent.setup();
     renderPage();
 
-    const list = await screen.findByRole('list', { name: 'Tests' });
-    expect(within(list).getAllByRole('listitem')).toHaveLength(2);
-    expect(screen.getByText('Showing 2 of 2 tests · 0 attempted')).toBeTruthy();
+    expect(await screen.findByText('3 tests · 0 attempted')).toBeTruthy();
+    const mocks = screen.getByRole('button', { name: /Full-length mocks/ });
+    expect(mocks.getAttribute('aria-expanded')).toBe('false');
+    // The only mock is reserved, so nothing is suggested there.
+    expect(screen.getByText('Rest reserved')).toBeTruthy();
+    // Short topic tests come before whole-subject tests.
+    expect(screen.getByRole('button', { name: 'Next test: Sample Topic 1' })).toBeTruthy();
+    expect(screen.queryByRole('list')).toBeNull();
+
+    await user.click(screen.getByRole('button', { name: /Algorithms/ }));
+    expect(
+      within(screen.getByRole('list', { name: 'Topic tests' })).getByText('Sample Topic 1')
+    ).toBeTruthy();
+    expect(
+      within(screen.getByRole('list', { name: 'Whole-subject tests' })).getByText('Sample Test 1')
+    ).toBeTruthy();
+
+    await user.click(mocks);
     expect(screen.getByText('Reserved for January')).toBeTruthy();
     expect(screen.getByText('No solutions')).toBeTruthy();
     expect(screen.getByText('1 question left out')).toBeTruthy();
     expect(screen.getByText('180 min')).toBeTruthy();
-
-    await user.selectOptions(screen.getByLabelText('Subject'), 'algorithms');
-    expect(within(list).getAllByRole('listitem')).toHaveLength(1);
-    expect(screen.getByText('Sample Test 1')).toBeTruthy();
-
-    await user.selectOptions(screen.getByLabelText('Subject'), 'all');
-    await user.selectOptions(screen.getByLabelText('Series'), 'yy');
-    expect(screen.queryByText('Sample Test 1')).toBeNull();
-    expect(screen.getByText('Full Mock 1')).toBeTruthy();
   });
 
-  it('starts a test as a timed exam', async () => {
+  it('shows a flat list while searching or filtering', async () => {
+    const user = userEvent.setup();
+    renderPage();
+    await screen.findByText('3 tests · 0 attempted');
+
+    await user.selectOptions(screen.getByLabelText('Series'), 'yy');
+    const list = screen.getByRole('list', { name: 'Matching tests' });
+    expect(within(list).getAllByRole('listitem')).toHaveLength(1);
+    expect(within(list).getByText('Full Mock 1')).toBeTruthy();
+    expect(screen.getByText('Showing 1 of 3 tests')).toBeTruthy();
+
+    await user.click(screen.getByRole('button', { name: 'Clear filters' }));
+    expect(screen.queryByRole('list', { name: 'Matching tests' })).toBeNull();
+    expect(screen.getByText('3 tests · 0 attempted')).toBeTruthy();
+  });
+
+  it('starts the suggested test as a timed exam', async () => {
     const user = userEvent.setup();
     renderPage();
 
-    await user.click(await screen.findByRole('button', { name: 'Start Sample Test 1' }));
-    expect(screen.getByTestId('location').textContent).toBe('/pyq?testSeries=zz%2Fsample-test-1');
+    await user.click(await screen.findByRole('button', { name: 'Next test: Sample Topic 1' }));
+    expect(screen.getByTestId('location').textContent).toBe('/pyq?testSeries=zz%2Fsample-topic-1');
   });
 
   it('asks before starting a reserved mock early', async () => {
     const user = userEvent.setup();
     renderPage();
 
-    await user.click(await screen.findByRole('button', { name: 'Start Full Mock 1' }));
+    await user.click(await screen.findByRole('button', { name: /Full-length mocks/ }));
+    await user.click(screen.getByRole('button', { name: 'Start Full Mock 1' }));
     const dialog = screen.getByRole('dialog', { name: 'Start a reserved mock?' });
     expect(within(dialog).getByText(/kept unseen until 1 January 2027/)).toBeTruthy();
     await user.click(within(dialog).getByRole('button', { name: 'Keep it reserved' }));

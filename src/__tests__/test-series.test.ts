@@ -6,6 +6,8 @@ import {
   DEFAULT_TEST_SERIES_FILTERS,
   filterTestSeries,
   formatTestMarks,
+  hasActiveTestSeriesFilters,
+  organizeTestSeries,
   parseTestSeriesKey,
   resolveTestSeriesAssetUrls,
   testSeriesProgress,
@@ -257,5 +259,85 @@ describe('test series filters', () => {
     expect(keys({ status: 'new' })).toEqual(['zz/sample-test-1', 'yy/mock-1']);
     expect(keys({ status: 'attempted' })).toEqual([]);
     expect(keys({ search: 'other mock' })).toEqual(['yy/mock-1']);
+  });
+});
+
+describe('organizing tests', () => {
+  const tests = [
+    summary({ key: 'zz/subject-1', kind: 'subject', shortTitle: 'Subject 1' }),
+    summary({ key: 'zz/topic-1', kind: 'topic', shortTitle: 'Topic 1' }),
+    summary({ key: 'zz/topic-2', kind: 'topic', shortTitle: 'Topic 2' }),
+    summary({
+      key: 'zz/ds-topic-1',
+      kind: 'topic',
+      focusSubjectSlugs: ['data-structure', 'algorithms']
+    }),
+    summary({ key: 'zz/mock-1', kind: 'full-length', focusSubjectSlugs: [], reservedNow: true }),
+    summary({ key: 'zz/mock-2', kind: 'full-length', focusSubjectSlugs: [] }),
+    summary({ key: 'zz/mixed-1', kind: 'multi-subject', focusSubjectSlugs: [] })
+  ];
+  const order = [
+    { slug: 'data-structure', label: 'Data Structure' },
+    { slug: 'algorithms', label: 'Algorithms' }
+  ];
+
+  it('puts every test in exactly one group, subjects in syllabus order', () => {
+    const organized = organizeTestSeries(tests, new Map(), order);
+    expect(organized.mocks.tests.map((test) => test.key)).toEqual(['zz/mock-1', 'zz/mock-2']);
+    expect(organized.mixed.tests.map((test) => test.key)).toEqual(['zz/mixed-1']);
+    expect(organized.subjects.map((group) => [group.id, group.label])).toEqual([
+      ['data-structure', 'Data Structure'],
+      ['algorithms', 'Algorithms']
+    ]);
+    // Topic tests first, then whole-subject tests, source order kept within each.
+    expect(organized.subjects[1].tests.map((test) => test.key)).toEqual([
+      'zz/topic-1',
+      'zz/topic-2',
+      'zz/subject-1'
+    ]);
+    const grouped =
+      organized.mocks.tests.length +
+      organized.mixed.tests.length +
+      organized.subjects.reduce((sum, group) => sum + group.tests.length, 0);
+    expect(grouped).toBe(tests.length);
+  });
+
+  it('suggests the open run first, then the first untaken open test', () => {
+    const fresh = organizeTestSeries(tests, new Map(), order);
+    expect(fresh.mocks.next?.key).toBe('zz/mock-2');
+    expect(fresh.subjects[1].next?.key).toBe('zz/topic-1');
+    expect(fresh.continueTests).toEqual([]);
+
+    const run = finishedRun('run-1', ['A', 'B'], START_MS);
+    const done = new Map([
+      [
+        'zz/topic-1',
+        { ...testSeriesProgress([run.session], run.attempts).get('zz/sample-test-1')! }
+      ]
+    ]);
+    const afterOne = organizeTestSeries(tests, done, order);
+    expect(afterOne.subjects[1].doneCount).toBe(1);
+    expect(afterOne.subjects[1].next?.key).toBe('zz/topic-2');
+
+    const open = new Map(done);
+    open.set('zz/subject-1', {
+      ...done.get('zz/topic-1')!,
+      status: 'in-progress',
+      openSession: run.session
+    });
+    const resuming = organizeTestSeries(tests, open, order);
+    expect(resuming.subjects[1].next?.key).toBe('zz/subject-1');
+    expect(resuming.subjects[1].nextIsOpen).toBe(true);
+    expect(resuming.continueTests.map((test) => test.key)).toEqual(['zz/subject-1']);
+  });
+
+  it('treats only non-default filters as active', () => {
+    expect(hasActiveTestSeriesFilters(DEFAULT_TEST_SERIES_FILTERS)).toBe(false);
+    expect(hasActiveTestSeriesFilters({ ...DEFAULT_TEST_SERIES_FILTERS, search: '  ' })).toBe(
+      false
+    );
+    expect(hasActiveTestSeriesFilters({ ...DEFAULT_TEST_SERIES_FILTERS, kind: 'topic' })).toBe(
+      true
+    );
   });
 });

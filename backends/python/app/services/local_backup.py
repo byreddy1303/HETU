@@ -202,7 +202,9 @@ def backup_database(
         temporary = directory / f".{name}.{uuid.uuid4().hex}.tmp"
         try:
             if not source.is_file():
-                raise BackupFailure("The local database is unavailable. Reopen rebuild and try again.")
+                raise BackupFailure(
+                    "The local database is unavailable. Reopen rebuild and try again."
+                )
             with contextlib.closing(
                 sqlite3.connect(f"{source.as_uri()}?mode=ro", uri=True)
             ) as original:

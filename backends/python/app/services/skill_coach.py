@@ -27,7 +27,9 @@ PREFIX = "skill-diagnosis:"
 
 
 def identity(kind: str, value: str) -> str:
-    return f"{kind}:{uuid5(NAMESPACE_URL, 'rebuild-skill:' + value)}"
+    # Saved records are keyed by IDs derived from this seed, which keeps the project's
+    # original name. Changing it gives existing records new IDs and duplicates them.
+    return f"{kind}:{uuid5(NAMESPACE_URL, 'hetu-skill:' + value)}"
 
 
 class StartDiagnosis(BaseModel):

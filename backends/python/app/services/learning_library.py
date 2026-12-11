@@ -156,7 +156,9 @@ def key(value: str) -> str:
 
 
 def stable_id(kind: str, value: str) -> str:
-    return str(uuid5(NAMESPACE_URL, f"rebuild:{kind}:{value}"))
+    # Saved records are keyed by IDs derived from this seed, which keeps the project's
+    # original name. Changing it gives existing records new IDs and duplicates them.
+    return str(uuid5(NAMESPACE_URL, f"hetu:{kind}:{value}"))
 
 
 def fingerprint(value: Any) -> str:

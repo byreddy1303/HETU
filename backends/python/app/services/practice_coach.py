@@ -183,7 +183,9 @@ class NotebookBatch(Draft):
 
 
 def identity(kind, value):
-    return f"{kind}:{uuid5(NAMESPACE_URL, 'rebuild-practice:' + value)}"
+    # Saved records are keyed by IDs derived from this seed, which keeps the project's
+    # original name. Changing it gives existing records new IDs and duplicates them.
+    return f"{kind}:{uuid5(NAMESPACE_URL, 'hetu-practice:' + value)}"
 
 
 def fingerprint(problem):

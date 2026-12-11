@@ -426,5 +426,7 @@ def catalog_entry(key: str, round_number: int = 0) -> dict:
         "source_url": source,
         "questions": exercises(key, round_number),
         "version": 1,
-        "provenance": "Original rebuild exercises; assistant-authored and reviewed, not official PYQs",
+        "provenance": (
+            "Original rebuild exercises; assistant-authored and reviewed, not official PYQs"
+        ),
     }

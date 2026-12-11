@@ -128,7 +128,9 @@ def _now() -> str:
 
 
 def _id(kind: str, identity: str) -> str:
-    return str(uuid5(NAMESPACE_URL, f"rebuild:{AUTOMATION}:{kind}:{identity}"))
+    # Saved records are keyed by IDs derived from this seed, which keeps the project's
+    # original name. Changing it gives existing records new IDs and duplicates them.
+    return str(uuid5(NAMESPACE_URL, f"hetu:{AUTOMATION}:{kind}:{identity}"))
 
 
 def _hash(value: Any) -> str:

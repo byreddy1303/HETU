@@ -109,7 +109,9 @@ async def test_oauth_mcp_transport_exposes_and_executes_learning_workflow(monkey
             assert "start_recovery_session" in tools
             assert "submit_recovery_answer" in tools
             assert "link_saved_concepts" in tools
-            assert tools["save_to_rebuild"]["_meta"]["securitySchemes"][0]["scopes"] == ["rebuild:write"]
+            assert tools["save_to_rebuild"]["_meta"]["securitySchemes"][0]["scopes"] == [
+                "rebuild:write"
+            ]
             assert tools["get_profile"]["_meta"]["openai/profile"] is True
 
             saved = await call(

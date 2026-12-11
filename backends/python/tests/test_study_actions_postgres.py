@@ -18,7 +18,8 @@ from app.services.study_actions import FormulaDraft, PlannerBlock, PlannerDraft,
 
 URL = os.getenv("REBUILD_TEST_DATABASE_URL")
 if URL and (
-    urlsplit(URL).hostname not in {"127.0.0.1", "localhost"} or urlsplit(URL).path != "/rebuild_test"
+    urlsplit(URL).hostname not in {"127.0.0.1", "localhost"}
+    or urlsplit(URL).path != "/rebuild_test"
 ):
     raise pytest.UsageError("Study action tests require local disposable rebuild_test")
 pytestmark = pytest.mark.skipif(not URL, reason="Requires disposable migrated PostgreSQL")
@@ -43,7 +44,11 @@ async def test_parallel_mcp_retries_create_one_formula_and_one_receipt():
         async def save():
             async with factory() as db:
                 result = await execute_action(
-                    db, owner_id=owner, draft=draft, app_url="https://rebuild.test", origin="chatgpt"
+                    db,
+                    owner_id=owner,
+                    draft=draft,
+                    app_url="https://rebuild.test",
+                    origin="chatgpt",
                 )
                 await db.commit()
                 return result

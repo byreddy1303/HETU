@@ -103,7 +103,9 @@ def test_launcher_is_india_timed_once_daily_and_respects_disabled_preferences(
     monkeypatch.setattr("scripts.daily_brief_launcher._app_is_running", lambda _path: False)
     popen = Mock(return_value=Mock(pid=123))
     monkeypatch.setattr("scripts.daily_brief_launcher.subprocess.Popen", popen)
-    assert not launch_if_due(tmp_path, tmp_path / "rebuild", datetime(2026, 10, 29, 3, 29, tzinfo=UTC))
+    assert not launch_if_due(
+        tmp_path, tmp_path / "rebuild", datetime(2026, 10, 29, 3, 29, tzinfo=UTC)
+    )
     assert launch_if_due(tmp_path, tmp_path / "rebuild", datetime(2026, 10, 29, 3, 30, tzinfo=UTC))
     settings["last_shown_on"] = "2026-10-29"
     (tmp_path / "daily-brief.json").write_text(json.dumps(settings))
@@ -150,7 +152,9 @@ def test_launcher_handles_corrupt_marker_and_throttles_spawn_errors(tmp_path, mo
     monkeypatch.setattr(launcher.subprocess, "Popen", popen)
     with pytest.raises(OSError, match="App unavailable"):
         launch_if_due(tmp_path, tmp_path / "rebuild", datetime(2026, 10, 29, 3, 30, tzinfo=UTC))
-    assert not launch_if_due(tmp_path, tmp_path / "rebuild", datetime(2026, 10, 29, 3, 31, tzinfo=UTC))
+    assert not launch_if_due(
+        tmp_path, tmp_path / "rebuild", datetime(2026, 10, 29, 3, 31, tzinfo=UTC)
+    )
     popen.side_effect = None
     popen.return_value = Mock(pid=456)
     assert launch_if_due(tmp_path, tmp_path / "rebuild", datetime(2026, 10, 29, 3, 36, tzinfo=UTC))
@@ -163,8 +167,11 @@ def test_launcher_waits_for_persisted_snooze_and_ignores_old_day(tmp_path, monke
     from scripts import daily_brief_launcher as launcher
 
     settings = {
-        "enabled": True, "autoLaunch": True, "time": "09:00",
-        "snoozed_on": "2026-11-17", "snoozed_until": "2026-11-17T03:45:00.000Z",
+        "enabled": True,
+        "autoLaunch": True,
+        "time": "09:00",
+        "snoozed_on": "2026-11-17",
+        "snoozed_until": "2026-11-17T03:45:00.000Z",
     }
     file = tmp_path / "daily-brief.json"
     file.write_text(json.dumps(settings))

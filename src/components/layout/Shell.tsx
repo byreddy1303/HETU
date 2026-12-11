@@ -28,6 +28,7 @@ const ROUTE_CONTEXT: Record<string, [string, string]> = {
   '/today': ['Study', 'Do now'],
   '/session': ['Study', 'Session'],
   '/pyq': ['Study', 'PYQ practice'],
+  '/tests': ['Study', 'Tests'],
   '/log': ['Study', 'Manual logging'],
   '/planner': ['Study', 'Planner'],
   '/capture': ['Study', 'Quick capture'],

@@ -451,6 +451,12 @@ export default function PyqExamWorkspace({
   const hasResponse = choices.length > 0 || numeric.trim().length > 0;
   const isLastQuestion = index >= questions.length - 1;
   const isFullPaper = session.config.examKind === 'full-paper';
+  const testSeries = session.config.testSeries;
+  const examLabel = isFullPaper
+    ? 'Official full paper'
+    : testSeries
+      ? `${testSeries.seriesLabel} · ${testSeries.shortTitle}`
+      : 'Timed PYQ exam';
   const [calcOpen, setCalcOpen] = useState(false);
   const navCollapsed = useUiStore((s) => s.navCollapsed);
 
@@ -458,7 +464,7 @@ export default function PyqExamWorkspace({
     <>
       <ExamStrategy reminder />
       <section
-        aria-label={`${isFullPaper ? 'Official full paper' : 'Timed PYQ exam'} workspace`}
+        aria-label={`${examLabel} workspace`}
         className={cn(
           'relative left-1/2 flex w-full -translate-x-1/2 flex-col gap-3',
           navCollapsed
@@ -491,7 +497,9 @@ export default function PyqExamWorkspace({
 
             <div className="order-3 flex w-full items-center justify-between gap-3 border-t border-border pt-2.5 sm:order-none sm:w-auto sm:border-0 sm:pt-0">
               <div className="text-left sm:text-center">
-                <p className="u-label">{isFullPaper ? 'Official full paper' : 'Timed PYQ exam'}</p>
+                <p className="u-label max-w-[260px] truncate" title={examLabel}>
+                  {examLabel}
+                </p>
                 <p className="u-num mt-0.5 text-[12px] font-semibold text-text">
                   Question {Math.min(index + 1, questions.length)} of {questions.length}
                 </p>

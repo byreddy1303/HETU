@@ -141,6 +141,28 @@ describe('PYQ timed exam state', () => {
     expect(pyqExamRemainingSeconds(session, START_MS + 1_001)).toBe(539);
   });
 
+  it('uses a source-declared duration for an imported timed test', () => {
+    const uids = ['q1', 'q2', 'q3'];
+    const config = createPyqExamConfig(baseConfig, uids, { durationSec: 90 * 60 }, START_MS);
+
+    expect(config.examState?.duration_sec).toBe(5400);
+    expect(config.examState?.deadline_at).toBe('2026-08-24T06:00:00.000Z');
+    expect(() => createPyqExamConfig(baseConfig, uids, { durationSec: 30 }, START_MS)).toThrow(
+      'between 1 minute and 6 hours'
+    );
+    expect(() => createPyqExamConfig(baseConfig, uids, { durationSec: 90.5 }, START_MS)).toThrow(
+      'between 1 minute and 6 hours'
+    );
+    expect(() =>
+      createPyqExamConfig(
+        { ...baseConfig, examKind: 'full-paper', benchmarkPaperId: 'paper-1' },
+        Array.from({ length: 65 }, (_, index) => `full-${index + 1}`),
+        { durationSec: 600, paperMetadata: { questionCount: 65, maxMarks: 100 } },
+        START_MS
+      )
+    ).toThrow('Only a timed set can use a source-declared duration.');
+  });
+
   it('keeps answers, clearing, review marks, and visit state independent', () => {
     const questions = ['q1', 'q2', 'q3', 'q4', 'q5'].map((id) => question(id));
     let session = examSession(questions);

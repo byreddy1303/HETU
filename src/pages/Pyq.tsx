@@ -49,6 +49,7 @@ import type { TagDraft } from '@/components/tags/TagFlow';
 import PageHeader from '@/components/layout/PageHeader';
 import ScientificCalculator, { CalculatorTrigger } from '@/components/shared/ScientificCalculator';
 import PyqExamWorkspace from '@/components/pyq/PyqExamWorkspace';
+import { loadTestSeriesPaper, testSeriesSessionInfo } from '@/lib/test-series';
 import PyqPracticeViewControl from '@/components/pyq/PyqPracticeViewControl';
 import PyqPracticeSheet from '@/components/pyq/PyqPracticeSheet';
 import PyqPracticeAnswer from '@/components/pyq/PyqPracticeAnswer';
@@ -1748,6 +1749,10 @@ export default function Pyq() {
   const resumeSessionRef = useRef<(session: PyqSessionRow) => Promise<void>>(async () => {});
   const appliedPreferenceSignatureRef = useRef<string | null>(null);
   const autoResumeHandledRef = useRef<string | null>(null);
+  const testSeriesHandledRef = useRef<string | null>(null);
+  const startTestSeriesRef = useRef<(key: string, allowReserved: boolean) => Promise<void>>(
+    async () => {}
+  );
   completedRef.current = completed;
   loadedSessionRef.current = loadedSession;
 
@@ -2490,7 +2495,12 @@ export default function Pyq() {
 
   async function questionsForSession(session: PyqSessionRow): Promise<PyqQuestion[]> {
     if (!manifest) return [];
-    const rows = await loadPyqQuestions(manifest.subjects, manifest.bankVersion);
+    const testSeriesKey = session.config.testSeries?.key;
+    // An imported test loads only its own questions; the session already
+    // exists, so a reserved mock that was started early stays resumable.
+    const rows = testSeriesKey
+      ? (await loadTestSeriesPaper(testSeriesKey, { allowReserved: true })).questions
+      : await loadPyqQuestions(manifest.subjects, manifest.bankVersion);
     const byId = new Map(rows.map((question) => [question.id, question]));
     return session.question_uids.flatMap((id) => {
       const question = byId.get(id);
@@ -2675,6 +2685,110 @@ export default function Pyq() {
       active = false;
     };
   }, [loading, manifest, navigate, searchParams, userId]);
+
+  /** Open an imported coaching test as a timed exam, resuming an open run of
+   * the same test instead of starting a second one. */
+  async function startTestSeries(key: string, allowReserved: boolean) {
+    if (!manifest || !userId || loading || startingRef.current) return;
+    const open = (await db.pyq_sessions.where('user_id').equals(userId).toArray())
+      .filter(
+        (session) =>
+          session.config.testSeries?.key === key &&
+          (session.status === 'active' || session.status === 'paused')
+      )
+      .sort((a, b) => b.updated_at.localeCompare(a.updated_at));
+    if (open[0]) {
+      autoResumeHandledRef.current = open[0].id;
+      navigate(`/pyq?resumeSession=${encodeURIComponent(open[0].id)}`, { replace: true });
+      await resumeSession(open[0]);
+      return;
+    }
+    startingRef.current = true;
+    setLoading(true);
+    setStartError(null);
+    try {
+      const paper = await loadTestSeriesPaper(key, { allowReserved });
+      if (paper.bankVersion !== manifest.bankVersion) {
+        throw new Error('The question bank changed since this page opened. Refresh and try again.');
+      }
+      const { test, questions: rows } = paper;
+      if (!rows.length || rows.some((question) => !isPyqAutoGradable(question))) {
+        throw new Error('This test has questions that cannot be marked yet. Re-run the import.');
+      }
+      const uids = rows.map((question) => question.id);
+      const attemptedBefore = new Set(attempts.map((attempt) => attempt.question_uid));
+      const years = rows.map((question) => question.year).filter(Number.isFinite);
+      const sessionConfig = createPyqExamConfig(
+        {
+          // Built afresh, not spread from the setup form, so no practice or
+          // planner link from an earlier set leaks into this exam.
+          mode: 'exam',
+          examKind: 'timed-set',
+          practiceView: config.practiceView,
+          bookSlug: test.bookSlug,
+          subjectSlug: 'all',
+          topicSlug: 'all',
+          fromYear: years.length ? Math.min(...years) : config.fromYear,
+          toYear: years.length ? Math.max(...years) : config.toYear,
+          type: 'all',
+          history: 'all',
+          order: 'oldest',
+          count: 'all',
+          recommendationPreset: 'custom',
+          recommendationReasons: [`${test.seriesLabel} test series`, 'Source paper order'],
+          hideTopicLabels: true,
+          testSeries: testSeriesSessionInfo(test)
+        },
+        uids,
+        {
+          durationSec: test.durationMin * 60,
+          priorExposureQuestionUids: uids.filter((uid) => attemptedBefore.has(uid))
+        }
+      );
+      const activeRows = await db.pyq_sessions
+        .where('[user_id+status]')
+        .equals([userId, 'active'])
+        .toArray();
+      for (const activeRow of activeRows) {
+        await writeLocal('pyq_sessions', pauseStoredPyqSession(activeRow));
+      }
+      const session = createPyqSessionRow(userId, manifest.bankVersion, sessionConfig, rows);
+      await writeLocalBatch([
+        { name: 'pyq_sessions', row: session },
+        {
+          name: 'sessions',
+          row: pyqPracticeSessionRow(session, pyqPracticeSubject(rows), timeZone)
+        }
+      ]);
+      setConfig(sessionConfig);
+      setClosedBookConfirmed(false);
+      setPyqSessionId(session.id);
+      loadedSessionRef.current = session;
+      setLoadedSession(session);
+      setQuestions(rows);
+      setIndex(0);
+      setCompleted([]);
+      setFinished(false);
+      setAnalyzedCount(0);
+      // A reload now resumes this run instead of starting the test again.
+      autoResumeHandledRef.current = session.id;
+      navigate(`/pyq?resumeSession=${encodeURIComponent(session.id)}`, { replace: true });
+    } catch (error) {
+      setStartError(error instanceof Error ? error.message : 'Could not open this test.');
+    } finally {
+      startingRef.current = false;
+      setLoading(false);
+    }
+  }
+
+  startTestSeriesRef.current = startTestSeries;
+
+  useEffect(() => {
+    const key = searchParams.get('testSeries');
+    if (!manifest || !userId || !key || loading || testSeriesHandledRef.current === key) return;
+    testSeriesHandledRef.current = key;
+    void startTestSeriesRef.current(key, searchParams.get('allowReserved') === '1');
+  }, [loading, manifest, searchParams, userId]);
 
   async function discardSession(session: PyqSessionRow) {
     if (loading) return;
@@ -4347,6 +4461,39 @@ export default function Pyq() {
               <Button className="mt-4" onClick={() => setBankRetry((value) => value + 1)}>
                 Retry question bank
               </Button>
+            ) : null}
+          </CardBody>
+        </Card>
+      </div>
+    );
+  }
+
+  if (questions.length === 0 && searchParams.get('testSeries')) {
+    return (
+      <div className="flex flex-col gap-4">
+        <PageHeader title="Tests" description="Opening the test as a timed exam…" />
+        <Card>
+          <CardBody className="flex flex-col items-center gap-3 py-12 text-center text-[13px]">
+            <p className={startError ? 'text-danger' : 'text-text-faint'} role="status">
+              {startError ?? 'Loading questions…'}
+            </p>
+            {startError ? (
+              <div className="flex flex-wrap justify-center gap-2">
+                <Button
+                  disabled={loading}
+                  onClick={() =>
+                    void startTestSeries(
+                      searchParams.get('testSeries')!,
+                      searchParams.get('allowReserved') === '1'
+                    )
+                  }
+                >
+                  Try again
+                </Button>
+                <Button variant="ghost" onClick={() => navigate('/tests')}>
+                  Back to Tests
+                </Button>
+              </div>
             ) : null}
           </CardBody>
         </Card>

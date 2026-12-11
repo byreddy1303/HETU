@@ -410,6 +410,20 @@ export interface PyqQuestionSnapshot {
   source_url: string;
 }
 
+/** Frozen metadata of an imported coaching test, kept with its exam session. */
+export interface PyqTestSeriesSessionInfo {
+  /** "<series>/<test id>", the key in the local test index. */
+  key: string;
+  series: string;
+  seriesLabel: string;
+  shortTitle: string;
+  fullLength: boolean;
+  durationMin: number;
+  maxMarks: number;
+  /** Question uid → paper section, e.g. "General Aptitude" or "Technical". */
+  sections: Record<string, string>;
+}
+
 export interface PyqSessionConfig {
   /** Conceal subject/topic hints during mixed method-selection practice. */
   hideTopicLabels?: boolean;
@@ -446,6 +460,8 @@ export interface PyqSessionConfig {
   examKind?: PyqExamKind;
   /** Stable id into the versioned benchmark-paper catalog. */
   benchmarkPaperId?: string;
+  /** Imported local test-series paper this exam was started from. */
+  testSeries?: PyqTestSeriesSessionInfo;
   /** Present only for exam mode; lives in JSONB so draft answers remain editable. */
   examState?: PyqExamState;
   /** Current/resumable checkpoint alias, retained for legacy practice sessions. */

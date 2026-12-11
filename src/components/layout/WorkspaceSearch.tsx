@@ -22,6 +22,7 @@ const SECTIONS = [
   { to: '/', label: backendConfig.isLocal ? 'Today' : 'Dashboard', group: 'Overview', keywords: 'home progress' },
   { to: '/today', label: 'Do now', group: 'Study', keywords: 'queue next due' },
   { to: '/pyq', label: 'PYQ practice', group: 'Study', keywords: 'questions previous year gate' },
+  { to: '/tests', label: 'Tests', group: 'Study', keywords: 'test series mock coaching timed' },
   {
     to: '/log',
     label: 'Manual logging',
@@ -87,7 +88,7 @@ export default function WorkspaceSearch({ open, onClose }: { open: boolean; onCl
   const inputRef = useRef<HTMLInputElement>(null);
   const [query, setQuery] = useState('');
   const navigate = useNavigate();
-  const results = SECTIONS.filter((section) => backendConfig.isLocal || !['/skills', '/review', '/knowledge', '/progress'].includes(section.to)).filter((section) =>
+  const results = SECTIONS.filter((section) => backendConfig.isLocal || !['/skills', '/review', '/knowledge', '/progress', '/tests'].includes(section.to)).filter((section) =>
     `${section.label} ${section.group} ${section.keywords}`
       .toLowerCase()
       .includes(query.trim().toLowerCase())

@@ -215,6 +215,26 @@ def subject_scope(section: str, subject: str) -> tuple[list[str], bool]:
     return (list(scope), True) if scope else (list(TECHNICAL), False)
 
 
+COMBINED_SUBJECTS = frozenset(
+    {"data structures and algorithms", "programming and data structures"}
+)
+
+
+def focus_subjects(subject: str) -> list[str]:
+    """Subjects a test is *about*, for filtering; empty for mixed papers and mocks.
+
+    Scopes like Discrete Mathematics also admit Engineering Mathematics for
+    tagging, but the test is still a Discrete Mathematics test.
+    """
+    name = re.sub(r"\s+", " ", subject).strip().lower()
+    scope = SUBJECT_SCOPE.get(name)
+    if not scope:
+        return []
+    # Only a combined name ("Data Structures And Algorithms") is about every
+    # subject in its scope; a single subject's scope adds related subjects.
+    return list(scope) if name in COMBINED_SUBJECTS else scope[:1]
+
+
 def gate_marks(question: dict) -> tuple[int | None, list[str]]:
     """GATE marks; penalties are always derived (MCQ thirds, MSQ/NAT none)."""
     pos, neg, kind = question.get("pos"), question.get("neg") or 0, question.get("type")
@@ -871,6 +891,7 @@ def main(argv: list[str] | None = None) -> int:
             "kind": kind,
             "subjectLabel": title_case(meta.get("subject") or ""),
             "subjectSlugs": subject_slugs,
+            "focusSubjectSlugs": focus_subjects(meta.get("subject") or ""),
             "durationMin": meta.get("duration"),
             "questionCount": len(playable),
             "sourceQuestionCount": len(test_rows),

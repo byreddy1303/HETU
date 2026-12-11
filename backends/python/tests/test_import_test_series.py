@@ -94,6 +94,16 @@ def test_titles_drop_institute_boilerplate(importer, series, title, short):
     assert importer.short_title(series, title) == short
 
 
+def test_focus_subjects_name_what_a_test_is_about(importer):
+    assert importer.focus_subjects("Discrete Mathematics") == ["discrete-mathematics"]
+    assert importer.focus_subjects("Data Structures And Algorithms") == [
+        "data-structure",
+        "algorithms",
+    ]
+    assert importer.focus_subjects("CO And Architecture") == ["coa"]
+    assert importer.focus_subjects("Mock GATE") == []
+
+
 def test_subject_scope(importer):
     assert importer.subject_scope("General Aptitude", "Algorithms") == (["general-aptitude"], True)
     assert importer.subject_scope("Technical", "Co And Architecture") == (["coa"], True)

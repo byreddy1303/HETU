@@ -31,7 +31,11 @@ export interface PyqExamCreationOptions {
   /** Snapshot of questions seen before the timer began. */
   priorExposureQuestionUids?: readonly string[];
   closedBookConfirmed?: boolean;
+  /** Source-declared time limit for a timed set (imported tests); whole seconds. */
+  durationSec?: number;
 }
+
+export const PYQ_EXAM_MAX_DURATION_SECONDS = 6 * 60 * 60;
 
 export type PyqExamQuestionStatus =
   'answered' | 'not-answered' | 'not-visited' | 'marked-for-review' | 'answered-and-marked';
@@ -147,7 +151,20 @@ export function createPyqExamConfig(
       );
     }
   }
-  const durationSec = pyqExamDurationSeconds(questionUids.length, examKind);
+  const defaultDurationSec = pyqExamDurationSeconds(questionUids.length, examKind);
+  if (options.durationSec !== undefined) {
+    if (examKind !== 'timed-set') {
+      throw new Error('Only a timed set can use a source-declared duration.');
+    }
+    if (
+      !Number.isInteger(options.durationSec) ||
+      options.durationSec < 60 ||
+      options.durationSec > PYQ_EXAM_MAX_DURATION_SECONDS
+    ) {
+      throw new Error('A timed set needs a duration between 1 minute and 6 hours.');
+    }
+  }
+  const durationSec = options.durationSec ?? defaultDurationSec;
   const firstQuestionUid = questionUids[0];
   const allowedQuestionUids = new Set(questionUids);
   const priorExposureQuestionUids = [

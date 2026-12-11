@@ -37,14 +37,14 @@ export function SidebarCountdown() {
       className="workspace-sidebar-countdown"
       aria-label={`${label}, ${dateLabel}. Open planner`}
     >
-      <span>GATE · {dateLabel}</span>
       <strong>
         {daysLeft > 0
-          ? `${daysLeft} ${daysLeft === 1 ? 'day' : 'days'}`
+          ? `${daysLeft} ${daysLeft === 1 ? 'day' : 'days'} to GATE`
           : daysLeft === 0
-            ? 'Exam day'
-            : 'Exam passed'}
+            ? 'GATE is today'
+            : 'Exam date passed'}
       </strong>
+      <span>{dateLabel}</span>
     </Link>
   );
 }

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { ArrowRight, RefreshCw } from 'lucide-react';
+import { Info, RefreshCw } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { useLiveQuery } from '@/lib/db-hooks';
 import { db, subscribeDb, type SyncedTableName } from '@/lib/db';
@@ -24,6 +24,7 @@ import { recoveryKey, startSessionApi } from '@/lib/recovery-api';
 import { useStudyDay } from '@/hooks/useStudyDay';
 import { useSyncStatusStore } from '@/stores/sync-status';
 import type { DrillPack, PracticeOverview } from '@/lib/practice-coach';
+import './today.css';
 
 const TODAY_TABLES: readonly SyncedTableName[] = [
   'learning_items',
@@ -72,7 +73,17 @@ interface Snapshot {
   recovery: TodayRecoveryOverview | null;
   errors: string[];
   partial: boolean;
+  /** A request was held because an exam is open: the hold working, not an error. */
+  examHold: boolean;
   focusedRepairs: DrillPack[];
+}
+
+/** The backend answers 409 while an exam is open (the coaching hold). */
+function isExamHold(result: PromiseSettledResult<unknown>) {
+  return (
+    result.status === 'rejected' &&
+    (result.reason as { status?: number } | undefined)?.status === 409
+  );
 }
 
 /** Shared local daily entry point. Blind queue text never renders answers or diagnoses. */
@@ -150,7 +161,7 @@ export default function TodayActions({
         'Practice packs'
       ];
       const errors = results.flatMap((result, index) =>
-        result.status === 'rejected'
+        result.status === 'rejected' && !isExamHold(result)
           ? [
               `${labels[index]} could not load. ${result.reason instanceof Error ? result.reason.message : 'Try again.'}`
             ]
@@ -171,6 +182,7 @@ export default function TodayActions({
               )
             : [],
         errors,
+        examHold: results.some(isExamHold),
         partial:
           [open, deferred].some(
             (result) => result.status === 'fulfilled' && result.value.has_more
@@ -257,6 +269,7 @@ export default function TodayActions({
     !state.partial &&
     !queue?.heldForExam &&
     !state.concepts?.held_for_exam &&
+    !state.examHold &&
     queue?.actions.length === 0;
 
   async function start(action: TodayAction) {
@@ -311,14 +324,10 @@ export default function TodayActions({
   }
 
   return (
-    <section
-      aria-label="Today's study queue"
-      aria-busy={pending}
-      className="study-next min-w-0 space-y-3"
-    >
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <h2 className="study-section-label">Next up</h2>
-        <label className="study-time-budget">
+    <section aria-label="Today's study queue" aria-busy={pending} className="today-next min-w-0">
+      <div className="today-next__head">
+        <h2 className="today-next__label">Next up</h2>
+        <label className="today-next__budget">
           Time available
           <select
             aria-label="Time available"
@@ -328,7 +337,7 @@ export default function TodayActions({
               const value = Number(event.target.value) as TodayBudget;
               void day.save({ budget: value });
             }}
-            className="rounded border border-border bg-bg-raised px-2 py-1.5 text-text"
+            className="u-control"
           >
             {TODAY_BUDGETS.map((minutes) => (
               <option key={minutes} value={minutes}>
@@ -366,39 +375,38 @@ export default function TodayActions({
           This is a partial queue. More saved work may be available in Memory or Recovery.
         </p>
       )}
-      {(queue?.heldForExam || state?.concepts?.held_for_exam) && (
-        <p className="text-sm text-text-muted">
-          An exam is unfinished. Related coaching and re-attempts wait until it is submitted.
+      {(queue?.heldForExam || state?.concepts?.held_for_exam || state?.examHold) && (
+        <p className="today-note">
+          <Info size={18} aria-hidden />
+          <span>
+            An exam is open, so related coaching and re-attempts wait until you submit it. That
+            keeps your score honest.
+          </span>
         </p>
       )}
       {!pending && first && (
-        <div className="study-next__action">
-          <div className="min-w-0 space-y-2">
-            <h3 className="study-next__title">{first.title}</h3>
-            {first.context && <p className="text-sm text-text-muted">{first.context}</p>}
-            <details className="max-w-[65ch] text-xs text-text-muted">
-              <summary className="w-fit cursor-pointer py-1">Why this?</summary>
-              <p className="mt-1 leading-relaxed">{first.reason}</p>
-            </details>
-            {first.estimatedMin !== null && (
-              <p className="text-xs text-text-muted">
-                About {first.estimatedMin} minutes · estimate
-              </p>
-            )}
-          </div>
-          <div className="study-next__buttons">
+        <div className="today-next__action">
+          <h3 className="today-next__title">{first.title}</h3>
+          {(first.context || first.estimatedMin !== null) && (
+            <p className="today-next__meta">
+              {first.context}
+              {first.context && first.estimatedMin !== null ? ' ' : ''}
+              {first.estimatedMin !== null && `About ${first.estimatedMin} minutes (estimate).`}
+            </p>
+          )}
+          <div className="today-next__buttons">
             <Button
               variant="primary"
-              className="justify-self-start sm:justify-self-end"
+              className="today-next__start"
               disabled={Boolean(busy)}
               onClick={() => void start(first)}
             >
               {busy === first.id ? 'Checking saved action…' : actionButton(first)}
-              <ArrowRight size={14} aria-hidden />
             </Button>
             {first.id.startsWith('resume-practice:') && !queue?.heldForExam && (
               <Button
                 variant="ghost"
+                className="min-h-[44px]"
                 disabled={Boolean(busy) || day.saving}
                 onClick={() =>
                   void day.save({ parked_action_ids: [...day.value.parked_action_ids, first.id] })
@@ -408,6 +416,10 @@ export default function TodayActions({
               </Button>
             )}
           </div>
+          <details className="today-why">
+            <summary>Why this?</summary>
+            <p>{first.reason}</p>
+          </details>
         </div>
       )}
       {startError && (
@@ -428,8 +440,8 @@ export default function TodayActions({
         </p>
       )}
       {!pending && typeof dueReviews === 'number' && (
-        <details className="study-next__disclosure text-sm text-text-muted">
-          <summary className="cursor-pointer py-2">
+        <details className="today-disclosure">
+          <summary>
             {state?.recovery?.complete ? '' : 'At least '}
             {dueReviews} re-attempts due, see how they are counted
           </summary>
@@ -473,10 +485,8 @@ export default function TodayActions({
           </div>
         ) : (
           queue.actions.some((action) => action.id !== first?.id) && (
-            <details className="study-next__disclosure group">
-              <summary className="cursor-pointer py-2 text-sm font-medium">
-                More saved work ({queue.actions.length - (first ? 1 : 0)})
-              </summary>
+            <details className="today-disclosure">
+              <summary>More saved work ({queue.actions.length - (first ? 1 : 0)})</summary>
               <div className="border-t border-border px-4">
                 {Object.entries(actionLabels).map(([kind, label]) => {
                   const actions = queue.actions.filter(
@@ -498,13 +508,13 @@ export default function TodayActions({
                                   ? `About ${action.estimatedMin} min`
                                   : 'Continue where you stopped'}
                                 {action.dueDate
-                                  ? ` · ${action.dueDate <= today ? 'Due today or earlier' : action.dueDate}`
+                                  ? `, ${action.dueDate <= today ? 'due today or earlier' : `due ${action.dueDate}`}`
                                   : ''}
                               </p>
                             </div>
                             <Button
-                              variant="ghost"
-                              size="sm"
+                              variant="secondary"
+                              className="min-h-[44px]"
                               disabled={Boolean(busy)}
                               onClick={() => void start(action)}
                             >
@@ -520,10 +530,10 @@ export default function TodayActions({
             </details>
           )
         ))}
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-border pt-3 text-xs">
+      <div className="today-next__tools">
         <Button
           variant="ghost"
-          size="sm"
+          className="min-h-[44px]"
           disabled={loading || Boolean(busy)}
           onClick={() => {
             day.reload();
@@ -532,16 +542,16 @@ export default function TodayActions({
         >
           <RefreshCw size={14} aria-hidden /> Refresh queue
         </Button>
-        <details className="ml-auto">
-          <summary className="cursor-pointer py-2 text-text-muted">Study tools</summary>
-          <nav aria-label="More study tools" className="flex flex-wrap gap-x-4 gap-y-2 py-2">
-            <Link to="/planner" className="text-accent underline">
+        <details className="today-disclosure today-next__more">
+          <summary>Study tools</summary>
+          <nav aria-label="More study tools">
+            <Link to="/planner" className="today-link">
               Today’s Planner
             </Link>
-            <Link to="/workflows" className="text-accent underline">
+            <Link to="/workflows" className="today-link">
               Activities and future checks
             </Link>
-            <Link to="/concept-review" className="text-accent underline">
+            <Link to="/concept-review" className="today-link">
               Concept reviews
             </Link>
           </nav>

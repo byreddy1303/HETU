@@ -185,7 +185,7 @@ export function SpreadBacklog({ userId, overdueCount }: { userId: string; overdu
           </div>
         </div>
         <Button variant="primary" onClick={() => void spread()} disabled={busy}>
-          {busy ? 'Spreading…' : 'Spread the backlog'}
+          {busy ? 'Spreading…' : `Spread to ${BACKLOG_PER_DAY} a day`}
         </Button>
       </CardBody>
     </Card>

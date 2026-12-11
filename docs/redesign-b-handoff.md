@@ -16,9 +16,10 @@ come before anything here.
   https://claude.ai/artifact/TERw3kvxSKs8ThNHeL8tws (slug `d46da393-969d-4b2d-9403-e81a524f5282`).
   It is made from a type, so read it with `list_files` and `read_file`. `Today.dc.html` is the Today
   screen (props `direction` A/B/C and `mode` light/dark); `TodayB.dc.html` shows it as B, light.
-- Build order steps 1–6 (section 9) are committed: the settings, the five-place menu, the first
-  pass of the word list, Geist with `DESIGN.md`, the B colours in the theme, and the B sidebar.
-  Rebuilding Today (step 7) is next. `/Applications/rebuild.app` was reinstalled on 2026-12-11 with steps 1–6.
+- Build order steps 1–7 (section 9) are committed: the settings, the five-place menu, the first
+  pass of the word list, Geist with `DESIGN.md`, the B colours, the B sidebar, and Today in the B
+  layout. The practice focus view (step 8) is next. `/Applications/rebuild.app` was reinstalled on
+  2026-12-11 with steps 1–6; it does not have the new Today yet.
 - The old fonts never actually showed: the CSS asked for "Bricolage Grotesque" and the others, but
   Fontsource registers them as "… Variable", so the app fell back to the system font. Geist is now
   named once in `src/index.css` (`--font-display`, `--font-sans`, `--font-mono`) and loads.
@@ -285,6 +286,19 @@ the Mistakes and Tests lists, and the word list in the voice section.
    was 11 px).
 7. Rebuild Today in the B layout with ideas 6 and 7, fixing review findings 1–7. Drop the arrow
    icons on the tile buttons ("Start re-attempts", "Start 10 · …"): the profile bans them.
+   Done (Pattern 4, dashboard). "Next up" comes first with the page's only filled button; the
+   exam hold (a 409 from the coaching check) is a calm note, not a red error (findings 1, 2).
+   The mission board became "Today's plan" (four rows, outlined 44 px actions, no arrows, no
+   phase pill, no big countdown) and "Can I still finish?" (idea 6: unseen, needed per day and
+   the real count of new PYQs over the last seven days, `PaceTarget.lastSevenDays`). Idea 7: a
+   re-attempt backlog shows "Spread to 8 a day", which opens Mistakes, where the spread button now
+   says the same. The subject list, "Keep learning" cards, shortcuts and the practice-lab link
+   left Today (Progress, the menu and ⌘K have them); the balanced-session builder stays as one
+   collapsed row. Every control on Today is 44 px or more at 375 px, including the phone top bar
+   (finding 3), whose blurred background is now solid. Today is 1.6 screens tall at 1280×800 and
+   2.4 at 375 (was 2.3 and 4.2). Not done: "Rebalance my plan" (the button changes the daily goal
+   in Settings for now); the shell's 40 px, 13 px buttons app-wide (`.workspace-shell .u-button`
+   in `workspace.css`), overridden only on Today; and the phase timeline on narrow phones.
 8. The practice focus view with ideas 3–5.
 9. After each step: check at 375 and 1440 px, light and dark, keyboard only; run `ux-audit` and the
    accessibility check; `npm run test`, `npm run lint`, `npm run typecheck`, `npx prettier --check`

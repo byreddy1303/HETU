@@ -210,131 +210,12 @@
   align-items: center;
   gap: 8px;
 }
-.study-desk {
-  display: grid;
-  gap: 28px;
-}
 .study-section-label {
   color: rgb(var(--color-text-muted));
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-}
-.study-next {
-  padding: 22px 24px 14px;
-  border: 1px solid rgb(var(--color-border));
-  border-radius: 14px;
-  background: rgb(var(--color-bg-raised));
-  box-shadow: var(--shadow-card);
-}
-.study-time-budget {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 8px;
-  color: rgb(var(--color-text-muted));
-  font-size: 12px;
-}
-.study-time-budget select {
-  min-height: 34px;
-  font-size: 12px;
-}
-.study-next__action {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 24px;
-  padding-block: 18px 24px;
-}
-.study-next__title {
-  font-family: var(--font-display);
-  font-size: 25px;
-  font-weight: 550;
-  line-height: 1.25;
-  letter-spacing: -0.025em;
-}
-.study-next__buttons {
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  gap: 4px;
-}
-.study-next__disclosure {
-  border-top: 1px solid rgb(var(--color-border) / 70%);
-  padding-top: 4px;
-}
-.study-next__disclosure summary {
-  color: rgb(var(--color-text-muted));
-  font-size: 12px;
-}
-.study-directions {
-  display: grid;
-  gap: 14px;
-}
-.study-directions__grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-}
-.study-direction {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  gap: 16px;
-  padding: 20px;
-  border: 1px solid rgb(var(--color-border));
-  border-radius: 12px;
-  background: rgb(var(--color-bg-raised));
-  transition:
-    border-color 150ms,
-    background 150ms;
-}
-.study-direction:hover {
-  border-color: rgb(var(--color-border-hover));
-  background: rgb(var(--color-bg-raised) / 70%);
-}
-.study-direction__top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  color: rgb(var(--color-text-faint));
-}
-.study-direction__icon {
-  display: grid;
-  width: 32px;
-  height: 32px;
-  place-items: center;
-  border-radius: 9px;
-  background: rgb(var(--color-accent-faint));
-  color: rgb(var(--color-accent));
-}
-.study-direction h3 {
-  font-size: 14px;
-  font-weight: 600;
-}
-.study-direction p {
-  margin-top: 5px;
-  color: rgb(var(--color-text-muted));
-  font-size: 12px;
-  line-height: 1.7;
-}
-.study-shortcuts {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 12px 24px;
-  color: rgb(var(--color-text-muted));
-  font-size: 12px;
-}
-.study-shortcuts a {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  min-height: 32px;
-}
-.study-shortcuts a:hover {
-  color: rgb(var(--color-accent));
 }
 .study-hub {
   display: grid;
@@ -427,41 +308,6 @@
   .study-page-header__description {
     font-size: 12px;
   }
-  .study-desk {
-    gap: 24px;
-  }
-  .study-next {
-    padding: 18px 18px 12px;
-  }
-  .study-next__action {
-    grid-template-columns: 1fr;
-    gap: 18px;
-    padding-block: 14px 18px;
-  }
-  .study-next__title {
-    font-size: 23px;
-  }
-  .study-next__buttons {
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-  .study-directions__grid {
-    grid-template-columns: 1fr;
-    gap: 10px;
-  }
-  .study-direction {
-    flex-direction: row;
-    align-items: center;
-    gap: 14px;
-    padding: 16px;
-  }
-  .study-direction__top > svg {
-    display: none;
-  }
-  .study-direction p {
-    margin-top: 3px;
-  }
   .study-hub {
     grid-template-columns: 1fr;
     padding-inline: 20px;
@@ -480,10 +326,8 @@
   :root .workspace-shell .workspace-content {
     padding: 0;
   }
-  .study-next,
   .study-hub,
-  .study-skill,
-  .study-direction {
+  .study-skill {
     break-inside: avoid;
     box-shadow: none;
   }
@@ -499,40 +343,6 @@
   border-color: rgb(var(--color-warn) / 30%);
   background: rgb(var(--color-warn-faint));
 }
-.study-next {
-  border-top: 3px solid rgb(var(--color-accent));
-}
-.study-next > div:first-child .study-section-label {
-  color: rgb(var(--color-accent));
-}
-.study-direction {
-  --direction-tone: 93 72 232;
-  background: linear-gradient(
-    135deg,
-    rgb(var(--direction-tone) / 6%),
-    rgb(var(--color-bg-raised)) 80%
-  );
-}
-.study-direction:nth-child(2) {
-  --direction-tone: 161 64 220;
-}
-.study-direction:nth-child(3) {
-  --direction-tone: 229 92 111;
-}
-.study-direction__icon {
-  width: 38px;
-  height: 38px;
-  border-radius: 11px;
-  background: rgb(var(--direction-tone));
-  color: white;
-}
-.study-direction__top {
-  color: rgb(var(--direction-tone));
-}
-.study-direction:hover {
-  background: rgb(var(--direction-tone) / 8%);
-  border-color: rgb(var(--direction-tone) / 50%);
-}
 .study-hub__link > svg {
   box-sizing: content-box;
   padding: 7px;
@@ -547,15 +357,6 @@
 .study-hub__link:nth-child(3n + 3) > svg {
   color: rgb(var(--color-ink-rose));
   background: rgb(var(--color-ink-rose) / 9%);
-}
-:root[data-theme='dark'] .study-direction {
-  --direction-tone: 138 116 255;
-}
-:root[data-theme='dark'] .study-direction:nth-child(2) {
-  --direction-tone: 185 109 245;
-}
-:root[data-theme='dark'] .study-direction:nth-child(3) {
-  --direction-tone: 239 113 143;
 }
 /* Keep macOS window controls clear of the brand and collapsed navigation. */
 :root[data-desktop='darwin'] .workspace-sidebar__brand {

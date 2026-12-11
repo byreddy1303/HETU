@@ -48,7 +48,7 @@ export default function PhaseTimeline({ phase, today }: { phase: StudyPhase; tod
         >
           <div className="phase-line__bar" />
           <span className="phase-line__label">
-            <b>{segment.label}</b> · {formatDate(segment.from, 'd MMM')}
+            <b>{segment.label}</b> {formatDate(segment.from, 'd MMM')}
           </span>
         </div>
       ))}

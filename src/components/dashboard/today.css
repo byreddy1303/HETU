@@ -1,0 +1,336 @@
+/* Today (direction B, DESIGN.md): the next step first, then today's plan and the pace. */
+.today {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.today-next,
+.today-card {
+  min-width: 0;
+  border: 1px solid rgb(var(--color-border));
+  border-radius: 20px;
+  background: rgb(var(--color-bg-raised));
+}
+
+/* Next up: one large title and the page's only filled button. */
+.today-next {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px 28px;
+}
+.today-next__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+.today-next__label {
+  margin: 0;
+  color: rgb(var(--color-accent-text));
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 22px;
+}
+.today-next__budget {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgb(var(--color-text-muted));
+  font-size: 14px;
+}
+.today-next__budget select {
+  width: auto;
+  height: 44px;
+  min-height: 44px;
+}
+.today-next__action {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.today-next__title {
+  margin: 0;
+  color: rgb(var(--color-text));
+  font: 600 30px/36px var(--font-display);
+  letter-spacing: -0.025em;
+  overflow-wrap: anywhere;
+}
+.today-next__meta {
+  max-width: 65ch;
+  margin: 0;
+  color: rgb(var(--color-text-muted));
+  font-size: 16px;
+  line-height: 24px;
+}
+.today-next__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+/* The shell's buttons are 40 px and 13 px app-wide; Today's meet the 44 px target and 14 px. */
+.workspace-shell .today-next .u-button {
+  min-height: 44px;
+  font-size: 14px;
+}
+.workspace-shell .today-next .u-button.today-next__start {
+  min-height: 46px;
+  padding-inline: 22px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.today-why > summary,
+.today-disclosure > summary {
+  display: flex;
+  width: fit-content;
+  min-height: 44px;
+  align-items: center;
+  color: rgb(var(--color-text-muted));
+  font-size: 14px;
+  cursor: pointer;
+}
+.today-why > summary:hover,
+.today-disclosure > summary:hover {
+  color: rgb(var(--color-text));
+}
+/* Disclosure rows sit together at the 44 px rhythm instead of the card's 16 px gap. */
+.today-next > .today-disclosure {
+  margin-block: -8px;
+}
+.today-why > p,
+.today-disclosure > p {
+  max-width: 65ch;
+  margin: 0 0 8px;
+  color: rgb(var(--color-text-muted));
+  font-size: 14px;
+  line-height: 22px;
+}
+.today-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgb(var(--color-bg-overlay));
+  color: rgb(var(--color-text-muted));
+  font-size: 14px;
+  line-height: 22px;
+}
+.today-note svg {
+  flex: none;
+  margin-top: 2px;
+}
+.today-next__tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 8px 16px;
+  padding-top: 12px;
+  border-top: 1px solid rgb(var(--color-border));
+}
+.today-next__more {
+  margin-left: auto;
+}
+.today-next__more nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+}
+.today-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  color: rgb(var(--color-accent-text));
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Today's plan and the pace, side by side when there is room. */
+.today-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
+  align-items: start;
+  gap: 20px;
+}
+.today-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px 24px;
+}
+.today-card > * {
+  max-width: 100%;
+}
+.today-card > .phase-line,
+.today-card > .today-rows,
+.today-card > .today-facts {
+  align-self: stretch;
+}
+.today-card__title {
+  margin: 0;
+  color: rgb(var(--color-text));
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 22px;
+  letter-spacing: -0.025em;
+}
+.today-card__text,
+.today-card__warning {
+  margin: 0;
+  color: rgb(var(--color-text-muted));
+  font-size: 14px;
+  line-height: 22px;
+}
+.today-card__warning {
+  color: rgb(var(--color-warn));
+  font-weight: 500;
+}
+.today-rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.today-row {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 0;
+  border-top: 1px solid rgb(var(--color-border));
+}
+.today-row__mark {
+  box-sizing: border-box;
+  display: grid;
+  width: 20px;
+  height: 20px;
+  place-items: center;
+  border: 2px solid rgb(var(--color-control));
+  border-radius: 50%;
+}
+.today-row[data-state='done'] .today-row__mark {
+  border-color: rgb(var(--color-success));
+  background: rgb(var(--color-success));
+  color: rgb(var(--color-success-contrast));
+}
+.today-row__body {
+  min-width: 0;
+}
+.today-row__title {
+  margin: 0;
+  color: rgb(var(--color-text));
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
+.today-row__meta {
+  margin: 2px 0 0;
+  color: rgb(var(--color-text-muted));
+  font-size: 14px;
+  line-height: 22px;
+}
+.today-action {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 16px;
+  border: 1px solid rgb(var(--color-line));
+  border-radius: 10px;
+  background: rgb(var(--color-bg-raised));
+  color: rgb(var(--color-text));
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.today-action:hover {
+  border-color: rgb(var(--color-control));
+  background: rgb(var(--color-bg-overlay));
+}
+.today-action:focus-visible {
+  outline: 2px solid rgb(var(--color-accent));
+  outline-offset: 2px;
+}
+.today-facts {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+.today-facts > div {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 12px;
+}
+.today-facts dt,
+.today-facts dd {
+  margin: 0;
+  font-size: 14px;
+  line-height: 22px;
+}
+.today-facts dt {
+  color: rgb(var(--color-text-muted));
+}
+.today-facts dd {
+  color: rgb(var(--color-text));
+  font-variant-numeric: tabular-nums;
+}
+
+/* A collapsed extra at the end of the page: one 56 px row until it is opened. */
+.today-card.today-extra {
+  gap: 0;
+  padding: 0 24px;
+}
+.today-extra > summary {
+  display: flex;
+  width: 100%;
+  min-height: 56px;
+  align-items: center;
+  color: rgb(var(--color-text));
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.today-extra[open] > summary {
+  border-bottom: 1px solid rgb(var(--color-border));
+}
+.today-extra__body {
+  align-self: stretch;
+  padding: 16px 0 20px;
+}
+
+@media (max-width: 767px) {
+  .today-next {
+    padding: 20px;
+  }
+  .today-next__title {
+    font-size: 24px;
+    line-height: 30px;
+  }
+  .today-card {
+    padding: 20px;
+  }
+  .today-row {
+    grid-template-columns: 20px minmax(0, 1fr);
+    align-items: start;
+  }
+  .today-row__mark {
+    margin-top: 2px;
+  }
+  .today-row__actions {
+    grid-column: 2;
+  }
+  .today-next__more {
+    margin-left: 0;
+  }
+  .today-action {
+    white-space: normal;
+  }
+}

@@ -492,6 +492,8 @@ export interface PaceTarget {
   doneToday: number;
   /** First attempts today on older in-scope questions (still progress, outside the pace set). */
   olderToday: number;
+  /** First attempts on paced questions over the seven days ending today, today included. */
+  lastSevenDays: number;
   /** Today's target: the pace, or 0 on a mock day; null once pacing ends. */
   dailyTarget: number | null;
   /** Questions per practice day that clear the paced set before the deadline. */
@@ -531,10 +533,15 @@ function paceTarget(
   for (const id of ids) if (history.has(id)) attempted += 1;
   let doneToday = 0;
   let olderToday = 0;
+  let lastSevenDays = 0;
+  const weekStart = addDaysISO(today, -6);
   for (const attempt of attempts) {
     const subjectId = stats.subjectOf.get(attempt.question_uid);
     if (!subjectId || !include(subjectId) || !isFirstAttemptRow(attempt, history)) continue;
-    if (calendarDateInTimeZone(attempt.attempted_at, timeZone) !== today) continue;
+    const day = calendarDateInTimeZone(attempt.attempted_at, timeZone);
+    if (day >= weekStart && day <= today && stats.paceIdSet.has(attempt.question_uid))
+      lastSevenDays += 1;
+    if (day !== today) continue;
     if (stats.paceIdSet.has(attempt.question_uid)) doneToday += 1;
     else olderToday += 1;
   }
@@ -567,6 +574,7 @@ function paceTarget(
     remaining,
     doneToday,
     olderToday,
+    lastSevenDays,
     dailyTarget,
     pace,
     deadline,

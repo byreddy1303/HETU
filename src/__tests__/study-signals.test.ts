@@ -253,6 +253,8 @@ describe('dailyPlan', () => {
       remaining: 109,
       doneToday: 2,
       olderToday: 1,
+      // Today's two plus the first attempt on 20 Nov; re-solves never count.
+      lastSevenDays: 3,
       // 56 calendar days minus 12 mock days (Sundays, then Wednesdays and Sundays).
       daysLeft: 44,
       deadline: '2027-01-18',

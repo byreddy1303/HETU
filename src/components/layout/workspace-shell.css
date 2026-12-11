@@ -195,19 +195,20 @@
 .workspace-sidebar-countdown {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 2px;
   margin-bottom: 8px;
   padding: 14px;
   border-radius: 14px;
   background: rgb(var(--color-bg-overlay));
   color: rgb(var(--color-text-muted));
-  font-size: 12px;
-  line-height: 16px;
+  font-size: 14px;
+  line-height: 22px;
 }
 .workspace-sidebar-countdown strong {
   color: rgb(var(--color-text));
-  font: 600 24px/30px var(--font-display);
-  letter-spacing: -0.025em;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
   font-variant-numeric: tabular-nums;
 }
 .workspace-sidebar-countdown:hover {
@@ -772,9 +773,8 @@
     justify-content: space-between;
     gap: 8px;
     padding: var(--safe-top) max(16px, var(--safe-right)) 0 max(16px, var(--safe-left));
-    border-bottom: 1px solid rgb(var(--color-border) / 70%);
-    background: rgb(var(--color-bg) / 93%);
-    backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgb(var(--color-border));
+    background: rgb(var(--color-bg));
   }
   .workspace-mobile-brand {
     min-width: 0;
@@ -788,8 +788,8 @@
     gap: 7px;
   }
   .workspace-mobile-topbar .workspace-countdown {
-    min-height: 31px;
-    padding: 5px 8px;
+    min-height: 44px;
+    padding: 0 12px;
   }
   .workspace-mobile-topbar .workspace-countdown > svg {
     display: none;
@@ -1038,4 +1038,14 @@ html[data-native] .workspace-dock-tab > span:not(.workspace-dock-indicator) {
   html[data-native] .workspace-mobile-mark {
     display: block;
   }
+}
+
+/* Every top bar control is at least 44 by 44 px (.ux-profile.md). */
+.workspace-shell :is(.workspace-icon-button, .workspace-theme-toggle) {
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+}
+.workspace-shell :is(.workspace-search-trigger, .workspace-countdown) {
+  min-height: 44px;
 }

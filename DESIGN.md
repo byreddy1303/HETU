@@ -153,13 +153,22 @@ placeholder only for format hints. Errors appear under the field in wrong-text c
 **Sidebar and nav:** `surface` with a 1 px `border` on the right (in dark mode the sidebar uses
 `background`). From the top: the brand and a collapse button (Ctrl+B); a 44 px "Search sections"
 button (`sunken`, ⌘K hint) that opens ⌘K; the five places (Today, Practice, Mistakes, Tests,
-Progress); then, at the foot, the exam countdown card (`sunken`, radius `lg`, the exam date in
-`meta` and the days left at `heading` size, linking to the planner) and Settings. Everything else
+Progress); then, at the foot, the exam countdown card (`sunken`, radius `lg`, "57 days to GATE" in `body` 600 over the date in `secondary`, linking to the planner) and Settings. Everything else
 is in ⌘K. Items are 44 px, radius `md`, `secondary` text in 500 with a 16 px Lucide icon; the
 active item is `sunken` (dark: `surface` with a `border` ring) with `text` colour, 600 weight and
 an `accent` icon. Hover states change instantly. While the sidebar is open the top bar hides its
 own search and countdown, and shows them again when the sidebar is collapsed. The local app shows
 no account row. On phones the same five places sit in a bottom tab bar, plus More.
+
+**Today** (Pattern 4, dashboard): the page header, then "Next up" (radius 20, padding 24/28):
+the label in `accent-text`, the time picker, the action's title at `hero` size, one `meta` line,
+the page's only filled button (46 px, radius 12, 16 px 600) and "Why this?". An open exam shows
+as a calm note on `sunken` with an info icon, never as an error. Below, two cards side by side
+from 340 px each: "Today's plan" (phase sentence, phase timeline, four rows: a 20 px ring that
+fills `success` with a tick when done, a `body` title, a `secondary` line and one outlined 44 px
+action) and "Can I still finish?" (still unseen, needed per day and the last seven days as a
+short list, then a sentence and "Change daily goal"). The balanced-session builder is a collapsed
+row at the end.
 
 **Cards and lists:** one card style (above). Lists are rows inside a card with 1 px `border`
 dividers; the Mistakes and Tests lists may be denser (40 px rows) and move with the arrow keys.

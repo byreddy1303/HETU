@@ -112,6 +112,27 @@ describe('local daily queue states and launch', () => {
     expect(screen.queryByRole('alert')).not.toBeInTheDocument();
   });
 
+  it('shows the exam hold as a calm note, not an error', async () => {
+    // While an exam is open the coaching endpoint answers 409: the hold working as designed.
+    vi.mocked(apiRequest).mockImplementation(async (path, options) => {
+      if (path.includes('/v1/practice-coach'))
+        throw Object.assign(new Error('Finish your saved exam before opening coaching.'), {
+          status: 409
+        });
+      return path.includes('/skill-coach/day/')
+        ? dayResponse(options)
+        : path.includes('concept-bridge')
+          ? { ...concepts, items: [] }
+          : path.includes('/v1/recovery')
+            ? { complete: true, sprint: { selected: [], estimatedSeconds: 0, deferredCount: 0 } }
+            : { items: [], total: 0, has_more: false };
+    });
+    mount();
+    await screen.findByText(/An exam is open, so related coaching and re-attempts wait/);
+    expect(screen.queryByRole('alert')).not.toBeInTheDocument();
+    expect(screen.queryByText(/The queue is clear/)).not.toBeInTheDocument();
+  });
+
   it('does not claim an empty partial or exam-held queue is clear', async () => {
     responses({ ...concepts, items: [], complete: false });
     mount();

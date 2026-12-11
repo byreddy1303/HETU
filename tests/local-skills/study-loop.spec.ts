@@ -12,7 +12,10 @@ test('local daily preferences and a blind skill check survive navigation and rel
   await expect(time).toBeEnabled();
   await page.reload();
   await expect(time).toHaveValue('45');
-  await page.getByRole('link', { name: 'Check a skill' }).click();
+  // Skill checks live in Mistakes and in ⌘K search, not on Today.
+  await page.getByRole('button', { name: 'Search sections' }).filter({ visible: true }).click();
+  await page.getByRole('textbox', { name: 'Search sections' }).fill('Skill practice and evidence');
+  await page.keyboard.press('Enter');
   await page.getByRole('button', { name: 'Start contrast check' }).first().click();
   await expect(page.getByRole('heading', { name: 'Cache address fields' })).toBeVisible();
   await expect(page.getByRole('region', { name: 'Contrast feedback' })).toHaveCount(0);

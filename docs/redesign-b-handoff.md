@@ -19,9 +19,18 @@ come before anything here.
 - Build order steps 1–8 (section 9) are committed: the settings, the five-place menu, the first
   pass of the word list, Geist with `DESIGN.md`, the B colours, the B sidebar, Today in the B layout
   and the practice focus view. Ideas 8–14 are next, when the user picks them.
-  `/Applications/rebuild.app` was reinstalled on 2026-12-12 with steps 1–8 (old app in
-  `app-backups/rebuild-before-step8-20261212.app`, database backup
-  `backups/rebuild_before_step8_20261212-003231.db`).
+  `/Applications/rebuild.app` was reinstalled on 2026-12-12 with steps 1–8 and the project rename
+  (commit 18146bb; old apps in `app-backups/rebuild-before-step8-20261212.app` and
+  `rebuild-before-seedfix-20261212.app`, database backup
+  `backups/rebuild_before_rename_20261212-013853.db`).
+- The project was renamed from HETU to rebuild on 2026-12-12: the GitHub repository is now
+  `byreddy1303/rebuild`, the data folder `~/Library/Application Support/rebuild` with `rebuild.db`,
+  the bundle id `com.rebuild.app`. Names outside this Mac keep "hetu" because renaming them would
+  break the hosted services (Vercel `hetu-app` and `hetu-python-api`, the `hetu-staging` resources,
+  the `HETU_BACKUP_*` GitHub secrets, hosted database triggers, the encrypted-backup format labels,
+  the Android preferences file and Firebase project, `render.yaml`). Four record-ID seeds also keep
+  "hetu" on purpose (see `backends/python/tests/test_stable_id_seeds.py`): changing them gives saved
+  records new IDs and duplicates them.
 - The old fonts never actually showed: the CSS asked for "Bricolage Grotesque" and the others, but
   Fontsource registers them as "… Variable", so the app fell back to the system font. Geist is now
   named once in `src/index.css` (`--font-display`, `--font-sans`, `--font-mono`) and loads.
